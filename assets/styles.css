@@ -38,3 +38,11 @@ figcaption{color:var(--muted);font-size:13px;line-height:1.4;margin-top:6px}
 .cal-selector{display:grid;grid-template-columns:1fr 88px;gap:6px;align-items:center}
 .cal-selector select{border:1px solid #bfd0e6;background:#fff;border-radius:8px;padding:7px 8px;text-transform:capitalize;font-weight:700;color:var(--navy)}
 .cal-selector small{grid-column:1/-1;color:var(--muted)}
+
+.action-card{border:1px solid #f0cf6a;background:linear-gradient(180deg,#fffdf5,#fff9df)}
+.action-card strong{color:#7a5600}
+.related-list{display:grid;gap:8px;margin-top:10px}
+.related-list button{display:grid;gap:3px;text-align:left;border:1px solid #d4e0ef;background:#f8fbff;border-radius:9px;padding:9px 10px;cursor:pointer}
+.related-list button:hover{background:#eef6ff}
+.related-list span{font-weight:700;color:var(--navy);line-height:1.25}
+.related-list small{color:var(--muted)}
