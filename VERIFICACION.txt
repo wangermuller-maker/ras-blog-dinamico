@@ -1,0 +1,6 @@
+Ediciones: 12
+Desde: 2026-12-01
+Hasta: 2026-12-12
+11/12: incorporado
+12/12: incorporado
+HTML base: estable
