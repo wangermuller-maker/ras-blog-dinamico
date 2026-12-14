@@ -131,7 +131,7 @@ function buildCalendar(){
   }
   $('#calendar').innerHTML=h+'</div><p><small><span class="legend-dot"></span> Día con Boletín publicado.</small></p>'
 }
-window.changeMonth=changeMonth;
+window.changeMonth=changeMonth; window.setCalendarMonth=setCalendarMonth; window.setCalendarYear=setCalendarYear;
 
 function reportSections(text=''){
   const clean=text.replace(/\r/g,'').trim();
