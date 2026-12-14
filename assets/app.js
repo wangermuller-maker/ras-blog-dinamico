@@ -1,31 +1,178 @@
-
-let CATALOG=[],filtered=[],page=1,perPage=6,activeCategory='Todas',sliderIndex=0;
+let CATALOG=[],filtered=[],page=1,perPage=6,activeCategory='Todas',sliderIndex=0,sliderTimer=null,sliderPaused=false,calendarDate=new Date(2026,11,1);
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-async function init(){const r=await fetch('data/catalog.json'); CATALOG=(await r.json()).items.sort((a,b)=>b.date.localeCompare(a.date)); renderCategories(); route();}
+
+async function init(){
+  const r=await fetch('data/catalog.json');
+  CATALOG=(await r.json()).items.sort((a,b)=>b.date.localeCompare(a.date));
+  renderCategories();
+  route();
+}
 window.addEventListener('hashchange',route);
-function route(){const h=location.hash||'#home'; if(h.startsWith('#article=')) return showArticle(h.split('=')[1]); if(h.startsWith('#edition=')) return showEdition(h.split('=')[1]); $('#app').innerHTML=homeTemplate(); setupHome();}
-function homeTemplate(){return `<section class="hero"><div class="slider" id="slider"></div><div class="hero-side"><div class="cta"><strong>Explora por categorías</strong><p>Filtra los Informes Ampliatorios por tema y continúa navegando entre contenidos relacionados.</p><button class="btn" onclick="openCategories()">Ver categorías</button></div><div class="cta"><strong>Archivo por fecha</strong><p>Consulta el estado y contenido de cada edición RAS desde el calendario.</p><button class="btn" onclick="document.querySelector('#calendar').scrollIntoView({behavior:'smooth'})">Abrir calendario</button></div></div></section><div class="toolbar"><input id="q" placeholder="Buscar en Informes Ampliatorios…"><select id="cat"><option>Todas</option></select></div><div class="layout"><main><h2 class="section-title" id="feedTitle">Informes Ampliatorios</h2><div class="feed" id="feed"></div><div class="pagination" id="pager"></div></main><aside class="sidebar"><div class="cta"><strong>Rumbo al Saber</strong><p>Una edición diaria reúne el Boletín y su Informe Ampliatorio de la noticia destacada.</p></div><div class="calendar" id="calendar"></div><div class="cta"><strong>Compartir conocimiento</strong><p>Cada artículo ofrece accesos para compartir y continuar explorando categorías relacionadas.</p></div></aside></div>`}
-function setupHome(){buildSlider(); const cats=allCats(); $('#cat').innerHTML=['Todas',...cats].map(c=>`<option ${c===activeCategory?'selected':''}>${c}</option>`).join(''); $('#cat').onchange=e=>{activeCategory=e.target.value;page=1;renderFeed()}; $('#q').oninput=()=>{page=1;renderFeed()}; buildCalendar(); renderFeed();}
+
+function cleanupSlider(){
+  if(sliderTimer){ clearInterval(sliderTimer); sliderTimer=null; }
+  sliderPaused=false;
+}
+function route(){
+  cleanupSlider();
+  const h=location.hash||'#home';
+  if(h.startsWith('#article=')) return showArticle(h.split('=')[1]);
+  if(h.startsWith('#edition=')) return showEdition(h.split('=')[1]);
+  $('#app').innerHTML=homeTemplate();
+  setupHome();
+}
+
+function homeTemplate(){return \`
+<section class="hero">
+  <div class="slider" id="slider" aria-label="Noticias destacadas"></div>
+  <div class="hero-side">
+    <div class="cta"><strong>Explora por categorías</strong><p>Filtra los Informes Ampliatorios por tema y continúa navegando entre contenidos relacionados.</p><button class="btn" onclick="openCategories()">Ver categorías</button></div>
+    <div class="cta"><strong>Archivo de Boletines</strong><p>Elige una fecha publicada para abrir el Boletín Diario de Noticias correspondiente.</p><button class="btn" onclick="document.querySelector('#calendar').scrollIntoView({behavior:'smooth'})">Abrir calendario</button></div>
+  </div>
+</section>
+<div class="toolbar">
+  <input id="q" placeholder="Buscar por palabras, tema o parte del título…" aria-label="Buscar informes">
+  <select id="cat" aria-label="Filtrar por categoría"><option>Todas</option></select>
+</div>
+<div class="layout">
+  <main>
+    <h2 class="section-title" id="feedTitle">Informes Ampliatorios</h2>
+    <div class="feed" id="feed"></div>
+    <div class="pagination" id="pager"></div>
+  </main>
+  <aside class="sidebar">
+    <div class="cta"><strong>Rumbo al Saber</strong><p>Una edición diaria reúne el Boletín y su Informe Ampliatorio de la noticia destacada.</p></div>
+    <div class="calendar" id="calendar"></div>
+    <div class="cta"><strong>Compartir conocimiento</strong><p>Cada artículo ofrece accesos para compartir y continuar explorando categorías relacionadas.</p></div>
+  </aside>
+</div>\`}
+
+function setupHome(){
+  buildSlider();
+  const cats=allCats();
+  $('#cat').innerHTML=['Todas',...cats].map(c=>\`<option \${c===activeCategory?'selected':''}>\${c}</option>\`).join('');
+  $('#cat').onchange=e=>{activeCategory=e.target.value;page=1;renderFeed()};
+  $('#q').oninput=()=>{page=1;renderFeed()};
+  buildCalendar();
+  renderFeed();
+}
 function allCats(){return [...new Set(CATALOG.flatMap(x=>x.categories))].sort((a,b)=>a.localeCompare(b,'es'))}
-function renderCategories(){const box=$('#categoryList'); if(!box)return; const counts={}; CATALOG.forEach(i=>i.categories.forEach(c=>counts[c]=(counts[c]||0)+1)); box.innerHTML=allCats().map(c=>`<button onclick="selectCategory('${esc(c)}')"><b>${c}</b><br><small>${counts[c]} publicaciones</small></button>`).join('')}
-function selectCategory(c){activeCategory=c;closeCategories(); if(!location.hash.startsWith('#home')) location.hash='#home'; setTimeout(()=>{if($('#cat')){$('#cat').value=c;renderFeed();$('#feedTitle').scrollIntoView({behavior:'smooth'})}},30)}
-function openCategories(){$('#catModal').classList.add('open')} function closeCategories(){$('#catModal').classList.remove('open')}
-function buildSlider(){const items=CATALOG.slice(0,6); async function draw(){const i=items[sliderIndex%items.length]; const e=await loadEdition(i.date); const cover=e.report?.images?.[0]?.src||''; $('#slider').innerHTML=`<div class="slide">${img(cover,i.title)}<div class="slide-copy"><div class="date">${fmt(i.date)} · ${i.country}</div><h1>${i.title}</h1><p>${short(i.summary,210)}</p><button class="btn" onclick="location.hash='#article=${i.date}'">Ver Informe</button></div></div><div class="slider-nav"><button onclick="slide(-1)">‹</button><button onclick="slide(1)">›</button></div>`} window.slide=d=>{sliderIndex=(sliderIndex+d+items.length)%items.length;draw()}; draw(); window._slider=setInterval(()=>{if($('#slider'))slide(1)},5000)}
-function renderFeed(){const q=($('#q')?.value||'').toLowerCase(); filtered=CATALOG.filter(i=>(activeCategory==='Todas'||i.categories.includes(activeCategory))&&(!q||(`${i.title} ${i.summary} ${i.categories.join(' ')}`).toLowerCase().includes(q))); const start=(page-1)*perPage; $('#feedTitle').textContent=activeCategory==='Todas'?'Informes Ampliatorios':`Categoría: ${activeCategory}`; const shown=filtered.slice(start,start+perPage); $('#feed').innerHTML=shown.map(card).join('')||'<p>No hay publicaciones coincidentes.</p>'; hydrateCovers(shown); const pages=Math.max(1,Math.ceil(filtered.length/perPage)); $('#pager').innerHTML=Array.from({length:pages},(_,k)=>`<button onclick="goPage(${k+1})" ${k+1===page?'style="background:#0d5bb5;color:#fff"':''}>${k+1}</button>`).join('')}
+function renderCategories(){
+  const box=$('#categoryList'); if(!box)return;
+  const counts={}; CATALOG.forEach(i=>i.categories.forEach(c=>counts[c]=(counts[c]||0)+1));
+  box.innerHTML=allCats().map(c=>\`<button onclick="selectCategory('\${esc(c)}')"><b>\${c}</b><br><small>\${counts[c]} publicaciones</small></button>\`).join('')
+}
+function selectCategory(c){
+  activeCategory=c; page=1; closeCategories();
+  if(!location.hash.startsWith('#home')) location.hash='#home';
+  setTimeout(()=>{if($('#cat')){$('#cat').value=c;renderFeed();$('#feedTitle')?.scrollIntoView({behavior:'smooth'})}},80);
+}
+function openCategories(){$('#catModal').classList.add('open')}
+function closeCategories(){$('#catModal').classList.remove('open')}
+
+function featuredItems(){
+  const approved=CATALOG.filter(x=>x.featured_slider===true);
+  return (approved.length?approved:CATALOG).slice(0,20);
+}
+function startSlider(){
+  cleanupSlider();
+  sliderTimer=setInterval(()=>{ if(!sliderPaused && $('#slider')) slide(1); },4000);
+}
+function buildSlider(){
+  const items=featuredItems();
+  if(!items.length){ $('#slider').innerHTML='<div class="placeholder">RAS</div>'; return; }
+  async function draw(){
+    const i=items[sliderIndex%items.length];
+    let cover='';
+    try{const e=await loadEdition(i.date); cover=e.report?.images?.[0]?.src||i.cover||''}catch(_){}
+    $('#slider').innerHTML=\`<div class="slide">\${img(cover,i.title)}<div class="slide-copy"><div class="date">\${fmt(i.date)} · \${i.country}</div><h1>\${i.title}</h1><p>\${short(i.summary,210)}</p><button class="btn" onclick="location.hash='#article=\${i.date}'">Ver Informe</button></div></div><div class="slider-nav"><button aria-label="Anterior" onclick="slide(-1)">‹</button><button aria-label="Siguiente" onclick="slide(1)">›</button></div>\`;
+  }
+  window.slide=d=>{sliderIndex=(sliderIndex+d+items.length)%items.length;draw();startSlider()};
+  $('#slider').addEventListener('mouseenter',()=>sliderPaused=true);
+  $('#slider').addEventListener('mouseleave',()=>sliderPaused=false);
+  draw(); startSlider();
+}
+
+function norm(s=''){return s.normalize('NFD').replace(/\p{Diacritic}/gu,'').toLowerCase()}
+function tokenMatch(hay,q){
+  const h=norm(hay), tokens=norm(q).split(/\s+/).filter(Boolean);
+  return tokens.every(t=>h.includes(t));
+}
+function renderFeed(){
+  const q=$('#q')?.value||'';
+  filtered=CATALOG.filter(i=>(activeCategory==='Todas'||i.categories.includes(activeCategory))&&(!q||tokenMatch(\`\${i.title} \${i.summary} \${i.categories.join(' ')} \${i.country}\`,q)));
+  const start=(page-1)*perPage;
+  $('#feedTitle').textContent=activeCategory==='Todas'?'Informes Ampliatorios':\`Categoría: \${activeCategory}\`;
+  const shown=filtered.slice(start,start+perPage);
+  $('#feed').innerHTML=shown.map(card).join('')||'<p>No hay publicaciones coincidentes. Prueba con menos palabras o términos relacionados.</p>';
+  hydrateCovers(shown);
+  const pages=Math.max(1,Math.ceil(filtered.length/perPage));
+  $('#pager').innerHTML=Array.from({length:pages},(_,k)=>\`<button onclick="goPage(\${k+1})" \${k+1===page?'class="active-page"':''}>\${k+1}</button>\`).join('')
+}
 window.goPage=n=>{page=n;renderFeed();$('#feedTitle').scrollIntoView({behavior:'smooth'})};
 
-async function hydrateCovers(items){for(const i of items){const box=document.querySelector(`.card-media[data-date="${i.date}"]`); if(!box)continue; try{const e=await loadEdition(i.date); const src=e.report?.images?.[0]?.src||''; if(src)box.innerHTML=`<img src="${src}" alt="${escapeHtml(i.title)}">`}catch(_){}}}
-function card(i){return `<article class="card"><div class="card-media" data-date="${i.date}"><div class="placeholder">RAS</div></div><div class="card-body"><div class="date">${fmt(i.date)} · ${i.country}</div><h3>${i.title}</h3><p>${short(i.summary,280)}</p><div class="tags">${i.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">${c}</button>`).join('')}</div><button class="btn" onclick="location.hash='#article=${i.date}'">Ver más</button></div></article>`}
-function buildCalendar(){const d=new Date(2026,11,1), first=d.getDay(), days=31; let h='<h3>Diciembre 2026</h3><div class="cal-grid">'+['D','L','M','X','J','V','S'].map(x=>`<div><b>${x}</b></div>`).join(''); for(let i=0;i<first;i++)h+='<div></div>'; for(let n=1;n<=days;n++){const ds=`2026-12-${String(n).padStart(2,'0')}`, it=CATALOG.find(x=>x.date===ds); h+=it?`<div class="day published" title="Publicado" onclick="location.hash='#edition=${ds}'">${n}</div>`:`<div class="day">${n}</div>`} $('#calendar').innerHTML=h+'</div><p><small>Verde = edición publicada.</small></p>'}
-async function showArticle(date){const e=await loadEdition(date), r=e.report,b=e.bulletin,n=b.news.find(x=>x.n===e.featured_news); document.title=`${r.dossier_title} | RAS`; setMeta(e.seo.description); const imgs=r.images||[]; $('#app').innerHTML=`<div class="article"><article class="article-main"><button class="btn" onclick="location.hash='#home'">← Volver al Blog</button><div class="date">${fmt(date)} · Informe Ampliatorio · ${n.country}</div><h1>${r.dossier_title}</h1><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">${c}</button>`).join('')}</div>${imgs[0]?`<img class="cover" src="${rel(date,imgs[0].src)}" alt="${r.dossier_title}"><small>${imgs[0].caption||''}</small>`:''}<div class="report-text">${escapeHtml(r.text)}</div>${renderTable(r.tables)}${imgs.slice(1).map(x=>`<figure><img class="internal" src="${rel(date,x.src)}" alt="Visual RAS"><figcaption>${x.caption||''}</figcaption></figure>`).join('')}<hr><h3>Fuentes y respaldo</h3><p><b>DOI:</b> ${r.doi||'No consignado'}</p><p><b>Documento fuente:</b> ${r.source_doc||''}</p><h3>Compartir</h3><div class="share"><button class="tag" onclick="share('whatsapp')">WhatsApp</button><button class="tag" onclick="share('facebook')">Facebook</button><button class="tag" onclick="share('linkedin')">LinkedIn</button><button class="tag" onclick="nativeShare()">Compartir…</button></div><h3>Seguir informándome</h3><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">Más de ${c}</button>`).join('')}</div></article><aside class="sidebar"><div class="cta"><strong>Boletín del día</strong><p>Consulta las diez noticias de la edición y distingue la noticia seleccionada para este Informe.</p><button class="btn" onclick="location.hash='#edition=${date}'">Abrir Boletín</button></div><div class="cta"><strong>Contacto RAS</strong><p>El bloque de contacto queda preparado para conectar posteriormente con el responsable editorial del Blog.</p></div><div class="cta"><strong>Explora más</strong><p>Usa las categorías del artículo para continuar con publicaciones del mismo ámbito.</p></div></aside></div>`}
-async function showEdition(date){const e=await loadEdition(date),b=e.bulletin; $('#app').innerHTML=`<div class="article"><main class="article-main"><button class="btn" onclick="location.hash='#home'">← Volver al Blog</button><h1>Boletín RAS · ${fmt(date)}</h1><p>${b.date_label||''}</p>${b.news.map(n=>`<section class="bulletin-news ${n.n===e.featured_news?'featured':''}"><b>${n.n}. ${n.country} — ${n.title}</b>${n.n===e.featured_news?' <span>⭐ Noticia destacada</span>':''}<p>${n.body}</p>${n.n===e.featured_news?`<button class="btn" onclick="location.hash='#article=${date}'">Ver Informe Ampliatorio</button>`:''}</section>`).join('')}<h3>Un día como hoy</h3><p>${b.day_today}</p><h3>Cita</h3><p>${b.quote}</p><p>${b.hashtags}</p></main><aside class="sidebar"><div class="cta"><strong>Estado</strong><p>Publicado · Boletín completo · Informe Ampliatorio asociado.</p></div><div class="cta"><strong>Categorías del Informe</strong><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">${c}</button>`).join('')}</div></div></aside></div>`}
-async function loadEdition(date){return await (await fetch(`data/editions/${date}.json`)).json()}
-function img(src,alt){return src?`<img src="${src}" alt="${escapeHtml(alt)}">`:`<div class="placeholder">RAS</div>`}
-function rel(date,src){return src.startsWith('assets/')?src:src}
-function short(s,n){return s.length>n?s.slice(0,n).trim()+'…':s} function fmt(d){return new Date(d+'T12:00:00').toLocaleDateString('es-PE',{day:'numeric',month:'long',year:'numeric'})}
-function esc(s){return s.replaceAll("'","\\'")} function escapeHtml(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
+async function hydrateCovers(items){
+  for(const i of items){
+    const box=document.querySelector(\`.card-media[data-date="\${i.date}"]\`); if(!box)continue;
+    try{const e=await loadEdition(i.date); const src=e.report?.images?.[0]?.src||i.cover||''; if(src)box.innerHTML=\`<img src="\${src}" alt="\${escapeHtml(i.title)}">\`}catch(_){}
+  }
+}
+function card(i){return \`<article class="card"><div class="card-media" data-date="\${i.date}"><div class="placeholder">RAS</div></div><div class="card-body"><div class="date">\${fmt(i.date)} · \${i.country}</div><h3>\${i.title}</h3><p>\${short(i.summary,280)}</p><div class="tags">\${i.categories.map(c=>\`<button class="tag" onclick="selectCategory('\${esc(c)}')">\${c}</button>\`).join('')}</div><button class="btn" onclick="location.hash='#article=\${i.date}'">Ver más</button></div></article>\`}
+
+function monthName(d){return d.toLocaleDateString('es-PE',{month:'long',year:'numeric'})}
+function changeMonth(delta){calendarDate=new Date(calendarDate.getFullYear(),calendarDate.getMonth()+delta,1);buildCalendar()}
+function buildCalendar(){
+  const y=calendarDate.getFullYear(),m=calendarDate.getMonth(),first=new Date(y,m,1).getDay(),days=new Date(y,m+1,0).getDate();
+  let h=\`<div class="cal-head"><button onclick="changeMonth(-1)" aria-label="Mes anterior">‹</button><div><h3>\${monthName(calendarDate)}</h3><small>Elige un día resaltado para abrir su Boletín Diario.</small></div><button onclick="changeMonth(1)" aria-label="Mes siguiente">›</button></div><div class="cal-grid">\${['D','L','M','X','J','V','S'].map(x=>\`<div><b>\${x}</b></div>\`).join('')}\`;
+  for(let i=0;i<first;i++)h+='<div></div>';
+  for(let n=1;n<=days;n++){
+    const ds=\`\${y}-\${String(m+1).padStart(2,'0')}-\${String(n).padStart(2,'0')}\`,it=CATALOG.find(x=>x.date===ds);
+    h+=it?\`<button class="day published" title="Boletín publicado" onclick="location.hash='#edition=\${ds}'">\${n}</button>\`:\`<div class="day disabled">\${n}</div>\`
+  }
+  $('#calendar').innerHTML=h+'</div><p><small><span class="legend-dot"></span> Día con Boletín publicado.</small></p>'
+}
+window.changeMonth=changeMonth;
+
+function reportSections(text=''){
+  const clean=text.replace(/\r/g,'').trim();
+  const re=/(^|\n)\s*(?:[📌🎯🚀🔬👥🔮📚🏷📰]*\s*)?((?:\d{1,2}[.)]?\s+)[^\n]{2,120})/g;
+  const hits=[...clean.matchAll(re)];
+  if(hits.length<2) return \`<div class="report-text">\${escapeHtml(clean)}</div>\`;
+  let html='', last=0;
+  hits.forEach((m,idx)=>{
+    const start=m.index+(m[1]?.length||0);
+    if(idx===0 && start>0){const intro=clean.slice(0,start).trim(); if(intro)html+=\`<div class="report-intro">\${escapeHtml(intro).replace(/\n/g,'<br>')}</div>\`}
+    const bodyStart=start+m[2].length;
+    const bodyEnd=idx+1<hits.length ? hits[idx+1].index : clean.length;
+    const title=m[2].trim();
+    const body=clean.slice(bodyStart,bodyEnd).trim();
+    html+=\`<section class="report-section"><h2>\${escapeHtml(title)}</h2><div class="report-text">\${escapeHtml(body).replace(/\n\n+/g,'</p><p>').replace(/\n/g,'<br>')}</div></section>\`;
+    last=bodyEnd;
+  });
+  return html;
+}
+
+async function showArticle(date){
+  const e=await loadEdition(date),r=e.report,b=e.bulletin,n=b.news.find(x=>x.n===e.featured_news);
+  document.title=\`\${r.dossier_title} | RAS\`; setMeta(e.seo.description);
+  const imgs=r.images||[];
+  $('#app').innerHTML=\`<div class="article"><article class="article-main"><button class="btn" onclick="location.hash='#home'">← Volver al Blog</button><div class="date">\${fmt(date)} · Informe Ampliatorio · \${n.country}</div><div class="status-row"><span class="status-badge">\${e.state||'Publicado'}</span><span>Noticia destacada N.º \${e.featured_news}</span></div><h1>\${r.dossier_title}</h1><div class="tags">\${e.categories.map(c=>\`<button class="tag" onclick="selectCategory('\${esc(c)}')">\${c}</button>\`).join('')}</div>\${imgs[0]?.src?\`<figure><img class="cover" src="\${rel(date,imgs[0].src)}" alt="\${r.dossier_title}"><figcaption>\${imgs[0].caption||''}</figcaption></figure>\`:''}\${reportSections(r.text)}\${renderTable(r.tables)}\${imgs.slice(1,4).filter(x=>x.src).map(x=>\`<figure><img class="internal" src="\${rel(date,x.src)}" alt="Visual RAS"><figcaption>\${x.caption||''}</figcaption></figure>\`).join('')}<hr><h3>Fuentes y respaldo</h3><p><b>DOI:</b> \${r.doi||'No consignado'}</p><p><b>Documento fuente:</b> \${r.source_doc||''}</p><h3>Compartir</h3><div class="share"><button class="tag" onclick="share('whatsapp')">WhatsApp</button><button class="tag" onclick="share('facebook')">Facebook</button><button class="tag" onclick="share('linkedin')">LinkedIn</button><button class="tag" onclick="nativeShare()">Compartir…</button></div><section class="reader-cta"><h3>🧭 ¿Quieres ampliar otra noticia de este boletín?</h3><ol><li>Abre el Boletín de esta fecha.</li><li>Identifica el número de la noticia que deseas ampliar.</li><li>Desde tu cuenta de ChatGPT solicita: <b>“Genera el Informe Ampliatorio de la noticia N.º [X] del boletín del \${fmt(date)}.”</b></li></ol><p>Para que ChatGPT pueda trabajar con precisión, debe tener acceso autorizado al boletín o debes pegar el contenido completo de la noticia/boletín.</p></section><h3>Seguir informándome</h3><div class="tags">\${e.categories.map(c=>\`<button class="tag" onclick="selectCategory('\${esc(c)}')">Más de \${c}</button>\`).join('')}</div></article><aside class="sidebar"><div class="cta"><strong>Boletín del día</strong><p>Consulta las noticias de la edición y distingue la noticia seleccionada para este Informe.</p><button class="btn" onclick="location.hash='#edition=\${date}'">Abrir Boletín</button></div><div class="cta"><strong>Estado editorial</strong><p>\${e.state||'Publicado'} · Informe asociado · SEO disponible.</p></div><div class="cta"><strong>Explora más</strong><p>Usa las categorías del artículo para continuar con publicaciones del mismo ámbito.</p></div></aside></div>\`
+}
+
+async function showEdition(date){
+  const e=await loadEdition(date),b=e.bulletin;
+  const srcMap=new Map((b.sources||[]).map(s=>[s.n,s.text]));
+  $('#app').innerHTML=\`<div class="article"><main class="article-main"><button class="btn" onclick="location.hash='#home'">← Volver al Blog</button><h1>Boletín RAS · \${fmt(date)}</h1><p>\${b.date_label||''}</p>\${b.news.map(n=>\`<section class="bulletin-news \${n.n===e.featured_news?'featured':''}"><b>\${n.n}. \${n.country} — \${n.title}</b>\${n.n===e.featured_news?' <span>⭐ Noticia destacada</span>':''}<p>\${n.body}</p>\${srcMap.get(n.n)?\`<p class="news-source"><b>Fuente:</b> \${escapeHtml(srcMap.get(n.n))}</p>\`:''}\${n.n===e.featured_news?\`<button class="btn" onclick="location.hash='#article=\${date}'">Ver Informe Ampliatorio</button>\`:''}</section>\`).join('')}<h3>Un día como hoy</h3><p>\${b.day_today||''}</p><h3>Cita</h3><p>\${b.quote||''}</p><p>\${b.hashtags||''}</p><h3>FUENTES</h3><div class="sources-list">\${(b.sources||[]).map(s=>\`<p><b>\${String(s.n).padStart(2,'0')}-</b> \${escapeHtml(s.text)}</p>\`).join('')}</div></main><aside class="sidebar"><div class="cta"><strong>Estado</strong><p>\${e.state||'Publicado'} · Boletín completo · Informe Ampliatorio asociado.</p></div><div class="cta"><strong>Categorías del Informe</strong><div class="tags">\${e.categories.map(c=>\`<button class="tag" onclick="selectCategory('\${esc(c)}')">\${c}</button>\`).join('')}</div></div></aside></div>\`
+}
+async function loadEdition(date){return await (await fetch(\`data/editions/\${date}.json\`)).json()}
+function img(src,alt){return src?\`<img src="\${src}" alt="\${escapeHtml(alt)}">\`:\`<div class="placeholder">RAS</div>\`}
+function rel(date,src){return src}
+function short(s,n){return s.length>n?s.slice(0,n).trim()+'…':s}
+function fmt(d){return new Date(d+'T12:00:00').toLocaleDateString('es-PE',{day:'numeric',month:'long',year:'numeric'})}
+function esc(s){return s.replaceAll("'","\\'")}
+function escapeHtml(s=''){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
 function setMeta(desc){let m=document.querySelector('meta[name=description]'); if(m)m.content=desc}
-function renderTable(ts){if(!ts||!ts.length)return '';return ts.map(rows=>`<table style="width:100%;border-collapse:collapse;margin:16px 0">${rows.map((r,i)=>`<tr>${r.map(c=>`<${i?'td':'th'} style="border:1px solid #ccd7e5;padding:8px">${c}</${i?'td':'th'}>`).join('')}</tr>`).join('')}</table>`).join('')}
-function share(net){const u=encodeURIComponent(location.href),t=encodeURIComponent(document.title); const urls={whatsapp:`https://wa.me/?text=${t}%20${u}`,facebook:`https://www.facebook.com/sharer/sharer.php?u=${u}`,linkedin:`https://www.linkedin.com/sharing/share-offsite/?url=${u}`}; window.open(urls[net],'_blank')}
+function renderTable(ts){if(!ts||!ts.length)return '';return ts.map(rows=>\`<table class="ras-table">\${rows.map((r,i)=>\`<tr>\${r.map(c=>\`<\${i?'td':'th'}>\${c}</\${i?'td':'th'}>\`).join('')}</tr>\`).join('')}</table>\`).join('')}
+function share(net){const u=encodeURIComponent(location.href),t=encodeURIComponent(document.title); const urls={whatsapp:\`https://wa.me/?text=\${t}%20\${u}\`,facebook:\`https://www.facebook.com/sharer/sharer.php?u=\${u}\`,linkedin:\`https://www.linkedin.com/sharing/share-offsite/?url=\${u}\`}; window.open(urls[net],'_blank','noopener')}
 function nativeShare(){if(navigator.share)navigator.share({title:document.title,url:location.href});else navigator.clipboard?.writeText(location.href)}
 init();
