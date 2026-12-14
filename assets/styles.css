@@ -34,3 +34,7 @@ figure{margin:20px 0}
 figcaption{color:var(--muted);font-size:13px;line-height:1.4;margin-top:6px}
 @media(max-width:850px){.slide,.slider{min-height:320px}.slide img{height:320px}}
 @media(max-width:560px){.slide,.slider{min-height:260px}.slide img{height:260px}.report-section h2{font-size:21px}}
+
+.cal-selector{display:grid;grid-template-columns:1fr 88px;gap:6px;align-items:center}
+.cal-selector select{border:1px solid #bfd0e6;background:#fff;border-radius:8px;padding:7px 8px;text-transform:capitalize;font-weight:700;color:var(--navy)}
+.cal-selector small{grid-column:1/-1;color:var(--muted)}
