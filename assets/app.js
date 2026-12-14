@@ -133,6 +133,20 @@ function buildCalendar(){
 }
 window.changeMonth=changeMonth; window.setCalendarMonth=setCalendarMonth; window.setCalendarYear=setCalendarYear;
 
+function relatedReports(current,limit=4){
+  const cats=current.categories||[];
+  return CATALOG.filter(x=>x.date!==current.date)
+    .map(x=>({item:x,score:(x.categories||[]).filter(c=>cats.includes(c)).length}))
+    .filter(x=>x.score>0)
+    .sort((a,b)=>b.score-a.score||b.item.date.localeCompare(a.item.date))
+    .slice(0,limit).map(x=>x.item);
+}
+function copyPrompt(text){
+  navigator.clipboard?.writeText(text);
+  alert('Solicitud copiada. Puedes pegarla en tu propia conversación de ChatGPT.');
+}
+window.copyPrompt=copyPrompt;
+
 function reportSections(text=''){
   const clean=text.replace(/\r/g,'').trim();
   const re=/(^|\n)\s*(?:[📌🎯🚀🔬👥🔮📚🏷📰]*\s*)?((?:\d{1,2}[.)]?\s+)[^\n]{2,120})/g;
