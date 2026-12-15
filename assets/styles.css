@@ -108,3 +108,9 @@ figcaption{color:var(--muted);font-size:13px;line-height:1.4;margin-top:6px}
 .audio-btn.secondary{background:#e8f1fb;color:#0a4a8a;border:1px solid #c6d8ed}
 .audio-btn:hover{filter:brightness(.97)}
 @media(max-width:700px){.audio-report{grid-template-columns:1fr}.audio-report .audio-actions{justify-content:flex-start}.audio-btn{flex:1 1 auto}}
+
+.related-collapsible{max-height:330px;overflow:hidden;transition:max-height .28s ease;position:relative}
+.related-collapsible.expanded{max-height:1100px;overflow:auto;padding-right:3px}
+.related-collapsible:not(.expanded)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:42px;background:linear-gradient(transparent,#fff);pointer-events:none}
+.related-toggle{width:100%;margin-top:10px;border:1px solid #bfd0e6;background:#f4f8fd;color:var(--navy);border-radius:8px;padding:9px 10px;font-weight:700;cursor:pointer}
+.related-toggle:hover{background:#eaf3fc}
