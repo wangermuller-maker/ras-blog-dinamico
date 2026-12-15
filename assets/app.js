@@ -196,7 +196,15 @@ ${bulletinPlainText(e)}`;
 }
 window.copyFullRequest=copyFullRequest;
 
+function sanitizeReportText(text=''){
+  let t=text.replace(/\r/g,'');
+  const cut=t.search(/(?:^|\n)\s*🧭\s*¿?QUIERES AMPLIAR OTRA NOTICIA/i);
+  if(cut>=0) t=t.slice(0,cut);
+  return t.trim();
+}
+
 function reportSections(text=''){
+  text=sanitizeReportText(text);
   const clean=text.replace(/\r/g,'').trim();
   const re=/(^|\n)\s*(?:[📌🎯🚀🔬👥🔮📚🏷📰]*\s*)?((?:\d{1,2}[.)]?\s+)[^\n]{2,120})/g;
   const hits=[...clean.matchAll(re)];
