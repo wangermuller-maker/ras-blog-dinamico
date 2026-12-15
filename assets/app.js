@@ -2,10 +2,18 @@ let CATALOG=[],filtered=[],page=1,perPage=6,activeCategory='Todas',sliderIndex=0
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 
 async function init(){
-  const r=await fetch('data/catalog.json');
-  CATALOG=(await r.json()).items.sort((a,b)=>b.date.localeCompare(a.date));
-  renderCategories();
-  route();
+  try{
+    const r=await fetch('data/catalog.json?v=20261215-0345',{cache:'no-store'});
+    if(!r.ok) throw new Error('No se pudo cargar data/catalog.json ('+r.status+')');
+    const data=await r.json();
+    CATALOG=(data.items||[]).sort((a,b)=>b.date.localeCompare(a.date));
+    renderCategories();
+    await route();
+  }catch(err){
+    console.error('RAS init error',err);
+    const app=document.querySelector('#app');
+    if(app) app.innerHTML='<div style="margin:30px auto;max-width:900px;padding:20px;border:1px solid #d33;background:#fff5f5;color:#7a1d1d;border-radius:12px"><h2>No se pudo cargar el Blog RAS</h2><p>'+escapeHtml(err?.message||String(err))+'</p><p>Recarga con Ctrl + F5. Si persiste, informa este mensaje.</p></div>';
+  }
 }
 window.addEventListener('hashchange',route);
 
@@ -229,7 +237,11 @@ async function showEdition(date){
 <div class="cta"><strong>Estado</strong><p>${e.state||'Publicado'} · Boletín completo · Informe Ampliatorio asociado.</p></div>
 </aside></div>`
 }
-async function loadEdition(date){return await (await fetch(`data/editions/${date}.json`)).json()}
+async function loadEdition(date){
+  const r=await fetch(`data/editions/${date}.json?v=20261215-0345`,{cache:'no-store'});
+  if(!r.ok) throw new Error('No se pudo cargar la edición '+date+' ('+r.status+')');
+  return await r.json();
+}
 function img(src,alt){return src?`<img src="${src}" alt="${escapeHtml(alt)}">`:`<div class="placeholder">RAS</div>`}
 function rel(date,src){return src}
 function short(s,n){return s.length>n?s.slice(0,n).trim()+'…':s}
