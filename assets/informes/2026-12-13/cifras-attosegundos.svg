@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Cifras verificadas de la medición en attosegundos</title>
+  <desc id="desc">Tarjetas con pendientes temporales en etanol, agua, simulación de agua y soluciones salinas.</desc>
+  <rect width="1600" height="900" rx="40" fill="#07152e"/>
+  <text x="80" y="110" fill="#fff" font-family="Arial,sans-serif" font-size="58" font-weight="700">Resultados temporales verificados</text>
+  <text x="80" y="165" fill="#9adfff" font-family="Arial,sans-serif" font-size="28">Pendiente del tiempo de tránsito por energía emitida · as/eV</text>
+  <g font-family="Arial,sans-serif">
+    <g transform="translate(80 245)"><rect width="690" height="230" rx="32" fill="#122f60"/><text x="38" y="58" fill="#8fe8ff" font-size="30">ETANOL · EXPERIMENTO</text><text x="38" y="145" fill="#fff" font-size="72" font-weight="700">208 ± 55</text><text x="465" y="145" fill="#9adfff" font-size="34">as/eV</text></g>
+    <g transform="translate(830 245)"><rect width="690" height="230" rx="32" fill="#123d59"/><text x="38" y="58" fill="#8fffd2" font-size="30">AGUA · EXPERIMENTO</text><text x="38" y="145" fill="#fff" font-size="72" font-weight="700">124 ± 42</text><text x="465" y="145" fill="#9adfff" font-size="34">as/eV</text></g>
+    <g transform="translate(80 515)"><rect width="690" height="230" rx="32" fill="#30306b"/><text x="38" y="58" fill="#c6b6ff" font-size="30">AGUA · SIMULACIÓN AB INITIO</text><text x="38" y="145" fill="#fff" font-size="72" font-weight="700">125 ± 48</text><text x="465" y="145" fill="#9adfff" font-size="34">as/eV</text></g>
+    <g transform="translate(830 515)"><rect width="690" height="230" rx="32" fill="#4a245e"/><text x="38" y="58" fill="#ffb9ef" font-size="30">SOLUCIONES SALINAS · FASE RELATIVA</text><text x="38" y="145" fill="#fff" font-size="72" font-weight="700">113 ± 32</text><text x="465" y="145" fill="#9adfff" font-size="34">as/eV</text></g>
+  </g>
+  <text x="80" y="825" fill="#d7e6ff" font-family="Arial,sans-serif" font-size="27">Las cifras expresan una pendiente temporal y su incertidumbre; no son la duración total de una reacción.</text>
+</svg>
