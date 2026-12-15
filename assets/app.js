@@ -156,7 +156,7 @@ function bulletinPlainText(e){
   const srcMap=new Map((b.sources||[]).map(s=>[Number(s.n),s.text]));
   const news=(b.news||[]).map(n=>{
     const src=srcMap.get(Number(n.n));
-    return `${n.n}. ${n.country} - ${n.title}\n${n.body}${src?\`\nFuente: ${src}\`:''}`;
+    return `${n.n}. ${n.country} - ${n.title}\n${n.body}${src?`\nFuente: ${src}`:''}`;
   }).join('\n\n');
   return `RUMBO AL SABER\n${b.date_label||fmt(e.date)}\n\n${news}\n\nUn día como hoy:\n${b.day_today||''}\n\nCita:\n${b.quote||''}\n\n${b.hashtags||''}\n${b.cta||''}`.trim();
 }
