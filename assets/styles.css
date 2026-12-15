@@ -46,3 +46,24 @@ figcaption{color:var(--muted);font-size:13px;line-height:1.4;margin-top:6px}
 .related-list button:hover{background:#eef6ff}
 .related-list span{font-weight:700;color:var(--navy);line-height:1.25}
 .related-list small{color:var(--muted)}
+
+/* Ajuste responsive RAS — portadas y tarjetas sin recorte en móvil */
+.slide{display:flex;align-items:center;justify-content:center}
+.slide img{max-width:100%;width:100%;height:auto;max-height:380px;object-fit:contain;object-position:center;background:#061a31}
+.card-media{display:flex;align-items:center;justify-content:center}
+.card-media img{max-width:100%;width:100%;height:auto;max-height:100%;object-fit:contain;object-position:center;background:#eef4fb}
+.article-main .cover,.article-main .internal{width:100%;height:auto;object-fit:contain;object-position:center}
+@media(max-width:850px){
+  .slide,.slider{min-height:unset}
+  .slide img{height:auto;max-height:none}
+  .card-media{aspect-ratio:auto;min-height:0}
+  .card-media img{height:auto;max-height:none}
+}
+@media(max-width:560px){
+  .slide-copy{position:static;background:#041b35;padding:16px}
+  .slide{display:block}
+  .slide img{width:100%;height:auto;max-height:none}
+  .slider{min-height:0}
+  .card-media img{width:100%;height:auto}
+  .article-main .cover,.article-main .internal{border-radius:10px}
+}
