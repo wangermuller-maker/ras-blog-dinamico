@@ -67,3 +67,7 @@ figcaption{color:var(--muted);font-size:13px;line-height:1.4;margin-top:6px}
   .card-media img{width:100%;height:auto}
   .article-main .cover,.article-main .internal{border-radius:10px}
 }
+
+.request-label{display:block;margin:10px 0 6px;font-weight:700;color:var(--navy)}
+.request-select{width:100%;border:1px solid #c7d7ea;background:#fff;border-radius:8px;padding:8px 10px;color:var(--ink);font-size:13px}
+.request-help{font-size:13px;line-height:1.45;color:#526174}
