@@ -151,11 +151,42 @@ function relatedReports(current,limit=4){
     .sort((a,b)=>b.score-a.score||b.item.date.localeCompare(a.item.date))
     .slice(0,limit).map(x=>x.item);
 }
-function copyPrompt(text){
-  navigator.clipboard?.writeText(text);
-  alert('Solicitud copiada. Puedes pegarla en tu propia conversación de ChatGPT.');
+function bulletinPlainText(e){
+  const b=e.bulletin||{};
+  const srcMap=new Map((b.sources||[]).map(s=>[Number(s.n),s.text]));
+  const news=(b.news||[]).map(n=>{
+    const src=srcMap.get(Number(n.n));
+    return `${n.n}. ${n.country} - ${n.title}\n${n.body}${src?\`\nFuente: ${src}\`:''}`;
+  }).join('\n\n');
+  return `RUMBO AL SABER\n${b.date_label||fmt(e.date)}\n\n${news}\n\nUn día como hoy:\n${b.day_today||''}\n\nCita:\n${b.quote||''}\n\n${b.hashtags||''}\n${b.cta||''}`.trim();
 }
-window.copyPrompt=copyPrompt;
+
+async function copyFullRequest(date,number){
+  const e=await loadEdition(date);
+  const n=Number(number);
+  const selected=(e.bulletin?.news||[]).find(x=>Number(x.n)===n);
+  if(!selected){ alert('Selecciona primero un número de noticia válido.'); return; }
+
+  const prompt=`Genera el Informe Ampliatorio de la noticia N.º ${n} del boletín del ${fmt(date)}.
+
+Usa como base el Boletín Diario completo que incluyo a continuación. Identifica dentro de él la noticia N.º ${n}, conserva exactamente su título, país/ámbito, resumen y fuente, y desarrolla su Informe Ampliatorio con la metodología RAS correspondiente.
+
+IMPORTANTE: conserva este Boletín Diario completo como contexto de esta conversación. Después de generar este Informe, si te solicito “genera la noticia N.º [otro número] de este mismo boletín”, utiliza nuevamente el boletín ya incluido aquí, sin pedirme que lo vuelva a pegar.
+
+BOLETÍN DIARIO COMPLETO:
+
+${bulletinPlainText(e)}`;
+
+  try{
+    await navigator.clipboard.writeText(prompt);
+    alert(`Solicitud completa de la noticia N.º ${n} copiada. Pégala en tu propia conversación de ChatGPT y envíala.`);
+  }catch(_){
+    const ta=document.createElement('textarea');
+    ta.value=prompt; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+    alert(`Solicitud completa de la noticia N.º ${n} copiada. Pégala en tu propia conversación de ChatGPT y envíala.`);
+  }
+}
+window.copyFullRequest=copyFullRequest;
 
 function reportSections(text=''){
   const clean=text.replace(/\r/g,'').trim();
@@ -182,7 +213,7 @@ async function showArticle(date){
   const imgs=r.images||[];
   $('#app').innerHTML=`<div class="article"><article class="article-main"><button class="btn" onclick="location.hash='#home'">← Volver al Blog</button><div class="date">${fmt(date)} · Informe Ampliatorio · ${n.country}</div><div class="status-row"><span class="status-badge">${e.state||'Publicado'}</span><span>Noticia destacada N.º ${e.featured_news}</span></div><h1>${r.dossier_title}</h1><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">${c}</button>`).join('')}</div>${imgs[0]?.src?`<figure><img class="cover" src="${rel(date,imgs[0].src)}" alt="${r.dossier_title}"><figcaption>${imgs[0].caption||''}</figcaption></figure>`:''}${reportSections(r.text)}${renderTable(r.tables)}${imgs.slice(1,4).filter(x=>x.src).map(x=>`<figure><img class="internal" src="${rel(date,x.src)}" alt="Visual RAS"><figcaption>${x.caption||''}</figcaption></figure>`).join('')}<hr><h3>Fuentes y respaldo</h3><p><b>DOI:</b> ${r.doi||'No consignado'}</p><p><b>Documento fuente:</b> ${r.source_doc||''}</p><h3>Compartir</h3><div class="share"><button class="tag" onclick="share('whatsapp')">WhatsApp</button><button class="tag" onclick="share('facebook')">Facebook</button><button class="tag" onclick="share('linkedin')">LinkedIn</button><button class="tag" onclick="nativeShare()">Compartir…</button></div><h3>Seguir informándome</h3><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">Más de ${c}</button>`).join('')}</div></article><aside class="sidebar">
 <div class="cta"><strong>Boletín del día</strong><p>Consulta las noticias de la edición y distingue la noticia seleccionada para este Informe.</p><button class="btn" onclick="location.hash='#edition=${date}'">Abrir Boletín</button></div>
-<div class="cta action-card"><strong>🧭 Amplía otra noticia</strong><p>En cada Boletín Diario RAS se desarrolla un solo Informe Ampliatorio destacado. Las demás noticias quedan como resumen, pero puedes pedir que cualquiera de ellas sea ampliada.</p><p><b>Ejemplo:</b><br>“Genera el Informe Ampliatorio de la noticia N.º [X] del boletín del ${fmt(date)}.”</p><button class="btn" onclick="copyPrompt('Genera el Informe Ampliatorio de la noticia N.º [X] del boletín del ${fmt(date)}.')">Copiar solicitud</button></div>
+<div class="cta action-card"><strong>🧭 Amplía otra noticia</strong><p>En cada Boletín Diario RAS se desarrolla un solo Informe Ampliatorio destacado. Puedes generar cualquiera de las otras noticias desde tu propia cuenta de ChatGPT.</p><label class="request-label" for="requestNewsArticle">Elige la noticia:</label><select class="request-select" id="requestNewsArticle">${b.news.map(x=>`<option value="${x.n}">N.º ${x.n} · ${x.title}</option>`).join('')}</select><p class="request-help">El botón copiará la solicitud <b>junto con el Boletín completo</b>. Al pegarla en ChatGPT, esa conversación conservará el boletín para que después puedas pedir otros números del mismo día.</p><button class="btn" onclick="copyFullRequest('${date}',document.getElementById('requestNewsArticle').value)">Copiar solicitud completa</button></div>
 <div class="cta"><strong>Informes relacionados</strong><div class="related-list">${relatedReports(e,4).map(x=>`<button onclick="location.hash='#article=${x.date}'"><span>${x.title}</span><small>${fmt(x.date)}</small></button>`).join('')||'<p>No hay otros Informes relacionados todavía.</p>'}</div></div>
 <div class="cta"><strong>Estado editorial</strong><p>${e.state||'Publicado'} · Informe asociado · SEO disponible.</p></div>
 </aside></div>`
@@ -193,7 +224,7 @@ async function showEdition(date){
   const srcMap=new Map((b.sources||[]).map(s=>[s.n,s.text]));
   $('#app').innerHTML=`<div class="article"><main class="article-main"><button class="btn" onclick="location.hash='#home'">← Volver al Blog</button><h1>Boletín RAS · ${fmt(date)}</h1><p>${b.date_label||''}</p>${b.news.map(n=>`<section class="bulletin-news ${n.n===e.featured_news?'featured':''}"><b>${n.n}. ${n.country} — ${n.title}</b>${n.n===e.featured_news?' <span>⭐ Noticia destacada</span>':''}<p>${n.body}</p>${srcMap.get(n.n)?`<p class="news-source"><b>Fuente:</b> ${escapeHtml(srcMap.get(n.n))}</p>`:''}${n.n===e.featured_news?`<button class="btn" onclick="location.hash='#article=${date}'">Ver Informe Ampliatorio</button>`:''}</section>`).join('')}<h3>Un día como hoy</h3><p>${b.day_today||''}</p><h3>Cita</h3><p>${b.quote||''}</p><p>${b.hashtags||''}</p></main><aside class="sidebar">
 <div class="cta"><strong>Informe Ampliatorio del día</strong><p>De las noticias de este Boletín, una sola fue seleccionada como Informe Ampliatorio destacado.</p><button class="btn" onclick="location.hash='#article=${date}'">Ver Informe destacado</button></div>
-<div class="cta action-card"><strong>🧭 ¿Quieres ampliar otra noticia?</strong><p>Elige cualquiera de las otras noticias resumidas en este Boletín y solicita su desarrollo completo desde tu cuenta de ChatGPT.</p><p><b>Solicitud sugerida:</b><br>“Genera el Informe Ampliatorio de la noticia N.º [X] del boletín del ${fmt(date)}.”</p><button class="btn" onclick="copyPrompt('Genera el Informe Ampliatorio de la noticia N.º [X] del boletín del ${fmt(date)}.')">Copiar solicitud</button></div>
+<div class="cta action-card"><strong>🧭 ¿Quieres ampliar otra noticia?</strong><p>Elige la noticia que deseas desarrollar. La solicitud copiada incluirá automáticamente <b>todo este Boletín Diario</b>, con sus fuentes.</p><label class="request-label" for="requestNewsEdition">Elige la noticia:</label><select class="request-select" id="requestNewsEdition">${b.news.map(x=>`<option value="${x.n}">N.º ${x.n} · ${x.title}</option>`).join('')}</select><p class="request-help">Después de pegarla y generar el primer Informe, podrás seguir pidiendo otros números del mismo boletín sin volver a cargarlo.</p><button class="btn" onclick="copyFullRequest('${date}',document.getElementById('requestNewsEdition').value)">Copiar solicitud completa</button></div>
 <div class="cta"><strong>Categorías del Informe destacado</strong><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">${c}</button>`).join('')}</div></div>
 <div class="cta"><strong>Estado</strong><p>${e.state||'Publicado'} · Boletín completo · Informe Ampliatorio asociado.</p></div>
 </aside></div>`
