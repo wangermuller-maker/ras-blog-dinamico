@@ -215,11 +215,33 @@ function reportSections(text=''){
   return html;
 }
 
+function highlightSummary(text=''){
+  let s=escapeHtml(text);
+  const patterns=[
+    /(\b\d+(?:[.,]\d+)?\s*(?:%|km\/h|km|m|cm|mm|nm|W|kWh|as\/eV|attosegundos?|hercios?|Hz|kelvin|K|ciclos?|horas?|días?|años?)\b)/gi,
+    /(por primera vez|demostración de laboratorio|preclínic[oa]|ensayo fase \d|revisad[oa] por pares|publicad[oa] en Nature|no demuestra|todavía no|aún no|requiere|faltan?)/gi
+  ];
+  patterns.forEach(re=>{s=s.replace(re,'<strong>$1</strong>')});
+  return s;
+}
+
 async function showArticle(date){
   const e=await loadEdition(date),r=e.report,b=e.bulletin,n=b.news.find(x=>x.n===e.featured_news);
   document.title=`${r.dossier_title} | RAS`; setMeta(e.seo.description);
   const imgs=r.images||[];
-  $('#app').innerHTML=`<div class="article"><article class="article-main"><button class="btn" onclick="location.hash='#home'">← Volver al Blog</button><div class="date">${fmt(date)} · Informe Ampliatorio · ${n.country}</div><div class="status-row"><span class="status-badge">${e.state||'Publicado'}</span><span>Noticia destacada N.º ${e.featured_news}</span></div><h1>${r.dossier_title}</h1><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">${c}</button>`).join('')}</div>${imgs[0]?.src?`<figure><img class="cover" src="${rel(date,imgs[0].src)}" alt="${r.dossier_title}"><figcaption>${imgs[0].caption||''}</figcaption></figure>`:''}${reportSections(r.text)}${renderTable(r.tables)}${imgs.slice(1,4).filter(x=>x.src).map(x=>`<figure><img class="internal" src="${rel(date,x.src)}" alt="Visual RAS"><figcaption>${x.caption||''}</figcaption></figure>`).join('')}<hr><h3>Fuentes y respaldo</h3><p><b>DOI:</b> ${r.doi||'No consignado'}</p><p><b>Documento fuente:</b> ${r.source_doc||''}</p><h3>Compartir</h3><div class="share"><button class="tag" onclick="share('whatsapp')">WhatsApp</button><button class="tag" onclick="share('facebook')">Facebook</button><button class="tag" onclick="share('linkedin')">LinkedIn</button><button class="tag" onclick="nativeShare()">Compartir…</button></div><h3>Seguir informándome</h3><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">Más de ${c}</button>`).join('')}</div></article><aside class="sidebar">
+  const source=(b.sources||[]).find(s=>Number(s.n)===Number(e.featured_news))?.text||'No consignada';
+  $('#app').innerHTML=`<div class="article"><article class="article-main"><button class="btn" onclick="location.hash='#home'">← Volver al Blog</button><div class="date">${fmt(date)} · Informe Ampliatorio</div><div class="status-row"><span class="status-badge">${e.state||'Publicado'}</span><span>Noticia destacada N.º ${e.featured_news}</span></div><h1>${r.dossier_title}</h1><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">${c}</button>`).join('')}</div>${imgs[0]?.src?`<figure><img class="cover" src="${rel(date,imgs[0].src)}" alt="${r.dossier_title}"><figcaption>${imgs[0].caption||''}</figcaption></figure>`:''}
+  <section class="featured-summary">
+    <div class="featured-meta">
+      <div><span>Boletín</span><strong>${fmt(date)}</strong></div>
+      <div><span>Ámbito</span><strong>${escapeHtml(n.country)}</strong></div>
+      <div><span>Noticia</span><strong>N.º ${e.featured_news}</strong></div>
+      <div><span>DOI</span><strong>${escapeHtml(r.doi||'No consignado')}</strong></div>
+    </div>
+    <div class="featured-source"><span>Fuente</span><strong>${escapeHtml(source)}</strong></div>
+    <div class="featured-summary-body"><div class="summary-kicker">Resumen de la noticia destacada</div><p>${highlightSummary(n.body)}</p></div>
+  </section>
+  ${reportSections(r.text)}${renderTable(r.tables)}${imgs.slice(1,4).filter(x=>x.src).map(x=>`<figure><img class="internal" src="${rel(date,x.src)}" alt="Visual RAS"><figcaption>${x.caption||''}</figcaption></figure>`).join('')}<hr><h3>Fuentes y respaldo</h3><p><b>DOI:</b> ${r.doi||'No consignado'}</p><p><b>Documento fuente:</b> ${r.source_doc||''}</p><h3>Compartir</h3><div class="share"><button class="tag" onclick="share('whatsapp')">WhatsApp</button><button class="tag" onclick="share('facebook')">Facebook</button><button class="tag" onclick="share('linkedin')">LinkedIn</button><button class="tag" onclick="nativeShare()">Compartir…</button></div><h3>Seguir informándome</h3><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">Más de ${c}</button>`).join('')}</div></article><aside class="sidebar">
 <div class="cta"><strong>Boletín del día</strong><p>Consulta las noticias de la edición y distingue la noticia seleccionada para este Informe.</p><button class="btn" onclick="location.hash='#edition=${date}'">Abrir Boletín</button></div>
 <div class="cta action-card"><strong>🧭 Amplía otra noticia</strong><p>En cada Boletín Diario RAS se desarrolla un solo Informe Ampliatorio destacado. Puedes generar cualquiera de las otras noticias desde tu propia cuenta de ChatGPT.</p><label class="request-label" for="requestNewsArticle">Elige la noticia:</label><select class="request-select" id="requestNewsArticle">${b.news.map(x=>`<option value="${x.n}">N.º ${x.n} · ${x.title}</option>`).join('')}</select><p class="request-help">El botón copiará la solicitud <b>junto con el Boletín completo</b>. Al pegarla en ChatGPT, esa conversación conservará el boletín para que después puedas pedir otros números del mismo día.</p><button class="btn" onclick="copyFullRequest('${date}',document.getElementById('requestNewsArticle').value)">Copiar solicitud completa</button></div>
 <div class="cta"><strong>Informes relacionados</strong><div class="related-list">${relatedReports(e,4).map(x=>`<button onclick="location.hash='#article=${x.date}'"><span>${x.title}</span><small>${fmt(x.date)}</small></button>`).join('')||'<p>No hay otros Informes relacionados todavía.</p>'}</div></div>
