@@ -1,0 +1,94 @@
+{
+  "id": "RAS-IA-MODELO-1.0",
+  "status": "obligatorio",
+  "purpose": "Patrón editorial y estructural para nuevos Informes Ampliatorios y regularización de históricos.",
+  "body_rules": {
+    "preamble_in_report_text": false,
+    "reader_cta_in_report_text": false,
+    "duplicate_bulletin_summary_in_report_text": false,
+    "paragraphs": "2–4 párrafos por sección cuando el contenido lo requiera; evitar bloques monolíticos y listas sin contexto.",
+    "visual_policy": "1 portada + 2 o 3 visuales internos cuando aporten comprensión; máximo 4 visuales."
+  },
+  "header": {
+    "rendered_by_blog": true,
+    "fields": [
+      "fecha",
+      "país_ambito",
+      "numero_noticia",
+      "fuente",
+      "doi",
+      "resumen_noticia_destacada"
+    ]
+  },
+  "sections": [
+    {
+      "n": 1,
+      "title": "Qué ocurrió",
+      "purpose": "Explicar el hallazgo, desarrollo o suceso central."
+    },
+    {
+      "n": 2,
+      "title": "Por qué importa",
+      "purpose": "Explicar relevancia científica, tecnológica, social o práctica."
+    },
+    {
+      "n": 3,
+      "title": "Qué cambia",
+      "purpose": "Distinguir la novedad frente al estado anterior."
+    },
+    {
+      "n": 4,
+      "title": "Ejemplo sencillo",
+      "purpose": "Traducir el concepto con una analogía o caso comprensible."
+    },
+    {
+      "n": 5,
+      "title": "Metodología y cifras verificadas",
+      "purpose": "Método, datos cuantitativos y condiciones relevantes."
+    },
+    {
+      "n": 6,
+      "title": "Grado de avance",
+      "purpose": "Laboratorio, prototipo, preclínico, clínico, comercial u otro estado real."
+    },
+    {
+      "n": 7,
+      "title": "Beneficiarios potenciales",
+      "purpose": "Explicar por grupos quién podría beneficiarse y bajo qué condiciones."
+    },
+    {
+      "n": 8,
+      "title": "Potencial futuro condicionado",
+      "purpose": "Describir posibilidades futuras sin presentarlas como hechos consumados."
+    },
+    {
+      "n": 9,
+      "title": "Qué falta",
+      "purpose": "Limitaciones, validaciones pendientes, escalabilidad, seguridad u otras brechas."
+    },
+    {
+      "n": 10,
+      "title": "Respaldo documental",
+      "purpose": "Artículo, autores, institución, fecha, DOI, financiación si verificada y discrepancias."
+    }
+  ],
+  "exclusions": [
+    "🧭 ¿QUIERES AMPLIAR OTRA NOTICIA DE ESTE BOLETÍN?",
+    "Instrucciones para continuar la conversación en ChatGPT",
+    "Llamadas a la acción del lector",
+    "Bloques duplicados de noticia destacada ya mostrados por la subcabecera del Blog",
+    "Metadatos operativos internos",
+    "Texto de coordinación de publicación"
+  ],
+  "qa": [
+    "exactamente 10 secciones canónicas",
+    "sin texto residual antes de la sección 1",
+    "sin CTA de lector dentro del cuerpo",
+    "sin numeraciones internas confundibles con secciones principales",
+    "párrafos legibles y orden lógico",
+    "cifras y afirmaciones trazables",
+    "visuales ubicados junto a la sección que explican",
+    "fuente y DOI consistentes con el boletín"
+  ],
+  "reference_style": "Combina la estructura canónica del Informe 13/12 con la limpieza de cuerpo observada en 12/12; no copiar literalmente ninguno."
+}
