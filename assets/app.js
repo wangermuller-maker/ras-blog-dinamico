@@ -351,6 +351,49 @@ function esc(s){return s.replaceAll("'","\\'")}
 function escapeHtml(s=''){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
 function setMeta(desc){let m=document.querySelector('meta[name=description]'); if(m)m.content=desc}
 function renderTable(ts){if(!ts||!ts.length)return '';return ts.map(rows=>`<table class="ras-table">${rows.map((r,i)=>`<tr>${r.map(c=>`<${i?'td':'th'}>${c}</${i?'td':'th'}>`).join('')}</tr>`).join('')}</table>`).join('')}
-function share(net){const u=encodeURIComponent(location.href),t=encodeURIComponent(document.title); const urls={whatsapp:`https://wa.me/?text=${t}%20${u}`,facebook:`https://www.facebook.com/sharer/sharer.php?u=${u}`,linkedin:`https://www.linkedin.com/sharing/share-offsite/?url=${u}`}; window.open(urls[net],'_blank','noopener')}
-function nativeShare(){if(navigator.share)navigator.share({title:document.title,url:location.href});else navigator.clipboard?.writeText(location.href)}
+function currentArticleDate(){
+  const m=location.hash.match(/#article=(\d{4}-\d{2}-\d{2})/);
+  return m?m[1]:null;
+}
+function socialUrl(date){return date?`${location.origin}${location.pathname.replace(/index\.html$/,'')}share/${date}/`:location.href}
+function socialCopy(item,date){
+  const cats=(item?.categories||[]).slice(0,2).join(' · ');
+  return `💡 ${item?.title||document.title}\n\n${short(item?.summary||'',260)}\n\n${cats?cats+'\n\n':''}Conoce el Informe Ampliatorio completo en Rumbo al Saber y sigue explorando contenidos relacionados.\n${socialUrl(date)}`;
+}
+async function copySocialText(text){
+  try{await navigator.clipboard.writeText(text);return true}catch(_){return false}
+}
+async function share(net){
+  const date=currentArticleDate();
+  const item=date?CATALOG.find(x=>x.date===date):null;
+  const url=socialUrl(date);
+  const text=socialCopy(item,date);
+  if(net==='facebook'){
+    await copySocialText(text);
+    window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url),'_blank','noopener');
+    return;
+  }
+  if(net==='linkedin'){
+    await copySocialText(text);
+    window.open('https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(url),'_blank','noopener');
+    return;
+  }
+  if(net==='whatsapp'){
+    window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank','noopener');
+    return;
+  }
+  if(net==='instagram'){
+    if(navigator.share){
+      try{await navigator.share({title:item?.title||document.title,text:text,url:url});return}catch(_){}
+    }
+    await copySocialText(text);
+    window.open('https://www.instagram.com/','_blank','noopener');
+    alert('Texto y enlace copiados. Pégalos en Instagram.');
+  }
+}
+function nativeShare(){
+  const date=currentArticleDate(),item=date?CATALOG.find(x=>x.date===date):null,url=socialUrl(date),text=socialCopy(item,date);
+  if(navigator.share)navigator.share({title:item?.title||document.title,text,url});
+  else copySocialText(text);
+}
 init();
