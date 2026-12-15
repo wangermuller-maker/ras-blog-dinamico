@@ -224,14 +224,6 @@ function relatedReports(current,limit=20){
     .sort((a,b)=>b.score-a.score||b.item.date.localeCompare(a.item.date))
     .slice(0,limit).map(x=>x.item);
 }
-function toggleRelated(id,btn){
-  const box=document.getElementById(id);
-  if(!box)return;
-  const expanded=box.classList.toggle('expanded');
-  btn.textContent=expanded?'Ver menos':'Ver más relacionados';
-  btn.setAttribute('aria-expanded',expanded?'true':'false');
-}
-window.toggleRelated=toggleRelated;
 function bulletinPlainText(e){
   const b=e.bulletin||{};
   const srcMap=new Map((b.sources||[]).map(s=>[Number(s.n),s.text]));
@@ -329,7 +321,7 @@ async function showArticle(date){
   ${reportSections(r.text)}${renderTable(r.tables)}${imgs.slice(1,4).filter(x=>x.src).map(x=>`<figure><img class="internal" src="${rel(date,x.src)}" alt="Visual RAS"><figcaption>${x.caption||''}</figcaption></figure>`).join('')}<hr><h3>Fuentes y respaldo</h3><p><b>DOI:</b> ${r.doi||'No consignado'}</p><p><b>Documento fuente:</b> ${r.source_doc||''}</p><h3>Compartir</h3><div class="share"><button class="tag" onclick="share('whatsapp')">WhatsApp</button><button class="tag" onclick="share('facebook')">Facebook</button><button class="tag" onclick="share('linkedin')">LinkedIn</button><button class="tag" onclick="nativeShare()">Compartir…</button></div><h3>Seguir informándome</h3><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">Más de ${c}</button>`).join('')}</div></article><aside class="sidebar">
 <div class="cta"><strong>Boletín del día</strong><p>Consulta las noticias de la edición y distingue la noticia seleccionada para este Informe.</p><button class="btn" onclick="location.hash='#edition=${date}'">Abrir Boletín</button></div>
 <div class="cta action-card"><strong>🧭 Amplía otra noticia</strong><p>En cada Boletín Diario RAS se desarrolla un solo Informe Ampliatorio destacado. Puedes generar cualquiera de las otras noticias desde tu propia cuenta de ChatGPT.</p><label class="request-label" for="requestNewsArticle">Elige la noticia:</label><select class="request-select" id="requestNewsArticle">${b.news.map(x=>`<option value="${x.n}">N.º ${x.n} · ${x.title}</option>`).join('')}</select><p class="request-help">El botón copiará la solicitud <b>junto con el Boletín completo</b>. Al pegarla en ChatGPT, esa conversación conservará el boletín para que después puedas pedir otros números del mismo día.</p><button class="btn" onclick="copyFullRequest('${date}',document.getElementById('requestNewsArticle').value)">Copiar solicitud completa</button></div>
-<div class="cta"><strong>Informes relacionados</strong><div class="related-list related-collapsible" id="relatedReportsBox">${relatedReports(e,12).map(x=>`<button onclick="location.hash='#article=${x.date}'"><span>${x.title}</span><small>${fmt(x.date)}</small></button>`).join('')||'<p>No hay otros Informes relacionados todavía.</p>'}</div>${relatedReports(e,12).length>4?'<button class="related-toggle" aria-expanded="false" onclick="toggleRelated(\'relatedReportsBox\',this)">Ver más relacionados</button>':''}</div>
+<div class="cta"><strong>Informes relacionados</strong><div class="related-meta">Hasta 20 · desplaza para explorar</div><div class="related-list related-scroll">${relatedReports(e,20).map(x=>`<button onclick="location.hash='#article=${x.date}'"><span>${x.title}</span><small>${fmt(x.date)}</small></button>`).join('')||'<p>No hay otros Informes relacionados todavía.</p>'}</div></div>
 <div class="cta"><strong>Estado editorial</strong><p>${e.state||'Publicado'} · Informe asociado · SEO disponible.</p></div>
 </aside></div>`
 }
