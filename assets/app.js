@@ -203,12 +203,15 @@ function reportSections(text=''){
   if(hits.length<2) return `<div class="report-text">${escapeHtml(clean)}</div>`;
   let html='', last=0;
   hits.forEach((m,idx)=>{
-    const start=m.index+(m[1]?.length||0);
-    if(idx===0 && start>0){const intro=clean.slice(0,start).trim(); if(intro)html+=`<div class="report-intro">${escapeHtml(intro).replace(/\n/g,'<br>')}</div>`}
-    const bodyStart=start+m[2].length;
+    const headingStart=m.index+(m[1]?.length||0);
+    if(idx===0 && headingStart>0){
+      const intro=clean.slice(0,m.index).trim();
+      if(intro) html+=`<div class="report-intro">${escapeHtml(intro).replace(/\n/g,'<br>')}</div>`;
+    }
+    const bodyStart=m.index+m[0].length;
     const bodyEnd=idx+1<hits.length ? hits[idx+1].index : clean.length;
     const title=m[2].trim();
-    const body=clean.slice(bodyStart,bodyEnd).trim();
+    const body=clean.slice(bodyStart,bodyEnd).replace(/^\s+/, '').trim();
     html+=`<section class="report-section"><h2>${escapeHtml(title)}</h2><div class="report-text">${escapeHtml(body).replace(/\n\n+/g,'</p><p>').replace(/\n/g,'<br>')}</div></section>`;
     last=bodyEnd;
   });
