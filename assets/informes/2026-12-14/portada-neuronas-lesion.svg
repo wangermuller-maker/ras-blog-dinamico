@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Nuevas neuronas tras una lesión</title>
+<desc id="desc">Portada RAS conceptual sobre reprogramación celular preclínica tras lesión medular.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#061b38"/><stop offset=".55" stop-color="#082d57"/><stop offset="1" stop-color="#0a496b"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#3ee8ff" stop-opacity=".8"/><stop offset="1" stop-color="#3ee8ff" stop-opacity="0"/></radialGradient>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#55e7ff"/></marker>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<circle cx="290" cy="510" r="260" fill="url(#glow)" opacity=".22"/>
+<circle cx="1280" cy="500" r="280" fill="url(#glow)" opacity=".16"/>
+<text x="800" y="115" text-anchor="middle" fill="#f5f7fb" font-family="Arial,sans-serif" font-size="62" font-weight="800">NUEVAS NEURONAS TRAS UNA LESIÓN</text>
+<text x="800" y="170" text-anchor="middle" fill="#6fe8f2" font-family="Arial,sans-serif" font-size="32" font-style="italic">Reprogramación celular preclínica</text>
+<path d="M490 205H690M910 205H1110" stroke="#6fe8f2" stroke-width="3" opacity=".8"/>
+<!-- glial cell -->
+<g transform="translate(330 510)">
+  <circle r="48" fill="#38c4dc" stroke="#a7f6ff" stroke-width="5"/>
+  <circle r="18" fill="#d9fbff"/>
+  <g stroke="#50d7e8" stroke-width="9" stroke-linecap="round">
+    <path d="M-28 -30L-125 -105"/><path d="M-35 10L-150 15"/><path d="M-20 38L-105 125"/>
+    <path d="M28 -28L110 -120"/><path d="M42 5L145 -5"/><path d="M25 38L118 120"/>
+  </g>
+  <text x="0" y="190" text-anchor="middle" fill="#dffcff" font-family="Arial,sans-serif" font-size="28">Célula glial residente</text>
+</g>
+<!-- conversion arrow -->
+<path d="M540 500C690 425 790 425 900 500" fill="none" stroke="#55e7ff" stroke-width="12" marker-end="url(#arrow)"/>
+<text x="720" y="420" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="26" font-weight="700">SOX2 + GLIS1</text>
+<text x="720" y="455" text-anchor="middle" fill="#9feef7" font-family="Arial,sans-serif" font-size="22">reprogramación directa</text>
+<!-- neuron -->
+<g transform="translate(1080 500)">
+  <circle r="55" fill="#4be0ff" stroke="#d8fbff" stroke-width="6"/>
+  <circle r="20" fill="#ffffff"/>
+  <g fill="none" stroke="#77f0ff" stroke-width="10" stroke-linecap="round">
+    <path d="M-40 -28C-120 -100 -150 -160 -210 -185"/>
+    <path d="M-50 5C-150 0 -210 30 -265 75"/>
+    <path d="M-25 45C-80 125 -110 175 -155 205"/>
+    <path d="M40 -35C100 -120 145 -145 205 -165"/>
+    <path d="M52 12C160 25 225 10 300 -35"/>
+    <path d="M35 45C120 120 170 155 250 190"/>
+  </g>
+  <path d="M55 0C180 0 265 55 370 55" fill="none" stroke="#d8fbff" stroke-width="15" stroke-linecap="round"/>
+  <g fill="#55e7ff"><circle cx="215" cy="55" r="15"/><circle cx="280" cy="55" r="15"/><circle cx="345" cy="55" r="15"/></g>
+  <text x="0" y="260" text-anchor="middle" fill="#dffcff" font-family="Arial,sans-serif" font-size="28">Neurona inducida</text>
+</g>
+<!-- spinal cord motif -->
+<g transform="translate(800 700)">
+  <rect x="-330" y="-35" width="660" height="70" rx="35" fill="#0c3557" stroke="#4fdfee" stroke-width="4"/>
+  <path d="M-280 0H-80" stroke="#9feef7" stroke-width="9"/>
+  <path d="M80 0H280" stroke="#9feef7" stroke-width="9"/>
+  <path d="M-70 -22L70 22M-70 22L70 -22" stroke="#ff7b76" stroke-width="12"/>
+  <text x="0" y="92" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="25">Lesión medular · modelo en ratones</text>
+</g>
+<rect x="60" y="800" width="1480" height="2" fill="#6fe8f2" opacity=".35"/>
+<text x="80" y="850" fill="#9fdce7" font-family="Arial,sans-serif" font-size="22">Visual didáctico RAS original · representación conceptual, no evidencia experimental</text>
+</svg>
