@@ -23,6 +23,7 @@ function cleanupSlider(){
 }
 function route(){
   cleanupSlider();
+  stopRasAudio();
   const h=location.hash||'#home';
   if(h.startsWith('#article=')) return showArticle(h.split('=')[1]);
   if(h.startsWith('#edition=')) return showEdition(h.split('=')[1]);
@@ -125,7 +126,71 @@ async function hydrateCovers(items){
     try{const e=await loadEdition(i.date); const src=e.report?.images?.[0]?.src||i.cover||''; if(src)box.innerHTML=`<img src="${src}" alt="${escapeHtml(i.title)}">`}catch(_){}
   }
 }
-function card(i){return `<article class="card"><div class="card-media" data-date="${i.date}"><div class="placeholder">RAS</div></div><div class="card-body"><div class="date">${fmt(i.date)} · ${i.country}</div><h3>${i.title}</h3><p>${short(i.summary,280)}</p><div class="tags">${i.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">${c}</button>`).join('')}</div><button class="btn" onclick="location.hash='#article=${i.date}'">Ver más</button></div></article>`}
+
+let rasAudioUtterance=null;
+function spanishVoice(){
+  const voices=window.speechSynthesis?.getVoices?.()||[];
+  return voices.find(v=>/^es(-|_)/i.test(v.lang)&&/españ|spanish|microsoft|google/i.test(v.name)) ||
+         voices.find(v=>/^es(-|_)/i.test(v.lang)) || voices[0] || null;
+}
+function speakRas(text){
+  if(!('speechSynthesis' in window)){alert('Este navegador no ofrece síntesis de voz compatible.');return;}
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang='es-PE'; u.rate=1; u.pitch=1;
+  const v=spanishVoice(); if(v)u.voice=v;
+  rasAudioUtterance=u;
+  speechSynthesis.speak(u);
+}
+function pauseResumeRas(){
+  if(!('speechSynthesis' in window))return;
+  if(speechSynthesis.paused) speechSynthesis.resume();
+  else if(speechSynthesis.speaking) speechSynthesis.pause();
+}
+function stopRasAudio(){
+  if('speechSynthesis' in window) speechSynthesis.cancel();
+  rasAudioUtterance=null;
+}
+function cleanSpeech(s=''){return s.replace(/[#*_•·]/g,' ').replace(/\s+/g,' ').trim()}
+function sectionSpeech(text,n){
+  const re=new RegExp('(?:^|\\n)\\s*'+n+'\\.\\s+[^\\n]+\\n+([\\s\\S]*?)(?=\\n\\s*(?:'+(n+1)+'|10)\\.\\s+|$)','m');
+  const m=text.match(re);
+  return m?cleanSpeech(m[1]):'';
+}
+async function playFeedAudio(date){
+  const e=await loadEdition(date);
+  const item=CATALOG.find(x=>x.date===date);
+  const n=e.bulletin.news.find(x=>x.n===e.featured_news);
+  const related=CATALOG.filter(x=>x.date!==date&&(x.categories||[]).some(c=>(item.categories||[]).includes(c))).length;
+  const cats=(item.categories||[]).slice(0,2).join(' y ');
+  const text=`Estás explorando una noticia de ${cats||'Rumbo al Saber'}. ${cleanSpeech(n.body)} En el Blog RAS hay actualmente ${related} Informes Ampliatorios relacionados por categoría. Si este tema despertó tu interés, abre su Informe Ampliatorio para conocer cómo se consiguió, qué cifras lo respaldan, cuáles son sus límites y qué podría ocurrir después. Continúa informándote en Rumbo al Saber.`;
+  speakRas(text);
+}
+async function playReportAudio(date){
+  const e=await loadEdition(date), r=e.report, n=e.bulletin.news.find(x=>x.n===e.featured_news);
+  const t=sanitizeReportText(r.text||'');
+  const occurred=sectionSpeech(t,1);
+  const why=sectionSpeech(t,2);
+  const method=sectionSpeech(t,5);
+  const advance=sectionSpeech(t,6);
+  const missing=sectionSpeech(t,9);
+  const parts=[
+    `Resumen hablado del Informe Ampliatorio: ${r.dossier_title}.`,
+    occurred?short(occurred,420):cleanSpeech(n.body),
+    why?short(why,360):'',
+    method? `Entre los datos y métodos más importantes: ${short(method,330)}`:'',
+    advance? `Sobre su grado de avance: ${short(advance,260)}`:'',
+    missing? `Y todavía falta: ${short(missing,260)}`:'',
+    'Si quieres profundizar, continúa con el Informe completo, explora los Informes relacionados o abre el Boletín del día para generar desde tu propia cuenta de ChatGPT el Informe Ampliatorio de otra noticia. Sigue informándote en Rumbo al Saber.'
+  ].filter(Boolean);
+  speakRas(parts.join(' '));
+}
+window.playFeedAudio=playFeedAudio;
+window.playReportAudio=playReportAudio;
+window.pauseResumeRas=pauseResumeRas;
+window.stopRasAudio=stopRasAudio;
+
+function card(i){return `<article class="card"><div class="card-media" data-date="${i.date}"><div class="placeholder">RAS</div></div><div class="card-body"><div class="date">${fmt(i.date)} · ${i.country}</div><h3>${i.title}</h3><p>${short(i.summary,280)}</p><div class="audio-box audio-feed"><strong>🔊 Escuchar por qué puede interesarte</strong><div class="audio-actions"><button class="audio-btn" onclick="playFeedAudio('${i.date}')">▶ Escuchar</button><button class="audio-btn secondary" onclick="pauseResumeRas()">⏯ Pausar / seguir</button><button class="audio-btn secondary" onclick="stopRasAudio()">■ Detener</button></div></div><div class="tags">${i.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">${c}</button>`).join('')}</div><button class="btn" onclick="location.hash='#article=${i.date}'">Ver más</button></div></article>`}
 
 function monthName(d){return d.toLocaleDateString('es-PE',{month:'long'})}
 function changeMonth(delta){calendarDate=new Date(calendarDate.getFullYear(),calendarDate.getMonth()+delta,1);buildCalendar()}
@@ -252,6 +317,7 @@ async function showArticle(date){
     <div class="featured-source"><span>Fuente</span><strong>${escapeHtml(source)}</strong></div>
     <div class="featured-summary-body"><div class="summary-kicker">Resumen de la noticia destacada</div><p>${highlightSummary(n.body)}</p></div>
   </section>
+  <section class="audio-box audio-report"><div><strong>🔊 Escuchar resumen del Informe</strong><p>Una explicación breve y didáctica de lo esencial, con cifras, grado de avance y lo que todavía falta.</p></div><div class="audio-actions"><button class="audio-btn" onclick="playReportAudio('${date}')">▶ Escuchar</button><button class="audio-btn secondary" onclick="pauseResumeRas()">⏯ Pausar / seguir</button><button class="audio-btn secondary" onclick="stopRasAudio()">■ Detener</button></div></section>
   ${reportSections(r.text)}${renderTable(r.tables)}${imgs.slice(1,4).filter(x=>x.src).map(x=>`<figure><img class="internal" src="${rel(date,x.src)}" alt="Visual RAS"><figcaption>${x.caption||''}</figcaption></figure>`).join('')}<hr><h3>Fuentes y respaldo</h3><p><b>DOI:</b> ${r.doi||'No consignado'}</p><p><b>Documento fuente:</b> ${r.source_doc||''}</p><h3>Compartir</h3><div class="share"><button class="tag" onclick="share('whatsapp')">WhatsApp</button><button class="tag" onclick="share('facebook')">Facebook</button><button class="tag" onclick="share('linkedin')">LinkedIn</button><button class="tag" onclick="nativeShare()">Compartir…</button></div><h3>Seguir informándome</h3><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">Más de ${c}</button>`).join('')}</div></article><aside class="sidebar">
 <div class="cta"><strong>Boletín del día</strong><p>Consulta las noticias de la edición y distingue la noticia seleccionada para este Informe.</p><button class="btn" onclick="location.hash='#edition=${date}'">Abrir Boletín</button></div>
 <div class="cta action-card"><strong>🧭 Amplía otra noticia</strong><p>En cada Boletín Diario RAS se desarrolla un solo Informe Ampliatorio destacado. Puedes generar cualquiera de las otras noticias desde tu propia cuenta de ChatGPT.</p><label class="request-label" for="requestNewsArticle">Elige la noticia:</label><select class="request-select" id="requestNewsArticle">${b.news.map(x=>`<option value="${x.n}">N.º ${x.n} · ${x.title}</option>`).join('')}</select><p class="request-help">El botón copiará la solicitud <b>junto con el Boletín completo</b>. Al pegarla en ChatGPT, esa conversación conservará el boletín para que después puedas pedir otros números del mismo día.</p><button class="btn" onclick="copyFullRequest('${date}',document.getElementById('requestNewsArticle').value)">Copiar solicitud completa</button></div>
