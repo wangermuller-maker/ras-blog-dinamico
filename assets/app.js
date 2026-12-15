@@ -268,7 +268,7 @@ function sanitizeReportText(text=''){
   return t.trim();
 }
 
-function reportSections(text=''){
+function reportSections(text='',sectionImages=[]){
   text=sanitizeReportText(text);
   const clean=text.replace(/\r/g,'').trim();
   const re=/(^|\n)\s*(?:[📌🎯🚀🔬👥🔮📚🏷📰]*\s*)?((?:\d{1,2}[.)]?\s+)[^\n]{2,120})/g;
@@ -285,7 +285,9 @@ function reportSections(text=''){
     const bodyEnd=idx+1<hits.length ? hits[idx+1].index : clean.length;
     const title=m[2].trim();
     const body=clean.slice(bodyStart,bodyEnd).replace(/^\s+/, '').trim();
-    html+=`<section class="report-section"><h2>${escapeHtml(title)}</h2><div class="report-text">${escapeHtml(body).replace(/\n\n+/g,'</p><p>').replace(/\n/g,'<br>')}</div></section>`;
+    const sectionNo=Number((title.match(/^\d+/)||['0'])[0]);
+    const visual=sectionImages.find(x=>Number(x.section)===sectionNo && x.src);
+    html+=`<section class="report-section"><h2>${escapeHtml(title)}</h2><div class="report-text">${escapeHtml(body).replace(/\n\n+/g,'</p><p>').replace(/\n/g,'<br>')}</div>${visual?`<figure class="section-visual"><img class="internal" src="${visual.src}" alt="${escapeHtml(visual.alt||visual.caption||'Visual RAS')}"><figcaption>${escapeHtml(visual.caption||'')}</figcaption></figure>`:''}</section>`;
     last=bodyEnd;
   });
   return html;
@@ -318,7 +320,7 @@ async function showArticle(date){
     <div class="featured-summary-body"><div class="summary-kicker">Resumen de la noticia destacada</div><p>${highlightSummary(n.body)}</p></div>
   </section>
   <section class="audio-box audio-report"><div><strong>🔊 Escuchar resumen del Informe</strong><p>Una explicación breve y didáctica de lo esencial, con cifras, grado de avance y lo que todavía falta.</p></div><div class="audio-actions"><button class="audio-btn" onclick="playReportAudio('${date}')">▶ Escuchar</button><button class="audio-btn secondary" onclick="pauseResumeRas()">⏯ Pausar / seguir</button><button class="audio-btn secondary" onclick="stopRasAudio()">■ Finalizar</button></div></section>
-  ${reportSections(r.text)}${renderTable(r.tables)}${imgs.slice(1,4).filter(x=>x.src).map(x=>`<figure><img class="internal" src="${rel(date,x.src)}" alt="Visual RAS"><figcaption>${x.caption||''}</figcaption></figure>`).join('')}<hr><h3>Fuentes y respaldo</h3><p><b>DOI:</b> ${r.doi||'No consignado'}</p><p><b>Documento fuente:</b> ${r.source_doc||''}</p><h3>Compartir</h3><div class="share"><button class="tag" onclick="share('whatsapp')">WhatsApp</button><button class="tag" onclick="share('facebook')">Facebook</button><button class="tag" onclick="share('linkedin')">LinkedIn</button><button class="tag" onclick="nativeShare()">Compartir…</button></div><h3>Seguir informándome</h3><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">Más de ${c}</button>`).join('')}</div></article><aside class="sidebar">
+  ${reportSections(r.text,imgs.slice(1,4))}${renderTable(r.tables)}<hr><h3>Fuentes y respaldo</h3><p><b>DOI:</b> ${r.doi||'No consignado'}</p><p><b>Documento fuente:</b> ${r.source_doc||''}</p><h3>Compartir</h3><div class="share"><button class="tag" onclick="share('whatsapp')">WhatsApp</button><button class="tag" onclick="share('facebook')">Facebook</button><button class="tag" onclick="share('linkedin')">LinkedIn</button><button class="tag" onclick="nativeShare()">Compartir…</button></div><h3>Seguir informándome</h3><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">Más de ${c}</button>`).join('')}</div></article><aside class="sidebar">
 <div class="cta"><strong>Boletín del día</strong><p>Consulta las noticias de la edición y distingue la noticia seleccionada para este Informe.</p><button class="btn" onclick="location.hash='#edition=${date}'">Abrir Boletín</button></div>
 <div class="cta action-card"><strong>🧭 Amplía otra noticia</strong><p>En cada Boletín Diario RAS se desarrolla un solo Informe Ampliatorio destacado. Puedes generar cualquiera de las otras noticias desde tu propia cuenta de ChatGPT.</p><label class="request-label" for="requestNewsArticle">Elige la noticia:</label><select class="request-select" id="requestNewsArticle">${b.news.map(x=>`<option value="${x.n}">N.º ${x.n} · ${x.title}</option>`).join('')}</select><p class="request-help">El botón copiará la solicitud <b>junto con el Boletín completo</b>. Al pegarla en ChatGPT, esa conversación conservará el boletín para que después puedas pedir otros números del mismo día.</p><button class="btn" onclick="copyFullRequest('${date}',document.getElementById('requestNewsArticle').value)">Copiar solicitud completa</button></div>
 <div class="cta"><strong>Informes relacionados</strong><div class="related-meta">Hasta 20 · desplaza para explorar</div><div class="related-list related-scroll">${relatedReports(e,20).map(x=>`<button onclick="location.hash='#article=${x.date}'"><span>${x.title}</span><small>${fmt(x.date)}</small></button>`).join('')||'<p>No hay otros Informes relacionados todavía.</p>'}</div></div>
