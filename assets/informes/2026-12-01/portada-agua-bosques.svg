@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+<title id="t">Montañas, bosques y reservas de agua</title>
+<desc id="d">Portada RAS sobre reciclaje de humedad, bosques y resiliencia hídrica en regiones montañosas.</desc>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#07335f"/><stop offset="1" stop-color="#2b86a8"/></linearGradient>
+  <linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#315b59"/><stop offset="1" stop-color="#173a3c"/></linearGradient>
+  <linearGradient id="w" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#58d9ef"/><stop offset="1" stop-color="#c6f8ff"/></linearGradient>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="1280" cy="170" r="82" fill="#f6d77a" opacity=".95"/>
+<path d="M0 640L270 330L470 540L690 255L950 575L1200 305L1600 640V900H0Z" fill="url(#m)"/>
+<path d="M690 255L605 390L690 350L755 430L795 365Z" fill="#eaf4f2" opacity=".9"/>
+<path d="M1200 305L1110 430L1200 385L1270 455L1310 390Z" fill="#eaf4f2" opacity=".9"/>
+<g fill="#1d724f">
+<path d="M120 660l32-75 32 75h-20l26 55h-116l26-55z"/><path d="M180 660l32-75 32 75h-20l26 55h-116l26-55z"/><path d="M245 660l32-75 32 75h-20l26 55h-116l26-55z"/><path d="M320 660l32-75 32 75h-20l26 55h-116l26-55z"/><path d="M390 660l32-75 32 75h-20l26 55h-116l26-55z"/><path d="M1020 660l32-75 32 75h-20l26 55h-116l26-55z"/><path d="M1090 660l32-75 32 75h-20l26 55h-116l26-55z"/><path d="M1160 660l32-75 32 75h-20l26 55h-116l26-55z"/><path d="M1240 660l32-75 32 75h-20l26 55h-116l26-55z"/><path d="M1330 660l32-75 32 75h-20l26 55h-116l26-55z"/><path d="M1430 660l32-75 32 75h-20l26 55h-116l26-55z"/>
+</g>
+<path d="M55 760C310 660 500 710 700 665S1040 585 1240 640S1470 700 1600 650" fill="none" stroke="url(#w)" stroke-width="34" opacity=".95"/>
+<path d="M260 520C400 430 500 410 610 435" fill="none" stroke="#d8fbff" stroke-width="9" stroke-dasharray="20 18"/>
+<path d="M940 430C1050 360 1160 350 1280 390" fill="none" stroke="#d8fbff" stroke-width="9" stroke-dasharray="20 18"/>
+<g fill="#d8fbff" opacity=".9"><ellipse cx="390" cy="250" rx="110" ry="42"/><ellipse cx="470" cy="265" rx="105" ry="38"/><ellipse cx="1010" cy="220" rx="120" ry="42"/><ellipse cx="1100" cy="240" rx="105" ry="38"/></g>
+<g stroke="#d8fbff" stroke-width="8" opacity=".85">
+<path d="M365 310v70"/><path d="M420 310v85"/><path d="M475 315v65"/><path d="M1000 285v75"/><path d="M1060 290v90"/><path d="M1120 292v68"/>
+</g>
+<rect x="70" y="65" width="930" height="245" rx="28" fill="#061b38" opacity=".82"/>
+<text x="110" y="130" fill="#8debf4" font-family="Arial,sans-serif" font-size="30" font-weight="700">RUMBO AL SABER · INFORME AMPLIATORIO</text>
+<text x="110" y="195" fill="#fff" font-family="Arial,sans-serif" font-size="56" font-weight="800">MONTAÑAS, BOSQUES</text>
+<text x="110" y="255" fill="#fff" font-family="Arial,sans-serif" font-size="56" font-weight="800">Y RESERVAS DE AGUA</text>
+<text x="110" y="300" fill="#bdeef5" font-family="Arial,sans-serif" font-size="27">Reciclaje de humedad y resiliencia hídrica</text>
+<text x="70" y="850" fill="#d7f4f8" font-family="Arial,sans-serif" font-size="23">Visual didáctico RAS original · síntesis conceptual del ciclo bosque–atmósfera–montaña–agua</text>
+</svg>
