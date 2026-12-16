@@ -358,7 +358,9 @@ function currentArticleDate(){
 function socialUrl(date){
   if(!date)return location.href;
   const base=`${location.origin}${location.pathname.replace(/index\.html$/,'')}`;
-  return (date==='2026-12-11'||date==='2026-12-14')?`${base}share-v2/${date}/`:`${base}share/${date}/`;
+  const item=CATALOG.find(x=>x.date===date);
+  const v=item?.social_version||1;
+  return `${base}share/${date}/?v=${v}`;
 }
 function socialCopy(item,date){
   const cats=(item?.categories||[]).slice(0,2).join(' · ');
