@@ -355,7 +355,11 @@ function currentArticleDate(){
   const m=location.hash.match(/#article=(\d{4}-\d{2}-\d{2})/);
   return m?m[1]:null;
 }
-function socialUrl(date){return date?`${location.origin}${location.pathname.replace(/index\.html$/,'')}share/${date}/`:location.href}
+function socialUrl(date){
+  if(!date)return location.href;
+  const base=`${location.origin}${location.pathname.replace(/index\.html$/,'')}`;
+  return date==='2026-12-11'?`${base}share-v2/${date}/`:`${base}share/${date}/`;
+}
 function socialCopy(item,date){
   const cats=(item?.categories||[]).slice(0,2).join(' · ');
   return `💡 ${item?.title||document.title}\n\n${short(item?.summary||'',260)}\n\n${cats?cats+'\n\n':''}Conoce el Informe Ampliatorio completo en Rumbo al Saber y sigue explorando contenidos relacionados.\n${socialUrl(date)}`;
