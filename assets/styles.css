@@ -137,3 +137,56 @@ figcaption{color:var(--muted);font-size:13px;line-height:1.4;margin-top:6px}
   .header-social .social-icon{width:31px;height:31px}
   .header-social .social-icon svg{width:18px;height:18px}
 }
+
+/* FEED: jerarquía visual entre audio, etiquetas y CTA principal */
+.audio-feed{
+  margin-top:14px;
+  padding:12px 14px;
+  background:#f4f8fc;
+  border:1px solid #d9e6f2;
+  border-radius:12px;
+}
+.audio-feed strong{
+  display:block;
+  margin-bottom:9px;
+  color:#294b6b;
+  font-size:13px;
+  font-weight:700;
+}
+.audio-feed .audio-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+  margin-top:0;
+}
+.audio-feed .audio-btn{
+  padding:7px 10px;
+  font-size:11px;
+  border-radius:8px;
+}
+.feed-tags{
+  margin-top:14px;
+}
+.feed-cta-row{
+  display:flex;
+  justify-content:flex-end;
+  margin-top:14px;
+}
+.feed-open-report{
+  padding:9px 15px;
+  border:0;
+  border-radius:10px;
+  background:#2d6fb3;
+  color:#fff;
+  font-size:12px;
+  font-weight:700;
+  cursor:pointer;
+  box-shadow:0 1px 3px rgba(0,0,0,.08);
+}
+.feed-open-report:hover{
+  background:#245f9a;
+}
+@media(max-width:560px){
+  .feed-cta-row{justify-content:flex-end}
+  .feed-open-report{padding:9px 14px}
+}
