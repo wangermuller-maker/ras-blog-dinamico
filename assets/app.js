@@ -358,7 +358,7 @@ function currentArticleDate(){
 function socialUrl(date){
   if(!date)return location.href;
   const base=`${location.origin}${location.pathname.replace(/index\.html$/,'')}`;
-  return date==='2026-12-11'?`${base}share-v2/${date}/`:`${base}share/${date}/`;
+  return (date==='2026-12-11'||date==='2026-12-14')?`${base}share-v2/${date}/`:`${base}share/${date}/`;
 }
 function socialCopy(item,date){
   const cats=(item?.categories||[]).slice(0,2).join(' · ');
@@ -385,7 +385,11 @@ async function share(net){
     return;
   }
   if(net==='whatsapp'){
-    window.open('https://wa.me/?text='+encodeURIComponent(text),'_blank','noopener');
+    const mobile=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+    const target=mobile
+      ? 'https://wa.me/?text='+encodeURIComponent(text)
+      : 'https://web.whatsapp.com/send?text='+encodeURIComponent(text);
+    window.open(target,'_blank','noopener');
     return;
   }
   if(net==='instagram'){
