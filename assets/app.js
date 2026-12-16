@@ -369,12 +369,14 @@ async function share(net){
   const url=socialUrl(date);
   const text=socialCopy(item,date);
   if(net==='facebook'){
-    await copySocialText(text);
+    const copied=await copySocialText(text);
+    if(copied) alert('Texto social RAS copiado. En Facebook, pégalo con Ctrl+V en “¿Qué estás pensando?” antes de publicar.');
     window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url),'_blank','noopener');
     return;
   }
   if(net==='linkedin'){
-    await copySocialText(text);
+    const copied=await copySocialText(text);
+    if(copied) alert('Texto social RAS copiado. En LinkedIn, pégalo con Ctrl+V en el comentario de la publicación.');
     window.open('https://www.linkedin.com/sharing/share-offsite/?url='+encodeURIComponent(url),'_blank','noopener');
     return;
   }
