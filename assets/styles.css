@@ -122,3 +122,18 @@ figcaption{color:var(--muted);font-size:13px;line-height:1.4;margin-top:6px}
 .related-scroll::-webkit-scrollbar-track{background:#eef3f8;border-radius:8px}
 .related-scroll::-webkit-scrollbar-thumb{background:#9fb7d1;border-radius:8px}
 .related-scroll::-webkit-scrollbar-thumb:hover{background:#7898b9}
+
+/* Redes institucionales RAS en cabecera: presencia gráfica, sin enlace todavía */
+.header-social{display:flex;align-items:center;gap:10px}
+.header-social .social-icon{
+  width:34px;height:34px;border:1px solid rgba(255,255,255,.42);border-radius:50%;
+  display:inline-flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.06);cursor:default;user-select:none;
+}
+.header-social .social-icon svg{width:20px;height:20px;fill:#fff}
+.header-social .social-icon:hover{background:rgba(255,255,255,.12)}
+@media(max-width:560px){
+  .header-social{gap:7px}
+  .header-social .social-icon{width:31px;height:31px}
+  .header-social .social-icon svg{width:18px;height:18px}
+}
