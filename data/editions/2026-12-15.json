@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-15",
+  "state": "Publicado",
+  "featured_news": 1,
+  "bulletin": {
+    "date": "2026-12-15",
+    "date_label": "Martes, 15 de diciembre de 2026.",
+    "news": [
+      {
+        "n": 1,
+        "country": "Ámbito internacional",
+        "title": "Confirman beneficios duraderos de la primera terapia CRISPR aprobada contra la anemia falciforme",
+        "body": "El análisis final del ensayo fase 3 CLIMB SCD-121 siguió a 46 personas con anemia falciforme grave tratadas una vez con exagamglogene autotemcel, terapia que edita fuera del cuerpo sus propias células madre para reactivar hemoglobina fetal. Las 45 evaluables pasaron al menos doce meses sin crisis vasooclusivas graves ni hospitalizaciones por ellas; el seguimiento medio fue de 4,6 años y ocho presentaron alguna crisis después de alcanzar ese hito. Todos tuvieron eventos adversos de grado 3 o superior, principalmente asociados al acondicionamiento con busulfán y al trasplante autólogo. Es un tratamiento aprobado, intensivo y de acceso especializado."
+      },
+      {
+        "n": 2,
+        "country": "Ámbito internacional",
+        "title": "Detectan en Titán una molécula precursora de aminoácidos y bases genéticas",
+        "body": "Observaciones del radiotelescopio ALMA identificaron definitivamente metanimina, CH₂NH, en la atmósfera de Titán, la luna mayor de Saturno. Es la primera imina estable detectada allí y participa en rutas que pueden conducir a glicina y adenina, relacionadas con proteínas y material genético. El equipo estimó abundancias de 0,1 a 1 parte por mil millones en la mesosfera y columnas totales de 0,9 a 3 × 10¹³ moléculas por centímetro cuadrado. La detección confirma parte de los modelos fotoquímicos, pero obliga a revisar la producción atribuida a rayos cósmicos en capas inferiores. No demuestra vida: amplía el inventario de química prebiótica disponible."
+      },
+      {
+        "n": 3,
+        "country": "China",
+        "title": "Diseñan moléculas inspiradas en proteínas para recuperar tierras raras con alta pureza",
+        "body": "Investigadores tradujeron patrones naturales de unión a metales presentes en proteínas en moléculas programables que separan tierras raras en agua. Cálculos químicos y reglas geométricas permitieron seleccionar el ligando 18-APA, que separó en un paso elementos ligeros y pesados y resolvió lantánidos pesados muy parecidos con purezas superiores al 95%. En pruebas con material de imanes de neodimio-hierro-boro recuperó neodimio de alta pureza y el ligando pudo reutilizarse en ciclos. El método ofrece una posible ruta más selectiva para reciclar minerales críticos, aunque debe demostrar costo, estabilidad y seguridad ambiental a escala industrial."
+      },
+      {
+        "n": 4,
+        "country": "China",
+        "title": "Un sensor inspirado en cilios permite a robots submarinos percibir corrientes con gran precisión",
+        "body": "Un sensor inspirado en cilios biológicos coloca una fibra de hidrogel magnetizada fuera del casco y mantiene dentro la matriz electrónica que detecta sus movimientos, evitando exponer componentes sensibles al agua. Combinado con una red neuronal, distinguió cambios de velocidad de 0,1 milímetros por segundo y variaciones angulares de 0,1 grados. Tres sensores instalados en un vehículo submarino comercial permitieron estimar postura y posición, y planificar rutas en agua estática mediante fusión de datos. La demostración puede mejorar robots para inspección y exploración marina, pero necesita pruebas prolongadas bajo presión, corrientes variables y bioincrustación."
+      },
+      {
+        "n": 5,
+        "country": "China",
+        "title": "Prueban un sistema portátil para evaluar deterioro cognitivo en la comunidad",
+        "body": "Un sistema portátil registró simultáneamente electroencefalografía, electrocardiografía, voz y video mientras 1.385 adultos de 60 años o más realizaban tareas cognitivas. El modelo se desarrolló con 831 participantes y se validó externamente con otros 554 de cinco distritos de Nanjing. Diferenció cognición normal y deterioro con áreas bajo la curva de 0,93 y 0,90, respectivamente, y mostró que distintas tareas revelan patrones fisiológicos y conductuales complementarios. La propuesta podría apoyar evaluaciones comunitarias más objetivas y accesibles, pero no reemplaza un diagnóstico clínico: requiere validación en otras poblaciones, idiomas y contextos educativos."
+      },
+      {
+        "n": 6,
+        "country": "Europa",
+        "title": "Aumentan las sequías fluviales que coinciden con olas de calor en gran parte de Europa",
+        "body": "Un análisis de temperaturas observadas y dos reconstrucciones hidrológicas comparó 1961–1990 con 1991–2020 para medir la coincidencia entre caudales anormalmente bajos y olas de calor. Un punto fluvial europeo típico registra ahora estos episodios el doble de veces, duplicando el déficit hídrico y el exceso térmico, y una duración 1,4 veces mayor. En Europa central y oriental, la frecuencia llegó a cuadruplicarse y la duración a triplicarse; el principal impulsor fue el aumento de caudales bajos, no solo el calor. El estudio muestra un riesgo compuesto para ecosistemas, agricultura, energía y abastecimiento, y respalda una gestión coordinada del agua."
+      },
+      {
+        "n": 7,
+        "country": "China y Estados Unidos",
+        "title": "Un biomaterial activado por bacterias protege a ratones frente a sepsis resistente",
+        "body": "Un ensamblaje de lipopéptidos llamado Lipo-CSN cambia de nanomicelas a nanofibras cuando detecta lipopolisacáridos bacterianos. Las fibras se unen a redes de neutrófilos, reorganizan su ADN y forman un depósito resistente que dosifica señales para entrenar la inmunidad. En un modelo letal de neumonía y sepsis por Klebsiella multirresistente, todos los ratones no tratados murieron en tres días, mientras todos los tratados sobrevivieron hasta el día 28, eliminaron bacterias y superaron una segunda infección mixta. Es una prueba preclínica llamativa, pero falta demostrar seguridad, dosificación y eficacia frente al tratamiento estándar en humanos."
+      },
+      {
+        "n": 8,
+        "country": "China",
+        "title": "Revelan cómo el agua junto a los electrodos puede mejorar la producción de hidrógeno",
+        "body": "Mediciones y simulaciones mostraron que el agua situada junto a electrodos compuestos no forma una capa uniforme: aparecen regiones ricas y pobres en agua por diferencias eléctricas locales. En las zonas con menos agua, las moléculas se orientan con el hidrógeno hacia la superficie y los iones hidróxido se transportan con mayor facilidad, lo que favorece la evolución de hidrógeno. El mecanismo se comprobó en combinaciones de níquel con otros metales y óxidos, y ayuda a reconciliar explicaciones antes contradictorias. El hallazgo orienta el diseño de electrocatalizadores más eficientes para producir hidrógeno y otras reacciones acuosas; falta trasladarlo a dispositivos duraderos y baratos."
+      },
+      {
+        "n": 9,
+        "country": "Estados Unidos",
+        "title": "Filman la respuesta ultrarrápida de los cables eléctricos de bacterias",
+        "body": "Mediante microscopía electrónica ultrarrápida y espectroscopia de pérdida de energía, investigadores observaron cómo las nanofibras conductoras de bacterias cable reaccionan a pulsos de luz. Las fibras mostraron una firma electrónica ausente en bacterias no conductoras y cambios químicos persistentes con baja energía y permitieron identificar el umbral exacto a partir del cual la luz daña estas estructuras orgánicas. El trabajo guía el estudio no destructivo del transporte electrónico y podría orientar bioelectrónica biodegradable o sensores futuros. Las aplicaciones en implantes, sensores y computación cuántica son posibilidades, no dispositivos demostrados."
+      },
+      {
+        "n": 10,
+        "country": "Reino Unido",
+        "title": "Reconstruyen al mayor escorpión conocido, que vivió antes de los primeros árboles",
+        "body": "La revisión de fósiles británicos conservados durante más de 150 años confirmó que Praearcturus gigas fue un escorpión de aproximadamente un metro, el mayor conocido. Vivió hace unos 415 millones de años, durante el Devónico temprano, antes de la aparición de los primeros árboles. Imágenes avanzadas y comparaciones anatómicas permitieron reconocerlo como una especie distinta; sus pinzas superaban 16 centímetros y varias características sugieren que podía desenvolverse entre agua y tierra. El hallazgo cuestiona explicaciones del gigantismo y amplía la comprensión de los depredadores de los primeros ecosistemas terrestres, aunque su modo de vida exacto sigue en estudio."
+      }
+    ],
+    "day_today": "El 15 de diciembre de 1791, tres cuartas partes de los estados de Estados Unidos ratificaron diez enmiendas a su Constitución. Conocidas desde entonces como la Carta de Derechos, establecieron protecciones fundamentales, entre ellas las libertades de expresión, religión, reunión y petición, además de garantías para las personas sometidas a procesos judiciales.",
+    "quote": "“Una carta de derechos es aquello a lo que el pueblo tiene derecho frente a todo gobierno de la Tierra.” — Thomas Jefferson, carta a James Madison.",
+    "hashtags": "#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias",
+    "cta": "Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.",
+    "sources": [
+      {
+        "n": 1,
+        "text": "Nature Medicine — Frangoul, Sharma, Bhatia y colaboradores — DOI 10.1038/s41591-026-04802-y — resultados finales del ensayo fase 3 CLIMB SCD-121."
+      },
+      {
+        "n": 2,
+        "text": "The Astrophysical Journal Letters — Thelen, Nixon, Cordiner y colaboradores — DOI 10.3847/2041-8213/aec21c — observaciones de ALMA; artículo del 14/12, difusión del 15/12."
+      },
+      {
+        "n": 3,
+        "text": "Nature Communications — Shi, Yu y Xiao — DOI 10.1038/s41467-026-79536-z — diseño molecular y separación experimental de tierras raras."
+      },
+      {
+        "n": 4,
+        "text": "Nature Communications — Hu, Wu, Yang y colaboradores — DOI 10.1038/s41467-026-80572-y — sensor bioinspirado y prueba en vehículo submarino."
+      },
+      {
+        "n": 5,
+        "text": "Nature Communications — Zhao, Zhao, Yin y colaboradores — DOI 10.1038/s41467-026-80120-8 — cohorte comunitaria y validación externa."
+      },
+      {
+        "n": 6,
+        "text": "Communications Earth & Environment — Dengri, Schmitt, Zscheischler y colaboradores — DOI 10.1038/s43247-026-04193-5 — observaciones y reanálisis hidrológicos."
+      },
+      {
+        "n": 7,
+        "text": "Nature Materials — Cheng, Li, Zou y colaboradores — DOI 10.1038/s41563-026-02823-z — biomaterial y validación preclínica en ratones."
+      },
+      {
+        "n": 8,
+        "text": "Nature Communications — Sun, Li, Yang y colaboradores — DOI 10.1038/s41467-026-81093-4 — medición multiescala y simulación electroquímica."
+      },
+      {
+        "n": 9,
+        "text": "The Journal of Physical Chemistry B y Phys.org — Zhao, Sennary y colaboradores — DOI 10.1021/acs.jpcb.6c07114 — microscopía ultrarrápida; artículo del 04/12, difusión del 15/12."
+      },
+      {
+        "n": 10,
+        "text": "Palaeontology y University of Manchester — Howard, Garwood, Edgecombe y Legg — DOI 10.1111/pala.70064 — revisión fósil; difusión del 15/12."
+      }
+    ],
+    "report_marker": "[[RAS_ENLACE_INFORME_DIA]]"
+  },
+  "report": {
+    "status": "normalized",
+    "n": 1,
+    "dossier_title": "Confirman beneficios duraderos de la primera terapia CRISPR aprobada contra la anemia falciforme",
+    "doi": "10.1038/s41591-026-04802-y",
+    "source_doc": "Final results of exagamglogene autotemcel for severe sickle cell disease",
+    "primary_source": "Nature Medicine",
+    "publication_date": "2026-12-15",
+    "dissemination_date": "2026-12-15",
+    "text": "1. Qué ocurrió\n\nEl análisis final del ensayo fase 3 CLIMB SCD-121 confirmó que exagamglogene autotemcel (exa-cel), la primera terapia basada en CRISPR aprobada para la anemia falciforme, mantuvo beneficios clínicos durante varios años. El tratamiento utiliza células madre sanguíneas del propio paciente, editadas fuera del cuerpo para reducir la acción de un regulador llamado BCL11A. Al disminuir ese freno, las células vuelven a producir hemoglobina fetal, una forma de hemoglobina que dificulta que los glóbulos rojos adopten la forma de hoz responsable de obstrucciones y dolor.\n\nDe 46 participantes tratados, 45 pudieron evaluarse para el objetivo principal. Todos pasaron al menos doce meses consecutivos sin crisis vasooclusivas graves y sin hospitalizaciones causadas por ellas. El seguimiento medio fue de 4,6 años, con un rango de 2,9 a 7,0 años. Ocho participantes presentaron alguna crisis después de haber completado ese primer periodo libre de episodios, por lo que el resultado no significa una eliminación absoluta y permanente de toda crisis.\n\n2. Por qué importa\n\nLa anemia falciforme es una enfermedad hereditaria en la que una variante de hemoglobina deforma los glóbulos rojos. Estas células pueden bloquear vasos pequeños, provocar dolor intenso, dañar órganos y reducir la expectativa de vida. Los tratamientos convencionales disminuyen el riesgo, pero suelen requerir administración continuada; el trasplante de un donante compatible puede ser curativo, aunque no todas las personas disponen de uno y existe riesgo de rechazo.\n\nExa-cel propone otra vía: usar las propias células del paciente y realizar una única edición genética. El seguimiento prolongado es importante porque permite evaluar si el beneficio observado durante el primer año persiste y si aparecen señales tardías de seguridad.\n\n3. Qué cambia\n\nLos resultados refuerzan la evidencia que sustentó la aprobación regulatoria de exa-cel y muestran que una intervención única puede producir hemoglobina fetal de forma sostenida. También desplazan la conversación desde si CRISPR puede funcionar clínicamente hacia cómo ofrecerlo con seguridad, equidad y seguimiento de largo plazo.\n\nEl cambio no equivale a una solución sencilla para toda persona con anemia falciforme. El procedimiento exige centros especializados, recolección de células, edición en laboratorio, acondicionamiento con quimioterapia y hospitalización. Su valor debe juzgarse junto con esa carga clínica y con las alternativas disponibles para cada paciente.\n\n4. Ejemplo sencillo\n\nImagine que la médula ósea es una fábrica de glóbulos rojos y que BCL11A actúa como un interruptor que, después del nacimiento, reduce la producción de hemoglobina fetal. La terapia no corrige directamente la variante de hemoglobina falciforme: modifica el control del interruptor en las células madre para que la fábrica vuelva a producir más hemoglobina fetal.\n\nDespués de reinfundirse, esas células editadas se establecen en la médula ósea y generan nuevos glóbulos rojos. La hemoglobina fetal ayuda a impedir que la hemoglobina falciforme forme agregados rígidos, por lo que disminuye la deformación celular y el bloqueo de vasos.\n\n5. Metodología y cifras verificadas\n\nCLIMB SCD-121 fue un ensayo fase 3, abierto y de un solo grupo: todas las personas recibieron exa-cel y no hubo un grupo aleatorizado de comparación. Participaron adolescentes y adultos con enfermedad grave. Se movilizaron y recogieron células madre hematopoyéticas autólogas, se editaron ex vivo con CRISPR-Cas9 en el potenciador eritroide de BCL11A, y luego se reinfundieron tras acondicionamiento mieloablativo con busulfán.\n\nSe trataron 46 participantes y 45 fueron evaluables para el criterio principal. El 100% de esas 45 personas alcanzó al menos doce meses consecutivos sin crisis vasooclusivas graves y sin hospitalizaciones relacionadas. El seguimiento medio fue de 4,6 años; ocho personas tuvieron alguna crisis después de alcanzar el hito. Todos los participantes presentaron al menos un evento adverso de grado 3 o superior. Entre los más frecuentes estuvieron la neutropenia febril y la estomatitis, ambas en 54,3%, y la disminución de plaquetas en 45,7%. Estos eventos se interpretan principalmente en el contexto del acondicionamiento y el trasplante autólogo, no solo de la edición CRISPR.\n\n6. Grado de avance\n\nNo se trata de un experimento temprano ni de una promesa preclínica. Exa-cel ya cuenta con autorizaciones regulatorias para pacientes elegibles en varios territorios y estos son resultados finales de fase 3. Su uso sigue siendo altamente especializado y requiere evaluación individual, infraestructura de terapia celular y seguimiento prolongado.\n\nLa madurez regulatoria no elimina la necesidad de vigilancia. Las terapias génicas se siguen durante años para detectar efectos poco frecuentes o tardíos y para conocer la duración real del beneficio en poblaciones más diversas.\n\n7. Beneficiarios potenciales\n\nLas personas con anemia falciforme grave y crisis recurrentes pueden obtener la reducción más directa de episodios dolorosos y hospitalizaciones, siempre que cumplan criterios clínicos y puedan tolerar el procedimiento. Sus familias también podrían beneficiarse de una menor carga de cuidados impredecibles y de interrupciones escolares o laborales.\n\nLos sistemas de salud pueden evitar parte de la atención repetitiva por crisis y daño orgánico, pero deben asumir un tratamiento inicial complejo y costoso. Los equipos clínicos obtienen evidencia más madura para comparar exa-cel con trasplante de donante, fármacos modificadores y otras terapias génicas. Las comunidades históricamente afectadas, sobre todo de ascendencia africana, solo se beneficiarán plenamente si la disponibilidad deja de concentrarse en pocos centros y países.\n\n8. Potencial futuro condicionado\n\nSi la eficacia continúa y los programas logran reducir toxicidad, costo y complejidad, esta estrategia podría convertirse en una alternativa más accesible para un grupo mayor de pacientes. El principio de reactivar hemoglobina fetal también puede orientar tratamientos que no requieran trasplante o que editen células dentro del organismo, aunque esas posibilidades necesitan demostración clínica independiente.\n\nEl impacto futuro dependerá de cadenas de fabricación robustas, cobertura financiera, formación de centros y representación de regiones con alta prevalencia. No puede asumirse que una aprobación en mercados de altos ingresos se traduzca automáticamente en acceso mundial.\n\n9. Qué falta\n\nSe necesita seguimiento más largo para medir la duración del beneficio y detectar eventos raros. El diseño sin grupo control limita comparaciones directas con otras terapias, aunque la historia natural de la enfermedad proporciona un contexto clínico fuerte. También hacen falta datos amplios sobre fertilidad, calidad de vida, función de órganos, reintegración escolar o laboral y resultados en poblaciones con distintas condiciones de salud.\n\nOtro reto es separar con mayor precisión los riesgos propios de la edición genética de los causados por el busulfán y el trasplante. Reducir o reemplazar el acondicionamiento mieloablativo sería un avance decisivo. Finalmente, el precio, la capacidad hospitalaria y la distribución geográfica siguen siendo barreras centrales.\n\n10. Respaldo documental\n\nEl estudio principal es “Final results of exagamglogene autotemcel for severe sickle cell disease”, publicado en *Nature Medicine* el 15 de diciembre de 2026, DOI 10.1038/s41591-026-04802-y. Entre los responsables figuran Haydar Frangoul, Akshay Sharma, Monica Bhatia y colaboradores. Los ensayos relacionados están registrados como NCT03745287 y NCT04208529. El programa fue desarrollado y patrocinado por Vertex Pharmaceuticals y CRISPR Therapeutics, participación que debe considerarse al interpretar los resultados.\n\nLa fecha científica y la fecha de difusión coinciden el 15 de diciembre de 2026. El artículo describe resultados finales de fase 3, no una nueva aprobación regulatoria ese día. DOI: https://doi.org/10.1038/s41591-026-04802-y. Registro clínico: https://clinicaltrials.gov/study/NCT03745287.",
+    "images": [
+      {
+        "src": "assets/informes/2026-12-15/portada-crispr.png",
+        "caption": "Portada RAS original · síntesis conceptual de la terapia CRISPR contra la anemia falciforme.",
+        "role": "cover"
+      },
+      {
+        "src": "assets/informes/2026-12-15/esquema-crispr.svg",
+        "caption": "Visual didáctico RAS · secuencia conceptual desde la recolección hasta la producción sostenida de hemoglobina fetal.",
+        "role": "internal",
+        "section": 4
+      },
+      {
+        "src": "assets/informes/2026-12-15/cifras-crispr.svg",
+        "caption": "Cifras verificadas del ensayo CLIMB SCD-121 y sus principales límites de interpretación.",
+        "role": "internal",
+        "section": 5
+      }
+    ],
+    "visual_status": "complete",
+    "visual_note": "Una portada RAS original y dos visuales internos originales; todos conceptuales o derivados de cifras publicadas, no evidencia fotográfica.",
+    "note": "Informe normalizado a las diez secciones canónicas; sin ficha duplicada, CTA ni coordinación interna."
+  },
+  "categories": [
+    "Medicina y Salud",
+    "Genética",
+    "CRISPR",
+    "Anemia falciforme"
+  ],
+  "seo": {
+    "title": "CRISPR contra la anemia falciforme: resultados finales de fase 3",
+    "description": "El seguimiento final de exa-cel confirma años de beneficio clínico en anemia falciforme grave, junto con la carga y los riesgos de un tratamiento intensivo.",
+    "keywords": [
+      "CRISPR",
+      "exa-cel",
+      "anemia falciforme",
+      "hemoglobina fetal",
+      "terapia génica"
+    ]
+  },
+  "qa": {
+    "schema": "RAS-EDITION-1.0",
+    "report_model": "RAS-IA-MODELO-1.0",
+    "report_sections": 10,
+    "report_normalized": true,
+    "bulletin_news": 10,
+    "body_average_characters": 667,
+    "duplicate_reference": "2026-12-14",
+    "integrity": "verified"
+  },
+  "social": {
+    "path": "share/2026-12-15/",
+    "image": "assets/informes/2026-12-15/social-card.png",
+    "version": 1,
+    "status": "ready"
+  }
+}
