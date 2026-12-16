@@ -1,13 +1,17 @@
 {
-  "id": "RAS-IA-MODELO-1.0",
+  "id": "RAS-IA-MODELO-2.0",
   "status": "obligatorio",
-  "purpose": "Patrón editorial y estructural para nuevos Informes Ampliatorios y regularización de históricos.",
+  "approved_date": "2026-12-16",
+  "supersedes": "RAS-IA-MODELO-1.0",
+  "purpose": "Especificación única para informes históricos, nuevos informes diarios y los generados por usuarios de ChatGPT, con enfoque de cátedra didáctica y rigor científico.",
+  "role": "Catedrático o decano especialista en la disciplina de la noticia; rol pedagógico, no atribución de identidad real.",
   "body_rules": {
     "preamble_in_report_text": false,
     "reader_cta_in_report_text": false,
     "duplicate_bulletin_summary_in_report_text": false,
-    "paragraphs": "2–4 párrafos por sección cuando el contenido lo requiera; evitar bloques monolíticos y listas sin contexto.",
-    "visual_policy": "1 portada + 2 o 3 visuales internos cuando aporten comprensión; máximo 4 visuales."
+    "paragraphs": "Párrafos breves, completos y coherentes; sin cortes de líneas artificiales. Destacar conceptos clave en negrita, usar viñetas semánticas para casos y numeración para secuencias. Evitar tecnicismos y cifras innecesarias.",
+    "visual_policy": "Portada que represente el informe integral y visuales internos junto a lo que explican. Comparaciones, tablas y gráficos cuando aporten; rotular ilustraciones como didácticas, diferenciar gráficos de datos reales. Legibilidad en móviles, tabletas, laptops y escritorios.",
+    "structured_report": "Para el blog: report.model, report.sections con n/title/blocks de tipo paragraph, list, table, challenge o links; report.text equivalente en texto plano; report.images con section numerada; report.audio_script y report.feed_audio_script. No duplicar fuente, resumen ni CTA dentro del cuerpo."
   },
   "header": {
     "rendered_by_blog": true,
@@ -23,55 +27,70 @@
   "sections": [
     {
       "n": 1,
-      "title": "Qué ocurrió",
-      "purpose": "Explicar el hallazgo, desarrollo o suceso central."
+      "title": "Descubrimiento y despertar de la curiosidad",
+      "purpose": "Despertar curiosidad mediante una pregunta, situación o desafío relevante sin sensacionalismo."
     },
     {
       "n": 2,
-      "title": "Por qué importa",
-      "purpose": "Explicar relevancia científica, tecnológica, social o práctica."
+      "title": "Contexto y conocimientos fundamentales",
+      "purpose": "Introducir solo los conceptos previos indispensables, definir los términos con claridad."
     },
     {
       "n": 3,
-      "title": "Qué cambia",
-      "purpose": "Distinguir la novedad frente al estado anterior."
+      "title": "Importancia y trascendencia",
+      "purpose": "Explicar el problema y la relevancia humana, científica, tecnológica o práctica."
     },
     {
       "n": 4,
-      "title": "Ejemplo sencillo",
-      "purpose": "Traducir el concepto con una analogía o caso comprensible."
+      "title": "Explicación del descubrimiento o innovación",
+      "purpose": "Desarrollar el mecanismo o hallazgo y distinguir observación, hipótesis y comprobación."
     },
     {
       "n": 5,
-      "title": "Metodología y cifras verificadas",
-      "purpose": "Método, datos cuantitativos y condiciones relevantes."
+      "title": "Analogías, ejemplos e ilustraciones didácticas",
+      "purpose": "Usar analogías explícitamente didácticas, ejemplos e ilustraciones pertinentes."
     },
     {
       "n": 6,
-      "title": "Grado de avance",
-      "purpose": "Laboratorio, prototipo, preclínico, clínico, comercial u otro estado real."
+      "title": "Análisis comparativo: antes y después",
+      "purpose": "Contrastar el conocimiento o método anterior con el aporte nuevo; tablas o gráficos si aportan."
     },
     {
       "n": 7,
-      "title": "Beneficiarios potenciales",
-      "purpose": "Explicar por grupos quién podría beneficiarse y bajo qué condiciones."
+      "title": "Metodología y evidencias verificadas",
+      "purpose": "Explicar metodología, datos, unidades, comparadores, condiciones y grado real de avance."
     },
     {
       "n": 8,
-      "title": "Potencial futuro condicionado",
-      "purpose": "Describir posibilidades futuras sin presentarlas como hechos consumados."
+      "title": "Aplicaciones prácticas y beneficiarios",
+      "purpose": "Mostrar usos o beneficiarios contextualizados por perfil y condiciones de aplicación."
     },
     {
       "n": 9,
-      "title": "Qué falta",
-      "purpose": "Limitaciones, validaciones pendientes, escalabilidad, seguridad u otras brechas."
+      "title": "Limitaciones, riesgos e interrogantes",
+      "purpose": "Describir límites, riesgos, incertidumbres, hipótesis y validaciones pendientes."
     },
     {
       "n": 10,
-      "title": "Respaldo documental",
-      "purpose": "Artículo, autores, institución, fecha, DOI, financiación si verificada y discrepancias."
+      "title": "Perspectivas futuras y nuevas oportunidades",
+      "purpose": "Explorar oportunidades futuras condicionadas, sin prometer resultados."
+    },
+    {
+      "n": 11,
+      "title": "Reflexión magistral y motivación para seguir aprendiendo",
+      "purpose": "Consolidar lo aprendido con una reflexión, pregunta o desafío y retroalimentación."
+    },
+    {
+      "n": 12,
+      "title": "Respaldo científico y documental",
+      "purpose": "Identificar publicación primaria, autores, instituciones, fecha, DOI y enlaces verificables; financiación si verificada."
     }
   ],
+  "audio": {
+    "report": "Exposición magistral breve, narrativa propia de un especialista, natural, convincente y amena. Pregunta inicial, conceptos progresivos, analogía, evidencias, límites, reflexión y llamada a seguir aprendiendo. No leer títulos, listas ni referencias mecánicamente. No inventar credenciales ni datos.",
+    "feed": "Invitación breve y atractiva a descubrir el informe, no repetirlo íntegramente."
+  },
+  "external_prompt": "Conservar el boletín completo como contexto para ampliar otras noticias. Verificar fuente primaria y complementarias, datos, fechas y unidades; informar explícitamente lo no verificado. Presentar primero identificación exacta y resumen de la noticia, después exactamente las doce secciones. Usar visuales apropiados, viñetas, negritas, comparativos e ilustraciones en la sección pertinente y calidad visual multidispositivo. Aplicar control QA-árbitro: contrastar cifras, fuentes, coherencia y límites por una comprobación metodológica independiente o alternativa cuando sea posible; declarar lo no verificado sin fingir herramientas. Al finalizar, ofrecer dos acciones: Ampliar otra noticia del mismo boletín y Escuchar exposición magistral del informe actual. Si la interfaz no admite botones o voz, ofrecer las dos opciones textuales y explicar cómo solicitar la exposición o usar la lectura en voz alta disponible. No afirmar que se ha generado audio si no es posible.",
   "exclusions": [
     "🧭 ¿QUIERES AMPLIAR OTRA NOTICIA DE ESTE BOLETÍN?",
     "Instrucciones para continuar la conversación en ChatGPT",
@@ -81,14 +100,16 @@
     "Texto de coordinación de publicación"
   ],
   "qa": [
-    "exactamente 10 secciones canónicas",
-    "sin texto residual antes de la sección 1",
-    "sin CTA de lector dentro del cuerpo",
-    "sin numeraciones internas confundibles con secciones principales",
-    "párrafos legibles y orden lógico",
-    "cifras y afirmaciones trazables",
-    "visuales ubicados junto a la sección que explican",
-    "fuente y DOI consistentes con el boletín"
-  ],
-  "reference_style": "Combina la estructura canónica del Informe 13/12 con la limpieza de cuerpo observada en 12/12; no copiar literalmente ninguno."
+    "exactamente 12 secciones en orden",
+    "noticia, fecha, enlace e identidad preservados",
+    "sin duplicidad de resumen ni residuos de borrador",
+    "viñetas y negritas visibles; párrafos completos",
+    "fuentes primarias verificadas o limitaciones explicitadas",
+    "comparativos con datos y unidades trazables",
+    "visuales pertinentes y ubicados junto a su contenido",
+    "diferenciar evidencia, hipótesis y aplicación",
+    "exposición magistral coherente con el texto",
+    "dos acciones de continuidad para lectores",
+    "validación en móvil, tableta y escritorio"
+  ]
 }

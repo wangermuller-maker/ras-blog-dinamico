@@ -127,7 +127,7 @@ async function hydrateCovers(items){
   }
 }
 
-let rasAudioUtterance=null;
+let rasAudioUtterance=null, rasAudioGeneration=0;
 function spanishVoice(){
   const voices=window.speechSynthesis?.getVoices?.()||[];
   return voices.find(v=>/^es(-|_)/i.test(v.lang)&&/españ|spanish|microsoft|google/i.test(v.name)) ||
@@ -135,12 +135,28 @@ function spanishVoice(){
 }
 function speakRas(text){
   if(!('speechSynthesis' in window)){alert('Este navegador no ofrece síntesis de voz compatible.');return;}
-  speechSynthesis.cancel();
-  const u=new SpeechSynthesisUtterance(text);
-  u.lang='es-PE'; u.rate=1; u.pitch=1;
-  const v=spanishVoice(); if(v)u.voice=v;
-  rasAudioUtterance=u;
-  speechSynthesis.speak(u);
+  stopRasAudio();
+  const generation=rasAudioGeneration;
+  const voice=spanishVoice();
+  const chunks=(text.match(/[^.!?…]+[.!?…]*|[.!?…]+/g)||[text])
+    .map(t=>t.trim()).filter(Boolean);
+  const queue=[];
+  let part='';
+  for(const chunk of chunks){
+    if(part && (part.length+chunk.length>220)){queue.push(part);part='';}
+    part+=(part?' ':'')+chunk;
+  }
+  if(part)queue.push(part);
+  function next(){
+    if(generation!==rasAudioGeneration||!queue.length)return;
+    const u=new SpeechSynthesisUtterance(queue.shift());
+    u.lang='es-PE';u.rate=1;u.pitch=1;
+    if(voice)u.voice=voice;
+    rasAudioUtterance=u;
+    u.onend=next;
+    speechSynthesis.speak(u);
+  }
+  next();
 }
 function pauseResumeRas(){
   if(!('speechSynthesis' in window))return;
@@ -148,6 +164,7 @@ function pauseResumeRas(){
   else if(speechSynthesis.speaking) speechSynthesis.pause();
 }
 function stopRasAudio(){
+  rasAudioGeneration++;
   if('speechSynthesis' in window) speechSynthesis.cancel();
   rasAudioUtterance=null;
 }
@@ -159,6 +176,7 @@ function sectionSpeech(text,n){
 }
 async function playFeedAudio(date){
   const e=await loadEdition(date);
+  if(e.report?.feed_audio_script){speakRas(e.report.feed_audio_script);return;}
   const item=CATALOG.find(x=>x.date===date);
   const n=e.bulletin.news.find(x=>x.n===e.featured_news);
   const related=CATALOG.filter(x=>x.date!==date&&(x.categories||[]).some(c=>(item.categories||[]).includes(c))).length;
@@ -168,6 +186,7 @@ async function playFeedAudio(date){
 }
 async function playReportAudio(date){
   const e=await loadEdition(date), r=e.report, n=e.bulletin.news.find(x=>x.n===e.featured_news);
+  if(r.audio_script){speakRas(r.audio_script);return;}
   const t=sanitizeReportText(r.text||'');
   const occurred=sectionSpeech(t,1);
   const why=sectionSpeech(t,2);
@@ -240,15 +259,33 @@ async function copyFullRequest(date,number){
   const selected=(e.bulletin?.news||[]).find(x=>Number(x.n)===n);
   if(!selected){ alert('Selecciona primero un número de noticia válido.'); return; }
 
+  let model;
+  try{
+    const response=await fetch('data/report-model.json?v=20261216-ia20',{cache:'no-store'});
+    if(!response.ok)throw new Error('modelo no disponible');
+    model=await response.json();
+    if(model.id!=='RAS-IA-MODELO-2.0'||model.sections?.length!==12)throw new Error('modelo no válido');
+  }catch(err){alert('No se pudo cargar el formato uniforme RAS-IA 2.0. Recarga el Blog y vuelve a intentar.');return;}
+  const structure=model.sections.map(section=>`${section.n}. ${section.title} — ${section.purpose}`).join('\n');
   const prompt=`Genera el Informe Ampliatorio de la noticia N.º ${n} del boletín del ${fmt(date)}.
 
-Usa como base el Boletín Diario completo que incluyo a continuación. Identifica dentro de él la noticia N.º ${n}, conserva exactamente su título, país/ámbito, resumen y fuente, y desarrolla su Informe Ampliatorio con la metodología RAS correspondiente.
+Usa el formato uniforme ${model.id}. Actúa como ${model.role}
+Identifica la noticia N.º ${n}: conserva exactamente su título, país/ámbito, resumen y fuente del boletín. ${model.external_prompt}
 
-IMPORTANTE: conserva este Boletín Diario completo como contexto de esta conversación. Después de generar este Informe, si te solicito “genera la noticia N.º [otro número] de este mismo boletín”, utiliza nuevamente el boletín ya incluido aquí, sin pedirme que lo vuelva a pegar.
+REGLAS EDITORIALES:
+${model.body_rules.paragraphs}
+${model.body_rules.visual_policy}
+
+ESTRUCTURA OBLIGATORIA (12 SECCIONES):
+${structure}
+
+EXPOSICIÓN MAGISTRAL, SI LA SOLICITO:
+${model.audio.report}
 
 BOLETÍN DIARIO COMPLETO:
 
 ${bulletinPlainText(e)}`;
+
 
   try{
     await navigator.clipboard.writeText(prompt);
@@ -293,6 +330,40 @@ function reportSections(text='',sectionImages=[]){
   return html;
 }
 
+function formattedText(value=''){
+  return escapeHtml(String(value)).replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>');
+}
+function renderStructuredReport(report,images=[]){
+  const blocks=b=>{
+    if(b.type==='paragraph')return `<p>${formattedText(b.text)}</p>`;
+    if(b.type==='list'){
+      const tag=b.ordered?'ol':'ul';
+      return `<${tag}>${b.items.map(x=>`<li>${formattedText(x)}</li>`).join('')}</${tag}>`;
+    }
+    if(b.type==='table')return `<div class="v2-table-wrap" role="region" aria-label="${escapeAttr(b.caption||'Tabla comparativa')}" tabindex="0"><table class="ras-table v2-table"><thead><tr>${b.headers.map(h=>`<th scope="col">${formattedText(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(row=>`<tr>${row.map((c,i)=>i===0?`<th scope="row">${formattedText(c)}</th>`:`<td>${formattedText(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="v2-table-caption">${formattedText(b.caption||'')}</p>`;
+    if(b.type==='links')return `<ul class="v2-source-links">${b.items.map(x=>/^https:\/\//i.test(x.url)?`<li><a href="${escapeAttr(x.url)}" target="_blank" rel="noopener noreferrer">${formattedText(x.label)}</a></li>`:`<li>${formattedText(x.label)}</li>`).join('')}</ul>`;
+    if(b.type==='challenge')return `<div class="v2-challenge"><h3>Comprueba lo aprendido</h3><p>${formattedText(b.question)}</p><fieldset><legend class="v2-sr-only">Selecciona tu respuesta</legend>${b.options.map((x,i)=>`<label class="v2-option"><input type="radio" name="ras-challenge" data-correct="${i===b.answer}" onchange="checkReportChallenge(this)"> <span>${formattedText(x)}</span></label>`).join('')}</fieldset><p class="v2-feedback" role="status" aria-live="polite" data-explanation="${escapeAttr(b.explanation)}"></p></div>`;
+    return '';
+  };
+  return report.sections.map(sec=>{
+    const visual=images.filter(x=>x.src&&Number(x.section)===sec.n).map(x=>`<figure class="section-visual"><img class="internal" loading="lazy" src="${escapeAttr(x.src)}" alt="${escapeAttr(x.alt||x.caption||'Ilustración didáctica RAS')}"><figcaption>${escapeHtml(x.caption||'')}</figcaption></figure>`).join('');
+    return `<section class="report-section report-v2" id="ras-seccion-${sec.n}"><h2>${String(sec.n).padStart(2,'0')}. ${escapeHtml(sec.title)}</h2><div class="report-text v2-text">${sec.blocks.map(blocks).join('')}</div>${visual}</section>`;
+  }).join('');
+}
+function escapeAttr(s=''){return escapeHtml(String(s)).replace(/"/g,'&quot;').replace(/'/g,'&#39;')}
+window.checkReportChallenge=function(input){
+  const feedback=input.closest('.v2-challenge').querySelector('.v2-feedback');
+  const correct=input.dataset.correct==='true';
+  feedback.textContent=correct?'¡Correcto! '+feedback.dataset.explanation:'Piénsalo de nuevo: un enlace químico puede formarse sin que exista un organismo.';
+  feedback.classList.toggle('correct',correct);
+};
+function focusAnotherNews(){
+  const el=document.getElementById('requestNewsArticle');
+  if(el){el.scrollIntoView({behavior:'smooth',block:'center'});el.focus({preventScroll:true});}
+}
+function reportContinuation(date){
+  return `<section class="v2-continuation"><h3>Continúa aprendiendo</h3><div class="v2-next-actions"><button class="btn" onclick="focusAnotherNews()">Ampliar otra noticia</button><button class="btn" onclick="playReportAudio('${date}')">Escuchar exposición magistral</button></div></section>`;
+}
 function highlightSummary(text=''){
   let s=escapeHtml(text);
   const patterns=[
@@ -307,6 +378,7 @@ async function showArticle(date){
   const e=await loadEdition(date),r=e.report,b=e.bulletin,n=b.news.find(x=>x.n===e.featured_news);
   document.title=`${r.dossier_title} | RAS`; setMeta(e.seo.description);
   const imgs=r.images||[];
+  const v2=r.model==='RAS-IA-MODELO-2.0'&&r.sections?.length===12;
   const source=(b.sources||[]).find(s=>Number(s.n)===Number(e.featured_news))?.text||'No consignada';
   $('#app').innerHTML=`<div class="article"><article class="article-main"><button class="btn" onclick="location.hash='#home'">← Volver al Blog</button><div class="date">${fmt(date)} · Informe Ampliatorio</div><div class="status-row"><span class="status-badge">${e.state||'Publicado'}</span><span>Noticia destacada N.º ${e.featured_news}</span></div><h1>${r.dossier_title}</h1><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">${c}</button>`).join('')}</div>${imgs[0]?.src?`<figure><img class="cover" src="${rel(date,imgs[0].src)}" alt="${r.dossier_title}"><figcaption>${imgs[0].caption||''}</figcaption></figure>`:''}
   <section class="featured-summary">
@@ -319,8 +391,8 @@ async function showArticle(date){
     <div class="featured-source"><span>Fuente</span><strong>${escapeHtml(source)}</strong></div>
     <div class="featured-summary-body"><div class="summary-kicker">Resumen de la noticia destacada</div><p>${highlightSummary(n.body)}</p></div>
   </section>
-  <section class="audio-box audio-report"><div><strong>🔊 Escuchar resumen del Informe</strong><p>Una explicación breve y didáctica de lo esencial, con cifras, grado de avance y lo que todavía falta.</p></div><div class="audio-actions"><button class="audio-btn" onclick="playReportAudio('${date}')">▶ Escuchar</button><button class="audio-btn secondary" onclick="pauseResumeRas()">⏯ Pausar / seguir</button><button class="audio-btn secondary" onclick="stopRasAudio()">■ Finalizar</button></div></section>
-  ${reportSections(r.text,imgs.slice(1,4))}${renderTable(r.tables)}<hr><h3>Fuentes y respaldo</h3><p><b>DOI:</b> ${r.doi||'No consignado'}</p><p><b>Documento fuente:</b> ${r.source_doc||''}</p><h3>Compartir</h3><div class="share"><button class="tag" onclick="share('whatsapp')">WhatsApp</button><button class="tag" onclick="share('facebook')">Facebook</button><button class="tag" onclick="share('instagram')">Instagram</button><button class="tag" onclick="share('tiktok')">TikTok</button><button class="tag" onclick="share('linkedin')">LinkedIn</button><button class="tag" onclick="nativeShare()">Compartir…</button></div><h3>Seguir informándome</h3><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">Más de ${c}</button>`).join('')}</div></article><aside class="sidebar">
+  <section class="audio-box audio-report"><div><strong>🔊 ${v2?"Escuchar exposición magistral":"Escuchar resumen del Informe"}</strong><p>${v2?"Una clase breve y amena: descubre las ideas clave, las evidencias y sus límites.":"Una explicación breve y didáctica de lo esencial, con cifras, grado de avance y lo que todavía falta."}</p></div><div class="audio-actions"><button class="audio-btn" onclick="playReportAudio('${date}')">▶ Escuchar</button><button class="audio-btn secondary" onclick="pauseResumeRas()">⏯ Pausar / seguir</button><button class="audio-btn secondary" onclick="stopRasAudio()">■ Finalizar</button></div></section>
+  ${v2?renderStructuredReport(r,imgs.slice(1))+reportContinuation(date):`${reportSections(r.text,imgs.slice(1,4))}${renderTable(r.tables)}<hr><h3>Fuentes y respaldo</h3><p><b>DOI:</b> ${r.doi||'No consignado'}</p><p><b>Documento fuente:</b> ${r.source_doc||''}</p>`}<h3>Compartir</h3><div class="share"><button class="tag" onclick="share('whatsapp')">WhatsApp</button><button class="tag" onclick="share('facebook')">Facebook</button><button class="tag" onclick="share('instagram')">Instagram</button><button class="tag" onclick="share('tiktok')">TikTok</button><button class="tag" onclick="share('linkedin')">LinkedIn</button><button class="tag" onclick="nativeShare()">Compartir…</button></div><h3>Seguir informándome</h3><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">Más de ${c}</button>`).join('')}</div></article><aside class="sidebar">
 <div class="cta"><strong>Boletín del día</strong><p>Consulta las noticias de la edición y distingue la noticia seleccionada para este Informe.</p><button class="btn" onclick="location.hash='#edition=${date}'">Abrir Boletín</button></div>
 <div class="cta action-card"><strong>🧭 Amplía otra noticia</strong><p>En cada Boletín Diario RAS se desarrolla un solo Informe Ampliatorio destacado. Puedes generar cualquiera de las otras noticias desde tu propia cuenta de ChatGPT.</p><label class="request-label" for="requestNewsArticle">Elige la noticia:</label><select class="request-select" id="requestNewsArticle">${b.news.map(x=>`<option value="${x.n}">N.º ${x.n} · ${x.title}</option>`).join('')}</select><p class="request-help">El botón copiará la solicitud <b>junto con el Boletín completo</b>. Al pegarla en ChatGPT, esa conversación conservará el boletín para que después puedas pedir otros números del mismo día.</p><button class="btn" onclick="copyFullRequest('${date}',document.getElementById('requestNewsArticle').value)">Copiar solicitud completa</button></div>
 <div class="cta"><strong>Informes relacionados</strong><div class="related-meta">Hasta 20 · desplaza para explorar</div><div class="related-list related-scroll">${relatedReports(e,20).map(x=>`<button onclick="location.hash='#article=${x.date}'"><span>${x.title}</span><small>${fmt(x.date)}</small></button>`).join('')||'<p>No hay otros Informes relacionados todavía.</p>'}</div></div>
