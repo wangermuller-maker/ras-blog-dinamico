@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#071a2b"/>
+  <text x="800" y="85" fill="#fff" font-family="Arial" font-size="50" font-weight="700" text-anchor="middle">Resultados finales del ensayo CLIMB SCD-121</text>
+  <text x="800" y="132" fill="#9edcf2" font-family="Arial" font-size="25" text-anchor="middle">Tarjetas derivadas de los datos publicados — no son una comparación aleatorizada</text>
+  <g font-family="Arial" text-anchor="middle">
+    <g transform="translate(90,220)"><rect width="430" height="245" rx="28" fill="#113f5c" stroke="#36dbe7" stroke-width="5"/><text x="215" y="105" fill="#ffd447" font-size="76" font-weight="700">46</text><text x="215" y="164" fill="#fff" font-size="30">personas tratadas</text><text x="215" y="205" fill="#9edcf2" font-size="25">45 evaluables</text></g>
+    <g transform="translate(585,220)"><rect width="430" height="245" rx="28" fill="#113f5c" stroke="#36dbe7" stroke-width="5"/><text x="215" y="105" fill="#ffd447" font-size="76" font-weight="700">100%</text><text x="215" y="164" fill="#fff" font-size="28">≥12 meses sin crisis graves</text><text x="215" y="205" fill="#9edcf2" font-size="24">ni hospitalizaciones relacionadas</text></g>
+    <g transform="translate(1080,220)"><rect width="430" height="245" rx="28" fill="#113f5c" stroke="#36dbe7" stroke-width="5"/><text x="215" y="105" fill="#ffd447" font-size="70" font-weight="700">4,6 años</text><text x="215" y="164" fill="#fff" font-size="29">seguimiento medio</text><text x="215" y="205" fill="#9edcf2" font-size="25">rango: 2,9–7,0 años</text></g>
+    <g transform="translate(260,535)"><rect width="500" height="245" rx="28" fill="#113f5c" stroke="#ff8a65" stroke-width="5"/><text x="250" y="102" fill="#ffd447" font-size="76" font-weight="700">8</text><text x="250" y="160" fill="#fff" font-size="29">tuvieron alguna crisis después</text><text x="250" y="204" fill="#9edcf2" font-size="25">de alcanzar el primer hito</text></g>
+    <g transform="translate(840,535)"><rect width="500" height="245" rx="28" fill="#113f5c" stroke="#ff8a65" stroke-width="5"/><text x="250" y="102" fill="#ffd447" font-size="68" font-weight="700">100%</text><text x="250" y="160" fill="#fff" font-size="28">eventos adversos grado ≥3</text><text x="250" y="204" fill="#9edcf2" font-size="23">en contexto de busulfán y trasplante</text></g>
+  </g>
+</svg>
