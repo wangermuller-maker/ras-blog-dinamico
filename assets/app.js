@@ -270,7 +270,7 @@ async function copyFullRequest(date,number){
   const prompt=`Genera el Informe Ampliatorio de la noticia N.º ${n} del boletín del ${fmt(date)}.
 
 Usa el formato uniforme ${model.id}. Actúa como ${model.role}
-Identifica la noticia N.º ${n}: conserva exactamente su título, país/ámbito, resumen y fuente del boletín. ${model.external_prompt}
+Identifica la noticia solicitada: conserva exactamente su título, país/ámbito, resumen y fuente del boletín. ${model.external_prompt}
 
 REGLAS EDITORIALES:
 ${model.body_rules.paragraphs}
