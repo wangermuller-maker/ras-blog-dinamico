@@ -1,1 +1,444 @@
-{"date":"2026-12-07","state":"Publicado","featured_news":7,"bulletin":{"date":"2026-12-07","date_label":"Lunes, 7 de diciembre de 2026.","news":[{"n":1,"country":"China","title":"Descubren que erupciones tardías retrasaron la recuperación de la vida tras una extinción","body":"Investigadores de las universidades de Southampton y Yunnan analizaron rocas volcánicas ricas en sílice de la provincia ígnea de Emeishan, formada hace unos 260 millones de años. El modelado de los magmas indica que erupciones tardías pudieron liberar dióxido de azufre, provocar enfriamientos repetidos y retrasar durante millones de años la recuperación de los ecosistemas tras la extinción del final del Guadalupiano. El estudio aporta una explicación al prolongado impacto biológico posterior al episodio principal, aunque reconstruye procesos antiguos mediante evidencias geoquímicas y modelos, no mediante observación directa del clima de aquella época.","source":"Earth and Planetary Science Letters / universidades de Southampton y Yunnan — investigación geoquímica y modelado."},{"n":2,"country":"Estados Unidos","title":"El telescopio Roman presenta sus primeras imágenes y prueba tecnología para observar exoplanetas","body":"La NASA presentó las primeras siete vistas del telescopio espacial Nancy Grace Roman y verificó en el espacio tecnologías destinadas a estudiar galaxias, materia oscura y mundos fuera del sistema solar. Su cámara infrarroja produjo panoramas de enorme amplitud: observó en nueve horas una zona de la nebulosa Carina que habría requerido más de un mes con instrumentos anteriores y reunió 2,5 terabytes de datos de la Gran Nube de Magallanes. Además, el coronógrafo bloqueó más del 99,9999 % de la luz de Beta Carinae, demostrando una capacidad esencial para fotografiar en el futuro planetas mucho más tenues próximos a sus estrellas.","source":"NASA / Goddard, JPL, Caltech-IPAC y STScI — demostración tecnológica espacial."},{"n":3,"country":"China","title":"Identifican un gen que mejora simultáneamente la conservación y la calidad culinaria del arroz","body":"Un equipo de la Universidad Agrícola de Shenyang identificó el gen SEQ6 como regulador simultáneo de la conservación y la calidad culinaria del arroz. Los experimentos mostraron que una variación en la región que controla este gen modifica la composición de ácidos grasos de cadena muy larga y la formación de complejos entre almidón y lípidos. Esa combinación influye tanto en el deterioro durante el almacenamiento como en la textura después de la cocción. El hallazgo ofrece un objetivo para programas de mejoramiento y futura edición genética, pero todavía debe comprobarse su rendimiento agronómico, estabilidad y seguridad en variedades cultivadas a gran escala.","source":"Nature Communications / Universidad Agrícola de Shenyang — investigación genética y alimentaria."},{"n":4,"country":"China","title":"Un tratamiento intensivo contra el colesterol reduce la recurrencia temprana de ictus","body":"Un ensayo clínico aleatorizado realizado en China evaluó a 1.460 personas con estrechamiento sintomático de arterias intracraneales después de un ictus o ataque isquémico transitorio. Añadir inhibidores de PCSK9 al tratamiento convencional para reducir el colesterol disminuyó la recurrencia de ictus isquémico o episodios transitorios durante los primeros 30 días del 10,3 % al 3,2 %. También aumentó la proporción de pacientes con evolución funcional excelente, sin una diferencia clara en mortalidad. El resultado es prometedor para la prevención temprana, aunque el seguimiento fue breve, el ensayo fue abierto y la población procedía únicamente de centros chinos.","source":"JAMA Neurology / investigadores PIPERS — ensayo clínico aleatorizado."},{"n":5,"country":"Internacional","title":"Consiguen mantener burbujas sin jabón intactas durante al menos 72 horas","body":"Un equipo internacional descubrió que vibraciones verticales controladas pueden mantener burbujas sin jabón intactas durante al menos 72 horas. En las condiciones adecuadas, alcanzaron diez veces el volumen de burbujas sobre una superficie inmóvil y sobrevivieron más de 10.000 veces más. El movimiento genera un bombeo dentro de la película líquida que contrarresta el drenaje causado por la gravedad y evita su adelgazamiento; algunas burbujas incluso permitieron introducir y retirar una aguja sin perder el gas. El efecto se observó con glicerol, agua, aceite de silicona y una suspensión de almidón, abriendo posibilidades para microrreactores y robótica blanda.","source":"Proceedings of the National Academy of Sciences / HKUST, Tsinghua y Oxford — investigación experimental de fluidos."},{"n":6,"country":"China","title":"Crean ARN mensajero que se activa preferentemente dentro de células tumorales","body":"Investigadores de China desarrollaron un recubrimiento químico reversible que mantiene inactivo un ARN mensajero hasta que entra en células tumorales con alta actividad de la enzima NQO1. En pruebas celulares, el ARN protegido produjo más de cien veces mayor traducción en células tumorales que en células normales y elevó un 49 % la producción de la proteína objetivo. Aplicado a un ARN que genera la proteína BAX, redujo tumores y limitó la toxicidad sistémica en dos modelos de cáncer hepático en ratones. La estrategia mejora el control espacial de terapias de ARN, pero todavía es preclínica y deberá demostrar seguridad, eficacia y selectividad en seres humanos.","source":"Nature Communications / Beijing Life Science Academy, USTC y Tsinghua — investigación preclínica en ratones."},{"n":7,"country":"China","title":"Colocar de lado a niños durante la recuperación anestésica reduce episodios de falta de oxígeno","body":"Un ensayo aleatorizado en 14 hospitales chinos estudió a 1.264 niños de 1 a 12 años que se recuperaban de una cirugía ambulatoria con anestesia general. La falta de oxígeno ocurrió en el 4,1 % de quienes permanecieron de lado, frente al 13,2 % de quienes estuvieron boca arriba; también disminuyeron los episodios graves y las intervenciones de rescate de la vía aérea. La medida no prolongó la extubación y no exige equipos adicionales, por lo que podría mejorar una fase frecuente de la atención pediátrica. El estudio fue abierto y se limitó a niños relativamente sanos y cirugías programadas, por lo que debe validarse en otros entornos y pacientes.","source":"JAMA Pediatrics / 14 hospitales de China — ensayo clínico aleatorizado."},{"n":8,"country":"Estados Unidos","title":"Confirman la protección de nirsevimab contra hospitalizaciones por virus respiratorio sincitial","body":"El análisis de 17.755 pruebas realizadas a bebés y niños durante tres temporadas de virus respiratorio sincitial encontró que el anticuerpo preventivo nirsevimab se asoció con una reducción del 66,2 % de las infecciones que requirieron atención médica y del 88,8 % de las hospitalizaciones. La protección frente a hospitalización disminuyó desde aproximadamente 91,5 % al primer mes hasta 78,2 % a los seis meses y fue más incierta al año. Los resultados respaldan ajustar la administración al calendario local de circulación del virus. Al tratarse de un estudio de casos y controles, muestra efectividad en la práctica, pero no sustituye un ensayo aleatorizado.","source":"JAMA Pediatrics / equipo multicéntrico estadounidense — estudio de casos y controles."},{"n":9,"country":"Mongolia","title":"El análisis de fósiles revela que existieron varias especies de Velociraptor","body":"Un estudio de fósiles del desierto de Gobi aplicó un método cuantitativo para distinguir variaciones individuales de diferencias evolutivas entre dinosaurios. Al revisar numerosos ejemplares atribuidos durante décadas a Velociraptor mongoliensis, el equipo concluyó que ese conjunto incluía tres especies de Velociraptor y un género distinto. La propuesta amplía la diversidad reconocida de estos depredadores y ofrece una herramienta más objetiva para delimitar especies en registros fósiles incompletos. La clasificación se basa en anatomía preservada y relaciones evolutivas inferidas, por lo que podrá revisarse con nuevos hallazgos.","source":"Proceedings of the National Academy of Sciences / American Museum of Natural History y colaboradores — investigación paleontológica."},{"n":10,"country":"Internacional","title":"El calor récord provocó una caída mundial sin precedentes del agua dulce superficial","body":"Un análisis de 150 grandes cuencas y más de 1,2 millones de lagos y embalses encontró que el caudal global de los ríos cayó un 5,7 % y el agua almacenada en superficie un 9,5 % durante el calor récord de 2023 y 2024, respecto del promedio histórico. La combinación de El Niño con un Atlántico tropical norte excepcionalmente cálido desplazó humedad desde los continentes hacia los océanos y afectó incluso regiones habitualmente húmedas; Sudamérica concentró cerca del 70 % de la reducción mundial del caudal. El resultado advierte que una atmósfera más cálida no garantiza más agua disponible en tierra y refuerza la necesidad de preparar sistemas hídricos resilientes.","source":"Science / Academia China de Ciencias y colaboradores — análisis hidrológico global."}],"day_today":"El 7 de diciembre de 1972 despegó la misión Apollo 17, la última expedición tripulada del programa Apollo que llegó a la Luna. Su tripulación incluyó a Harrison Schmitt, el primer científico profesional en caminar sobre la superficie lunar, y realizó la estancia más prolongada del programa en nuestro satélite.","quote":"“El conocimiento mismo es poder.” — Francis Bacon.","hashtags":"#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias","cta":"Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.","sources":[{"n":1,"text":"Earth and Planetary Science Letters / universidades de Southampton y Yunnan — investigación geoquímica y modelado."},{"n":2,"text":"NASA / Goddard, JPL, Caltech-IPAC y STScI — demostración tecnológica espacial."},{"n":3,"text":"Nature Communications / Universidad Agrícola de Shenyang — investigación genética y alimentaria."},{"n":4,"text":"JAMA Neurology / investigadores PIPERS — ensayo clínico aleatorizado."},{"n":5,"text":"Proceedings of the National Academy of Sciences / HKUST, Tsinghua y Oxford — investigación experimental de fluidos."},{"n":6,"text":"Nature Communications / Beijing Life Science Academy, USTC y Tsinghua — investigación preclínica en ratones."},{"n":7,"text":"JAMA Pediatrics / 14 hospitales de China — ensayo clínico aleatorizado."},{"n":8,"text":"JAMA Pediatrics / equipo multicéntrico estadounidense — estudio de casos y controles."},{"n":9,"text":"Proceedings of the National Academy of Sciences / American Museum of Natural History y colaboradores — investigación paleontológica."},{"n":10,"text":"Science / Academia China de Ciencias y colaboradores — análisis hidrológico global."}],"sources_raw":"01- Earth and Planetary Science Letters / universidades de Southampton y Yunnan — investigación geoquímica y modelado. 02- NASA / Goddard, JPL, Caltech-IPAC y STScI — demostración tecnológica espacial. 03- Nature Communications / Universidad Agrícola de Shenyang — investigación genética y alimentaria. 04- JAMA Neurology / investigadores PIPERS — ensayo clínico aleatorizado. 05- Proceedings of the National Academy of Sciences / HKUST, Tsinghua y Oxford — investigación experimental de fluidos. 06- Nature Communications / Beijing Life Science Academy, USTC y Tsinghua — investigación preclínica en ratones. 07- JAMA Pediatrics / 14 hospitales de China — ensayo clínico aleatorizado. 08- JAMA Pediatrics / equipo multicéntrico estadounidense — estudio de casos y controles. 09- Proceedings of the National Academy of Sciences / American Museum of Natural History y colaboradores — investigación paleontológica. 10- Science / Academia China de Ciencias y colaboradores — análisis hidrológico global.","report_marker":"[[RAS_ENLACE_INFORME_DIA]]"},"report":{"status":"literal","n":7,"dossier_title":"Colocar de lado a niños durante la recuperación anestésica reduce episodios de falta de oxígeno","doi":"10.1001/jamapediatrics.2026.5869","text":"1. Qué ocurrió\n\nInvestigadores compararon dos posiciones durante la recuperación de niños sometidos a anestesia general: acostados de lado y acostados boca arriba. Participaron 1.264 niños, atendidos en 14 hospitales de siete provincias chinas.\n\nLa falta de oxígeno se presentó en 4,1 % del grupo colocado de lado y en 13,2 % del grupo boca arriba. Esto equivale a evitar aproximadamente un episodio adicional por cada 11 niños atendidos en posición lateral.\n\n2. Por qué importa\n\nDurante la recuperación anestésica, los músculos de la lengua y la garganta pueden permanecer relajados. En algunos niños, esto dificulta temporalmente el paso del aire y reduce la cantidad de oxígeno en la sangre.\n\nLa posición lateral puede favorecer que la vía respiratoria permanezca despejada. Es una medida sencilla, no requiere comprar dispositivos y podría ser especialmente útil en hospitales con recursos limitados. No debe interpretarse como una indicación para que familiares cambien por su cuenta la posición de un paciente: corresponde al equipo de anestesiología decidir y vigilar la maniobra.\n\n3. Qué cambia\n\nHasta ahora, la colocación de lado se apoyaba principalmente en experiencia clínica y estudios pequeños. Este ensayo aporta evidencia aleatorizada y multicéntrica.\n\nLos resultados permiten considerar la posición corporal como una intervención clínica medible, además del oxígeno suplementario, la vigilancia y las maniobras de rescate. No reemplaza ninguna de esas medidas.\n\n4. Ejemplo sencillo\n\nImaginemos dos grupos comparables de 100 niños:\n\nPosición durante la recuperación | Falta de oxígeno | Episodios graves | Rescate de vía aérea\nDe lado | Aproximadamente 4 | Aproximadamente 2 | 3\nBoca arriba | Aproximadamente 13 | Aproximadamente 9 | Aproximadamente 12\n\nEs una representación didáctica basada en los porcentajes del estudio; no predice exactamente lo que ocurrirá en cada hospital.\n\n5. Metodología y cifras verificadas\n\nEnsayo clínico aleatorizado y abierto, realizado de marzo a agosto de 2026.\n\n634 niños fueron asignados a posición lateral y 630 a posición supina.\n\nEdad: entre 1 y 12 años; media de 4,8 años.\n\nTodos eran pacientes relativamente sanos, clasificados como ASA I o II.\n\nLa hipoxemia se definió como una saturación periférica de oxígeno —SpO₂— de 90 % o menos durante al menos cinco segundos.\n\nHipoxemia: 26 de 634 frente a 83 de 630.\n\nRiesgo relativo ajustado: 0,31; intervalo de confianza del 95 %: 0,20–0,47.\n\nHipoxemia grave: 1,9 % frente a 8,9 %.\n\nRescate de la vía aérea: 3,0 % frente a 11,9 %.\n\nTiempo de extubación: 31,4 frente a 32,0 minutos, sin diferencia estadísticamente significativa.\n\nPermanencia en recuperación: 57,1 frente a 59,6 minutos. jamanetwork.com\n\n```mermaid\n\nflowchart TD\n\nA[\"1.264 niños operados\"] --> B[\"Asignación aleatoria\"]\n\nB --> C[\"634: posición lateral\"]\n\nB --> D[\"630: boca arriba\"]\n\nC --> E[\"Hipoxemia: 4,1 %\"]\n\nD --> F[\"Hipoxemia: 13,2 %\"]\n\n```\n\n6. Grado de avance\n\nLa intervención ya fue probada en seres humanos mediante un ensayo clínico multicéntrico. Por ello, está más avanzada que una hipótesis de laboratorio.\n\nSin embargo, todavía no constituye automáticamente una norma universal. Cada hospital debe considerar su protocolo de anestesia, personal, vigilancia y características de los pacientes.\n\n7. Beneficiarios potenciales\n\nNiños sometidos a cirugías ambulatorias: menor probabilidad de episodios transitorios de falta de oxígeno.\n\nAnestesiólogos y enfermería: una medida adicional para prevenir complicaciones durante la recuperación.\n\nHospitales con recursos limitados: la intervención no depende de equipos costosos.\n\nFamilias: potencial reducción de incidentes y maniobras de rescate, siempre bajo supervisión clínica.\n\nSistemas de salud: posible mejora de seguridad con una modificación organizativa de bajo costo.\n\n8. Potencial futuro condicionado\n\nSi otros estudios reproducen los resultados, la posición lateral podría incorporarse a protocolos pediátricos de recuperación anestésica.\n\nTambién sería útil investigar:\n\nqué lado resulta más apropiado en determinadas operaciones;\n\ncuánto tiempo debe mantenerse la posición;\n\nsi funciona igual en lactantes, urgencias y cirugías complejas;\n\nsi beneficia a niños con obesidad, apnea del sueño o enfermedades respiratorias;\n\ncómo interactúa con diferentes anestésicos y dispositivos para la vía aérea.\n\n9. Qué falta\n\nFortaleza | Limitación\nAsignación aleatoria | El personal conocía la posición asignada\n14 hospitales | Todos estaban en China\n1.264 participantes | Solo cirugías programadas del mismo día\nResultado clínico objetivo | Predominaron niños ASA I–II\nRegistro previo del ensayo | No establece por sí solo una guía internacional\n\nSe necesita validación independiente y en pacientes con mayor riesgo. Tampoco debe extrapolarse el resultado al sueño cotidiano de bebés o niños: el estudio se refiere exclusivamente a recuperación anestésica hospitalaria vigilada.\n\n10. Respaldo documental\n\nEl artículo fue publicado por JAMA Pediatrics como investigación original. Los responsables de correspondencia pertenecen al Children’s Hospital of Kunming Medical University y al Capital Children’s Medical Center de Beijing. La información accesible permitió verificar autores, diseño, resultados, DOI, registro y fecha; el financiamiento específico no quedó confirmado en el material consultable y, por ello, no se atribuye ninguna entidad financiadora. jamanetwork.com\n\nLos visuales anteriores son representaciones didácticas de cifras publicadas, no fotografías ni evidencia clínica adicional. No se incluyó una fotografía de pacientes para evitar utilizar una imagen meramente ilustrativa que pudiera confundirse con participantes reales.","source_doc":"Dic.07.docx","images":[{"src":"assets/informes/2026-12-07/portada-posicion-lateral.svg","caption":"Portada RAS original · recuperación anestésica pediátrica y posición lateral.","role":"cover"},{"src":"assets/informes/2026-12-07/comparacion-posiciones.svg","caption":"Visual didáctico RAS · comparación conceptual entre posición lateral y boca arriba.","role":"internal","section":3},{"src":"assets/informes/2026-12-07/cifras-ensayo.svg","caption":"Visual didáctico RAS · cifras centrales del ensayo clínico pediátrico.","role":"internal","section":5}],"visual_status":"RAS-original-regularized","note":"Regularizado contra RAS-IA-MODELO-1.0 el 15/12/2026: narrativa reorganizada en 10 secciones canónicas; preámbulos y CTA heredados retirados.","visual_note":"Regularización visual RAS: cabecera representativa y visuales internos asociados a secciones relevantes."},"categories":["Medicina y Salud","Pediatría","Anestesiología"],"slug":"colocar-de-lado-a-ninos-durante-la-recuperacion-anestesica-reduce-episodios-de-falta-de-ox","seo":{"title":"Colocar de lado a niños durante la recuperación anestésica reduce","description":"Un ensayo aleatorizado en 14 hospitales chinos estudió a 1.264 niños de 1 a 12 años que se recuperaban de una cirugía ambulatoria con anestesia general. La…","keywords":["Medicina y Salud","Pediatría","Anestesiología","China"]}}
+{
+  "date": "2026-12-07",
+  "state": "Publicado",
+  "featured_news": 7,
+  "bulletin": {
+    "date": "2026-12-07",
+    "date_label": "Lunes, 7 de diciembre de 2026.",
+    "news": [
+      {
+        "n": 1,
+        "country": "China",
+        "title": "Descubren que erupciones tardías retrasaron la recuperación de la vida tras una extinción",
+        "body": "Investigadores de las universidades de Southampton y Yunnan analizaron rocas volcánicas ricas en sílice de la provincia ígnea de Emeishan, formada hace unos 260 millones de años. El modelado de los magmas indica que erupciones tardías pudieron liberar dióxido de azufre, provocar enfriamientos repetidos y retrasar durante millones de años la recuperación de los ecosistemas tras la extinción del final del Guadalupiano. El estudio aporta una explicación al prolongado impacto biológico posterior al episodio principal, aunque reconstruye procesos antiguos mediante evidencias geoquímicas y modelos, no mediante observación directa del clima de aquella época.",
+        "source": "Earth and Planetary Science Letters / universidades de Southampton y Yunnan — investigación geoquímica y modelado."
+      },
+      {
+        "n": 2,
+        "country": "Estados Unidos",
+        "title": "El telescopio Roman presenta sus primeras imágenes y prueba tecnología para observar exoplanetas",
+        "body": "La NASA presentó las primeras siete vistas del telescopio espacial Nancy Grace Roman y verificó en el espacio tecnologías destinadas a estudiar galaxias, materia oscura y mundos fuera del sistema solar. Su cámara infrarroja produjo panoramas de enorme amplitud: observó en nueve horas una zona de la nebulosa Carina que habría requerido más de un mes con instrumentos anteriores y reunió 2,5 terabytes de datos de la Gran Nube de Magallanes. Además, el coronógrafo bloqueó más del 99,9999 % de la luz de Beta Carinae, demostrando una capacidad esencial para fotografiar en el futuro planetas mucho más tenues próximos a sus estrellas.",
+        "source": "NASA / Goddard, JPL, Caltech-IPAC y STScI — demostración tecnológica espacial."
+      },
+      {
+        "n": 3,
+        "country": "China",
+        "title": "Identifican un gen que mejora simultáneamente la conservación y la calidad culinaria del arroz",
+        "body": "Un equipo de la Universidad Agrícola de Shenyang identificó el gen SEQ6 como regulador simultáneo de la conservación y la calidad culinaria del arroz. Los experimentos mostraron que una variación en la región que controla este gen modifica la composición de ácidos grasos de cadena muy larga y la formación de complejos entre almidón y lípidos. Esa combinación influye tanto en el deterioro durante el almacenamiento como en la textura después de la cocción. El hallazgo ofrece un objetivo para programas de mejoramiento y futura edición genética, pero todavía debe comprobarse su rendimiento agronómico, estabilidad y seguridad en variedades cultivadas a gran escala.",
+        "source": "Nature Communications / Universidad Agrícola de Shenyang — investigación genética y alimentaria."
+      },
+      {
+        "n": 4,
+        "country": "China",
+        "title": "Un tratamiento intensivo contra el colesterol reduce la recurrencia temprana de ictus",
+        "body": "Un ensayo clínico aleatorizado realizado en China evaluó a 1.460 personas con estrechamiento sintomático de arterias intracraneales después de un ictus o ataque isquémico transitorio. Añadir inhibidores de PCSK9 al tratamiento convencional para reducir el colesterol disminuyó la recurrencia de ictus isquémico o episodios transitorios durante los primeros 30 días del 10,3 % al 3,2 %. También aumentó la proporción de pacientes con evolución funcional excelente, sin una diferencia clara en mortalidad. El resultado es prometedor para la prevención temprana, aunque el seguimiento fue breve, el ensayo fue abierto y la población procedía únicamente de centros chinos.",
+        "source": "JAMA Neurology / investigadores PIPERS — ensayo clínico aleatorizado."
+      },
+      {
+        "n": 5,
+        "country": "Internacional",
+        "title": "Consiguen mantener burbujas sin jabón intactas durante al menos 72 horas",
+        "body": "Un equipo internacional descubrió que vibraciones verticales controladas pueden mantener burbujas sin jabón intactas durante al menos 72 horas. En las condiciones adecuadas, alcanzaron diez veces el volumen de burbujas sobre una superficie inmóvil y sobrevivieron más de 10.000 veces más. El movimiento genera un bombeo dentro de la película líquida que contrarresta el drenaje causado por la gravedad y evita su adelgazamiento; algunas burbujas incluso permitieron introducir y retirar una aguja sin perder el gas. El efecto se observó con glicerol, agua, aceite de silicona y una suspensión de almidón, abriendo posibilidades para microrreactores y robótica blanda.",
+        "source": "Proceedings of the National Academy of Sciences / HKUST, Tsinghua y Oxford — investigación experimental de fluidos."
+      },
+      {
+        "n": 6,
+        "country": "China",
+        "title": "Crean ARN mensajero que se activa preferentemente dentro de células tumorales",
+        "body": "Investigadores de China desarrollaron un recubrimiento químico reversible que mantiene inactivo un ARN mensajero hasta que entra en células tumorales con alta actividad de la enzima NQO1. En pruebas celulares, el ARN protegido produjo más de cien veces mayor traducción en células tumorales que en células normales y elevó un 49 % la producción de la proteína objetivo. Aplicado a un ARN que genera la proteína BAX, redujo tumores y limitó la toxicidad sistémica en dos modelos de cáncer hepático en ratones. La estrategia mejora el control espacial de terapias de ARN, pero todavía es preclínica y deberá demostrar seguridad, eficacia y selectividad en seres humanos.",
+        "source": "Nature Communications / Beijing Life Science Academy, USTC y Tsinghua — investigación preclínica en ratones."
+      },
+      {
+        "n": 7,
+        "country": "China",
+        "title": "Colocar de lado a niños durante la recuperación anestésica reduce episodios de falta de oxígeno",
+        "body": "Un ensayo aleatorizado en 14 hospitales chinos estudió a 1.264 niños de 1 a 12 años que se recuperaban de una cirugía ambulatoria con anestesia general. La falta de oxígeno ocurrió en el 4,1 % de quienes permanecieron de lado, frente al 13,2 % de quienes estuvieron boca arriba; también disminuyeron los episodios graves y las intervenciones de rescate de la vía aérea. La medida no prolongó la extubación y no exige equipos adicionales, por lo que podría mejorar una fase frecuente de la atención pediátrica. El estudio fue abierto y se limitó a niños relativamente sanos y cirugías programadas, por lo que debe validarse en otros entornos y pacientes.",
+        "source": "JAMA Pediatrics / 14 hospitales de China — ensayo clínico aleatorizado."
+      },
+      {
+        "n": 8,
+        "country": "Estados Unidos",
+        "title": "Confirman la protección de nirsevimab contra hospitalizaciones por virus respiratorio sincitial",
+        "body": "El análisis de 17.755 pruebas realizadas a bebés y niños durante tres temporadas de virus respiratorio sincitial encontró que el anticuerpo preventivo nirsevimab se asoció con una reducción del 66,2 % de las infecciones que requirieron atención médica y del 88,8 % de las hospitalizaciones. La protección frente a hospitalización disminuyó desde aproximadamente 91,5 % al primer mes hasta 78,2 % a los seis meses y fue más incierta al año. Los resultados respaldan ajustar la administración al calendario local de circulación del virus. Al tratarse de un estudio de casos y controles, muestra efectividad en la práctica, pero no sustituye un ensayo aleatorizado.",
+        "source": "JAMA Pediatrics / equipo multicéntrico estadounidense — estudio de casos y controles."
+      },
+      {
+        "n": 9,
+        "country": "Mongolia",
+        "title": "El análisis de fósiles revela que existieron varias especies de Velociraptor",
+        "body": "Un estudio de fósiles del desierto de Gobi aplicó un método cuantitativo para distinguir variaciones individuales de diferencias evolutivas entre dinosaurios. Al revisar numerosos ejemplares atribuidos durante décadas a Velociraptor mongoliensis, el equipo concluyó que ese conjunto incluía tres especies de Velociraptor y un género distinto. La propuesta amplía la diversidad reconocida de estos depredadores y ofrece una herramienta más objetiva para delimitar especies en registros fósiles incompletos. La clasificación se basa en anatomía preservada y relaciones evolutivas inferidas, por lo que podrá revisarse con nuevos hallazgos.",
+        "source": "Proceedings of the National Academy of Sciences / American Museum of Natural History y colaboradores — investigación paleontológica."
+      },
+      {
+        "n": 10,
+        "country": "Internacional",
+        "title": "El calor récord provocó una caída mundial sin precedentes del agua dulce superficial",
+        "body": "Un análisis de 150 grandes cuencas y más de 1,2 millones de lagos y embalses encontró que el caudal global de los ríos cayó un 5,7 % y el agua almacenada en superficie un 9,5 % durante el calor récord de 2023 y 2024, respecto del promedio histórico. La combinación de El Niño con un Atlántico tropical norte excepcionalmente cálido desplazó humedad desde los continentes hacia los océanos y afectó incluso regiones habitualmente húmedas; Sudamérica concentró cerca del 70 % de la reducción mundial del caudal. El resultado advierte que una atmósfera más cálida no garantiza más agua disponible en tierra y refuerza la necesidad de preparar sistemas hídricos resilientes.",
+        "source": "Science / Academia China de Ciencias y colaboradores — análisis hidrológico global."
+      }
+    ],
+    "day_today": "El 7 de diciembre de 1972 despegó la misión Apollo 17, la última expedición tripulada del programa Apollo que llegó a la Luna. Su tripulación incluyó a Harrison Schmitt, el primer científico profesional en caminar sobre la superficie lunar, y realizó la estancia más prolongada del programa en nuestro satélite.",
+    "quote": "“El conocimiento mismo es poder.” — Francis Bacon.",
+    "hashtags": "#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias",
+    "cta": "Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.",
+    "sources": [
+      {
+        "n": 1,
+        "text": "Earth and Planetary Science Letters / universidades de Southampton y Yunnan — investigación geoquímica y modelado."
+      },
+      {
+        "n": 2,
+        "text": "NASA / Goddard, JPL, Caltech-IPAC y STScI — demostración tecnológica espacial."
+      },
+      {
+        "n": 3,
+        "text": "Nature Communications / Universidad Agrícola de Shenyang — investigación genética y alimentaria."
+      },
+      {
+        "n": 4,
+        "text": "JAMA Neurology / investigadores PIPERS — ensayo clínico aleatorizado."
+      },
+      {
+        "n": 5,
+        "text": "Proceedings of the National Academy of Sciences / HKUST, Tsinghua y Oxford — investigación experimental de fluidos."
+      },
+      {
+        "n": 6,
+        "text": "Nature Communications / Beijing Life Science Academy, USTC y Tsinghua — investigación preclínica en ratones."
+      },
+      {
+        "n": 7,
+        "text": "JAMA Pediatrics / 14 hospitales de China — ensayo clínico aleatorizado."
+      },
+      {
+        "n": 8,
+        "text": "JAMA Pediatrics / equipo multicéntrico estadounidense — estudio de casos y controles."
+      },
+      {
+        "n": 9,
+        "text": "Proceedings of the National Academy of Sciences / American Museum of Natural History y colaboradores — investigación paleontológica."
+      },
+      {
+        "n": 10,
+        "text": "Science / Academia China de Ciencias y colaboradores — análisis hidrológico global."
+      }
+    ],
+    "sources_raw": "01- Earth and Planetary Science Letters / universidades de Southampton y Yunnan — investigación geoquímica y modelado. 02- NASA / Goddard, JPL, Caltech-IPAC y STScI — demostración tecnológica espacial. 03- Nature Communications / Universidad Agrícola de Shenyang — investigación genética y alimentaria. 04- JAMA Neurology / investigadores PIPERS — ensayo clínico aleatorizado. 05- Proceedings of the National Academy of Sciences / HKUST, Tsinghua y Oxford — investigación experimental de fluidos. 06- Nature Communications / Beijing Life Science Academy, USTC y Tsinghua — investigación preclínica en ratones. 07- JAMA Pediatrics / 14 hospitales de China — ensayo clínico aleatorizado. 08- JAMA Pediatrics / equipo multicéntrico estadounidense — estudio de casos y controles. 09- Proceedings of the National Academy of Sciences / American Museum of Natural History y colaboradores — investigación paleontológica. 10- Science / Academia China de Ciencias y colaboradores — análisis hidrológico global.",
+    "report_marker": "[[RAS_ENLACE_INFORME_DIA]]"
+  },
+  "report": {
+    "status": "homologado",
+    "n": 7,
+    "dossier_title": "Colocar de lado a niños durante la recuperación anestésica reduce episodios de falta de oxígeno",
+    "doi": "10.1001/jamapediatrics.2026.5869",
+    "text": "1. Descubrimiento y despertar de la curiosidad\n\nInvestigadores compararon dos posiciones durante la recuperación de niños sometidos a anestesia general: acostados de lado y acostados boca arriba. Participaron 1.264 niños, atendidos en 14 hospitales de siete provincias chinas.\n\n2. Contexto y conocimientos fundamentales\n\nPara situar el tema, partamos de la noticia original del Boletín RAS: Un ensayo aleatorizado en 14 hospitales chinos estudió a 1.264 niños de 1 a 12 años que se recuperaban de una cirugía ambulatoria con anestesia general. La falta de oxígeno ocurrió en el 4,1 % de quienes permanecieron de lado, frente al 13,2 % de quienes estuvieron boca arriba; también disminuyeron los episodios graves y las intervenciones de rescate de la vía aérea. La medida no prolongó la extubación y no exige equipos adicionales, por lo que podría mejorar una fase frecuente de la atención pediátrica. El estudio fue abierto y se limitó a niños relativamente sanos y cirugías programadas, por lo que debe validarse en otros entornos y pacientes.\n\n3. Importancia y trascendencia\n\nDurante la recuperación anestésica, los músculos de la lengua y la garganta pueden permanecer relajados. En algunos niños, esto dificulta temporalmente el paso del aire y reduce la cantidad de oxígeno en la sangre.\n\nLa posición lateral puede favorecer que la vía respiratoria permanezca despejada. Es una medida sencilla, no requiere comprar dispositivos y podría ser especialmente útil en hospitales con recursos limitados. No debe interpretarse como una indicación para que familiares cambien por su cuenta la posición de un paciente: corresponde al equipo de anestesiología decidir y vigilar la maniobra.\n\n4. Explicación del descubrimiento o innovación\n\nLa falta de oxígeno se presentó en 4,1 % del grupo colocado de lado y en 13,2 % del grupo boca arriba. Esto equivale a evitar aproximadamente un episodio adicional por cada 11 niños atendidos en posición lateral.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nImaginemos dos grupos comparables de 100 niños:\n\nPosición durante la recuperación | Falta de oxígeno | Episodios graves | Rescate de vía aérea De lado | Aproximadamente 4 | Aproximadamente 2 | 3 Boca arriba | Aproximadamente 13 | Aproximadamente 9 | Aproximadamente 12\n\nEs una representación didáctica basada en los porcentajes del estudio; no predice exactamente lo que ocurrirá en cada hospital.\n\n6. Análisis comparativo: antes y después\n\nHasta ahora, la colocación de lado se apoyaba principalmente en experiencia clínica y estudios pequeños. Este ensayo aporta evidencia aleatorizada y multicéntrica.\n\nLos resultados permiten considerar la posición corporal como una intervención clínica medible, además del oxígeno suplementario, la vigilancia y las maniobras de rescate. No reemplaza ninguna de esas medidas.\n\n7. Metodología y evidencias verificadas\n\nEnsayo clínico aleatorizado y abierto, realizado de marzo a agosto de 2026.\n\n634 niños fueron asignados a posición lateral y 630 a posición supina.\n\nEdad: entre 1 y 12 años; media de 4,8 años.\n\nTodos eran pacientes relativamente sanos, clasificados como ASA I o II.\n\nLa hipoxemia se definió como una saturación periférica de oxígeno —SpO₂— de 90 % o menos durante al menos cinco segundos.\n\nHipoxemia: 26 de 634 frente a 83 de 630.\n\nRiesgo relativo ajustado: 0,31; intervalo de confianza del 95 %: 0,20–0,47.\n\nHipoxemia grave: 1,9 % frente a 8,9 %.\n\nRescate de la vía aérea: 3,0 % frente a 11,9 %.\n\nTiempo de extubación: 31,4 frente a 32,0 minutos, sin diferencia estadísticamente significativa.\n\nPermanencia en recuperación: 57,1 frente a 59,6 minutos. jamanetwork.com\n\n```mermaid\n\nflowchart TD\n\nA[\"1.264 niños operados\"] --> B[\"Asignación aleatoria\"]\n\nB --> C[\"634: posición lateral\"]\n\nB --> D[\"630: boca arriba\"]\n\nC --> E[\"Hipoxemia: 4,1 %\"]\n\nD --> F[\"Hipoxemia: 13,2 %\"]\n\n```\n\nLa intervención ya fue probada en seres humanos mediante un ensayo clínico multicéntrico. Por ello, está más avanzada que una hipótesis de laboratorio.\n\nSin embargo, todavía no constituye automáticamente una norma universal. Cada hospital debe considerar su protocolo de anestesia, personal, vigilancia y características de los pacientes.\n\n8. Aplicaciones prácticas y beneficiarios\n\nNiños sometidos a cirugías ambulatorias: menor probabilidad de episodios transitorios de falta de oxígeno.\n\nAnestesiólogos y enfermería: una medida adicional para prevenir complicaciones durante la recuperación.\n\nHospitales con recursos limitados: la intervención no depende de equipos costosos.\n\nFamilias: potencial reducción de incidentes y maniobras de rescate, siempre bajo supervisión clínica.\n\nSistemas de salud: posible mejora de seguridad con una modificación organizativa de bajo costo.\n\n9. Limitaciones, riesgos e interrogantes\n\nFortaleza | Limitación Asignación aleatoria | El personal conocía la posición asignada 14 hospitales | Todos estaban en China 1.264 participantes | Solo cirugías programadas del mismo día Resultado clínico objetivo | Predominaron niños ASA I–II Registro previo del ensayo | No establece por sí solo una guía internacional\n\nSe necesita validación independiente y en pacientes con mayor riesgo. Tampoco debe extrapolarse el resultado al sueño cotidiano de bebés o niños: el estudio se refiere exclusivamente a recuperación anestésica hospitalaria vigilada.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nSi otros estudios reproducen los resultados, la posición lateral podría incorporarse a protocolos pediátricos de recuperación anestésica.\n\nTambién sería útil investigar:\n\nqué lado resulta más apropiado en determinadas operaciones;\n\ncuánto tiempo debe mantenerse la posición;\n\nsi funciona igual en lactantes, urgencias y cirugías complejas;\n\nsi beneficia a niños con obesidad, apnea del sueño o enfermedades respiratorias;\n\ncómo interactúa con diferentes anestésicos y dispositivos para la vía aérea.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nLa idea central de este Informe es aprender a distinguir entre lo que la evidencia ya permite afirmar y lo que todavía requiere comprobación. En el caso de **Colocar de lado a niños durante la recuperación anestésica reduce episodios de falta de oxígeno**, el valor del hallazgo no está en exagerar sus posibilidades, sino en comprender con precisión qué aporta, para quién puede ser útil y cuáles son todavía sus límites. La mejor continuación es volver sobre las evidencias, contrastarlas con las preguntas abiertas y usar ese conocimiento como punto de partida para seguir aprendiendo.\n\n12. Respaldo científico y documental\n\nEl artículo fue publicado por JAMA Pediatrics como investigación original. Los responsables de correspondencia pertenecen al Children’s Hospital of Kunming Medical University y al Capital Children’s Medical Center de Beijing. La información accesible permitió verificar autores, diseño, resultados, DOI, registro y fecha; el financiamiento específico no quedó confirmado en el material consultable y, por ello, no se atribuye ninguna entidad financiadora. jamanetwork.com\n\nLos visuales anteriores son representaciones didácticas de cifras publicadas, no fotografías ni evidencia clínica adicional. No se incluyó una fotografía de pacientes para evitar utilizar una imagen meramente ilustrativa que pudiera confundirse con participantes reales.",
+    "source_doc": "Dic.07.docx",
+    "images": [
+      {
+        "src": "assets/informes/2026-12-07/portada-posicion-lateral.svg",
+        "caption": "Portada RAS original · recuperación anestésica pediátrica y posición lateral.",
+        "role": "cover"
+      },
+      {
+        "src": "assets/informes/2026-12-07/comparacion-posiciones.svg",
+        "caption": "Visual didáctico RAS · comparación conceptual entre posición lateral y boca arriba.",
+        "role": "internal",
+        "section": 6
+      },
+      {
+        "src": "assets/informes/2026-12-07/cifras-ensayo.svg",
+        "caption": "Visual didáctico RAS · cifras centrales del ensayo clínico pediátrico.",
+        "role": "internal",
+        "section": 7
+      }
+    ],
+    "visual_status": "RAS-original-regularized",
+    "note": "Homologado a RAS-IA-MODELO-2.0 el 16/12/2026. Contenido histórico reorganizado en 12 secciones, conservando evidencia, fuentes, DOI, visuales y relación con el Boletín original.",
+    "visual_note": "Regularización visual RAS: cabecera representativa y visuales internos asociados a secciones relevantes.",
+    "model": "RAS-IA-MODELO-2.0",
+    "sections": [
+      {
+        "n": 1,
+        "title": "Descubrimiento y despertar de la curiosidad",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Investigadores compararon dos posiciones durante la recuperación de niños sometidos a anestesia general: acostados de lado y acostados boca arriba. Participaron 1.264 niños, atendidos en 14 hospitales de siete provincias chinas."
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Contexto y conocimientos fundamentales",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Para situar el tema, partamos de la noticia original del Boletín RAS: Un ensayo aleatorizado en 14 hospitales chinos estudió a 1.264 niños de 1 a 12 años que se recuperaban de una cirugía ambulatoria con anestesia general. La falta de oxígeno ocurrió en el 4,1 % de quienes permanecieron de lado, frente al 13,2 % de quienes estuvieron boca arriba; también disminuyeron los episodios graves y las intervenciones de rescate de la vía aérea. La medida no prolongó la extubación y no exige equipos adicionales, por lo que podría mejorar una fase frecuente de la atención pediátrica. El estudio fue abierto y se limitó a niños relativamente sanos y cirugías programadas, por lo que debe validarse en otros entornos y pacientes."
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Importancia y trascendencia",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Durante la recuperación anestésica, los músculos de la lengua y la garganta pueden permanecer relajados. En algunos niños, esto dificulta temporalmente el paso del aire y reduce la cantidad de oxígeno en la sangre."
+          },
+          {
+            "type": "paragraph",
+            "text": "La posición lateral puede favorecer que la vía respiratoria permanezca despejada. Es una medida sencilla, no requiere comprar dispositivos y podría ser especialmente útil en hospitales con recursos limitados. No debe interpretarse como una indicación para que familiares cambien por su cuenta la posición de un paciente: corresponde al equipo de anestesiología decidir y vigilar la maniobra."
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Explicación del descubrimiento o innovación",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La falta de oxígeno se presentó en 4,1 % del grupo colocado de lado y en 13,2 % del grupo boca arriba. Esto equivale a evitar aproximadamente un episodio adicional por cada 11 niños atendidos en posición lateral."
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Analogías, ejemplos e ilustraciones didácticas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Imaginemos dos grupos comparables de 100 niños:"
+          },
+          {
+            "type": "paragraph",
+            "text": "Posición durante la recuperación | Falta de oxígeno | Episodios graves | Rescate de vía aérea De lado | Aproximadamente 4 | Aproximadamente 2 | 3 Boca arriba | Aproximadamente 13 | Aproximadamente 9 | Aproximadamente 12"
+          },
+          {
+            "type": "paragraph",
+            "text": "Es una representación didáctica basada en los porcentajes del estudio; no predice exactamente lo que ocurrirá en cada hospital."
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Análisis comparativo: antes y después",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Hasta ahora, la colocación de lado se apoyaba principalmente en experiencia clínica y estudios pequeños. Este ensayo aporta evidencia aleatorizada y multicéntrica."
+          },
+          {
+            "type": "paragraph",
+            "text": "Los resultados permiten considerar la posición corporal como una intervención clínica medible, además del oxígeno suplementario, la vigilancia y las maniobras de rescate. No reemplaza ninguna de esas medidas."
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Metodología y evidencias verificadas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Ensayo clínico aleatorizado y abierto, realizado de marzo a agosto de 2026."
+          },
+          {
+            "type": "paragraph",
+            "text": "634 niños fueron asignados a posición lateral y 630 a posición supina."
+          },
+          {
+            "type": "paragraph",
+            "text": "Edad: entre 1 y 12 años; media de 4,8 años."
+          },
+          {
+            "type": "paragraph",
+            "text": "Todos eran pacientes relativamente sanos, clasificados como ASA I o II."
+          },
+          {
+            "type": "paragraph",
+            "text": "La hipoxemia se definió como una saturación periférica de oxígeno —SpO₂— de 90 % o menos durante al menos cinco segundos."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hipoxemia: 26 de 634 frente a 83 de 630."
+          },
+          {
+            "type": "paragraph",
+            "text": "Riesgo relativo ajustado: 0,31; intervalo de confianza del 95 %: 0,20–0,47."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hipoxemia grave: 1,9 % frente a 8,9 %."
+          },
+          {
+            "type": "paragraph",
+            "text": "Rescate de la vía aérea: 3,0 % frente a 11,9 %."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tiempo de extubación: 31,4 frente a 32,0 minutos, sin diferencia estadísticamente significativa."
+          },
+          {
+            "type": "paragraph",
+            "text": "Permanencia en recuperación: 57,1 frente a 59,6 minutos. jamanetwork.com"
+          },
+          {
+            "type": "paragraph",
+            "text": "```mermaid"
+          },
+          {
+            "type": "paragraph",
+            "text": "flowchart TD"
+          },
+          {
+            "type": "paragraph",
+            "text": "A[\"1.264 niños operados\"] --> B[\"Asignación aleatoria\"]"
+          },
+          {
+            "type": "paragraph",
+            "text": "B --> C[\"634: posición lateral\"]"
+          },
+          {
+            "type": "paragraph",
+            "text": "B --> D[\"630: boca arriba\"]"
+          },
+          {
+            "type": "paragraph",
+            "text": "C --> E[\"Hipoxemia: 4,1 %\"]"
+          },
+          {
+            "type": "paragraph",
+            "text": "D --> F[\"Hipoxemia: 13,2 %\"]"
+          },
+          {
+            "type": "paragraph",
+            "text": "```"
+          },
+          {
+            "type": "paragraph",
+            "text": "La intervención ya fue probada en seres humanos mediante un ensayo clínico multicéntrico. Por ello, está más avanzada que una hipótesis de laboratorio."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sin embargo, todavía no constituye automáticamente una norma universal. Cada hospital debe considerar su protocolo de anestesia, personal, vigilancia y características de los pacientes."
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Aplicaciones prácticas y beneficiarios",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Niños sometidos a cirugías ambulatorias: menor probabilidad de episodios transitorios de falta de oxígeno."
+          },
+          {
+            "type": "paragraph",
+            "text": "Anestesiólogos y enfermería: una medida adicional para prevenir complicaciones durante la recuperación."
+          },
+          {
+            "type": "paragraph",
+            "text": "Hospitales con recursos limitados: la intervención no depende de equipos costosos."
+          },
+          {
+            "type": "paragraph",
+            "text": "Familias: potencial reducción de incidentes y maniobras de rescate, siempre bajo supervisión clínica."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sistemas de salud: posible mejora de seguridad con una modificación organizativa de bajo costo."
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Limitaciones, riesgos e interrogantes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Fortaleza | Limitación Asignación aleatoria | El personal conocía la posición asignada 14 hospitales | Todos estaban en China 1.264 participantes | Solo cirugías programadas del mismo día Resultado clínico objetivo | Predominaron niños ASA I–II Registro previo del ensayo | No establece por sí solo una guía internacional"
+          },
+          {
+            "type": "paragraph",
+            "text": "Se necesita validación independiente y en pacientes con mayor riesgo. Tampoco debe extrapolarse el resultado al sueño cotidiano de bebés o niños: el estudio se refiere exclusivamente a recuperación anestésica hospitalaria vigilada."
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Perspectivas futuras y nuevas oportunidades",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Si otros estudios reproducen los resultados, la posición lateral podría incorporarse a protocolos pediátricos de recuperación anestésica."
+          },
+          {
+            "type": "paragraph",
+            "text": "También sería útil investigar:"
+          },
+          {
+            "type": "paragraph",
+            "text": "qué lado resulta más apropiado en determinadas operaciones;"
+          },
+          {
+            "type": "paragraph",
+            "text": "cuánto tiempo debe mantenerse la posición;"
+          },
+          {
+            "type": "paragraph",
+            "text": "si funciona igual en lactantes, urgencias y cirugías complejas;"
+          },
+          {
+            "type": "paragraph",
+            "text": "si beneficia a niños con obesidad, apnea del sueño o enfermedades respiratorias;"
+          },
+          {
+            "type": "paragraph",
+            "text": "cómo interactúa con diferentes anestésicos y dispositivos para la vía aérea."
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Reflexión magistral y motivación para seguir aprendiendo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La idea central de este Informe es aprender a distinguir entre lo que la evidencia ya permite afirmar y lo que todavía requiere comprobación. En el caso de **Colocar de lado a niños durante la recuperación anestésica reduce episodios de falta de oxígeno**, el valor del hallazgo no está en exagerar sus posibilidades, sino en comprender con precisión qué aporta, para quién puede ser útil y cuáles son todavía sus límites. La mejor continuación es volver sobre las evidencias, contrastarlas con las preguntas abiertas y usar ese conocimiento como punto de partida para seguir aprendiendo."
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Respaldo científico y documental",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El artículo fue publicado por JAMA Pediatrics como investigación original. Los responsables de correspondencia pertenecen al Children’s Hospital of Kunming Medical University y al Capital Children’s Medical Center de Beijing. La información accesible permitió verificar autores, diseño, resultados, DOI, registro y fecha; el financiamiento específico no quedó confirmado en el material consultable y, por ello, no se atribuye ninguna entidad financiadora. jamanetwork.com"
+          },
+          {
+            "type": "paragraph",
+            "text": "Los visuales anteriores son representaciones didácticas de cifras publicadas, no fotografías ni evidencia clínica adicional. No se incluyó una fotografía de pacientes para evitar utilizar una imagen meramente ilustrativa que pudiera confundirse con participantes reales."
+          }
+        ]
+      }
+    ],
+    "audio_script": "¿Qué hace especialmente interesante el tema de Colocar de lado a niños durante la recuperación anestésica reduce episodios de falta de oxígeno?\n\nInvestigadores compararon dos posiciones durante la recuperación de niños sometidos a anestesia general: acostados de lado y acostados boca arriba. Participaron 1.264 niños, atendidos en 14 hospitales de siete provincias chinas.\n\nPara comprender su importancia, conviene quedarnos con esta idea: Durante la recuperación anestésica, los músculos de la lengua y la garganta pueden permanecer relajados. En algunos niños, esto dificulta temporalmente el paso del aire y reduce la cantidad de oxígeno en la sangre. La posición lateral puede favorecer que la vía respiratoria permanezca despejada. Es una medida sencilla, no requiere comprar dispositivos y podría ser especialmente útil en hospitales con recursos limitados. No debe interpretarse como una indicación para que familiares cambien por su cuenta la posición de un paciente: corresponde al equipo de anestesiología decidir y vigilar la maniobra.\n\nVeámoslo con una explicación sencilla. Imaginemos dos grupos comparables de 100 niños: Posición durante la recuperación | Falta de oxígeno | Episodios graves | Rescate de vía aérea De lado | Aproximadamente 4 | Aproximadamente 2 | 3 Boca arriba | Aproximadamente 13 | Aproximadamente 9 | Aproximadamente 12 Es una representación didáctica basada en los porcentajes del estudio; no predice exactamente lo que ocurrirá en cada hospital.\n\nLa evidencia disponible se apoya en metodología y resultados concretos. Ensayo clínico aleatorizado y abierto, realizado de marzo a agosto de 2026. 634 niños fueron asignados a posición lateral y 630 a posición supina. Edad: entre 1 y 12 años; media de 4,8 años. Todos eran pacientes relativamente sanos, clasificados como ASA I o II. La hipoxemia se definió como una saturación periférica de oxígeno —SpO₂— de 90 % o menos durante al menos cinco segundos. Hipoxemia: 26 de 634 frente a 83 de 630. Riesgo relativo ajustado: 0,31; intervalo de confianza del 95 %: 0,20–0,47. Hipoxemia grave: 1,9 % frente a 8,9 %. Rescate de la vía aérea: 3,0 % frente a 11,9 %. Tiempo de extubación: 31,4 frente a 32,0 minutos, sin diferencia estadísticamente significativa. Permanencia en recuperación: 57,1…\n\nTambién hay límites que no debemos perder de vista. Fortaleza | Limitación Asignación aleatoria | El personal conocía la posición asignada 14 hospitales | Todos estaban en China 1.264 participantes | Solo cirugías programadas del mismo día Resultado clínico objetivo | Predominaron niños ASA I–II Registro previo del ensayo | No establece por sí solo una guía internacional Se necesita validación independiente y en pacientes con mayor riesgo. Tampoco debe extrapolarse el resultado al sueño cotidiano de bebés o niños: el estudio se refiere exclusivamente a recuperación anestésica hospitalaria vigilada.\n\nLa lección final es sencilla: comprender bien un avance exige valorar tanto lo demostrado como lo que todavía falta por verificar. Si este tema despertó tu curiosidad, puedes revisar el Informe completo o ampliar otra noticia del mismo Boletín en Rumbo al Saber.",
+    "feed_audio_script": "¿Por qué puede interesarte Colocar de lado a niños durante la recuperación anestésica reduce episodios de falta de oxígeno? Un ensayo aleatorizado en 14 hospitales chinos estudió a 1.264 niños de 1 a 12 años que se recuperaban de una cirugía ambulatoria con anestesia general. La falta de oxígeno ocurrió en el 4,1 % de quienes permanecieron de lado, frente al 13,2 % de quienes estuvieron boca arriba; también disminuyeron los episodios graves y las intervenciones de rescate de la vía aérea. La medida no prolongó la extubación y no exige equipos adicionales, por lo que podría mejorar una fase frecuente de la atención pediátrica. El… En el Informe Ampliatorio de Rumbo al Saber encontrarás una explicación ordenada, ejemplos didácticos, evidencias, limitaciones y perspectivas futuras. Abre el Informe para comprender el tema con mayor profundidad."
+  },
+  "categories": [
+    "Medicina y Salud",
+    "Pediatría",
+    "Anestesiología"
+  ],
+  "slug": "colocar-de-lado-a-ninos-durante-la-recuperacion-anestesica-reduce-episodios-de-falta-de-ox",
+  "seo": {
+    "title": "Colocar de lado a niños durante la recuperación anestésica reduce",
+    "description": "Un ensayo aleatorizado en 14 hospitales chinos estudió a 1.264 niños de 1 a 12 años que se recuperaban de una cirugía ambulatoria con anestesia general. La…",
+    "keywords": [
+      "Medicina y Salud",
+      "Pediatría",
+      "Anestesiología",
+      "China"
+    ]
+  }
+}
