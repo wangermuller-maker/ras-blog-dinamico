@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-16",
+  "state": "Publicado",
+  "featured_news": 1,
+  "bulletin": {
+    "date": "2026-12-16",
+    "date_label": "Miércoles, 16 de diciembre de 2026.",
+    "news": [
+      {
+        "n": 1,
+        "country": "Ámbito internacional",
+        "title": "Confirman superconductividad cercana a temperatura ambiente bajo presiones extremas",
+        "body": "Tres equipos publicaron evidencias independientes de superconductividad en hidruros de lantano, escandio e hidrógeno comprimidos a 187–276 gigapascales. En un estudio, la resistencia comenzó a caer entre 258 y 267 kelvin y llegó a cero hasta 243 kelvin; otros observaron el inicio por encima de 270 kelvin. La respuesta a campos magnéticos, la repetición entre muestras y la estabilidad durante más de 280 días refuerzan la interpretación superconductora. El récord acerca el fenómeno a 0 °C, pero solo dentro de celdas de diamante y con presiones millones de veces superiores a la atmosférica: todavía no es una tecnología utilizable en redes eléctricas."
+      },
+      {
+        "n": 2,
+        "country": "Dinamarca",
+        "title": "Una armadura química permite que nanorrobots de ARN resistan durante horas",
+        "body": "Investigadores de la Universidad de Aarhus sustituyeron grupos químicos de dos componentes del ARN por átomos de flúor y obtuvieron estructuras de origami molecular que permanecieron intactas hasta 52 horas en suero sanguíneo diluido. Un nanodispositivo protegido seguía respondiendo después de media hora y solo emitía una señal al reconocer dos fragmentos de ARN, como una verificación molecular de dos llaves; la versión sin protección dejó de funcionar. La fluoración también modificó el plegamiento y redujo el brillo, por lo que el equipo formuló nuevas reglas de diseño. Es una demostración de laboratorio, aún no una prueba diagnóstica ni una terapia."
+      },
+      {
+        "n": 3,
+        "country": "Estados Unidos",
+        "title": "Un hidrogel adhesivo combina tres tratamientos contra tumores cerebrales en ratones",
+        "body": "Un hidrogel que se forma dentro del tejido cerebral liberó sostenidamente doxorrubicina, nanopartículas activadoras de STING y anticuerpos anti-PD-1 junto a glioblastomas de ratón. La combinación controló tumores locales, mantuvo con vida a por lo menos 80% de los animales a largo plazo en varios modelos y generó memoria inmunitaria frente a un nuevo tumor implantado en el hemisferio opuesto. La liberación local redujo la distribución hacia otros órganos y reprogramó el entorno tumoral mediante respuestas inmunes innatas y adaptativas. El resultado es preclínico: no demuestra seguridad ni eficacia en personas y exige evaluar cirugía, dosis y toxicidad."
+      },
+      {
+        "n": 4,
+        "country": "Estados Unidos",
+        "title": "El reflejo de los océanos terrestres ofrece una pista para buscar mundos habitables",
+        "body": "La nave OSIRIS-APEX observó la Tierra desde gran distancia y en ángulos donde aparece como un creciente, una geometría parecida a la que usarán futuros telescopios para estudiar exoplanetas. Sus espectros visibles e infrarrojos, acompañados por imágenes, detectaron el aumento de brillo producido por la reflexión del Sol sobre los océanos. Los datos concuerdan con modelos de dispersión y permiten calibrar cómo se verían líquidos superficiales en un planeta que no puede resolverse como imagen. El destello oceánico sería una pista de agua líquida, no una prueba de vida: nubes, atmósfera y geometría también influyen y deberán separarse con observaciones repetidas."
+      },
+      {
+        "n": 5,
+        "country": "España",
+        "title": "Lavar cargas completas reduce hasta 88% las microfibras liberadas por prenda",
+        "body": "Un estudio de la Universidad de Oviedo siguió prendas nuevas y usadas durante ocho ciclos de lavado y midió cómo la carga, el historial y la composición influyen en la liberación de microfibras. El primer lavado de ropa nueva concentró 27,9% de las fibras acumuladas y los dos primeros, 46,1%. Pasar de lavar una prenda a una carga de quince redujo de 0,371 a 0,054 miligramos por gramo la liberación normalizada, cerca de 85%, y hasta 88% por prenda. Reutilizar ropa evita parte del pico inicial, aunque una prenda usada no garantiza por sí sola menos desprendimiento. La recomendación práctica es aprovechar cargas completas sin exceder la capacidad del equipo."
+      },
+      {
+        "n": 6,
+        "country": "Japón",
+        "title": "Un programa anticipa cómo navegará un vehículo autónomo en aguas reales",
+        "body": "Investigadores de la Universidad Metropolitana de Osaka combinaron un programa que estima la velocidad de una embarcación autónoma de cuatro cascos con simulaciones de corrientes. El modelo incorpora la resistencia de protectores alrededor de las hélices para evitar que se enreden algas y fue contrastado con pruebas en la laguna de Hichirippu, un ambiente somero y turbio de acuicultura. La herramienta permite prever velocidad y desempeño antes de planificar rutas para vigilar salinidad, temperatura u oxígeno. El artículo científico apareció el 27 de agosto y fue difundido el 16 de diciembre; no es navegación universal y deberá validarse en otros cascos, corrientes y condiciones."
+      },
+      {
+        "n": 7,
+        "country": "Japón",
+        "title": "Fabrican películas de óxido formadas casi enteramente por superficies atómicas",
+        "body": "Un equipo de la Universidad de Nagoya separó óxido de cerio, normalmente tridimensional, en láminas de apenas cuatro átomos de cerio de espesor y las apiló sobre vidrio, silicio, alúmina y platino. También produjo membranas independientes semejantes a páginas de un libro. Las películas conservaron su estructura hasta unos 500 °C y condujeron electricidad aproximadamente 10.000 veces mejor que pastillas convencionales de ceria, aunque la diferencia depende de la temperatura. Al estar casi todos sus átomos en la superficie, facilitan estudiar y diseñar catalizadores y dispositivos; faltan pruebas de durabilidad, fabricación masiva y rendimiento real."
+      },
+      {
+        "n": 8,
+        "country": "China",
+        "title": "Herramientas de hace 146.000 años revelan una técnica humana inesperadamente compleja",
+        "body": "El estudio del yacimiento de Xigou, en China central, identificó el sistema de talla centrípeta más antiguo conocido en Eurasia oriental. Hace unos 146.000 años, sus artesanos preparaban núcleos de piedra y extraían lascas desde varias direcciones hacia el centro, una secuencia que exige planificación y control de la forma. El conjunto corresponde a un periodo glacial severo y cuestiona la idea de que las poblaciones de Asia oriental dependían de tecnologías simples y estáticas. El hallazgo amplía la diversidad del comportamiento humano del Pleistoceno medio, pero no identifica qué población fabricó las herramientas ni demuestra una evolución tecnológica lineal."
+      },
+      {
+        "n": 9,
+        "country": "Canadá y ámbito internacional",
+        "title": "Descubren un antibiótico que ataca un lugar inédito del ribosoma de las micobacterias",
+        "body": "Saskemycin, un glicolípido producido por una bacteria del suelo hallada en Saskatchewan, mostró actividad potente y selectiva contra micobacterias, incluido el grupo que causa tuberculosis. Estudios estructurales revelaron que se une a un punto inédito de la subunidad pequeña del ribosoma y altera el centro que lee el ARN para fabricar proteínas. Muchas bacterias poseen enzimas que modifican ese punto y quedan protegidas, mientras las micobacterias carecen de ellas, lo que explica la selectividad. Variantes químicas ampliaron el espectro, pero el compuesto sigue siendo un andamiaje experimental: faltan toxicología, farmacología, eficacia animal y ensayos humanos."
+      },
+      {
+        "n": 10,
+        "country": "Canadá",
+        "title": "Explican por qué la pérdida de nieve daña las raíces del cedro amarillo",
+        "body": "Investigadores expusieron 96 plántulas de cuatro coníferas del noroeste del Pacífico a siete ciclos diarios con mínimos de 3, −3 o −9 °C. En el cedro amarillo, el frío extremo rompió células de la corteza de las raíces y dejó cavidades que ocuparon 20% del área; la pérdida radial simulada de conductividad llegó a 58%. En cambio, la pérdida del xilema fue baja, de 11–14% en todas las especies, contradiciendo la explicación centrada en burbujas dentro de los vasos. El mecanismo ayuda a entender por qué la reducción de nieve vuelve vulnerable a este árbol, aunque procede de plántulas y condiciones controladas, no de una prueba forestal completa."
+      }
+    ],
+    "day_today": "El 16 de diciembre de 1773, decenas de colonos abordaron tres barcos de la Compañía Británica de las Indias Orientales en el puerto de Boston y arrojaron al agua 342 cofres de té. La protesta, conocida posteriormente como el Motín del Té de Boston, fue una respuesta al monopolio comercial y a la falta de representación política, y se convirtió en uno de los acontecimientos que aceleraron la Revolución estadounidense.",
+    "quote": "“La única manera de descubrir los límites de lo posible es aventurarse un poco más allá, hacia lo imposible.” — Arthur C. Clarke, Profiles of the Future.",
+    "hashtags": "#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias",
+    "cta": "Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.",
+    "sources": [
+      {
+        "n": 1,
+        "text": "Nature — Du, Guo, Minkov; Song, Ma; Wu y colaboradores — DOI 10.1038/s41586-026-11367-w, 10.1038/s41586-026-11438-7 y 10.1038/s41586-026-11437-z — tres estudios experimentales independientes."
+      },
+      {
+        "n": 2,
+        "text": "Nature Nanotechnology — Kristoffersen, Andersen y colaboradores — DOI 10.1038/s41565-026-02359-y — origami de ARN fluorinado y pruebas en suero diluido."
+      },
+      {
+        "n": 3,
+        "text": "Science Translational Medicine — Dion, Dahis, Cryer, Artzi y colaboradores — DOI 10.1126/scitranslmed.adz4963 — validación preclínica en modelos murinos."
+      },
+      {
+        "n": 4,
+        "text": "Nature y NASA OSIRIS-APEX — Simon, Robinson, Mayorga y colaboradores — DOI 10.1038/s41586-026-11395-6 — espectros e imágenes de la Tierra."
+      },
+      {
+        "n": 5,
+        "text": "Journal of Hazardous Materials Advances y Agencia SINC — Pascual-Parra, López-González, Díez-Muñoz y colaboradores — DOI 10.1016/j.hazadv.2026.101766 — artículo previo, difusión del 16/12."
+      },
+      {
+        "n": 6,
+        "text": "IEEE Journal of Oceanic Engineering y Osaka Metropolitan University — Hongu, Ji, Tsurumi, Nihei y colaboradores — DOI 10.1109/JOE.2026.3711866 — artículo del 27/08, difusión del 16/12."
+      },
+      {
+        "n": 7,
+        "text": "Journal of the American Chemical Society y Nagoya University — Yamamoto, Ito, Takeuchi, Osada y colaboradores — DOI 10.1021/jacs.6c17826 — fabricación y medición de películas."
+      },
+      {
+        "n": 8,
+        "text": "Journal of Human Evolution y Field Museum — Zhao, Li, Zhang, Bae, Stewart y colaboradores — DOI 10.1016/j.jhevol.2026.103841 — análisis arqueológico."
+      },
+      {
+        "n": 9,
+        "text": "Nature — Cook, Xu, Morici, Wright y colaboradores — DOI 10.1038/s41586-026-11422-6 — caracterización microbiológica, química y estructural."
+      },
+      {
+        "n": 10,
+        "text": "New Phytologist y University of British Columbia — Simovic y Michaletz — DOI 10.1111/nph.71711 — artículo del 02/11, difusión del 16/12."
+      }
+    ],
+    "report_marker": "[[RAS_ENLACE_INFORME_DIA]]"
+  },
+  "report": {
+    "model": "RAS-IA-MODELO-2.0",
+    "status": "normalized",
+    "n": 1,
+    "dossier_title": "Confirman superconductividad cercana a temperatura ambiente bajo presiones extremas",
+    "doi": "10.1038/s41586-026-11367-w; 10.1038/s41586-026-11438-7; 10.1038/s41586-026-11437-z",
+    "source_doc": "Three independent Nature reports on near-room-temperature superconductivity in pressurized La–Sc–H",
+    "primary_source": "Nature",
+    "publication_date": "2026-12-16",
+    "dissemination_date": "2026-12-16",
+    "sections": [
+      {
+        "n": 1,
+        "title": "Descubrimiento y despertar de la curiosidad",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "¿Qué ocurriría si un material pudiera conducir electricidad sin perder energía cerca de la temperatura a la que se congela el agua? Durante décadas, esa posibilidad pareció reservada a superconductores muy fríos. Ahora, tres equipos han presentado evidencias independientes de superconductividad en compuestos de lantano, escandio e hidrógeno cerca de 270 kelvin, aproximadamente 0 °C."
+          },
+          {
+            "type": "paragraph",
+            "text": "El resultado es extraordinario, pero tiene una condición decisiva: solo aparece cuando la muestra está comprimida entre diamantes a presiones de 187 a 276 gigapascales. Es una evidencia de laboratorio bajo presión extrema, no un cable listo para transportar electricidad."
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Contexto y conocimientos fundamentales",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La resistencia eléctrica es la oposición que encuentra una corriente al atravesar un material. Esa resistencia transforma parte de la energía en calor. Un superconductor entra, por debajo de una temperatura crítica, en un estado donde su resistencia eléctrica cae hasta un valor indistinguible de cero y puede expulsar o modificar el paso de campos magnéticos."
+          },
+          {
+            "type": "paragraph",
+            "text": "En los superconductores convencionales, los electrones forman pares coordinados gracias a vibraciones de la red atómica. Los materiales ricos en hidrógeno son candidatos atractivos porque el hidrógeno es muy ligero y puede vibrar con frecuencias altas. El problema es que muchos de esos compuestos solo permanecen estables bajo presiones enormes."
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Importancia y trascendencia",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La superconductividad sin pérdidas podría transformar redes eléctricas, imanes médicos, aceleradores, transporte y computación. Sin embargo, la mayoría de los materiales conocidos exige temperaturas criogénicas que encarecen su funcionamiento."
+          },
+          {
+            "type": "paragraph",
+            "text": "Elevar la temperatura crítica hasta alrededor de 270 kelvin elimina una barrera térmica dentro del experimento. El hallazgo demuestra que la física necesaria para alcanzar temperaturas cercanas a 0 °C es posible y reproducible en un sistema rico en hidrógeno. No elimina la barrera de la presión, que por ahora es mucho más difícil de resolver."
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Explicación del descubrimiento o innovación",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los investigadores comprimieron precursores de lantano y escandio junto con hidrógeno en celdas de yunque de diamante, dispositivos que concentran fuerzas enormes sobre una muestra microscópica. Después calentaron el material para formar hidruros de lantano, escandio e hidrógeno."
+          },
+          {
+            "type": "paragraph",
+            "text": "Al enfriar las muestras, la resistencia cayó abruptamente. En uno de los trabajos, la transición comenzó entre 258 y 267 kelvin y la resistencia llegó a cero hasta 243 kelvin. Al aplicar campos magnéticos, la transición se desplazó hacia temperaturas menores, una respuesta característica de un superconductor. También aparecieron señales compatibles con anclaje de vórtices magnéticos y posibles interferencias entre caminos superconductores."
+          },
+          {
+            "type": "paragraph",
+            "text": "La importancia metodológica reside en que tres grupos obtuvieron resultados convergentes con preparaciones y mediciones independientes. Esa convergencia responde a controversias anteriores sobre la reproducibilidad de los hidruros a presión extrema."
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Analogías, ejemplos e ilustraciones didácticas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Como analogía didáctica, imagine una carretera donde los vehículos pierden velocidad al chocar continuamente con obstáculos. Esa sería la conducción con resistencia. En el estado superconductor, los electrones se coordinan y avanzan como parejas dentro de un carril colectivo que evita esas pérdidas."
+          },
+          {
+            "type": "paragraph",
+            "text": "La presión extrema puede compararse con obligar a piezas moleculares a ocupar una habitación diminuta. Al acercarlas tanto, aparecen estructuras y propiedades que no existen a presión normal. Cuando se libera la presión, la habitación vuelve a expandirse y la fase superconductora deja de ser estable."
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Análisis comparativo: antes y después",
+        "blocks": [
+          {
+            "type": "table",
+            "rows": [
+              [
+                "Aspecto",
+                "Situación anterior",
+                "Aporte del 16/12/2026"
+              ],
+              [
+                "Temperatura",
+                "Superconductividad de hidruros próxima a temperatura ambiente, pero con resultados discutidos",
+                "Tres trabajos aportan evidencias convergentes cerca o por encima de 270 K"
+              ],
+              [
+                "Resistencia",
+                "Caídas pronunciadas que requerían mayor comprobación",
+                "Resistencia cero, desplazamiento con campo magnético y estabilidad prolongada"
+              ],
+              [
+                "Reproducibilidad",
+                "Dificultad para repetir fases microscópicas bajo presión",
+                "Varias muestras y equipos independientes obtienen resultados compatibles"
+              ],
+              [
+                "Aplicación",
+                "Materiales confinados a celdas de diamante",
+                "Continúan confinados a 187–276 GPa; no hay aplicación práctica inmediata"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "El avance mejora sobre todo la confianza experimental. El “después” no es una red eléctrica superconductora: es una base científica más sólida para buscar materiales que conserven propiedades semejantes a presiones mucho menores."
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Metodología y evidencias verificadas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Un equipo fabricó precursores microestructurados mediante técnicas de haz de iones y sintetizó las muestras a 240–260 GPa. Cinco muestras mostraron temperaturas de inicio de 258–267 K; una alcanzó resistencia cero alrededor de 243 K. La señal persistió hasta la temperatura mínima medida, 2 K, y una muestra conservó el comportamiento durante más de 280 días."
+          },
+          {
+            "type": "paragraph",
+            "text": "Las mediciones de cuatro terminales redujeron la influencia de los contactos eléctricos. Los campos magnéticos de hasta 14 teslas desplazaron la transición hacia abajo. Los autores también examinaron explicaciones alternativas, como efectos de contacto o fluctuaciones de conductancia, y encontraron que no reproducían el conjunto de observaciones."
+          },
+          {
+            "type": "paragraph",
+            "text": "Los otros dos trabajos informaron inicios por encima de 270 K en fases relacionadas de La–Sc–H, con presiones entre 187 y 276 GPa. La coincidencia no significa que todas las muestras sean idénticas: la composición atómica exacta y la distribución de fases siguen siendo difíciles de medir dentro de la celda."
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Aplicaciones prácticas y beneficiarios",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "En el corto plazo, los beneficiarios son los laboratorios de materiales de alta presión, que disponen de procedimientos más reproducibles para fabricar y medir estos hidruros. La física de la materia condensada obtiene un sistema para estudiar superconductividad de alta temperatura y fenómenos magnéticos asociados."
+          },
+          {
+            "type": "paragraph",
+            "text": "Los diseñadores de materiales pueden usar los datos para buscar composiciones que necesiten menos presión. A más largo plazo, si surgieran fases estables en condiciones accesibles, podrían beneficiarse las redes eléctricas, los sistemas de almacenamiento magnético, la resonancia magnética, los aceleradores y ciertas plataformas de computación. Esa aplicación todavía no ha sido demostrada."
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Limitaciones, riesgos e interrogantes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La presión mínima informada equivale aproximadamente a 1,8 millones de atmósferas. Las muestras son microscópicas y no pueden convertirse actualmente en cables, películas extensas o componentes industriales. Mantener la presión requiere equipos especializados y limita las técnicas disponibles para identificar la estructura cristalina exacta."
+          },
+          {
+            "type": "paragraph",
+            "text": "También permanecen preguntas sobre la composición responsable de la mejor transición, el papel preciso del escandio y el origen de las oscilaciones magnéticas. La resistencia cero es una evidencia muy fuerte, pero la caracterización magnética completa sigue siendo difícil en volúmenes tan pequeños."
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Perspectivas futuras y nuevas oportunidades",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El siguiente objetivo no es únicamente subir la temperatura crítica, sino reducir drásticamente la presión necesaria. Los cálculos de estructura electrónica pueden ayudar a identificar combinaciones que imiten la red rica en hidrógeno sin exigir compresión extrema."
+          },
+          {
+            "type": "paragraph",
+            "text": "También se estudiarán rutas de síntesis capaces de conservar fases metaestables al liberar presión, materiales laminados o interfaces que produzcan efectos equivalentes y mediciones magnéticas más directas. Cada posibilidad deberá comprobarse experimentalmente; no puede inferirse del récord actual que un superconductor ambiental esté próximo a comercializarse."
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Reflexión magistral y motivación para seguir aprendiendo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Este resultado enseña una distinción esencial de la ciencia: demostrar que un fenómeno es físicamente posible no equivale a convertirlo en una tecnología cotidiana. La primera conquista fue térmica; la barrera pendiente es mecánica y material."
+          },
+          {
+            "type": "paragraph",
+            "text": "El desafío para quien continúa aprendiendo es preguntarse: ¿qué características de la estructura bajo presión producen los pares electrónicos y cuáles podrían conservarse sin la celda de diamante? Esa pregunta conecta física cuántica, química, ciencia de materiales e ingeniería."
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Respaldo científico y documental",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los tres artículos primarios fueron publicados en *Nature* el 16 de diciembre de 2026: “Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H”, DOI 10.1038/s41586-026-11367-w; “Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H”, DOI 10.1038/s41586-026-11438-7; y “Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H”, DOI 10.1038/s41586-026-11437-z."
+          },
+          {
+            "type": "paragraph",
+            "text": "Entre los responsables figuran Feng Du, Chunyu Mark Guo, Viktor S. Minkov y colaboradores; Yinggang Song, Chuanheng Ma, Yanming Ma y colaboradores; y X. Wu y colaboradores. Las instituciones participantes incluyen centros de investigación de Alemania, China y otros países. La financiación específica consta en cada artículo primario y no se resume aquí para evitar atribuciones incompletas."
+          },
+          {
+            "type": "paragraph",
+            "text": "La fecha científica y la fecha de difusión coinciden con el boletín: 16 de diciembre de 2026. El estado de autenticación es AUTENTICADA. La evidencia incluye síntesis experimental, transporte eléctrico, resistencia cero, respuesta a campos magnéticos, repetición en varias muestras y convergencia de equipos independientes. La discrepancia histórica sobre reproducibilidad se reduce, pero no desaparecen las limitaciones estructurales y de presión."
+          }
+        ]
+      }
+    ],
+    "text": "1. Descubrimiento y despertar de la curiosidad\n\n¿Qué ocurriría si un material pudiera conducir electricidad sin perder energía cerca de la temperatura a la que se congela el agua? Durante décadas, esa posibilidad pareció reservada a superconductores muy fríos. Ahora, tres equipos han presentado evidencias independientes de superconductividad en compuestos de lantano, escandio e hidrógeno cerca de 270 kelvin, aproximadamente 0 °C.\n\nEl resultado es extraordinario, pero tiene una condición decisiva: solo aparece cuando la muestra está comprimida entre diamantes a presiones de 187 a 276 gigapascales. Es una evidencia de laboratorio bajo presión extrema, no un cable listo para transportar electricidad.\n\n2. Contexto y conocimientos fundamentales\n\nLa resistencia eléctrica es la oposición que encuentra una corriente al atravesar un material. Esa resistencia transforma parte de la energía en calor. Un superconductor entra, por debajo de una temperatura crítica, en un estado donde su resistencia eléctrica cae hasta un valor indistinguible de cero y puede expulsar o modificar el paso de campos magnéticos.\n\nEn los superconductores convencionales, los electrones forman pares coordinados gracias a vibraciones de la red atómica. Los materiales ricos en hidrógeno son candidatos atractivos porque el hidrógeno es muy ligero y puede vibrar con frecuencias altas. El problema es que muchos de esos compuestos solo permanecen estables bajo presiones enormes.\n\n3. Importancia y trascendencia\n\nLa superconductividad sin pérdidas podría transformar redes eléctricas, imanes médicos, aceleradores, transporte y computación. Sin embargo, la mayoría de los materiales conocidos exige temperaturas criogénicas que encarecen su funcionamiento.\n\nElevar la temperatura crítica hasta alrededor de 270 kelvin elimina una barrera térmica dentro del experimento. El hallazgo demuestra que la física necesaria para alcanzar temperaturas cercanas a 0 °C es posible y reproducible en un sistema rico en hidrógeno. No elimina la barrera de la presión, que por ahora es mucho más difícil de resolver.\n\n4. Explicación del descubrimiento o innovación\n\nLos investigadores comprimieron precursores de lantano y escandio junto con hidrógeno en celdas de yunque de diamante, dispositivos que concentran fuerzas enormes sobre una muestra microscópica. Después calentaron el material para formar hidruros de lantano, escandio e hidrógeno.\n\nAl enfriar las muestras, la resistencia cayó abruptamente. En uno de los trabajos, la transición comenzó entre 258 y 267 kelvin y la resistencia llegó a cero hasta 243 kelvin. Al aplicar campos magnéticos, la transición se desplazó hacia temperaturas menores, una respuesta característica de un superconductor. También aparecieron señales compatibles con anclaje de vórtices magnéticos y posibles interferencias entre caminos superconductores.\n\nLa importancia metodológica reside en que tres grupos obtuvieron resultados convergentes con preparaciones y mediciones independientes. Esa convergencia responde a controversias anteriores sobre la reproducibilidad de los hidruros a presión extrema.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nComo analogía didáctica, imagine una carretera donde los vehículos pierden velocidad al chocar continuamente con obstáculos. Esa sería la conducción con resistencia. En el estado superconductor, los electrones se coordinan y avanzan como parejas dentro de un carril colectivo que evita esas pérdidas.\n\nLa presión extrema puede compararse con obligar a piezas moleculares a ocupar una habitación diminuta. Al acercarlas tanto, aparecen estructuras y propiedades que no existen a presión normal. Cuando se libera la presión, la habitación vuelve a expandirse y la fase superconductora deja de ser estable.\n\n6. Análisis comparativo: antes y después\n\nAspecto | Situación anterior | Aporte del 16/12/2026\nTemperatura | Superconductividad de hidruros próxima a temperatura ambiente, pero con resultados discutidos | Tres trabajos aportan evidencias convergentes cerca o por encima de 270 K\nResistencia | Caídas pronunciadas que requerían mayor comprobación | Resistencia cero, desplazamiento con campo magnético y estabilidad prolongada\nReproducibilidad | Dificultad para repetir fases microscópicas bajo presión | Varias muestras y equipos independientes obtienen resultados compatibles\nAplicación | Materiales confinados a celdas de diamante | Continúan confinados a 187–276 GPa; no hay aplicación práctica inmediata\n\nEl avance mejora sobre todo la confianza experimental. El “después” no es una red eléctrica superconductora: es una base científica más sólida para buscar materiales que conserven propiedades semejantes a presiones mucho menores.\n\n7. Metodología y evidencias verificadas\n\nUn equipo fabricó precursores microestructurados mediante técnicas de haz de iones y sintetizó las muestras a 240–260 GPa. Cinco muestras mostraron temperaturas de inicio de 258–267 K; una alcanzó resistencia cero alrededor de 243 K. La señal persistió hasta la temperatura mínima medida, 2 K, y una muestra conservó el comportamiento durante más de 280 días.\n\nLas mediciones de cuatro terminales redujeron la influencia de los contactos eléctricos. Los campos magnéticos de hasta 14 teslas desplazaron la transición hacia abajo. Los autores también examinaron explicaciones alternativas, como efectos de contacto o fluctuaciones de conductancia, y encontraron que no reproducían el conjunto de observaciones.\n\nLos otros dos trabajos informaron inicios por encima de 270 K en fases relacionadas de La–Sc–H, con presiones entre 187 y 276 GPa. La coincidencia no significa que todas las muestras sean idénticas: la composición atómica exacta y la distribución de fases siguen siendo difíciles de medir dentro de la celda.\n\n8. Aplicaciones prácticas y beneficiarios\n\nEn el corto plazo, los beneficiarios son los laboratorios de materiales de alta presión, que disponen de procedimientos más reproducibles para fabricar y medir estos hidruros. La física de la materia condensada obtiene un sistema para estudiar superconductividad de alta temperatura y fenómenos magnéticos asociados.\n\nLos diseñadores de materiales pueden usar los datos para buscar composiciones que necesiten menos presión. A más largo plazo, si surgieran fases estables en condiciones accesibles, podrían beneficiarse las redes eléctricas, los sistemas de almacenamiento magnético, la resonancia magnética, los aceleradores y ciertas plataformas de computación. Esa aplicación todavía no ha sido demostrada.\n\n9. Limitaciones, riesgos e interrogantes\n\nLa presión mínima informada equivale aproximadamente a 1,8 millones de atmósferas. Las muestras son microscópicas y no pueden convertirse actualmente en cables, películas extensas o componentes industriales. Mantener la presión requiere equipos especializados y limita las técnicas disponibles para identificar la estructura cristalina exacta.\n\nTambién permanecen preguntas sobre la composición responsable de la mejor transición, el papel preciso del escandio y el origen de las oscilaciones magnéticas. La resistencia cero es una evidencia muy fuerte, pero la caracterización magnética completa sigue siendo difícil en volúmenes tan pequeños.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nEl siguiente objetivo no es únicamente subir la temperatura crítica, sino reducir drásticamente la presión necesaria. Los cálculos de estructura electrónica pueden ayudar a identificar combinaciones que imiten la red rica en hidrógeno sin exigir compresión extrema.\n\nTambién se estudiarán rutas de síntesis capaces de conservar fases metaestables al liberar presión, materiales laminados o interfaces que produzcan efectos equivalentes y mediciones magnéticas más directas. Cada posibilidad deberá comprobarse experimentalmente; no puede inferirse del récord actual que un superconductor ambiental esté próximo a comercializarse.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nEste resultado enseña una distinción esencial de la ciencia: demostrar que un fenómeno es físicamente posible no equivale a convertirlo en una tecnología cotidiana. La primera conquista fue térmica; la barrera pendiente es mecánica y material.\n\nEl desafío para quien continúa aprendiendo es preguntarse: ¿qué características de la estructura bajo presión producen los pares electrónicos y cuáles podrían conservarse sin la celda de diamante? Esa pregunta conecta física cuántica, química, ciencia de materiales e ingeniería.\n\n12. Respaldo científico y documental\n\nLos tres artículos primarios fueron publicados en *Nature* el 16 de diciembre de 2026: “Evidence for superconductivity onset close to 270 K in pressurized ternary La–Sc–H”, DOI 10.1038/s41586-026-11367-w; “Evidence for superconductivity above 270 K in pressurized ternary La–Sc–H”, DOI 10.1038/s41586-026-11438-7; y “Evidence for superconductivity onset at about 270 K in pressurized ternary La–Sc–H”, DOI 10.1038/s41586-026-11437-z.\n\nEntre los responsables figuran Feng Du, Chunyu Mark Guo, Viktor S. Minkov y colaboradores; Yinggang Song, Chuanheng Ma, Yanming Ma y colaboradores; y X. Wu y colaboradores. Las instituciones participantes incluyen centros de investigación de Alemania, China y otros países. La financiación específica consta en cada artículo primario y no se resume aquí para evitar atribuciones incompletas.\n\nLa fecha científica y la fecha de difusión coinciden con el boletín: 16 de diciembre de 2026. El estado de autenticación es AUTENTICADA. La evidencia incluye síntesis experimental, transporte eléctrico, resistencia cero, respuesta a campos magnéticos, repetición en varias muestras y convergencia de equipos independientes. La discrepancia histórica sobre reproducibilidad se reduce, pero no desaparecen las limitaciones estructurales y de presión.",
+    "audio_script": "Imagina un cable que transporta electricidad sin perder energía, pero que solo funciona dentro de una prensa capaz de ejercer millones de atmósferas. Esa es la paradoja del avance publicado hoy. Tres equipos observaron superconductividad en hidruros de lantano, escandio e hidrógeno cerca de 270 kelvin, alrededor de cero grados Celsius.\n\nLa resistencia eléctrica convierte parte de la energía en calor. En un superconductor, los electrones forman un estado colectivo y la resistencia cae hasta un valor indistinguible de cero. Los materiales ricos en hidrógeno pueden alcanzar temperaturas críticas elevadas porque sus átomos ligeros vibran con gran rapidez. Sin embargo, la estructura solo se mantiene cuando la muestra está comprimida entre diamantes.\n\nLos investigadores fabricaron muestras microscópicas, las calentaron bajo presiones de 187 a 276 gigapascales y midieron su resistencia al enfriarlas. En uno de los estudios, la transición comenzó entre 258 y 267 kelvin y llegó a resistencia cero hasta 243 kelvin. Los campos magnéticos desplazaron la transición, tal como se espera en un superconductor, y una muestra conservó la señal durante más de 280 días. Otros dos equipos obtuvieron resultados compatibles por encima de 270 kelvin.\n\nLa analogía útil es una carretera. En un conductor normal, los electrones pierden energía al chocar con obstáculos. En el estado superconductor avanzan coordinadamente, como parejas dentro de un carril colectivo. La presión extrema, a su vez, obliga a los átomos a ocupar una habitación diminuta y crea una estructura que no existe a presión normal.\n\n¿Qué cambia? La comunidad dispone ahora de una demostración mucho más reproducible de superconductividad próxima a cero grados. ¿Qué no cambia? Todavía no existe un cable, una película industrial ni una red eléctrica basada en este material. La presión mínima equivale aproximadamente a 1,8 millones de atmósferas y las muestras son microscópicas.\n\nEl reto científico es comprender qué rasgos de la estructura comprimida producen el estado superconductor y cómo conservarlos con mucha menos presión. Los cálculos, nuevas composiciones y fases metaestables podrían orientar ese camino, pero deberán probarse experimentalmente.\n\nLa lección magistral es clara: demostrar que algo es posible no significa que ya sea práctico. Este avance conquista una frontera térmica y deja abierta una frontera mecánica. Seguir esa transición entre posibilidad física e ingeniería útil es una de las aventuras más interesantes de la ciencia de materiales.",
+    "feed_audio_script": "¿Puede un material conducir electricidad sin pérdidas cerca de cero grados Celsius? Tres equipos lo consiguieron en hidruros de lantano, escandio e hidrógeno y reforzaron una evidencia que durante años fue discutida. El récord es real, pero exige presiones de hasta millones de atmósferas. Descubre qué demostraron, por qué todavía no sirve para una red eléctrica y cuál es la nueva pregunta que abre para la ciencia de materiales.",
+    "images": [
+      {
+        "src": "assets/informes/2026-12-16/portada-superconductividad.png",
+        "caption": "Portada RAS original · síntesis conceptual de superconductividad en La–Sc–H bajo presión extrema.",
+        "role": "cover"
+      },
+      {
+        "src": "assets/informes/2026-12-16/esquema-superconductividad.svg",
+        "caption": "Visual didáctico RAS · secuencia experimental y evidencias que sustentan la interpretación superconductora.",
+        "role": "internal",
+        "section": 4
+      },
+      {
+        "src": "assets/informes/2026-12-16/cifras-superconductividad.svg",
+        "caption": "Cifras verificadas de los tres estudios y límite principal: la presión extrema.",
+        "role": "internal",
+        "section": 7
+      }
+    ],
+    "visual_status": "complete",
+    "visual_note": "Una portada RAS original y dos visuales internos originales; son representaciones didácticas y gráficos derivados de datos publicados, no fotografías experimentales.",
+    "note": "Informe normalizado al modelo aprobado de doce secciones; sin ficha duplicada, CTA ni coordinación interna dentro del cuerpo."
+  },
+  "categories": [
+    "Ciencia",
+    "Física",
+    "Superconductividad",
+    "Materiales"
+  ],
+  "seo": {
+    "title": "Superconductividad cerca de 0 °C bajo presión extrema",
+    "description": "Tres estudios independientes refuerzan la evidencia de superconductividad en hidruros La–Sc–H cerca de 270 K, todavía limitada a presiones extremas.",
+    "keywords": [
+      "superconductividad",
+      "hidruros",
+      "lantano",
+      "escandio",
+      "alta presión",
+      "Nature"
+    ]
+  },
+  "qa": {
+    "schema": "RAS-EDITION-1.0",
+    "report_model": "RAS-IA-MODELO-2.0",
+    "report_sections": 12,
+    "report_normalized": true,
+    "bulletin_news": 10,
+    "body_average_characters": 663.9,
+    "duplicate_reference": "2026-12-15",
+    "integrity": "verified",
+    "audio_script": true,
+    "feed_audio_script": true
+  },
+  "social": {
+    "path": "share/2026-12-16/",
+    "image": "assets/informes/2026-12-16/social-card.png",
+    "version": 1,
+    "status": "ready"
+  }
+}
