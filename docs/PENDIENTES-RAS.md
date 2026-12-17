@@ -40,30 +40,6 @@ Este audio corresponde al tercer escenario de RAS-AUDIO-01:
 - Informe publicado en Blog: audio-resumen;
 - **Complemento ex GPT: audio-resumen didáctico posterior al Informe generado por el usuario**.
 
-## Migración integral histórica a RAS-IA-MODELO-2.0
+## Historial de tareas concluidas
 
-**Estado:** OBLIGATORIA — EN PROCESO.
-
-**Modelo aprobado:** RAS-IA-MODELO-2.0, 16/12/2026.
-
-**Caso patrón validado por usuario:** Informe Ampliatorio del 02/12/2026, incluyendo:
-- 12 secciones uniformes;
-- narrativa didáctica y especializada;
-- visuales adecuados;
-- exposición magistral en audio;
-- solicitud externa desde Blog hacia ChatGPT/OpenAI;
-- acción “Ampliar otra noticia” reutilizando el Boletín ya cargado;
-- acción “Escuchar exposición magistral”.
-
-**Alcance obligatorio:**
-1. Reprocesar todos los Informes históricos que todavía usen el modelo anterior de 10 secciones.
-2. No considerar homologado un Informe histórico hasta que cumpla RAS-IA-MODELO-2.0 en texto, estructura, visuales, audio y continuidad.
-3. Todo nuevo Informe diario debe nacer directamente en modelo 2.0.
-4. Todo Informe generado por un usuario desde el Blog hacia su propio ambiente ChatGPT/OpenAI debe usar el mismo modelo 2.0.
-5. El número de noticia se especifica una sola vez al inicio de la solicitud externa; las instrucciones posteriores usan “la noticia solicitada”.
-6. Al terminar un Informe externo, ofrecer dos acciones: “Ampliar otra noticia” y “Escuchar exposición magistral”.
-
-**Estado histórico al 16/12/2026:**
-- 02/12/2026: HOMOLOGADO RAS-IA-MODELO-2.0.
-- 01/12/2026 y 03/12/2026–15/12/2026: REQUIEREN REPROCESO A MODELO 2.0.
-
+- **16/12/2026 — Migración integral histórica a RAS-IA-MODELO-2.0: COMPLETADA.** Las ediciones del 01/12/2026 al 15/12/2026 quedaron homologadas al modelo 2.0 de 12 secciones; incluyen `report.model`, estructura de 12 secciones, texto equivalente, audio magistral, audio FEED, DOI y portada. El 02/12/2026 se conserva como caso patrón validado por el usuario.
