@@ -1,1 +1,301 @@
-{"date":"2026-12-13","state":"Publicado","featured_news":9,"bulletin":{"date":"2026-12-13","date_label":"Domingo, 13 de diciembre de 2026.","news":[{"n":1,"country":"China y Australia","title":"Crean un electrolito que se endurece ante impactos para proteger baterías","body":"Un equipo internacional desarrolló un electrolito líquido que cambia de estado ante un impacto intenso: en condiciones normales mantiene el transporte eficiente de iones y, bajo una carga súbita, aumenta su resistencia mecánica para proteger la celda. En una prueba con proyectil a 252,72 km/h, las baterías experimentales registraron la menor caída de voltaje y el menor aumento de temperatura frente a configuraciones líquidas y sólidas comparadas. Las celdas tipo bolsa conservaron estabilidad y el material superó 5.000 ciclos a una tasa de carga elevada. Es una demostración de laboratorio, todavía no una batería comercial. La respuesta fue reversible."},{"n":2,"country":"Ámbito mundial","title":"La diversificación de cultivos eleva el rendimiento sin ampliar la superficie agrícola","body":"Un metaanálisis mundial reunió 5.822 comparaciones procedentes de 747 estudios para medir cómo la diversificación de cultivos puede mejorar el rendimiento sin ampliar la superficie agrícola. En promedio, los cultivos intercalados aumentaron la producción 12% y las rotaciones 11%, aunque el resultado varió según clima, especie y manejo. Un modelo de aprendizaje automático estimó, bajo combinaciones favorables, incrementos óptimos de 18% en maíz, 34% en trigo y 38% en arroz. El trabajo no propone una receta universal: ofrece una base cuantitativa para elegir prácticas ajustadas a cada región y reducir el riesgo de depender de un solo cultivo."},{"n":3,"country":"Finlandia","title":"Aceleran músculos robóticos blandos combinando dos tipos de oscilación","body":"Investigadores combinaron dos formas de oscilación en un actuador blando movido por luz para que responda con rapidez sin perder eficiencia. El dispositivo híbrido siguió señales luminosas entre 1 y 13 hercios y alcanzó 14 movimientos por segundo; integrado en una pequeña embarcación robótica con alas, cuadruplicó la velocidad y redujo aproximadamente a la mitad el costo energético frente a una configuración convencional. Dos alas controladas de forma independiente permitieron programar maniobras. La prueba demuestra una estrategia de control para microrrobots y sistemas blandos; su uso fuera del laboratorio aún dependerá de durabilidad, escala y condiciones ambientales. El efecto surgió de una realimentación negativa."},{"n":4,"country":"Singapur","title":"Construyen microrrobots iontrónicos para tratar heridas intestinales","body":"Un equipo creó módulos iontrónicos diminutos capaces de liberar fármacos y aplicar estimulación eléctrica directamente en una herida. Cada unidad integra un gradiente de salinidad, un puente salino, una carga terapéutica y una válvula de ferrofluido accionada magnéticamente, lo que permite activar el tratamiento cuando se necesita. El sistema se evaluó primero en células y después en heridas de conejos y ratas, donde apoyó la cicatrización bajo condiciones experimentales. Es una plataforma preclínica: antes de emplearse en personas deberá demostrar seguridad, dosificación reproducible, biocompatibilidad y utilidad clínica frente a tratamientos estándar."},{"n":5,"country":"Corea del Sur","title":"Almacenan información invisible y reconfigurable en cargas superficiales","body":"El sistema ECLIPSE usa patrones de carga eléctrica superficial como soporte de información transparente, borrable y reconfigurable. Los investigadores demostraron 250 combinaciones, un lector triboeléctrico autoalimentado y un modelo de inteligencia artificial que identificó los patrones con 99,7% de precisión. También construyeron una demostración de fábrica inteligente, en la que las marcas pueden actualizarse sin tinta ni etiquetas visibles. La propuesta abre una vía para autenticación, trazabilidad e interfaces discretas; todavía debe probar su estabilidad a largo plazo, la resistencia a humedad y contaminación, y su integración económica en productos reales. El patrón persistió al menos 14 días."},{"n":6,"country":"China","title":"Una cámara de vapor ultradelgada disipa calor extremo en chips","body":"Una cámara de vapor de silicio de solo un milímetro de grosor logró disipar flujos de calor muy concentrados mediante una mecha interna jerárquica que distribuye el líquido y facilita su evaporación y retorno. El prototipo alcanzó un flujo térmico crítico de 672 vatios por centímetro cuadrado y una resistencia térmica de 1,57 kelvin por vatio, más del doble del rendimiento de cámaras de vapor de silicio usadas como referencia por los autores. La arquitectura está pensada para chips cada vez más potentes y compactos. Aún faltan pruebas de fabricación a escala, confiabilidad prolongada y desempeño dentro de dispositivos comerciales completos."},{"n":7,"country":"China","title":"Un catalizador de alta entropía acelera la depuración de agua","body":"Un catalizador de alta entropía distribuyó átomos aislados de hierro, cobalto, níquel, cobre y manganeso sobre carbono nitrogenado para activar persulfato y degradar contaminantes del agua. En laboratorio alcanzó una constante cinética de 0,629 por minuto, unas 45 veces la del catalizador de hierro usado como comparación, y favoreció casi por completo una ruta de transferencia electrónica. En un ensayo continuo trató alrededor de diez litros de agua con sulfametoxazol. El resultado muestra una vía prometedora para tratamiento avanzado, pero requiere evaluar costos, estabilidad, posibles liberaciones metálicas y mezclas reales de contaminantes."},{"n":8,"country":"China","title":"Una película metálica flexible supera un millón de ciclos de deformación","body":"Una película conductora formada por una capa de plata y otra de plata-molibdeno mantuvo su funcionamiento durante más de un millón de ciclos de estiramiento al 1%. La clave fue diseñar una frontera interna flexible que redistribuye la tensión y limita la formación de grietas, un problema habitual en metales muy conductores. El material trabajó en un intervalo de deformación de aproximadamente 0,7% a 5%, combinando buena conductividad con resistencia a la fatiga. La demostración puede beneficiar sensores portátiles y electrónica flexible, aunque faltan validaciones en dispositivos completos, exposición ambiental y procesos industriales de gran área."},{"n":9,"country":"Suiza","title":"Observan el movimiento de electrones en líquidos a escala de attosegundos","body":"Investigadores midieron por primera vez, con resolución de attosegundos, el recorrido de electrones que se separan y vuelven a colisionar dentro de líquidos y soluciones. Mediante interferometría óptica de dos colores obtuvieron pendientes temporales de 208 ± 55 attosegundos por electronvoltio en etanol y 124 ± 42 en agua; las simulaciones para agua dieron 125 ± 48. En soluciones salinas, una segunda estrategia independiente halló 113 ± 32. El artículo apareció en Nature el 9 de diciembre y fue difundido el día 13. La técnica abre una ventana para estudiar los instantes iniciales de reacciones químicas en su entorno líquido real. Un attosegundo equivale a 10⁻¹⁸ segundos."},{"n":10,"country":"Francia","title":"Relacionan el horario del movimiento diario con riesgos de salud","body":"Un análisis de 96.140 participantes del UK Biobank relacionó el horario cotidiano del movimiento con salud y supervivencia. Los acelerómetros registraron siete días de actividad y el seguimiento medio fue de 7,8 años, durante los cuales ocurrieron 4.047 muertes y 19.674 eventos de enfermedad. Añadir diez minutos de actividad en determinados periodos se asoció con reducciones pequeñas del riesgo, con razones de riesgo entre 0,98 y 0,99 según el intervalo y el desenlace. Es un estudio observacional: no demuestra que cambiar la hora del ejercicio cause el beneficio, pero ayuda a formular ensayos y recomendaciones temporales más precisas."}],"day_today":"El 13 de diciembre de 1972, Eugene Cernan y el geólogo Harrison Schmitt iniciaron la tercera exploración extravehicular del Apollo 17 en el valle lunar Taurus-Littrow. Durante 7 horas y 17 minutos recorrieron 11,6 kilómetros y recogieron 66 kilogramos de rocas; fue la última caminata lunar del programa Apollo.","quote":"“Si alguna vez hubo algo azul que pareciera frágil en el espacio, es la Tierra ahora mismo.” — Eugene Cernan, durante Apollo 17.","hashtags":"#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias","cta":"Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.","sources":[{"n":1,"text":"Nature Communications — equipos de Hefei University, University of Science and Technology of China y colaboradores — DOI 10.1038/s41467-026-80963-1 — investigación experimental."},{"n":2,"text":"Nature Communications — metaanálisis internacional de 747 estudios — DOI 10.1038/s41467-026-80236-x — síntesis cuantitativa y modelado."},{"n":3,"text":"Nature Communications — Tampere University y colaboradores — DOI 10.1038/s41467-026-80127-1 — prototipo experimental."},{"n":4,"text":"Nature Communications — National University of Singapore, University of Science and Technology of China y colaboradores — DOI 10.1038/s41467-026-80978-8 — validación celular y preclínica animal."},{"n":5,"text":"npj Flexible Electronics — Kyung Hee University y colaboradores — DOI 10.1038/s41528-026-00670-1 — demostración experimental."},{"n":6,"text":"Communications Engineering — Peking University — DOI 10.1038/s44172-026-00845-8 — prototipo térmico."},{"n":7,"text":"Nature Communications — Fudan University y colaboradores — DOI 10.1038/s41467-026-80567-9 — ensayos de laboratorio y flujo continuo."},{"n":8,"text":"Nature Communications — equipo de investigación en materiales de China — DOI 10.1038/s41467-026-80311-3 — prueba de fatiga mecánica."},{"n":9,"text":"Nature — ETH Zürich, Max Planck Institute, Technion y colaboradores — DOI 10.1038/s41586-026-11387-6 — experimento y simulación; artículo del 09/12, difusión del 13/12."},{"n":10,"text":"Communications Medicine — IARC-OMS y colaboradores — DOI 10.1038/s43856-026-02018-2 — estudio observacional de cohorte."}],"report_marker":"[[RAS_ENLACE_INFORME_DIA]]"},"report":{"status":"literal","n":9,"dossier_title":"Observan el movimiento de electrones en líquidos a escala de attosegundos","doi":"10.1038/s41586-026-11387-6","source_doc":"Attosecond interferometry of electron recollision in solutions","text":"1. Qué ocurrió\n\nEl equipo consiguió cronometrar cómo un paquete de ondas electrónicas se libera en un líquido por la acción de un campo láser y vuelve a encontrarse con la especie de la que salió. Ese retorno, llamado recolisión, produce radiación de armónicos altos. La fase y la intensidad de esa radiación conservan información sobre el tiempo de viaje del electrón. El avance fue extender una lectura con resolución de attosegundos a líquidos puros y soluciones acuosas, entornos densos donde la absorción, las colisiones y el desorden molecular habían dificultado esta medición.\n\n2. Por qué importa\n\nLos primeros pasos de la transferencia de carga, la fotoquímica, la catálisis y parte del daño inducido por radiación comienzan con movimiento electrónico ultrarrápido. Muchos procesos relevantes ocurren en agua o en disolventes, no en gases aislados. Poder observar esa escala temporal en líquidos acerca la instrumentación al entorno real de reacciones químicas y biológicas. No significa que ya pueda dirigirse una reacción a voluntad: proporciona una nueva forma de medir y poner a prueba modelos sobre cómo empieza.\n\n3. Qué cambia\n\nHasta ahora, la espectroscopia de armónicos altos había mostrado recolisión en líquidos, pero no había relacionado de manera directa la energía de los fotones emitidos con el tiempo de tránsito del electrón. El estudio aporta dos observables independientes: una interferometría activa, que controla dos colores de luz, y otra pasiva, que aprovecha la interferencia entre la emisión del soluto y la del disolvente. La concordancia entre experimento y cálculo en agua fortalece la interpretación temporal.\n\n4. Ejemplo sencillo\n\nImagine una pelota lanzada desde una plataforma y obligada por un viento oscilante a regresar. Si el viento cambia de forma conocida y se registra el instante y la energía con que la pelota vuelve, puede reconstruirse parte de su viaje. Aquí la “pelota” es un paquete de ondas electrónico, el “viento” es el campo láser y la señal de retorno es la luz de armónicos altos. La analogía ayuda a entender el principio, pero el electrón se comporta cuánticamente y no sigue una trayectoria clásica única.\n\n5. Metodología y cifras verificadas\n\nEn la vía activa, pulsos centrados en 1.800 nm se combinaron con un segundo armónico débil de 900 nm y se enfocaron sobre un chorro líquido plano. Al variar la fase entre ambos colores, el equipo siguió el desplazamiento de los máximos de armónicos pares con la energía emitida. Las pendientes medidas fueron 208 ± 55 as/eV en etanol y 124 ± 42 as/eV en agua; el cálculo ab initio para agua dio 125 ± 48 as/eV. En la vía pasiva, soluciones acuosas salinas produjeron mínimos de interferencia dependientes del soluto y de la concentración; de la fase relativa se obtuvo 113 ± 32 as/eV. Las cifras describen cómo varía el tiempo con la energía, no la duración total de una reacción.\n\n6. Grado de avance\n\nEs investigación fundamental revisada por pares y publicada en Nature. La medición se realizó en un montaje óptico especializado y se contrastó con simulaciones de primeros principios y cálculos de órbitas cuánticas. El método está demostrado en agua, etanol y soluciones salinas seleccionadas; no es todavía una herramienta rutinaria de laboratorio químico, ni un sensor clínico o industrial. Su madurez es la de una plataforma experimental avanzada.\n\n7. Beneficiarios potenciales\n\n- Química física: permite contrastar modelos de ionización, transporte y recombinación en fase líquida.\n- Catálisis y energía solar: puede ayudar a estudiar los pasos electrónicos iniciales de procesos fotocatalíticos, antes de optimizar materiales.\n- Biología y medicina radiológica: ofrece una vía de investigación para comprender etapas tempranas del daño por radiación en medios acuosos; no constituye un tratamiento.\n- Ciencia de materiales: facilita examinar transferencia de carga en interfaces y soluciones relevantes para dispositivos.\n- Formación científica: brinda un ejemplo verificable para explicar escalas temporales cuánticas sin presentar una ilustración como prueba experimental.\n\n8. Potencial futuro condicionado\n\nSi se amplía a más solutos, concentraciones e interfaces, la técnica podría mapear cómo el entorno molecular cambia el movimiento electrónico que precede a una reacción. Con mayor estabilidad instrumental y modelos más robustos, también podría comparar catalizadores o disolventes bajo condiciones controladas. Esas aplicaciones dependen de demostrar reproducibilidad entre laboratorios, separar señales superpuestas y vincular las observaciones electrónicas con productos químicos posteriores.\n\n9. Qué falta\n\nFalta comprobar la generalidad del método en mezclas complejas, líquidos biológicos e interfaces reales; cuantificar mejor cuánto dependen los resultados del modelo utilizado; y seguir la cadena desde el movimiento electrónico hasta cambios moleculares observables. También se requieren comparaciones independientes, calibraciones entre equipos y protocolos más accesibles. El estudio mide dinámica ultrarrápida: no demuestra por sí solo mejoras en catálisis, salud o tecnología.\n\n10. Respaldo documental\n\nArtículo primario: Angana Mondal, Nicolas Tancogne-Dejean, George Trenins, Sona Achotian, Meng Han, Tadas Balčiūnas, Zhong Yin, Angel Rubio, Mariana Rossi, Ofer Neufeld y Hans Jakob Wörner, “Attosecond interferometry of electron recollision in solutions”, Nature (2026).\nDOI: https://doi.org/10.1038/s41586-026-11387-6\nPublicación científica: 9 de diciembre de 2026.\nDifusión usada por RAS: 13 de diciembre de 2026, mediante Phys.org.\nInstituciones principales: ETH Zürich; Max Planck Institute for the Structure and Dynamics of Matter; DESY/Center for Free-Electron Laser Science; Ruhr University Bochum; Technion; University of Cambridge; Kansas State University; Tohoku University y colaboradores.\nFinanciamiento verificado: ETH Zürich; NCCR MUST/Fundación Nacional Suiza para la Ciencia; programa israelí de Ciencia y Tecnología Cuánticas; Alexander von Humboldt Foundation; U.S. Department of Energy (DE-FG02-86ER13491); ERC/Horizon Europe QUADYMM (101169761); JSPS KAKENHI JP25H00864.\nEstado del texto: artículo primario abierto y consultado.\nDiscrepancia temporal: no hay contradicción: el artículo se publicó el 9 de diciembre y la noticia de divulgación apareció el 13; RAS seleccionó la fecha de difusión D.\nLímite editorial: la portada y los esquemas RAS son visuales conceptuales, no imágenes del montaje ni evidencia experimental.","images":[{"src":"assets/informes/2026-12-13/portada-attosegundos.svg","caption":"Portada RAS original · dinámica electrónica ultrarrápida en líquidos.","role":"cover"},{"src":"assets/informes/2026-12-13/esquema-recolision.svg","caption":"Visual didáctico RAS · esquema conceptual de la recolisión electrónica.","role":"internal","section":3},{"src":"assets/informes/2026-12-13/cifras-attosegundos.svg","caption":"Visual didáctico RAS · cifras verificadas de las pendientes temporales.","role":"internal","section":5},{"src":"assets/informes/2026-12-13/aplicaciones-attosegundos.svg","caption":"Visual didáctico RAS · aplicaciones futuras condicionadas de la medición ultrarrápida.","role":"internal","section":8}],"visual_status":"RAS-original-regularized","visual_note":"Regularización visual RAS: cabecera representativa y visuales internos asociados a secciones relevantes.","note":"Normalizado: se eliminó la ficha duplicada de noticia destacada; el Blog la presenta en la subcabecera."},"categories":["Ciencia","Física","Química","Tecnología"],"seo":{"title":"Observan el movimiento de electrones en líquidos a escala de attosegundos","description":"Investigadores midieron por primera vez, con resolución de attosegundos, el recorrido de electrones que se separan y vuelven a colisionar dentro de líquido…","keywords":["attosegundos","electrones","líquidos","interferometría","Nature","física ultrarrápida"]}}
+{
+  "date": "2026-12-13",
+  "state": "Publicado",
+  "featured_news": 9,
+  "bulletin": {
+    "date": "2026-12-13",
+    "date_label": "Domingo, 13 de diciembre de 2026.",
+    "news": [
+      {
+        "n": 1,
+        "country": "China y Australia",
+        "title": "Crean un electrolito que se endurece ante impactos para proteger baterías",
+        "body": "Un equipo internacional desarrolló un electrolito líquido que cambia de estado ante un impacto intenso: en condiciones normales mantiene el transporte eficiente de iones y, bajo una carga súbita, aumenta su resistencia mecánica para proteger la celda. En una prueba con proyectil a 252,72 km/h, las baterías experimentales registraron la menor caída de voltaje y el menor aumento de temperatura frente a configuraciones líquidas y sólidas comparadas. Las celdas tipo bolsa conservaron estabilidad y el material superó 5.000 ciclos a una tasa de carga elevada. Es una demostración de laboratorio, todavía no una batería comercial. La respuesta fue reversible."
+      },
+      {
+        "n": 2,
+        "country": "Ámbito mundial",
+        "title": "La diversificación de cultivos eleva el rendimiento sin ampliar la superficie agrícola",
+        "body": "Un metaanálisis mundial reunió 5.822 comparaciones procedentes de 747 estudios para medir cómo la diversificación de cultivos puede mejorar el rendimiento sin ampliar la superficie agrícola. En promedio, los cultivos intercalados aumentaron la producción 12% y las rotaciones 11%, aunque el resultado varió según clima, especie y manejo. Un modelo de aprendizaje automático estimó, bajo combinaciones favorables, incrementos óptimos de 18% en maíz, 34% en trigo y 38% en arroz. El trabajo no propone una receta universal: ofrece una base cuantitativa para elegir prácticas ajustadas a cada región y reducir el riesgo de depender de un solo cultivo."
+      },
+      {
+        "n": 3,
+        "country": "Finlandia",
+        "title": "Aceleran músculos robóticos blandos combinando dos tipos de oscilación",
+        "body": "Investigadores combinaron dos formas de oscilación en un actuador blando movido por luz para que responda con rapidez sin perder eficiencia. El dispositivo híbrido siguió señales luminosas entre 1 y 13 hercios y alcanzó 14 movimientos por segundo; integrado en una pequeña embarcación robótica con alas, cuadruplicó la velocidad y redujo aproximadamente a la mitad el costo energético frente a una configuración convencional. Dos alas controladas de forma independiente permitieron programar maniobras. La prueba demuestra una estrategia de control para microrrobots y sistemas blandos; su uso fuera del laboratorio aún dependerá de durabilidad, escala y condiciones ambientales. El efecto surgió de una realimentación negativa."
+      },
+      {
+        "n": 4,
+        "country": "Singapur",
+        "title": "Construyen microrrobots iontrónicos para tratar heridas intestinales",
+        "body": "Un equipo creó módulos iontrónicos diminutos capaces de liberar fármacos y aplicar estimulación eléctrica directamente en una herida. Cada unidad integra un gradiente de salinidad, un puente salino, una carga terapéutica y una válvula de ferrofluido accionada magnéticamente, lo que permite activar el tratamiento cuando se necesita. El sistema se evaluó primero en células y después en heridas de conejos y ratas, donde apoyó la cicatrización bajo condiciones experimentales. Es una plataforma preclínica: antes de emplearse en personas deberá demostrar seguridad, dosificación reproducible, biocompatibilidad y utilidad clínica frente a tratamientos estándar."
+      },
+      {
+        "n": 5,
+        "country": "Corea del Sur",
+        "title": "Almacenan información invisible y reconfigurable en cargas superficiales",
+        "body": "El sistema ECLIPSE usa patrones de carga eléctrica superficial como soporte de información transparente, borrable y reconfigurable. Los investigadores demostraron 250 combinaciones, un lector triboeléctrico autoalimentado y un modelo de inteligencia artificial que identificó los patrones con 99,7% de precisión. También construyeron una demostración de fábrica inteligente, en la que las marcas pueden actualizarse sin tinta ni etiquetas visibles. La propuesta abre una vía para autenticación, trazabilidad e interfaces discretas; todavía debe probar su estabilidad a largo plazo, la resistencia a humedad y contaminación, y su integración económica en productos reales. El patrón persistió al menos 14 días."
+      },
+      {
+        "n": 6,
+        "country": "China",
+        "title": "Una cámara de vapor ultradelgada disipa calor extremo en chips",
+        "body": "Una cámara de vapor de silicio de solo un milímetro de grosor logró disipar flujos de calor muy concentrados mediante una mecha interna jerárquica que distribuye el líquido y facilita su evaporación y retorno. El prototipo alcanzó un flujo térmico crítico de 672 vatios por centímetro cuadrado y una resistencia térmica de 1,57 kelvin por vatio, más del doble del rendimiento de cámaras de vapor de silicio usadas como referencia por los autores. La arquitectura está pensada para chips cada vez más potentes y compactos. Aún faltan pruebas de fabricación a escala, confiabilidad prolongada y desempeño dentro de dispositivos comerciales completos."
+      },
+      {
+        "n": 7,
+        "country": "China",
+        "title": "Un catalizador de alta entropía acelera la depuración de agua",
+        "body": "Un catalizador de alta entropía distribuyó átomos aislados de hierro, cobalto, níquel, cobre y manganeso sobre carbono nitrogenado para activar persulfato y degradar contaminantes del agua. En laboratorio alcanzó una constante cinética de 0,629 por minuto, unas 45 veces la del catalizador de hierro usado como comparación, y favoreció casi por completo una ruta de transferencia electrónica. En un ensayo continuo trató alrededor de diez litros de agua con sulfametoxazol. El resultado muestra una vía prometedora para tratamiento avanzado, pero requiere evaluar costos, estabilidad, posibles liberaciones metálicas y mezclas reales de contaminantes."
+      },
+      {
+        "n": 8,
+        "country": "China",
+        "title": "Una película metálica flexible supera un millón de ciclos de deformación",
+        "body": "Una película conductora formada por una capa de plata y otra de plata-molibdeno mantuvo su funcionamiento durante más de un millón de ciclos de estiramiento al 1%. La clave fue diseñar una frontera interna flexible que redistribuye la tensión y limita la formación de grietas, un problema habitual en metales muy conductores. El material trabajó en un intervalo de deformación de aproximadamente 0,7% a 5%, combinando buena conductividad con resistencia a la fatiga. La demostración puede beneficiar sensores portátiles y electrónica flexible, aunque faltan validaciones en dispositivos completos, exposición ambiental y procesos industriales de gran área."
+      },
+      {
+        "n": 9,
+        "country": "Suiza",
+        "title": "Observan el movimiento de electrones en líquidos a escala de attosegundos",
+        "body": "Investigadores midieron por primera vez, con resolución de attosegundos, el recorrido de electrones que se separan y vuelven a colisionar dentro de líquidos y soluciones. Mediante interferometría óptica de dos colores obtuvieron pendientes temporales de 208 ± 55 attosegundos por electronvoltio en etanol y 124 ± 42 en agua; las simulaciones para agua dieron 125 ± 48. En soluciones salinas, una segunda estrategia independiente halló 113 ± 32. El artículo apareció en Nature el 9 de diciembre y fue difundido el día 13. La técnica abre una ventana para estudiar los instantes iniciales de reacciones químicas en su entorno líquido real. Un attosegundo equivale a 10⁻¹⁸ segundos."
+      },
+      {
+        "n": 10,
+        "country": "Francia",
+        "title": "Relacionan el horario del movimiento diario con riesgos de salud",
+        "body": "Un análisis de 96.140 participantes del UK Biobank relacionó el horario cotidiano del movimiento con salud y supervivencia. Los acelerómetros registraron siete días de actividad y el seguimiento medio fue de 7,8 años, durante los cuales ocurrieron 4.047 muertes y 19.674 eventos de enfermedad. Añadir diez minutos de actividad en determinados periodos se asoció con reducciones pequeñas del riesgo, con razones de riesgo entre 0,98 y 0,99 según el intervalo y el desenlace. Es un estudio observacional: no demuestra que cambiar la hora del ejercicio cause el beneficio, pero ayuda a formular ensayos y recomendaciones temporales más precisas."
+      }
+    ],
+    "day_today": "El 13 de diciembre de 1972, Eugene Cernan y el geólogo Harrison Schmitt iniciaron la tercera exploración extravehicular del Apollo 17 en el valle lunar Taurus-Littrow. Durante 7 horas y 17 minutos recorrieron 11,6 kilómetros y recogieron 66 kilogramos de rocas; fue la última caminata lunar del programa Apollo.",
+    "quote": "“Si alguna vez hubo algo azul que pareciera frágil en el espacio, es la Tierra ahora mismo.” — Eugene Cernan, durante Apollo 17.",
+    "hashtags": "#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias",
+    "cta": "Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.",
+    "sources": [
+      {
+        "n": 1,
+        "text": "Nature Communications — equipos de Hefei University, University of Science and Technology of China y colaboradores — DOI 10.1038/s41467-026-80963-1 — investigación experimental."
+      },
+      {
+        "n": 2,
+        "text": "Nature Communications — metaanálisis internacional de 747 estudios — DOI 10.1038/s41467-026-80236-x — síntesis cuantitativa y modelado."
+      },
+      {
+        "n": 3,
+        "text": "Nature Communications — Tampere University y colaboradores — DOI 10.1038/s41467-026-80127-1 — prototipo experimental."
+      },
+      {
+        "n": 4,
+        "text": "Nature Communications — National University of Singapore, University of Science and Technology of China y colaboradores — DOI 10.1038/s41467-026-80978-8 — validación celular y preclínica animal."
+      },
+      {
+        "n": 5,
+        "text": "npj Flexible Electronics — Kyung Hee University y colaboradores — DOI 10.1038/s41528-026-00670-1 — demostración experimental."
+      },
+      {
+        "n": 6,
+        "text": "Communications Engineering — Peking University — DOI 10.1038/s44172-026-00845-8 — prototipo térmico."
+      },
+      {
+        "n": 7,
+        "text": "Nature Communications — Fudan University y colaboradores — DOI 10.1038/s41467-026-80567-9 — ensayos de laboratorio y flujo continuo."
+      },
+      {
+        "n": 8,
+        "text": "Nature Communications — equipo de investigación en materiales de China — DOI 10.1038/s41467-026-80311-3 — prueba de fatiga mecánica."
+      },
+      {
+        "n": 9,
+        "text": "Nature — ETH Zürich, Max Planck Institute, Technion y colaboradores — DOI 10.1038/s41586-026-11387-6 — experimento y simulación; artículo del 09/12, difusión del 13/12."
+      },
+      {
+        "n": 10,
+        "text": "Communications Medicine — IARC-OMS y colaboradores — DOI 10.1038/s43856-026-02018-2 — estudio observacional de cohorte."
+      }
+    ],
+    "report_marker": "[[RAS_ENLACE_INFORME_DIA]]"
+  },
+  "report": {
+    "status": "homologado",
+    "n": 9,
+    "dossier_title": "Observan el movimiento de electrones en líquidos a escala de attosegundos",
+    "doi": "10.1038/s41586-026-11387-6",
+    "source_doc": "Attosecond interferometry of electron recollision in solutions",
+    "text": "1. Descubrimiento y despertar de la curiosidad\n\nEl equipo consiguió cronometrar cómo un paquete de ondas electrónicas se libera en un líquido por la acción de un campo láser y vuelve a encontrarse con la especie de la que salió. Ese retorno, llamado recolisión, produce radiación de armónicos altos.\n\n2. Contexto y conocimientos fundamentales\n\nPara situar el tema, partamos de la noticia original del Boletín RAS: Investigadores midieron por primera vez, con resolución de attosegundos, el recorrido de electrones que se separan y vuelven a colisionar dentro de líquidos y soluciones. Mediante interferometría óptica de dos colores obtuvieron pendientes temporales de 208 ± 55 attosegundos por electronvoltio en etanol y 124 ± 42 en agua; las simulaciones para agua dieron 125 ± 48. En soluciones salinas, una segunda estrategia independiente halló 113 ± 32. El artículo apareció en Nature el 9 de diciembre y fue difundido el día 13. La técnica abre una ventana para estudiar los instantes iniciales de reacciones químicas en su entorno líquido real. Un attosegundo equivale a 10⁻¹⁸ segundos.\n\n3. Importancia y trascendencia\n\nLos primeros pasos de la transferencia de carga, la fotoquímica, la catálisis y parte del daño inducido por radiación comienzan con movimiento electrónico ultrarrápido. Muchos procesos relevantes ocurren en agua o en disolventes, no en gases aislados. Poder observar esa escala temporal en líquidos acerca la instrumentación al entorno real de reacciones químicas y biológicas. No significa que ya pueda dirigirse una reacción a voluntad: proporciona una nueva forma de medir y poner a prueba modelos sobre cómo empieza.\n\n4. Explicación del descubrimiento o innovación\n\nLa fase y la intensidad de esa radiación conservan información sobre el tiempo de viaje del electrón. El avance fue extender una lectura con resolución de attosegundos a líquidos puros y soluciones acuosas, entornos densos donde la absorción, las colisiones y el desorden molecular habían dificultado esta medición.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nImagine una pelota lanzada desde una plataforma y obligada por un viento oscilante a regresar. Si el viento cambia de forma conocida y se registra el instante y la energía con que la pelota vuelve, puede reconstruirse parte de su viaje. Aquí la “pelota” es un paquete de ondas electrónico, el “viento” es el campo láser y la señal de retorno es la luz de armónicos altos. La analogía ayuda a entender el principio, pero el electrón se comporta cuánticamente y no sigue una trayectoria clásica única.\n\n6. Análisis comparativo: antes y después\n\nHasta ahora, la espectroscopia de armónicos altos había mostrado recolisión en líquidos, pero no había relacionado de manera directa la energía de los fotones emitidos con el tiempo de tránsito del electrón. El estudio aporta dos observables independientes: una interferometría activa, que controla dos colores de luz, y otra pasiva, que aprovecha la interferencia entre la emisión del soluto y la del disolvente. La concordancia entre experimento y cálculo en agua fortalece la interpretación temporal.\n\n7. Metodología y evidencias verificadas\n\nEn la vía activa, pulsos centrados en 1.800 nm se combinaron con un segundo armónico débil de 900 nm y se enfocaron sobre un chorro líquido plano. Al variar la fase entre ambos colores, el equipo siguió el desplazamiento de los máximos de armónicos pares con la energía emitida. Las pendientes medidas fueron 208 ± 55 as/eV en etanol y 124 ± 42 as/eV en agua; el cálculo ab initio para agua dio 125 ± 48 as/eV. En la vía pasiva, soluciones acuosas salinas produjeron mínimos de interferencia dependientes del soluto y de la concentración; de la fase relativa se obtuvo 113 ± 32 as/eV. Las cifras describen cómo varía el tiempo con la energía, no la duración total de una reacción.\n\nEs investigación fundamental revisada por pares y publicada en Nature. La medición se realizó en un montaje óptico especializado y se contrastó con simulaciones de primeros principios y cálculos de órbitas cuánticas. El método está demostrado en agua, etanol y soluciones salinas seleccionadas; no es todavía una herramienta rutinaria de laboratorio químico, ni un sensor clínico o industrial. Su madurez es la de una plataforma experimental avanzada.\n\n8. Aplicaciones prácticas y beneficiarios\n\n- Química física: permite contrastar modelos de ionización, transporte y recombinación en fase líquida. - Catálisis y energía solar: puede ayudar a estudiar los pasos electrónicos iniciales de procesos fotocatalíticos, antes de optimizar materiales. - Biología y medicina radiológica: ofrece una vía de investigación para comprender etapas tempranas del daño por radiación en medios acuosos; no constituye un tratamiento. - Ciencia de materiales: facilita examinar transferencia de carga en interfaces y soluciones relevantes para dispositivos. - Formación científica: brinda un ejemplo verificable para explicar escalas temporales cuánticas sin presentar una ilustración como prueba experimental.\n\n9. Limitaciones, riesgos e interrogantes\n\nFalta comprobar la generalidad del método en mezclas complejas, líquidos biológicos e interfaces reales; cuantificar mejor cuánto dependen los resultados del modelo utilizado; y seguir la cadena desde el movimiento electrónico hasta cambios moleculares observables. También se requieren comparaciones independientes, calibraciones entre equipos y protocolos más accesibles. El estudio mide dinámica ultrarrápida: no demuestra por sí solo mejoras en catálisis, salud o tecnología.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nSi se amplía a más solutos, concentraciones e interfaces, la técnica podría mapear cómo el entorno molecular cambia el movimiento electrónico que precede a una reacción. Con mayor estabilidad instrumental y modelos más robustos, también podría comparar catalizadores o disolventes bajo condiciones controladas. Esas aplicaciones dependen de demostrar reproducibilidad entre laboratorios, separar señales superpuestas y vincular las observaciones electrónicas con productos químicos posteriores.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nLa idea central de este Informe es aprender a distinguir entre lo que la evidencia ya permite afirmar y lo que todavía requiere comprobación. En **Observan el movimiento de electrones en líquidos a escala de attosegundos**, comprender el alcance real del hallazgo es tan importante como reconocer sus posibilidades. La mejor continuación es contrastar las evidencias con las preguntas abiertas y usar ese conocimiento como punto de partida para seguir aprendiendo.\n\n12. Respaldo científico y documental\n\nArtículo primario: Angana Mondal, Nicolas Tancogne-Dejean, George Trenins, Sona Achotian, Meng Han, Tadas Balčiūnas, Zhong Yin, Angel Rubio, Mariana Rossi, Ofer Neufeld y Hans Jakob Wörner, “Attosecond interferometry of electron recollision in solutions”, Nature (2026). DOI: https://doi.org/10.1038/s41586-026-11387-6 Publicación científica: 9 de diciembre de 2026. Difusión usada por RAS: 13 de diciembre de 2026, mediante Phys.org. Instituciones principales: ETH Zürich; Max Planck Institute for the Structure and Dynamics of Matter; DESY/Center for Free-Electron Laser Science; Ruhr University Bochum; Technion; University of Cambridge; Kansas State University; Tohoku University y colaboradores. Financiamiento verificado: ETH Zürich; NCCR MUST/Fundación Nacional Suiza para la Ciencia; programa israelí de Ciencia y Tecnología Cuánticas; Alexander von Humboldt Foundation; U.S. Department of Energy (DE-FG02-86ER13491); ERC/Horizon Europe QUADYMM (101169761); JSPS KAKENHI JP25H00864. Estado del texto: artículo primario abierto y consultado. Discrepancia temporal: no hay contradicción: el artículo se publicó el 9 de diciembre y la noticia de divulgación apareció el 13; RAS seleccionó la fecha de difusión D. Límite editorial: la portada y los esquemas RAS son visuales conceptuales, no imágenes del montaje ni evidencia experimental.",
+    "images": [
+      {
+        "src": "assets/informes/2026-12-13/portada-attosegundos.svg",
+        "caption": "Portada RAS original · dinámica electrónica ultrarrápida en líquidos.",
+        "role": "cover"
+      },
+      {
+        "src": "assets/informes/2026-12-13/esquema-recolision.svg",
+        "caption": "Visual didáctico RAS · esquema conceptual de la recolisión electrónica.",
+        "role": "internal",
+        "section": 6
+      },
+      {
+        "src": "assets/informes/2026-12-13/cifras-attosegundos.svg",
+        "caption": "Visual didáctico RAS · cifras verificadas de las pendientes temporales.",
+        "role": "internal",
+        "section": 7
+      },
+      {
+        "src": "assets/informes/2026-12-13/aplicaciones-attosegundos.svg",
+        "caption": "Visual didáctico RAS · aplicaciones futuras condicionadas de la medición ultrarrápida.",
+        "role": "internal",
+        "section": 10
+      }
+    ],
+    "visual_status": "RAS-original-regularized",
+    "visual_note": "Regularización visual RAS: cabecera representativa y visuales internos asociados a secciones relevantes.",
+    "note": "Homologado a RAS-IA-MODELO-2.0 el 16/12/2026. Contenido histórico reorganizado en 12 secciones, conservando evidencia, fuentes, DOI, visuales y relación con el Boletín original.",
+    "model": "RAS-IA-MODELO-2.0",
+    "sections": [
+      {
+        "n": 1,
+        "title": "Descubrimiento y despertar de la curiosidad",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El equipo consiguió cronometrar cómo un paquete de ondas electrónicas se libera en un líquido por la acción de un campo láser y vuelve a encontrarse con la especie de la que salió. Ese retorno, llamado recolisión, produce radiación de armónicos altos."
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Contexto y conocimientos fundamentales",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Para situar el tema, partamos de la noticia original del Boletín RAS: Investigadores midieron por primera vez, con resolución de attosegundos, el recorrido de electrones que se separan y vuelven a colisionar dentro de líquidos y soluciones. Mediante interferometría óptica de dos colores obtuvieron pendientes temporales de 208 ± 55 attosegundos por electronvoltio en etanol y 124 ± 42 en agua; las simulaciones para agua dieron 125 ± 48. En soluciones salinas, una segunda estrategia independiente halló 113 ± 32. El artículo apareció en Nature el 9 de diciembre y fue difundido el día 13. La técnica abre una ventana para estudiar los instantes iniciales de reacciones químicas en su entorno líquido real. Un attosegundo equivale a 10⁻¹⁸ segundos."
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Importancia y trascendencia",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los primeros pasos de la transferencia de carga, la fotoquímica, la catálisis y parte del daño inducido por radiación comienzan con movimiento electrónico ultrarrápido. Muchos procesos relevantes ocurren en agua o en disolventes, no en gases aislados. Poder observar esa escala temporal en líquidos acerca la instrumentación al entorno real de reacciones químicas y biológicas. No significa que ya pueda dirigirse una reacción a voluntad: proporciona una nueva forma de medir y poner a prueba modelos sobre cómo empieza."
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Explicación del descubrimiento o innovación",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La fase y la intensidad de esa radiación conservan información sobre el tiempo de viaje del electrón. El avance fue extender una lectura con resolución de attosegundos a líquidos puros y soluciones acuosas, entornos densos donde la absorción, las colisiones y el desorden molecular habían dificultado esta medición."
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Analogías, ejemplos e ilustraciones didácticas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Imagine una pelota lanzada desde una plataforma y obligada por un viento oscilante a regresar. Si el viento cambia de forma conocida y se registra el instante y la energía con que la pelota vuelve, puede reconstruirse parte de su viaje. Aquí la “pelota” es un paquete de ondas electrónico, el “viento” es el campo láser y la señal de retorno es la luz de armónicos altos. La analogía ayuda a entender el principio, pero el electrón se comporta cuánticamente y no sigue una trayectoria clásica única."
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Análisis comparativo: antes y después",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Hasta ahora, la espectroscopia de armónicos altos había mostrado recolisión en líquidos, pero no había relacionado de manera directa la energía de los fotones emitidos con el tiempo de tránsito del electrón. El estudio aporta dos observables independientes: una interferometría activa, que controla dos colores de luz, y otra pasiva, que aprovecha la interferencia entre la emisión del soluto y la del disolvente. La concordancia entre experimento y cálculo en agua fortalece la interpretación temporal."
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Metodología y evidencias verificadas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "En la vía activa, pulsos centrados en 1.800 nm se combinaron con un segundo armónico débil de 900 nm y se enfocaron sobre un chorro líquido plano. Al variar la fase entre ambos colores, el equipo siguió el desplazamiento de los máximos de armónicos pares con la energía emitida. Las pendientes medidas fueron 208 ± 55 as/eV en etanol y 124 ± 42 as/eV en agua; el cálculo ab initio para agua dio 125 ± 48 as/eV. En la vía pasiva, soluciones acuosas salinas produjeron mínimos de interferencia dependientes del soluto y de la concentración; de la fase relativa se obtuvo 113 ± 32 as/eV. Las cifras describen cómo varía el tiempo con la energía, no la duración total de una reacción."
+          },
+          {
+            "type": "paragraph",
+            "text": "Es investigación fundamental revisada por pares y publicada en Nature. La medición se realizó en un montaje óptico especializado y se contrastó con simulaciones de primeros principios y cálculos de órbitas cuánticas. El método está demostrado en agua, etanol y soluciones salinas seleccionadas; no es todavía una herramienta rutinaria de laboratorio químico, ni un sensor clínico o industrial. Su madurez es la de una plataforma experimental avanzada."
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Aplicaciones prácticas y beneficiarios",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "- Química física: permite contrastar modelos de ionización, transporte y recombinación en fase líquida. - Catálisis y energía solar: puede ayudar a estudiar los pasos electrónicos iniciales de procesos fotocatalíticos, antes de optimizar materiales. - Biología y medicina radiológica: ofrece una vía de investigación para comprender etapas tempranas del daño por radiación en medios acuosos; no constituye un tratamiento. - Ciencia de materiales: facilita examinar transferencia de carga en interfaces y soluciones relevantes para dispositivos. - Formación científica: brinda un ejemplo verificable para explicar escalas temporales cuánticas sin presentar una ilustración como prueba experimental."
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Limitaciones, riesgos e interrogantes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Falta comprobar la generalidad del método en mezclas complejas, líquidos biológicos e interfaces reales; cuantificar mejor cuánto dependen los resultados del modelo utilizado; y seguir la cadena desde el movimiento electrónico hasta cambios moleculares observables. También se requieren comparaciones independientes, calibraciones entre equipos y protocolos más accesibles. El estudio mide dinámica ultrarrápida: no demuestra por sí solo mejoras en catálisis, salud o tecnología."
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Perspectivas futuras y nuevas oportunidades",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Si se amplía a más solutos, concentraciones e interfaces, la técnica podría mapear cómo el entorno molecular cambia el movimiento electrónico que precede a una reacción. Con mayor estabilidad instrumental y modelos más robustos, también podría comparar catalizadores o disolventes bajo condiciones controladas. Esas aplicaciones dependen de demostrar reproducibilidad entre laboratorios, separar señales superpuestas y vincular las observaciones electrónicas con productos químicos posteriores."
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Reflexión magistral y motivación para seguir aprendiendo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La idea central de este Informe es aprender a distinguir entre lo que la evidencia ya permite afirmar y lo que todavía requiere comprobación. En **Observan el movimiento de electrones en líquidos a escala de attosegundos**, comprender el alcance real del hallazgo es tan importante como reconocer sus posibilidades. La mejor continuación es contrastar las evidencias con las preguntas abiertas y usar ese conocimiento como punto de partida para seguir aprendiendo."
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Respaldo científico y documental",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Artículo primario: Angana Mondal, Nicolas Tancogne-Dejean, George Trenins, Sona Achotian, Meng Han, Tadas Balčiūnas, Zhong Yin, Angel Rubio, Mariana Rossi, Ofer Neufeld y Hans Jakob Wörner, “Attosecond interferometry of electron recollision in solutions”, Nature (2026). DOI: https://doi.org/10.1038/s41586-026-11387-6 Publicación científica: 9 de diciembre de 2026. Difusión usada por RAS: 13 de diciembre de 2026, mediante Phys.org. Instituciones principales: ETH Zürich; Max Planck Institute for the Structure and Dynamics of Matter; DESY/Center for Free-Electron Laser Science; Ruhr University Bochum; Technion; University of Cambridge; Kansas State University; Tohoku University y colaboradores. Financiamiento verificado: ETH Zürich; NCCR MUST/Fundación Nacional Suiza para la Ciencia; programa israelí de Ciencia y Tecnología Cuánticas; Alexander von Humboldt Foundation; U.S. Department of Energy (DE-FG02-86ER13491); ERC/Horizon Europe QUADYMM (101169761); JSPS KAKENHI JP25H00864. Estado del texto: artículo primario abierto y consultado. Discrepancia temporal: no hay contradicción: el artículo se publicó el 9 de diciembre y la noticia de divulgación apareció el 13; RAS seleccionó la fecha de difusión D. Límite editorial: la portada y los esquemas RAS son visuales conceptuales, no imágenes del montaje ni evidencia experimental."
+          }
+        ]
+      }
+    ],
+    "audio_script": "¿Qué hace especialmente interesante el tema de Observan el movimiento de electrones en líquidos a escala de attosegundos?\n\nEl equipo consiguió cronometrar cómo un paquete de ondas electrónicas se libera en un líquido por la acción de un campo láser y vuelve a encontrarse con la especie de la que salió. Ese retorno, llamado recolisión, produce radiación de armónicos altos.\n\nPara comprender su importancia, conviene quedarnos con esta idea: Los primeros pasos de la transferencia de carga, la fotoquímica, la catálisis y parte del daño inducido por radiación comienzan con movimiento electrónico ultrarrápido. Muchos procesos relevantes ocurren en agua o en disolventes, no en gases aislados. Poder observar esa escala temporal en líquidos acerca la instrumentación al entorno real de reacciones químicas y biológicas. No significa que ya pueda dirigirse una reacción a voluntad: proporciona una nueva forma de medir y poner a prueba modelos sobre cómo empieza.\n\nVeámoslo con una explicación sencilla. Imagine una pelota lanzada desde una plataforma y obligada por un viento oscilante a regresar. Si el viento cambia de forma conocida y se registra el instante y la energía con que la pelota vuelve, puede reconstruirse parte de su viaje. Aquí la “pelota” es un paquete de ondas electrónico, el “viento” es el campo láser y la señal de retorno es la luz de armónicos altos. La analogía ayuda a entender el principio, pero el electrón se comporta cuánticamente y no sigue una trayectoria clásica única.\n\nLa evidencia disponible se apoya en metodología y resultados concretos. En la vía activa, pulsos centrados en 1.800 nm se combinaron con un segundo armónico débil de 900 nm y se enfocaron sobre un chorro líquido plano. Al variar la fase entre ambos colores, el equipo siguió el desplazamiento de los máximos de armónicos pares con la energía emitida. Las pendientes medidas fueron 208 ± 55 as/eV en etanol y 124 ± 42 as/eV en agua; el cálculo ab initio para agua dio 125 ± 48 as/eV. En la vía pasiva, soluciones acuosas salinas produjeron mínimos de interferencia dependientes del soluto y de la concentración; de la fase relativa se obtuvo 113 ± 32 as/eV. Las cifras describen cómo varía el tiempo con la energía, no la duración total de una reacción.\n\nTambién hay límites que no debemos perder de vista. Falta comprobar la generalidad del método en mezclas complejas, líquidos biológicos e interfaces reales; cuantificar mejor cuánto dependen los resultados del modelo utilizado; y seguir la cadena desde el movimiento electrónico hasta cambios moleculares observables. También se requieren comparaciones independientes, calibraciones entre equipos y protocolos más accesibles. El estudio mide dinámica ultrarrápida: no demuestra por sí solo mejoras en catálisis, salud o tecnología.\n\nLa lección final es distinguir lo demostrado de lo que aún falta por verificar. Si este tema despertó tu curiosidad, revisa el Informe completo o amplía otra noticia del mismo Boletín en Rumbo al Saber.",
+    "feed_audio_script": "¿Por qué puede interesarte Observan el movimiento de electrones en líquidos a escala de attosegundos? Investigadores midieron por primera vez, con resolución de attosegundos, el recorrido de electrones que se separan y vuelven a colisionar dentro de líquidos y soluciones. Mediante interferometría óptica de dos colores obtuvieron pendientes temporales de 208 ± 55 attosegundos por electronvoltio en etanol y 124 ± 42 en agua; las simulaciones para agua dieron 125 ± 48. En soluciones salinas, una segunda estrategia independiente halló 113 ± 32. El artículo apareció en Nature el 9 de diciembre y fue… En Rumbo al Saber encontrarás una explicación ordenada, ejemplos, evidencias, limitaciones y perspectivas futuras. Abre el Informe para comprender el tema con mayor profundidad."
+  },
+  "categories": [
+    "Ciencia",
+    "Física",
+    "Química",
+    "Tecnología"
+  ],
+  "seo": {
+    "title": "Observan el movimiento de electrones en líquidos a escala de attosegundos",
+    "description": "Investigadores midieron por primera vez, con resolución de attosegundos, el recorrido de electrones que se separan y vuelven a colisionar dentro de líquido…",
+    "keywords": [
+      "attosegundos",
+      "electrones",
+      "líquidos",
+      "interferometría",
+      "Nature",
+      "física ultrarrápida"
+    ]
+  }
+}
