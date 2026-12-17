@@ -392,7 +392,7 @@ async function showArticle(date){
     <div class="featured-summary-body"><div class="summary-kicker">Resumen de la noticia destacada</div><p>${highlightSummary(n.body)}</p></div>
   </section>
   <section class="audio-box audio-report"><div><strong>🔊 ${v2?"Escuchar exposición magistral":"Escuchar resumen del Informe"}</strong><p>${v2?"Una clase breve y amena: descubre las ideas clave, las evidencias y sus límites.":"Una explicación breve y didáctica de lo esencial, con cifras, grado de avance y lo que todavía falta."}</p></div><div class="audio-actions"><button class="audio-btn" onclick="playReportAudio('${date}')">▶ Escuchar</button><button class="audio-btn secondary" onclick="pauseResumeRas()">⏯ Pausar / seguir</button><button class="audio-btn secondary" onclick="stopRasAudio()">■ Finalizar</button></div></section>
-  ${v2?renderStructuredReport(r,imgs.slice(1))+reportContinuation(date):`${reportSections(r.text,imgs.slice(1,4))}${renderTable(r.tables)}<hr><h3>Fuentes y respaldo</h3><p><b>DOI:</b> ${r.doi||'No consignado'}</p><p><b>Documento fuente:</b> ${r.source_doc||''}</p>`}<h3>Compartir</h3><div class="share"><button class="tag" onclick="share('whatsapp')">WhatsApp</button><button class="tag" onclick="share('facebook')">Facebook</button><button class="tag" onclick="share('instagram')">Instagram</button><button class="tag" onclick="share('tiktok')">TikTok</button><button class="tag" onclick="share('linkedin')">LinkedIn</button><button class="tag" onclick="nativeShare()">Compartir…</button></div><h3>Seguir informándome</h3><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">Más de ${c}</button>`).join('')}</div></article><aside class="sidebar">
+  ${v2?renderStructuredReport(r,imgs.slice(1))+reportContinuation(date):`${reportSections(r.text,imgs.slice(1,4))}${renderTable(r.tables)}<hr><h3>Fuentes y respaldo</h3><p><b>DOI:</b> ${r.doi||'No consignado'}</p><p><b>Documento fuente:</b> ${r.source_doc||''}</p>`}<h3>Compartir</h3><div class="share"><button class="tag" onclick="share('whatsapp')">WhatsApp</button><button class="tag" onclick="copyWhatsAppMessage()">Copiar para WhatsApp</button><button class="tag" onclick="share('facebook')">Facebook</button><button class="tag" onclick="share('instagram')">Instagram</button><button class="tag" onclick="share('tiktok')">TikTok</button><button class="tag" onclick="share('linkedin')">LinkedIn</button><button class="tag" onclick="nativeShare()">Compartir…</button></div><div id="waShareStatus" class="wa-share-status" role="status" aria-live="polite" hidden></div><h3>Seguir informándome</h3><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">Más de ${c}</button>`).join('')}</div></article><aside class="sidebar">
 <div class="cta"><strong>Boletín del día</strong><p>Consulta las noticias de la edición y distingue la noticia seleccionada para este Informe.</p><button class="btn" onclick="location.hash='#edition=${date}'">Abrir Boletín</button></div>
 <div class="cta action-card"><strong>🧭 Amplía otra noticia</strong><p>En cada Boletín Diario RAS se desarrolla un solo Informe Ampliatorio destacado. Puedes generar cualquiera de las otras noticias desde tu propia cuenta de ChatGPT.</p><label class="request-label" for="requestNewsArticle">Elige la noticia:</label><select class="request-select" id="requestNewsArticle">${b.news.map(x=>`<option value="${x.n}">N.º ${x.n} · ${x.title}</option>`).join('')}</select><p class="request-help">El botón copiará la solicitud <b>junto con el Boletín completo</b>. Al pegarla en ChatGPT, esa conversación conservará el boletín para que después puedas pedir otros números del mismo día.</p><button class="btn" onclick="copyFullRequest('${date}',document.getElementById('requestNewsArticle').value)">Copiar solicitud completa</button></div>
 <div class="cta"><strong>Informes relacionados</strong><div class="related-meta">Hasta 20 · desplaza para explorar</div><div class="related-list related-scroll">${relatedReports(e,20).map(x=>`<button onclick="location.hash='#article=${x.date}'"><span>${x.title}</span><small>${fmt(x.date)}</small></button>`).join('')||'<p>No hay otros Informes relacionados todavía.</p>'}</div></div>
@@ -441,6 +441,32 @@ function socialCopy(item,date){
 async function copySocialText(text){
   try{await navigator.clipboard.writeText(text);return true}catch(_){return false}
 }
+function showWhatsAppCopyStatus(text,copied){
+  const panel=document.getElementById('waShareStatus');
+  if(!panel)return;
+  panel.hidden=false;
+  panel.replaceChildren();
+  const message=document.createElement('p');
+  message.textContent=copied
+    ? 'Mensaje copiado. Si WhatsApp ya está abierto, cambia a esa pestaña, elige el destinatario y pega el mensaje (Ctrl+V o Pegar). Revisa la vista previa antes de enviarlo.'
+    : 'No se pudo copiar automáticamente. Copia el mensaje de este cuadro y pégalo en el chat de WhatsApp que ya tienes abierto.';
+  panel.append(message);
+  if(!copied){
+    const field=document.createElement('textarea');
+    field.readOnly=true;field.rows=5;field.value=text;
+    field.setAttribute('aria-label','Mensaje completo para copiar a WhatsApp');
+    panel.append(field);
+    const select=document.createElement('button');
+    select.type='button';select.className='btn';select.textContent='Seleccionar mensaje';
+    select.onclick=()=>{field.focus();field.select();};
+    panel.append(select);
+  }
+}
+async function copyWhatsAppMessage(){
+  const date=currentArticleDate(),item=date?CATALOG.find(x=>x.date===date):null;
+  const text=socialCopy(item,date),copied=await copySocialText(text);
+  showWhatsAppCopyStatus(text,copied);
+}
 async function share(net){
   const date=currentArticleDate();
   const item=date?CATALOG.find(x=>x.date===date):null;
@@ -463,7 +489,9 @@ async function share(net){
     const target=mobile
       ? 'https://wa.me/?text='+encodeURIComponent(text)
       : 'https://web.whatsapp.com/send?text='+encodeURIComponent(text);
+    const copying=copySocialText(text);
     window.open(target,'_blank','noopener');
+    copying.then(copied=>showWhatsAppCopyStatus(text,copied));
     return;
   }
   if(net==='instagram'){
