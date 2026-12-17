@@ -467,6 +467,28 @@ async function copyWhatsAppMessage(){
   const text=socialCopy(item,date),copied=await copySocialText(text);
   showWhatsAppCopyStatus(text,copied);
 }
+function showInstagramCopyStatus(text,copied){
+  const panel=document.getElementById('waShareStatus');
+  if(!panel)return;
+  panel.hidden=false;
+  panel.replaceChildren();
+  const message=document.createElement('p');
+  message.textContent=copied
+    ? 'Texto y enlace copiados. En Instagram, selecciona un chat privado o crea un borrador y pega el texto (Ctrl+V o Pegar). Una publicación requiere seleccionar su imagen antes de compartirla.'
+    : 'Instagram se ha abierto, pero no se pudo copiar automáticamente. Copia este mensaje manualmente y pégalo en Instagram.';
+  panel.append(message);
+  const field=document.createElement('textarea');
+  field.readOnly=true;field.rows=5;field.value=text;
+  field.setAttribute('aria-label','Texto y enlace de RAS para Instagram');
+  if(!copied)panel.append(field);
+  const retry=document.createElement('button');
+  retry.type='button';retry.className='btn';retry.textContent=copied?'Volver a copiar':'Seleccionar mensaje';
+  retry.onclick=()=>{
+    if(!copied){field.focus();field.select();return;}
+    copySocialText(text).then(ok=>showInstagramCopyStatus(text,ok));
+  };
+  panel.append(retry);
+}
 async function share(net){
   const date=currentArticleDate();
   const item=date?CATALOG.find(x=>x.date===date):null;
@@ -495,12 +517,11 @@ async function share(net){
     return;
   }
   if(net==='instagram'){
-    if(navigator.share){
-      try{await navigator.share({title:item?.title||document.title,text:text,url:url});return}catch(_){}
-    }
-    await copySocialText(text);
+    // La acción específica abre Instagram, no el selector de aplicaciones de Windows.
+    // Iniciar la copia y abrir la pestaña dentro del gesto de clic evita bloqueos por espera.
+    const copying=copySocialText(text);
     window.open('https://www.instagram.com/','_blank','noopener');
-    alert('Texto y enlace copiados. Pégalos en Instagram.');
+    copying.then(copied=>showInstagramCopyStatus(text,copied));
     return;
   }
   if(net==='tiktok'){

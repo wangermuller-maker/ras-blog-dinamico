@@ -220,3 +220,5 @@ figcaption{color:var(--muted);font-size:13px;line-height:1.4;margin-top:6px}
 /* WhatsApp: recuperación por copia cuando la sesión web ya está abierta. */
 .wa-share-status:not([hidden]){margin:12px 0 16px;padding:12px 14px;background:#f0f7ff;border:1px solid #cbdcea;border-radius:9px;color:#27445f;font-size:14px;line-height:1.5}
 .wa-share-status p{margin:0}.wa-share-status textarea{display:block;width:100%;box-sizing:border-box;resize:vertical;margin:10px 0;font:inherit;border:1px solid #b7ccdf;border-radius:6px;padding:9px;background:#fff;color:#223448}
+
+.wa-share-status .btn{margin-top:9px}
