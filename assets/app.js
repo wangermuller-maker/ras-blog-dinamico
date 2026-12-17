@@ -427,16 +427,19 @@ function currentArticleDate(){
   const m=location.hash.match(/#article=(\d{4}-\d{2}-\d{2})/);
   return m?m[1]:null;
 }
-function socialUrl(date){
+function socialUrl(date,channel='default'){
   if(!date)return location.href;
   const base=`${location.origin}${location.pathname.replace(/index\.html$/,'')}`;
   const item=CATALOG.find(x=>x.date===date);
+  if(channel==='instagram' && item?.instagram_version){
+    return `${base}share/${date}/instagram/?v=${item.instagram_version}`;
+  }
   const v=item?.social_version||1;
   return `${base}share/${date}/?v=${v}`;
 }
-function socialCopy(item,date){
+function socialCopy(item,date,channel='default'){
   const cats=(item?.categories||[]).slice(0,2).join(' · ');
-  return `💡 ${item?.title||document.title}\n\n${short(item?.summary||'',260)}\n\n${cats?cats+'\n\n':''}Conoce el Informe Ampliatorio completo en Rumbo al Saber y sigue explorando contenidos relacionados.\n${socialUrl(date)}`;
+  return `💡 ${item?.title||document.title}\n\n${short(item?.summary||'',260)}\n\n${cats?cats+'\n\n':''}Conoce el Informe Ampliatorio completo en Rumbo al Saber y sigue explorando contenidos relacionados.\n${socialUrl(date,channel)}`;
 }
 async function copySocialText(text){
   try{await navigator.clipboard.writeText(text);return true}catch(_){return false}
@@ -519,9 +522,10 @@ async function share(net){
   if(net==='instagram'){
     // La acción específica abre Instagram, no el selector de aplicaciones de Windows.
     // Iniciar la copia y abrir la pestaña dentro del gesto de clic evita bloqueos por espera.
-    const copying=copySocialText(text);
+    const instagramText=socialCopy(item,date,'instagram');
+    const copying=copySocialText(instagramText);
     window.open('https://www.instagram.com/','_blank','noopener');
-    copying.then(copied=>showInstagramCopyStatus(text,copied));
+    copying.then(copied=>showInstagramCopyStatus(instagramText,copied));
     return;
   }
   if(net==='tiktok'){
