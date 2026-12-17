@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "items": [
     {
       "date": "2026-12-01",
@@ -440,6 +440,37 @@
         ]
       },
       "social_version": 2,
+      "instagram_version": 1
+    },
+    {
+      "date": "2026-12-16",
+      "state": "Publicado",
+      "featured_news": 1,
+      "title": "Confirman superconductividad cercana a temperatura ambiente bajo presiones extremas",
+      "summary": "Tres equipos publicaron evidencias independientes de superconductividad en hidruros de lantano, escandio e hidrógeno comprimidos a 187–276 gigapascales. En un estudio, la resistencia comenzó a caer entre 258 y 267 kelvin y llegó a cero hasta 243 kelvin; otros observaron el inicio por encima de 270 kelvin. La respuesta a campos magnéticos, la repetición entre muestras y la estabilidad durante más de 280 días refuerzan la interpretación superconductora. El récord acerca el fenómeno a 0 °C, pero solo dentro de celdas de diamante y con presiones millones de veces superiores a la atmosférica: todavía no es una tecnología utilizable en redes eléctricas.",
+      "categories": [
+        "Ciencia",
+        "Física",
+        "Superconductividad",
+        "Materiales"
+      ],
+      "slug": "confirman-superconductividad-cercana-a-temperatura-ambiente-bajo-presiones-extremas",
+      "cover": "assets/informes/2026-12-16/portada-superconductividad.png",
+      "doi": "10.1038/s41586-026-11367-w",
+      "country": "Ámbito internacional",
+      "edition": "data/editions/2026-12-16.json",
+      "seo": {
+        "title": "Superconductividad cercana a temperatura ambiente bajo presión extrema",
+        "description": "Tres equipos independientes confirman superconductividad próxima a 0 °C en hidruros de lantano, todavía bajo presiones de millones de atmósferas.",
+        "keywords": [
+          "superconductividad",
+          "hidruros de lantano",
+          "alta presión",
+          "Nature",
+          "materiales cuánticos"
+        ]
+      },
+      "social_version": 1,
       "instagram_version": 1
     }
   ]
