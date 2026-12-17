@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#07182a"/>
+  <text x="800" y="83" fill="#fff" font-family="Arial" font-size="49" font-weight="700" text-anchor="middle">Qué demuestran las cifras — y qué todavía no</text>
+  <text x="800" y="130" fill="#9edcf2" font-family="Arial" font-size="25" text-anchor="middle">Datos publicados en tres artículos de Nature · 16 de diciembre de 2026</text>
+  <g font-family="Arial" text-anchor="middle">
+    <g transform="translate(80,215)"><rect width="440" height="250" rx="28" fill="#113f5c" stroke="#35d9e7" stroke-width="5"/><text x="220" y="102" fill="#ffd447" font-size="70" font-weight="700">≈270 K</text><text x="220" y="163" fill="#fff" font-size="29">inicio superconductivo</text><text x="220" y="208" fill="#9edcf2" font-size="25">cerca de 0 °C</text></g>
+    <g transform="translate(580,215)"><rect width="440" height="250" rx="28" fill="#113f5c" stroke="#35d9e7" stroke-width="5"/><text x="220" y="102" fill="#ffd447" font-size="65" font-weight="700">243 K</text><text x="220" y="163" fill="#fff" font-size="29">resistencia cero máxima</text><text x="220" y="208" fill="#9edcf2" font-size="25">en uno de los estudios</text></g>
+    <g transform="translate(1080,215)"><rect width="440" height="250" rx="28" fill="#113f5c" stroke="#35d9e7" stroke-width="5"/><text x="220" y="102" fill="#ffd447" font-size="62" font-weight="700">&gt;280 días</text><text x="220" y="163" fill="#fff" font-size="29">señal estable</text><text x="220" y="208" fill="#9edcf2" font-size="25">en una muestra comprimida</text></g>
+    <g transform="translate(275,540)"><rect width="470" height="240" rx="28" fill="#113f5c" stroke="#ff8a65" stroke-width="5"/><text x="235" y="98" fill="#ffd447" font-size="60" font-weight="700">187–276 GPa</text><text x="235" y="158" fill="#fff" font-size="28">presión necesaria</text><text x="235" y="202" fill="#9edcf2" font-size="24">≈1,8–2,7 millones de atmósferas</text></g>
+    <g transform="translate(855,540)"><rect width="470" height="240" rx="28" fill="#113f5c" stroke="#ff8a65" stroke-width="5"/><text x="235" y="98" fill="#ffd447" font-size="68" font-weight="700">3 equipos</text><text x="235" y="158" fill="#fff" font-size="28">resultados convergentes</text><text x="235" y="202" fill="#9edcf2" font-size="24">sin cable ni dispositivo comercial</text></g>
+  </g>
+</svg>
