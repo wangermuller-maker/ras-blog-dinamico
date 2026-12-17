@@ -131,13 +131,13 @@
     "n": 7,
     "dossier_title": "Colocar de lado a niños durante la recuperación anestésica reduce episodios de falta de oxígeno",
     "doi": "10.1001/jamapediatrics.2026.5869",
-    "text": "1. Descubrimiento y despertar de la curiosidad\n\nInvestigadores compararon dos posiciones durante la recuperación de niños sometidos a anestesia general: acostados de lado y acostados boca arriba. Participaron 1.264 niños, atendidos en 14 hospitales de siete provincias chinas.\n\n2. Contexto y conocimientos fundamentales\n\nPara situar el tema, partamos de la noticia original del Boletín RAS: Un ensayo aleatorizado en 14 hospitales chinos estudió a 1.264 niños de 1 a 12 años que se recuperaban de una cirugía ambulatoria con anestesia general. La falta de oxígeno ocurrió en el 4,1 % de quienes permanecieron de lado, frente al 13,2 % de quienes estuvieron boca arriba; también disminuyeron los episodios graves y las intervenciones de rescate de la vía aérea. La medida no prolongó la extubación y no exige equipos adicionales, por lo que podría mejorar una fase frecuente de la atención pediátrica. El estudio fue abierto y se limitó a niños relativamente sanos y cirugías programadas, por lo que debe validarse en otros entornos y pacientes.\n\n3. Importancia y trascendencia\n\nDurante la recuperación anestésica, los músculos de la lengua y la garganta pueden permanecer relajados. En algunos niños, esto dificulta temporalmente el paso del aire y reduce la cantidad de oxígeno en la sangre.\n\nLa posición lateral puede favorecer que la vía respiratoria permanezca despejada. Es una medida sencilla, no requiere comprar dispositivos y podría ser especialmente útil en hospitales con recursos limitados. No debe interpretarse como una indicación para que familiares cambien por su cuenta la posición de un paciente: corresponde al equipo de anestesiología decidir y vigilar la maniobra.\n\n4. Explicación del descubrimiento o innovación\n\nLa falta de oxígeno se presentó en 4,1 % del grupo colocado de lado y en 13,2 % del grupo boca arriba. Esto equivale a evitar aproximadamente un episodio adicional por cada 11 niños atendidos en posición lateral.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nImaginemos dos grupos comparables de 100 niños:\n\nPosición durante la recuperación | Falta de oxígeno | Episodios graves | Rescate de vía aérea De lado | Aproximadamente 4 | Aproximadamente 2 | 3 Boca arriba | Aproximadamente 13 | Aproximadamente 9 | Aproximadamente 12\n\nEs una representación didáctica basada en los porcentajes del estudio; no predice exactamente lo que ocurrirá en cada hospital.\n\n6. Análisis comparativo: antes y después\n\nHasta ahora, la colocación de lado se apoyaba principalmente en experiencia clínica y estudios pequeños. Este ensayo aporta evidencia aleatorizada y multicéntrica.\n\nLos resultados permiten considerar la posición corporal como una intervención clínica medible, además del oxígeno suplementario, la vigilancia y las maniobras de rescate. No reemplaza ninguna de esas medidas.\n\n7. Metodología y evidencias verificadas\n\nEnsayo clínico aleatorizado y abierto, realizado de marzo a agosto de 2026.\n\n634 niños fueron asignados a posición lateral y 630 a posición supina.\n\nEdad: entre 1 y 12 años; media de 4,8 años.\n\nTodos eran pacientes relativamente sanos, clasificados como ASA I o II.\n\nLa hipoxemia se definió como una saturación periférica de oxígeno —SpO₂— de 90 % o menos durante al menos cinco segundos.\n\nHipoxemia: 26 de 634 frente a 83 de 630.\n\nRiesgo relativo ajustado: 0,31; intervalo de confianza del 95 %: 0,20–0,47.\n\nHipoxemia grave: 1,9 % frente a 8,9 %.\n\nRescate de la vía aérea: 3,0 % frente a 11,9 %.\n\nTiempo de extubación: 31,4 frente a 32,0 minutos, sin diferencia estadísticamente significativa.\n\nPermanencia en recuperación: 57,1 frente a 59,6 minutos. jamanetwork.com\n\n```mermaid\n\nflowchart TD\n\nA[\"1.264 niños operados\"] --> B[\"Asignación aleatoria\"]\n\nB --> C[\"634: posición lateral\"]\n\nB --> D[\"630: boca arriba\"]\n\nC --> E[\"Hipoxemia: 4,1 %\"]\n\nD --> F[\"Hipoxemia: 13,2 %\"]\n\n```\n\nLa intervención ya fue probada en seres humanos mediante un ensayo clínico multicéntrico. Por ello, está más avanzada que una hipótesis de laboratorio.\n\nSin embargo, todavía no constituye automáticamente una norma universal. Cada hospital debe considerar su protocolo de anestesia, personal, vigilancia y características de los pacientes.\n\n8. Aplicaciones prácticas y beneficiarios\n\nNiños sometidos a cirugías ambulatorias: menor probabilidad de episodios transitorios de falta de oxígeno.\n\nAnestesiólogos y enfermería: una medida adicional para prevenir complicaciones durante la recuperación.\n\nHospitales con recursos limitados: la intervención no depende de equipos costosos.\n\nFamilias: potencial reducción de incidentes y maniobras de rescate, siempre bajo supervisión clínica.\n\nSistemas de salud: posible mejora de seguridad con una modificación organizativa de bajo costo.\n\n9. Limitaciones, riesgos e interrogantes\n\nFortaleza | Limitación Asignación aleatoria | El personal conocía la posición asignada 14 hospitales | Todos estaban en China 1.264 participantes | Solo cirugías programadas del mismo día Resultado clínico objetivo | Predominaron niños ASA I–II Registro previo del ensayo | No establece por sí solo una guía internacional\n\nSe necesita validación independiente y en pacientes con mayor riesgo. Tampoco debe extrapolarse el resultado al sueño cotidiano de bebés o niños: el estudio se refiere exclusivamente a recuperación anestésica hospitalaria vigilada.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nSi otros estudios reproducen los resultados, la posición lateral podría incorporarse a protocolos pediátricos de recuperación anestésica.\n\nTambién sería útil investigar:\n\nqué lado resulta más apropiado en determinadas operaciones;\n\ncuánto tiempo debe mantenerse la posición;\n\nsi funciona igual en lactantes, urgencias y cirugías complejas;\n\nsi beneficia a niños con obesidad, apnea del sueño o enfermedades respiratorias;\n\ncómo interactúa con diferentes anestésicos y dispositivos para la vía aérea.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nLa idea central de este Informe es aprender a distinguir entre lo que la evidencia ya permite afirmar y lo que todavía requiere comprobación. En el caso de **Colocar de lado a niños durante la recuperación anestésica reduce episodios de falta de oxígeno**, el valor del hallazgo no está en exagerar sus posibilidades, sino en comprender con precisión qué aporta, para quién puede ser útil y cuáles son todavía sus límites. La mejor continuación es volver sobre las evidencias, contrastarlas con las preguntas abiertas y usar ese conocimiento como punto de partida para seguir aprendiendo.\n\n12. Respaldo científico y documental\n\nEl artículo fue publicado por JAMA Pediatrics como investigación original. Los responsables de correspondencia pertenecen al Children’s Hospital of Kunming Medical University y al Capital Children’s Medical Center de Beijing. La información accesible permitió verificar autores, diseño, resultados, DOI, registro y fecha; el financiamiento específico no quedó confirmado en el material consultable y, por ello, no se atribuye ninguna entidad financiadora. jamanetwork.com\n\nLos visuales anteriores son representaciones didácticas de cifras publicadas, no fotografías ni evidencia clínica adicional. No se incluyó una fotografía de pacientes para evitar utilizar una imagen meramente ilustrativa que pudiera confundirse con participantes reales.",
+    "text": "Colocar de lado a niños durante la recuperación anestésica reduce episodios de falta de oxígeno\n\n1. Descubrimiento y despertar de la curiosidad\n\n¿Puede una variación aparentemente sencilla en un procedimiento hospitalario influir en la oxigenación de un niño? Una respuesta rigurosa exige comparar grupos semejantes durante la recuperación de la anestesia, no confiar en intuiciones.\n\nEl ensayo de Feng y colaboradores estudia precisamente esa fase, con profesionales y monitorización hospitalaria. La enseñanza central es cómo evaluar una práctica clínica mediante resultados medibles.\n\n2. Contexto y conocimientos fundamentales\n\nDurante la anestesia general se reduce temporalmente la capacidad de mantener abierta la vía aérea de manera espontánea. En recuperación, los equipos vigilan respiración, oxigenación y retorno de reflejos.\n\n• Hipoxemia: nivel de oxígeno sanguíneo anormalmente bajo.\n• SpO₂: estimación de la saturación de oxígeno mediante pulsioxímetro.\n• Posición supina: boca arriba; lateral: de lado.\n• Extubación: retirada de un tubo respiratorio por personal cualificado.\n\nEl mecanismo propuesto es que la orientación corporal puede modificar las condiciones de permeabilidad de la vía aérea. El ensayo midió desenlaces clínicos; no reconstruyó todos los mecanismos individuales.\n\n3. Importancia y trascendencia\n\nLa hipoxemia tras la anestesia pediátrica es un problema de seguridad en recuperación. Una intervención que no exija equipamiento adicional merece investigación, especialmente en servicios con recursos restringidos.\n\nLa posición es solo un componente de una atención compleja: no sustituye la monitorización, el oxígeno o las intervenciones que el equipo clínico considere necesarias.\n\n4. Explicación del descubrimiento o innovación\n\nEntre marzo y agosto de 2026, 14 hospitales de siete provincias chinas asignaron aleatoriamente a los participantes a dos orientaciones durante la recuperación anestésica. La comparación encontró menos episodios de desaturación en el grupo lateral.\n\nEl criterio primario fue SpO₂ de 90 % o inferior durante cinco segundos o más. También se analizaron hipoxemia grave e intervenciones de rescate respiratorio, con resultados favorables al grupo lateral en este contexto.\n\nLa investigación respalda una diferencia entre las estrategias estudiadas. No prescribe una posición para todos los niños dormidos o en cualquier emergencia.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nImaginemos dos grupos hipotéticos de cien niños con las características de este ensayo. Con los porcentajes observados esperaríamos unos cuatro episodios en uno y trece en el otro. La diferencia es de aproximadamente nueve episodios por cada cien, no una garantía individual.\n\nEs un ejemplo de cómo traducir el riesgo relativo a cantidades absolutas. El número necesario a tratar estimado en el ensayo fue 11.\n\n6. Análisis comparativo: antes y después\n\nDesenlace | Lateral (634) | Supina (630)\nHipoxemia | 26 (4,1 %) | 83 (13,2 %)\nHipoxemia grave | 12 (1,9 %) | 56 (8,9 %)\nRescate de vía aérea | 19 (3,0 %) | 75 (11,9 %)\nTiempo de extubación | 31,4 min | 32,0 min\nResultados por grupo según JAMA Pediatrics. La diferencia de tiempo de extubación no fue estadísticamente significativa.\n\nAntes predominaba la evidencia limitada acerca de la posición; el ensayo incorpora una comparación aleatorizada multicéntrica. La seguridad y aplicabilidad fuera de esta población requieren evaluación.\n\n7. Metodología y evidencias verificadas\n\nSe incluyeron 1.264 niños de 1 a 12 años, programados para cirugía ambulatoria y clasificados ASA I o II (relativamente sanos). Fue un ensayo abierto: la posición era evidente para el personal.\n\n• Diferencia absoluta: 13,2 − 4,1 = 9,1 puntos porcentuales.\n• Riesgo relativo ajustado: 0,31; intervalo de confianza del 95 % de 0,20 a 0,47.\n• Número necesario a tratar: 11, estimado en el ensayo y dependiente del riesgo basal.\n\nLa aleatorización refuerza la inferencia causal en la población estudiada; la ausencia de enmascaramiento y los criterios de selección limitan la generalización.\n\n8. Aplicaciones prácticas y beneficiarios\n\nAnestesiólogos y personal de recuperación: pueden examinar los resultados para valorar protocolos locales. Administradores sanitarios: pueden valorar formación, vigilancia y criterios de seguridad. Familias: pueden comprender por qué se individualiza la atención posoperatoria.\n\nLa implementación corresponde a profesionales sanitarios responsables. No es una instrucción para cambiar la posición de un paciente por cuenta propia.\n\n9. Limitaciones, riesgos e interrogantes\n\n• Ensayo abierto; no puede descartarse influencia de decisiones clínicas del personal.\n• Estudio de cirugías programadas en niños ASA I o II, no de todas las edades ni enfermedades.\n• Los hospitales y protocolos de otros países pueden tener perfiles y recursos diferentes.\n\nEl resultado no demuestra que todas las complicaciones disminuyan ni elimina la posibilidad de hipoxemia.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nSería útil repetir el ensayo en hospitales de otros sistemas sanitarios, comparar resultados según edad y tipo de cirugía, y estudiar cómo la práctica se incorpora sin comprometer otros cuidados.\n\nEs una oportunidad para mejorar protocolos basados en evidencia, sometidos a revisión clínica y vigilancia de efectos no deseados.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nUna innovación puede ser modesta en apariencia y valiosa si la comparación es rigurosa. El mérito está en medir tanto los beneficios como los límites.\n\nComprueba lo aprendido\n¿Cómo se interpreta la diferencia entre 13,2 % y 4,1 %?\nA. Son 9,1 puntos porcentuales menos de hipoxemia en el grupo lateral del ensayo.\nB. Todos los niños quedan libres de riesgo.\nC. Es una recomendación universal para cualquier circunstancia.\nRespuesta: A. Es una reducción absoluta observada en los grupos de este ensayo, no una garantía ni una indicación clínica universal.\n\n12. Respaldo científico y documental\n\nPublicación primaria: Bo Feng, Ling-Yu Kong, Li-Fang Yang y colaboradores. Lateral vs Supine Positioning During Anesthesia Recovery and Hypoxemia in Children: A Randomized Clinical Trial. JAMA Pediatrics, 7 de diciembre de 2026. DOI: 10.1001/jamapediatrics.2026.5869.\n\nInstituciones: Children's Hospital of Kunming Medical University y Capital Children's Medical Center, entre otras. Registro ChiCTR2600119849. El informe original Dic.07.docx y el resumen de PubMed concuerdan en los resultados; no se verificó íntegramente la financiación.\n\nJAMA Pediatrics — estudio original: https://jamanetwork.com/journals/jamapediatrics/article-abstract/2857322\nPubMed — diseño, población y resultados: https://pubmed.ncbi.nlm.nih.gov/43147540/",
     "source_doc": "Dic.07.docx",
     "images": [
       {
-        "src": "assets/informes/2026-12-07/portada-posicion-lateral.svg",
-        "caption": "Portada RAS original · recuperación anestésica pediátrica y posición lateral.",
-        "role": "cover"
+        "src": "assets/informes/2026-12-07/portada-integral-v2.jpg",
+        "alt": "Recuperación anestésica pediátrica lateral bajo supervisión clínica",
+        "caption": "Ilustración conceptual RAS generada para este informe · posición lateral, vigilancia del oxígeno y recuperación pediátrica. No es una fotografía del estudio."
       },
       {
         "src": "assets/informes/2026-12-07/comparacion-posiciones.svg",
@@ -152,9 +152,9 @@
         "section": 7
       }
     ],
-    "visual_status": "RAS-original-regularized",
-    "note": "Homologado a RAS-IA-MODELO-2.0 el 16/12/2026. Contenido histórico reorganizado en 12 secciones, conservando evidencia, fuentes, DOI, visuales y relación con el Boletín original.",
-    "visual_note": "Regularización visual RAS: cabecera representativa y visuales internos asociados a secciones relevantes.",
+    "visual_status": "RAS-editorial-reviewed",
+    "note": "Reacondicionamiento editorial integral (16/12/2026): reformulación individual de las 12 secciones a partir del respaldo científico y documental, con evidencias, comparaciones, edición didáctica, fuentes enlazadas y audios coherentes; boletín original preservado.",
+    "visual_note": "Portada integral renovada, imágenes conceptuales y diagramas/datos vinculados a la sección correspondiente. No representan fotografías del estudio.",
     "model": "RAS-IA-MODELO-2.0",
     "sections": [
       {
@@ -163,7 +163,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Investigadores compararon dos posiciones durante la recuperación de niños sometidos a anestesia general: acostados de lado y acostados boca arriba. Participaron 1.264 niños, atendidos en 14 hospitales de siete provincias chinas."
+            "text": "¿Puede una variación aparentemente sencilla en un procedimiento hospitalario influir en la oxigenación de un niño? Una respuesta rigurosa exige comparar grupos semejantes durante la recuperación de la anestesia, no confiar en intuiciones."
+          },
+          {
+            "type": "paragraph",
+            "text": "El ensayo de Feng y colaboradores estudia precisamente esa fase, con profesionales y monitorización hospitalaria. La enseñanza central es cómo evaluar una práctica clínica mediante resultados medibles."
           }
         ]
       },
@@ -173,7 +177,20 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Para situar el tema, partamos de la noticia original del Boletín RAS: Un ensayo aleatorizado en 14 hospitales chinos estudió a 1.264 niños de 1 a 12 años que se recuperaban de una cirugía ambulatoria con anestesia general. La falta de oxígeno ocurrió en el 4,1 % de quienes permanecieron de lado, frente al 13,2 % de quienes estuvieron boca arriba; también disminuyeron los episodios graves y las intervenciones de rescate de la vía aérea. La medida no prolongó la extubación y no exige equipos adicionales, por lo que podría mejorar una fase frecuente de la atención pediátrica. El estudio fue abierto y se limitó a niños relativamente sanos y cirugías programadas, por lo que debe validarse en otros entornos y pacientes."
+            "text": "Durante la anestesia general se reduce temporalmente la capacidad de mantener abierta la vía aérea de manera espontánea. En recuperación, los equipos vigilan respiración, oxigenación y retorno de reflejos."
+          },
+          {
+            "type": "list",
+            "items": [
+              "**Hipoxemia:** nivel de oxígeno sanguíneo anormalmente bajo.",
+              "**SpO₂:** estimación de la saturación de oxígeno mediante pulsioxímetro.",
+              "**Posición supina:** boca arriba; **lateral:** de lado.",
+              "**Extubación:** retirada de un tubo respiratorio por personal cualificado."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "El mecanismo propuesto es que la orientación corporal puede modificar las condiciones de permeabilidad de la vía aérea. El ensayo midió desenlaces clínicos; no reconstruyó todos los mecanismos individuales."
           }
         ]
       },
@@ -183,11 +200,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Durante la recuperación anestésica, los músculos de la lengua y la garganta pueden permanecer relajados. En algunos niños, esto dificulta temporalmente el paso del aire y reduce la cantidad de oxígeno en la sangre."
+            "text": "La hipoxemia tras la anestesia pediátrica es un problema de seguridad en recuperación. Una intervención que no exija equipamiento adicional merece investigación, especialmente en servicios con recursos restringidos."
           },
           {
             "type": "paragraph",
-            "text": "La posición lateral puede favorecer que la vía respiratoria permanezca despejada. Es una medida sencilla, no requiere comprar dispositivos y podría ser especialmente útil en hospitales con recursos limitados. No debe interpretarse como una indicación para que familiares cambien por su cuenta la posición de un paciente: corresponde al equipo de anestesiología decidir y vigilar la maniobra."
+            "text": "La posición es solo un componente de una atención compleja: **no sustituye la monitorización, el oxígeno o las intervenciones que el equipo clínico considere necesarias**."
           }
         ]
       },
@@ -197,7 +214,15 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "La falta de oxígeno se presentó en 4,1 % del grupo colocado de lado y en 13,2 % del grupo boca arriba. Esto equivale a evitar aproximadamente un episodio adicional por cada 11 niños atendidos en posición lateral."
+            "text": "Entre marzo y agosto de 2026, 14 hospitales de siete provincias chinas asignaron aleatoriamente a los participantes a dos orientaciones durante la recuperación anestésica. La comparación encontró menos episodios de desaturación en el grupo lateral."
+          },
+          {
+            "type": "paragraph",
+            "text": "El criterio primario fue SpO₂ de 90 % o inferior durante cinco segundos o más. También se analizaron hipoxemia grave e intervenciones de rescate respiratorio, con resultados favorables al grupo lateral en este contexto."
+          },
+          {
+            "type": "paragraph",
+            "text": "La investigación respalda una diferencia entre las estrategias estudiadas. No prescribe una posición para todos los niños dormidos o en cualquier emergencia."
           }
         ]
       },
@@ -207,15 +232,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Imaginemos dos grupos comparables de 100 niños:"
+            "text": "Imaginemos dos grupos hipotéticos de cien niños con las características de este ensayo. Con los porcentajes observados esperaríamos unos cuatro episodios en uno y trece en el otro. La diferencia es de aproximadamente nueve episodios por cada cien, no una garantía individual."
           },
           {
             "type": "paragraph",
-            "text": "Posición durante la recuperación | Falta de oxígeno | Episodios graves | Rescate de vía aérea De lado | Aproximadamente 4 | Aproximadamente 2 | 3 Boca arriba | Aproximadamente 13 | Aproximadamente 9 | Aproximadamente 12"
-          },
-          {
-            "type": "paragraph",
-            "text": "Es una representación didáctica basada en los porcentajes del estudio; no predice exactamente lo que ocurrirá en cada hospital."
+            "text": "Es un ejemplo de cómo traducir el riesgo relativo a cantidades absolutas. El número necesario a tratar estimado en el ensayo fue 11."
           }
         ]
       },
@@ -224,12 +245,39 @@
         "title": "Análisis comparativo: antes y después",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "Hasta ahora, la colocación de lado se apoyaba principalmente en experiencia clínica y estudios pequeños. Este ensayo aporta evidencia aleatorizada y multicéntrica."
+            "type": "table",
+            "headers": [
+              "Desenlace",
+              "Lateral (634)",
+              "Supina (630)"
+            ],
+            "rows": [
+              [
+                "Hipoxemia",
+                "26 (4,1 %)",
+                "83 (13,2 %)"
+              ],
+              [
+                "Hipoxemia grave",
+                "12 (1,9 %)",
+                "56 (8,9 %)"
+              ],
+              [
+                "Rescate de vía aérea",
+                "19 (3,0 %)",
+                "75 (11,9 %)"
+              ],
+              [
+                "Tiempo de extubación",
+                "31,4 min",
+                "32,0 min"
+              ]
+            ],
+            "caption": "Resultados por grupo según JAMA Pediatrics. La diferencia de tiempo de extubación no fue estadísticamente significativa."
           },
           {
             "type": "paragraph",
-            "text": "Los resultados permiten considerar la posición corporal como una intervención clínica medible, además del oxígeno suplementario, la vigilancia y las maniobras de rescate. No reemplaza ninguna de esas medidas."
+            "text": "Antes predominaba la evidencia limitada acerca de la posición; el ensayo incorpora una comparación aleatorizada multicéntrica. La seguridad y aplicabilidad fuera de esta población requieren evaluación."
           }
         ]
       },
@@ -239,87 +287,19 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Ensayo clínico aleatorizado y abierto, realizado de marzo a agosto de 2026."
+            "text": "Se incluyeron 1.264 niños de 1 a 12 años, programados para cirugía ambulatoria y clasificados ASA I o II (relativamente sanos). Fue un ensayo abierto: la posición era evidente para el personal."
+          },
+          {
+            "type": "list",
+            "items": [
+              "**Diferencia absoluta:** 13,2 − 4,1 = 9,1 puntos porcentuales.",
+              "**Riesgo relativo ajustado:** 0,31; intervalo de confianza del 95 % de 0,20 a 0,47.",
+              "**Número necesario a tratar:** 11, estimado en el ensayo y dependiente del riesgo basal."
+            ]
           },
           {
             "type": "paragraph",
-            "text": "634 niños fueron asignados a posición lateral y 630 a posición supina."
-          },
-          {
-            "type": "paragraph",
-            "text": "Edad: entre 1 y 12 años; media de 4,8 años."
-          },
-          {
-            "type": "paragraph",
-            "text": "Todos eran pacientes relativamente sanos, clasificados como ASA I o II."
-          },
-          {
-            "type": "paragraph",
-            "text": "La hipoxemia se definió como una saturación periférica de oxígeno —SpO₂— de 90 % o menos durante al menos cinco segundos."
-          },
-          {
-            "type": "paragraph",
-            "text": "Hipoxemia: 26 de 634 frente a 83 de 630."
-          },
-          {
-            "type": "paragraph",
-            "text": "Riesgo relativo ajustado: 0,31; intervalo de confianza del 95 %: 0,20–0,47."
-          },
-          {
-            "type": "paragraph",
-            "text": "Hipoxemia grave: 1,9 % frente a 8,9 %."
-          },
-          {
-            "type": "paragraph",
-            "text": "Rescate de la vía aérea: 3,0 % frente a 11,9 %."
-          },
-          {
-            "type": "paragraph",
-            "text": "Tiempo de extubación: 31,4 frente a 32,0 minutos, sin diferencia estadísticamente significativa."
-          },
-          {
-            "type": "paragraph",
-            "text": "Permanencia en recuperación: 57,1 frente a 59,6 minutos. jamanetwork.com"
-          },
-          {
-            "type": "paragraph",
-            "text": "```mermaid"
-          },
-          {
-            "type": "paragraph",
-            "text": "flowchart TD"
-          },
-          {
-            "type": "paragraph",
-            "text": "A[\"1.264 niños operados\"] --> B[\"Asignación aleatoria\"]"
-          },
-          {
-            "type": "paragraph",
-            "text": "B --> C[\"634: posición lateral\"]"
-          },
-          {
-            "type": "paragraph",
-            "text": "B --> D[\"630: boca arriba\"]"
-          },
-          {
-            "type": "paragraph",
-            "text": "C --> E[\"Hipoxemia: 4,1 %\"]"
-          },
-          {
-            "type": "paragraph",
-            "text": "D --> F[\"Hipoxemia: 13,2 %\"]"
-          },
-          {
-            "type": "paragraph",
-            "text": "```"
-          },
-          {
-            "type": "paragraph",
-            "text": "La intervención ya fue probada en seres humanos mediante un ensayo clínico multicéntrico. Por ello, está más avanzada que una hipótesis de laboratorio."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sin embargo, todavía no constituye automáticamente una norma universal. Cada hospital debe considerar su protocolo de anestesia, personal, vigilancia y características de los pacientes."
+            "text": "La aleatorización refuerza la inferencia causal en la población estudiada; la ausencia de enmascaramiento y los criterios de selección limitan la generalización."
           }
         ]
       },
@@ -329,23 +309,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Niños sometidos a cirugías ambulatorias: menor probabilidad de episodios transitorios de falta de oxígeno."
+            "text": "**Anestesiólogos y personal de recuperación:** pueden examinar los resultados para valorar protocolos locales. **Administradores sanitarios:** pueden valorar formación, vigilancia y criterios de seguridad. **Familias:** pueden comprender por qué se individualiza la atención posoperatoria."
           },
           {
             "type": "paragraph",
-            "text": "Anestesiólogos y enfermería: una medida adicional para prevenir complicaciones durante la recuperación."
-          },
-          {
-            "type": "paragraph",
-            "text": "Hospitales con recursos limitados: la intervención no depende de equipos costosos."
-          },
-          {
-            "type": "paragraph",
-            "text": "Familias: potencial reducción de incidentes y maniobras de rescate, siempre bajo supervisión clínica."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sistemas de salud: posible mejora de seguridad con una modificación organizativa de bajo costo."
+            "text": "La implementación corresponde a profesionales sanitarios responsables. No es una instrucción para cambiar la posición de un paciente por cuenta propia."
           }
         ]
       },
@@ -354,12 +322,16 @@
         "title": "Limitaciones, riesgos e interrogantes",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "Fortaleza | Limitación Asignación aleatoria | El personal conocía la posición asignada 14 hospitales | Todos estaban en China 1.264 participantes | Solo cirugías programadas del mismo día Resultado clínico objetivo | Predominaron niños ASA I–II Registro previo del ensayo | No establece por sí solo una guía internacional"
+            "type": "list",
+            "items": [
+              "Ensayo abierto; no puede descartarse influencia de decisiones clínicas del personal.",
+              "Estudio de cirugías programadas en niños ASA I o II, no de todas las edades ni enfermedades.",
+              "Los hospitales y protocolos de otros países pueden tener perfiles y recursos diferentes."
+            ]
           },
           {
             "type": "paragraph",
-            "text": "Se necesita validación independiente y en pacientes con mayor riesgo. Tampoco debe extrapolarse el resultado al sueño cotidiano de bebés o niños: el estudio se refiere exclusivamente a recuperación anestésica hospitalaria vigilada."
+            "text": "El resultado no demuestra que todas las complicaciones disminuyan ni elimina la posibilidad de hipoxemia."
           }
         ]
       },
@@ -369,31 +341,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Si otros estudios reproducen los resultados, la posición lateral podría incorporarse a protocolos pediátricos de recuperación anestésica."
+            "text": "Sería útil repetir el ensayo en hospitales de otros sistemas sanitarios, comparar resultados según edad y tipo de cirugía, y estudiar cómo la práctica se incorpora sin comprometer otros cuidados."
           },
           {
             "type": "paragraph",
-            "text": "También sería útil investigar:"
-          },
-          {
-            "type": "paragraph",
-            "text": "qué lado resulta más apropiado en determinadas operaciones;"
-          },
-          {
-            "type": "paragraph",
-            "text": "cuánto tiempo debe mantenerse la posición;"
-          },
-          {
-            "type": "paragraph",
-            "text": "si funciona igual en lactantes, urgencias y cirugías complejas;"
-          },
-          {
-            "type": "paragraph",
-            "text": "si beneficia a niños con obesidad, apnea del sueño o enfermedades respiratorias;"
-          },
-          {
-            "type": "paragraph",
-            "text": "cómo interactúa con diferentes anestésicos y dispositivos para la vía aérea."
+            "text": "Es una oportunidad para mejorar protocolos basados en evidencia, sometidos a revisión clínica y vigilancia de efectos no deseados."
           }
         ]
       },
@@ -403,7 +355,19 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "La idea central de este Informe es aprender a distinguir entre lo que la evidencia ya permite afirmar y lo que todavía requiere comprobación. En el caso de **Colocar de lado a niños durante la recuperación anestésica reduce episodios de falta de oxígeno**, el valor del hallazgo no está en exagerar sus posibilidades, sino en comprender con precisión qué aporta, para quién puede ser útil y cuáles son todavía sus límites. La mejor continuación es volver sobre las evidencias, contrastarlas con las preguntas abiertas y usar ese conocimiento como punto de partida para seguir aprendiendo."
+            "text": "Una innovación puede ser modesta en apariencia y valiosa si la comparación es rigurosa. El mérito está en medir tanto los beneficios como los límites."
+          },
+          {
+            "type": "challenge",
+            "question": "¿Cómo se interpreta la diferencia entre 13,2 % y 4,1 %?",
+            "options": [
+              "Son 9,1 puntos porcentuales menos de hipoxemia en el grupo lateral del ensayo.",
+              "Todos los niños quedan libres de riesgo.",
+              "Es una recomendación universal para cualquier circunstancia."
+            ],
+            "answer": 0,
+            "explanation": "Es una reducción absoluta observada en los grupos de este ensayo, no una garantía ni una indicación clínica universal.",
+            "retry": "Revisa la explicación y las evidencias del informe; inténtalo de nuevo."
           }
         ]
       },
@@ -413,17 +377,30 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "El artículo fue publicado por JAMA Pediatrics como investigación original. Los responsables de correspondencia pertenecen al Children’s Hospital of Kunming Medical University y al Capital Children’s Medical Center de Beijing. La información accesible permitió verificar autores, diseño, resultados, DOI, registro y fecha; el financiamiento específico no quedó confirmado en el material consultable y, por ello, no se atribuye ninguna entidad financiadora. jamanetwork.com"
+            "text": "**Publicación primaria:** Bo Feng, Ling-Yu Kong, Li-Fang Yang y colaboradores. Lateral vs Supine Positioning During Anesthesia Recovery and Hypoxemia in Children: A Randomized Clinical Trial. JAMA Pediatrics, 7 de diciembre de 2026. DOI: 10.1001/jamapediatrics.2026.5869."
           },
           {
             "type": "paragraph",
-            "text": "Los visuales anteriores son representaciones didácticas de cifras publicadas, no fotografías ni evidencia clínica adicional. No se incluyó una fotografía de pacientes para evitar utilizar una imagen meramente ilustrativa que pudiera confundirse con participantes reales."
+            "text": "**Instituciones:** Children's Hospital of Kunming Medical University y Capital Children's Medical Center, entre otras. Registro ChiCTR2600119849. El informe original Dic.07.docx y el resumen de PubMed concuerdan en los resultados; no se verificó íntegramente la financiación."
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "label": "JAMA Pediatrics — estudio original",
+                "url": "https://jamanetwork.com/journals/jamapediatrics/article-abstract/2857322"
+              },
+              {
+                "label": "PubMed — diseño, población y resultados",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43147540/"
+              }
+            ]
           }
         ]
       }
     ],
-    "audio_script": "¿Qué hace especialmente interesante el tema de Colocar de lado a niños durante la recuperación anestésica reduce episodios de falta de oxígeno?\n\nInvestigadores compararon dos posiciones durante la recuperación de niños sometidos a anestesia general: acostados de lado y acostados boca arriba. Participaron 1.264 niños, atendidos en 14 hospitales de siete provincias chinas.\n\nPara comprender su importancia, conviene quedarnos con esta idea: Durante la recuperación anestésica, los músculos de la lengua y la garganta pueden permanecer relajados. En algunos niños, esto dificulta temporalmente el paso del aire y reduce la cantidad de oxígeno en la sangre. La posición lateral puede favorecer que la vía respiratoria permanezca despejada. Es una medida sencilla, no requiere comprar dispositivos y podría ser especialmente útil en hospitales con recursos limitados. No debe interpretarse como una indicación para que familiares cambien por su cuenta la posición de un paciente: corresponde al equipo de anestesiología decidir y vigilar la maniobra.\n\nVeámoslo con una explicación sencilla. Imaginemos dos grupos comparables de 100 niños: Posición durante la recuperación | Falta de oxígeno | Episodios graves | Rescate de vía aérea De lado | Aproximadamente 4 | Aproximadamente 2 | 3 Boca arriba | Aproximadamente 13 | Aproximadamente 9 | Aproximadamente 12 Es una representación didáctica basada en los porcentajes del estudio; no predice exactamente lo que ocurrirá en cada hospital.\n\nLa evidencia disponible se apoya en metodología y resultados concretos. Ensayo clínico aleatorizado y abierto, realizado de marzo a agosto de 2026. 634 niños fueron asignados a posición lateral y 630 a posición supina. Edad: entre 1 y 12 años; media de 4,8 años. Todos eran pacientes relativamente sanos, clasificados como ASA I o II. La hipoxemia se definió como una saturación periférica de oxígeno —SpO₂— de 90 % o menos durante al menos cinco segundos. Hipoxemia: 26 de 634 frente a 83 de 630. Riesgo relativo ajustado: 0,31; intervalo de confianza del 95 %: 0,20–0,47. Hipoxemia grave: 1,9 % frente a 8,9 %. Rescate de la vía aérea: 3,0 % frente a 11,9 %. Tiempo de extubación: 31,4 frente a 32,0 minutos, sin diferencia estadísticamente significativa. Permanencia en recuperación: 57,1…\n\nTambién hay límites que no debemos perder de vista. Fortaleza | Limitación Asignación aleatoria | El personal conocía la posición asignada 14 hospitales | Todos estaban en China 1.264 participantes | Solo cirugías programadas del mismo día Resultado clínico objetivo | Predominaron niños ASA I–II Registro previo del ensayo | No establece por sí solo una guía internacional Se necesita validación independiente y en pacientes con mayor riesgo. Tampoco debe extrapolarse el resultado al sueño cotidiano de bebés o niños: el estudio se refiere exclusivamente a recuperación anestésica hospitalaria vigilada.\n\nLa lección final es sencilla: comprender bien un avance exige valorar tanto lo demostrado como lo que todavía falta por verificar. Si este tema despertó tu curiosidad, puedes revisar el Informe completo o ampliar otra noticia del mismo Boletín en Rumbo al Saber.",
-    "feed_audio_script": "¿Por qué puede interesarte Colocar de lado a niños durante la recuperación anestésica reduce episodios de falta de oxígeno? Un ensayo aleatorizado en 14 hospitales chinos estudió a 1.264 niños de 1 a 12 años que se recuperaban de una cirugía ambulatoria con anestesia general. La falta de oxígeno ocurrió en el 4,1 % de quienes permanecieron de lado, frente al 13,2 % de quienes estuvieron boca arriba; también disminuyeron los episodios graves y las intervenciones de rescate de la vía aérea. La medida no prolongó la extubación y no exige equipos adicionales, por lo que podría mejorar una fase frecuente de la atención pediátrica. El… En el Informe Ampliatorio de Rumbo al Saber encontrarás una explicación ordenada, ejemplos didácticos, evidencias, limitaciones y perspectivas futuras. Abre el Informe para comprender el tema con mayor profundidad."
+    "audio_script": "Pensemos en un niño que acaba de ser operado. Mientras se recupera de la anestesia, el equipo sanitario vigila su respiración. En catorce hospitales chinos se compararon aleatoriamente dos posiciones en 1.264 niños. En el grupo lateral, 26 de 634 tuvieron hipoxemia; en el grupo boca arriba, 83 de 630. Son aproximadamente nueve episodios menos por cada cien niños con características similares. También hubo menos intervenciones de rescate respiratorio, sin diferencia significativa en el tiempo de extubación. Es una comparación clínica valiosa, no una instrucción para actuar sin supervisión. Los niños estudiados estaban relativamente sanos y tenían cirugía programada. Hace falta determinar si el resultado se reproduce en otras poblaciones. La buena medicina convierte ideas simples en evidencia medible. Sigue aprendiendo con Rumbo al Saber.",
+    "feed_audio_script": "Una práctica hospitalaria sencilla fue evaluada en 1.264 niños. Comprende por qué se estudió la posición corporal, cómo se midió la oxigenación y qué significan los porcentajes, sin confundirlos con indicaciones individuales."
   },
   "categories": [
     "Medicina y Salud",

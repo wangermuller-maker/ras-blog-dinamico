@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 
 async function init(){
   try{
-    const r=await fetch('data/catalog.json?v=20261215-0345',{cache:'no-store'});
+    const r=await fetch('data/catalog.json?v=20261216-editorial2',{cache:'no-store'});
     if(!r.ok) throw new Error('No se pudo cargar data/catalog.json ('+r.status+')');
     const data=await r.json();
     CATALOG=(data.items||[]).sort((a,b)=>b.date.localeCompare(a.date));
@@ -261,7 +261,7 @@ async function copyFullRequest(date,number){
 
   let model;
   try{
-    const response=await fetch('data/report-model.json?v=20261216-ia20',{cache:'no-store'});
+    const response=await fetch('data/report-model.json?v=20261216-editorial2',{cache:'no-store'});
     if(!response.ok)throw new Error('modelo no disponible');
     model=await response.json();
     if(model.id!=='RAS-IA-MODELO-2.0'||model.sections?.length!==12)throw new Error('modelo no válido');
@@ -342,7 +342,7 @@ function renderStructuredReport(report,images=[]){
     }
     if(b.type==='table')return `<div class="v2-table-wrap" role="region" aria-label="${escapeAttr(b.caption||'Tabla comparativa')}" tabindex="0"><table class="ras-table v2-table"><thead><tr>${b.headers.map(h=>`<th scope="col">${formattedText(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(row=>`<tr>${row.map((c,i)=>i===0?`<th scope="row">${formattedText(c)}</th>`:`<td>${formattedText(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="v2-table-caption">${formattedText(b.caption||'')}</p>`;
     if(b.type==='links')return `<ul class="v2-source-links">${b.items.map(x=>/^https:\/\//i.test(x.url)?`<li><a href="${escapeAttr(x.url)}" target="_blank" rel="noopener noreferrer">${formattedText(x.label)}</a></li>`:`<li>${formattedText(x.label)}</li>`).join('')}</ul>`;
-    if(b.type==='challenge')return `<div class="v2-challenge"><h3>Comprueba lo aprendido</h3><p>${formattedText(b.question)}</p><fieldset><legend class="v2-sr-only">Selecciona tu respuesta</legend>${b.options.map((x,i)=>`<label class="v2-option"><input type="radio" name="ras-challenge" data-correct="${i===b.answer}" onchange="checkReportChallenge(this)"> <span>${formattedText(x)}</span></label>`).join('')}</fieldset><p class="v2-feedback" role="status" aria-live="polite" data-explanation="${escapeAttr(b.explanation)}"></p></div>`;
+    if(b.type==='challenge')return `<div class="v2-challenge"><h3>Comprueba lo aprendido</h3><p>${formattedText(b.question)}</p><fieldset><legend class="v2-sr-only">Selecciona tu respuesta</legend>${b.options.map((x,i)=>`<label class="v2-option"><input type="radio" name="ras-challenge" data-correct="${i===b.answer}" onchange="checkReportChallenge(this)"> <span>${formattedText(x)}</span></label>`).join('')}</fieldset><p class="v2-feedback" role="status" aria-live="polite" data-explanation="${escapeAttr(b.explanation)}" data-retry="${escapeAttr(b.retry||'')}"></p></div>`;
     return '';
   };
   return report.sections.map(sec=>{
@@ -354,7 +354,7 @@ function escapeAttr(s=''){return escapeHtml(String(s)).replace(/"/g,'&quot;').re
 window.checkReportChallenge=function(input){
   const feedback=input.closest('.v2-challenge').querySelector('.v2-feedback');
   const correct=input.dataset.correct==='true';
-  feedback.textContent=correct?'¡Correcto! '+feedback.dataset.explanation:'Piénsalo de nuevo: un enlace químico puede formarse sin que exista un organismo.';
+  feedback.textContent=correct?'¡Correcto! '+feedback.dataset.explanation:(feedback.dataset.retry||'Piénsalo de nuevo: un enlace químico puede formarse sin que exista un organismo.');
   feedback.classList.toggle('correct',correct);
 };
 function focusAnotherNews(){
@@ -380,7 +380,7 @@ async function showArticle(date){
   const imgs=r.images||[];
   const v2=r.model==='RAS-IA-MODELO-2.0'&&r.sections?.length===12;
   const source=(b.sources||[]).find(s=>Number(s.n)===Number(e.featured_news))?.text||'No consignada';
-  $('#app').innerHTML=`<div class="article"><article class="article-main"><button class="btn" onclick="location.hash='#home'">← Volver al Blog</button><div class="date">${fmt(date)} · Informe Ampliatorio</div><div class="status-row"><span class="status-badge">${e.state||'Publicado'}</span><span>Noticia destacada N.º ${e.featured_news}</span></div><h1>${r.dossier_title}</h1><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">${c}</button>`).join('')}</div>${imgs[0]?.src?`<figure><img class="cover" src="${rel(date,imgs[0].src)}" alt="${r.dossier_title}"><figcaption>${imgs[0].caption||''}</figcaption></figure>`:''}
+  $('#app').innerHTML=`<div class="article"><article class="article-main"><button class="btn" onclick="location.hash='#home'">← Volver al Blog</button><div class="date">${fmt(date)} · Informe Ampliatorio</div><div class="status-row"><span class="status-badge">${e.state||'Publicado'}</span><span>Noticia destacada N.º ${e.featured_news}</span></div><h1>${r.dossier_title}</h1><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">${c}</button>`).join('')}</div>${imgs[0]?.src?`<figure><img class="cover" src="${rel(date,imgs[0].src)}" alt="${escapeAttr(imgs[0].alt||r.dossier_title)}"><figcaption>${imgs[0].caption||''}</figcaption></figure>`:''}
   <section class="featured-summary">
     <div class="featured-meta">
       <div><span>Boletín</span><strong>${fmt(date)}</strong></div>
@@ -411,7 +411,7 @@ async function showEdition(date){
 </aside></div>`
 }
 async function loadEdition(date){
-  const r=await fetch(`data/editions/${date}.json?v=20261215-0345`,{cache:'no-store'});
+  const r=await fetch(`data/editions/${date}.json?v=20261216-editorial2`,{cache:'no-store'});
   if(!r.ok) throw new Error('No se pudo cargar la edición '+date+' ('+r.status+')');
   return await r.json();
 }

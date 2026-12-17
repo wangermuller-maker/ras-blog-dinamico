@@ -121,18 +121,18 @@
     "dossier_title": "Observan el movimiento de electrones en líquidos a escala de attosegundos",
     "doi": "10.1038/s41586-026-11387-6",
     "source_doc": "Attosecond interferometry of electron recollision in solutions",
-    "text": "1. Descubrimiento y despertar de la curiosidad\n\nEl equipo consiguió cronometrar cómo un paquete de ondas electrónicas se libera en un líquido por la acción de un campo láser y vuelve a encontrarse con la especie de la que salió. Ese retorno, llamado recolisión, produce radiación de armónicos altos.\n\n2. Contexto y conocimientos fundamentales\n\nPara situar el tema, partamos de la noticia original del Boletín RAS: Investigadores midieron por primera vez, con resolución de attosegundos, el recorrido de electrones que se separan y vuelven a colisionar dentro de líquidos y soluciones. Mediante interferometría óptica de dos colores obtuvieron pendientes temporales de 208 ± 55 attosegundos por electronvoltio en etanol y 124 ± 42 en agua; las simulaciones para agua dieron 125 ± 48. En soluciones salinas, una segunda estrategia independiente halló 113 ± 32. El artículo apareció en Nature el 9 de diciembre y fue difundido el día 13. La técnica abre una ventana para estudiar los instantes iniciales de reacciones químicas en su entorno líquido real. Un attosegundo equivale a 10⁻¹⁸ segundos.\n\n3. Importancia y trascendencia\n\nLos primeros pasos de la transferencia de carga, la fotoquímica, la catálisis y parte del daño inducido por radiación comienzan con movimiento electrónico ultrarrápido. Muchos procesos relevantes ocurren en agua o en disolventes, no en gases aislados. Poder observar esa escala temporal en líquidos acerca la instrumentación al entorno real de reacciones químicas y biológicas. No significa que ya pueda dirigirse una reacción a voluntad: proporciona una nueva forma de medir y poner a prueba modelos sobre cómo empieza.\n\n4. Explicación del descubrimiento o innovación\n\nLa fase y la intensidad de esa radiación conservan información sobre el tiempo de viaje del electrón. El avance fue extender una lectura con resolución de attosegundos a líquidos puros y soluciones acuosas, entornos densos donde la absorción, las colisiones y el desorden molecular habían dificultado esta medición.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nImagine una pelota lanzada desde una plataforma y obligada por un viento oscilante a regresar. Si el viento cambia de forma conocida y se registra el instante y la energía con que la pelota vuelve, puede reconstruirse parte de su viaje. Aquí la “pelota” es un paquete de ondas electrónico, el “viento” es el campo láser y la señal de retorno es la luz de armónicos altos. La analogía ayuda a entender el principio, pero el electrón se comporta cuánticamente y no sigue una trayectoria clásica única.\n\n6. Análisis comparativo: antes y después\n\nHasta ahora, la espectroscopia de armónicos altos había mostrado recolisión en líquidos, pero no había relacionado de manera directa la energía de los fotones emitidos con el tiempo de tránsito del electrón. El estudio aporta dos observables independientes: una interferometría activa, que controla dos colores de luz, y otra pasiva, que aprovecha la interferencia entre la emisión del soluto y la del disolvente. La concordancia entre experimento y cálculo en agua fortalece la interpretación temporal.\n\n7. Metodología y evidencias verificadas\n\nEn la vía activa, pulsos centrados en 1.800 nm se combinaron con un segundo armónico débil de 900 nm y se enfocaron sobre un chorro líquido plano. Al variar la fase entre ambos colores, el equipo siguió el desplazamiento de los máximos de armónicos pares con la energía emitida. Las pendientes medidas fueron 208 ± 55 as/eV en etanol y 124 ± 42 as/eV en agua; el cálculo ab initio para agua dio 125 ± 48 as/eV. En la vía pasiva, soluciones acuosas salinas produjeron mínimos de interferencia dependientes del soluto y de la concentración; de la fase relativa se obtuvo 113 ± 32 as/eV. Las cifras describen cómo varía el tiempo con la energía, no la duración total de una reacción.\n\nEs investigación fundamental revisada por pares y publicada en Nature. La medición se realizó en un montaje óptico especializado y se contrastó con simulaciones de primeros principios y cálculos de órbitas cuánticas. El método está demostrado en agua, etanol y soluciones salinas seleccionadas; no es todavía una herramienta rutinaria de laboratorio químico, ni un sensor clínico o industrial. Su madurez es la de una plataforma experimental avanzada.\n\n8. Aplicaciones prácticas y beneficiarios\n\n- Química física: permite contrastar modelos de ionización, transporte y recombinación en fase líquida. - Catálisis y energía solar: puede ayudar a estudiar los pasos electrónicos iniciales de procesos fotocatalíticos, antes de optimizar materiales. - Biología y medicina radiológica: ofrece una vía de investigación para comprender etapas tempranas del daño por radiación en medios acuosos; no constituye un tratamiento. - Ciencia de materiales: facilita examinar transferencia de carga en interfaces y soluciones relevantes para dispositivos. - Formación científica: brinda un ejemplo verificable para explicar escalas temporales cuánticas sin presentar una ilustración como prueba experimental.\n\n9. Limitaciones, riesgos e interrogantes\n\nFalta comprobar la generalidad del método en mezclas complejas, líquidos biológicos e interfaces reales; cuantificar mejor cuánto dependen los resultados del modelo utilizado; y seguir la cadena desde el movimiento electrónico hasta cambios moleculares observables. También se requieren comparaciones independientes, calibraciones entre equipos y protocolos más accesibles. El estudio mide dinámica ultrarrápida: no demuestra por sí solo mejoras en catálisis, salud o tecnología.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nSi se amplía a más solutos, concentraciones e interfaces, la técnica podría mapear cómo el entorno molecular cambia el movimiento electrónico que precede a una reacción. Con mayor estabilidad instrumental y modelos más robustos, también podría comparar catalizadores o disolventes bajo condiciones controladas. Esas aplicaciones dependen de demostrar reproducibilidad entre laboratorios, separar señales superpuestas y vincular las observaciones electrónicas con productos químicos posteriores.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nLa idea central de este Informe es aprender a distinguir entre lo que la evidencia ya permite afirmar y lo que todavía requiere comprobación. En **Observan el movimiento de electrones en líquidos a escala de attosegundos**, comprender el alcance real del hallazgo es tan importante como reconocer sus posibilidades. La mejor continuación es contrastar las evidencias con las preguntas abiertas y usar ese conocimiento como punto de partida para seguir aprendiendo.\n\n12. Respaldo científico y documental\n\nArtículo primario: Angana Mondal, Nicolas Tancogne-Dejean, George Trenins, Sona Achotian, Meng Han, Tadas Balčiūnas, Zhong Yin, Angel Rubio, Mariana Rossi, Ofer Neufeld y Hans Jakob Wörner, “Attosecond interferometry of electron recollision in solutions”, Nature (2026). DOI: https://doi.org/10.1038/s41586-026-11387-6 Publicación científica: 9 de diciembre de 2026. Difusión usada por RAS: 13 de diciembre de 2026, mediante Phys.org. Instituciones principales: ETH Zürich; Max Planck Institute for the Structure and Dynamics of Matter; DESY/Center for Free-Electron Laser Science; Ruhr University Bochum; Technion; University of Cambridge; Kansas State University; Tohoku University y colaboradores. Financiamiento verificado: ETH Zürich; NCCR MUST/Fundación Nacional Suiza para la Ciencia; programa israelí de Ciencia y Tecnología Cuánticas; Alexander von Humboldt Foundation; U.S. Department of Energy (DE-FG02-86ER13491); ERC/Horizon Europe QUADYMM (101169761); JSPS KAKENHI JP25H00864. Estado del texto: artículo primario abierto y consultado. Discrepancia temporal: no hay contradicción: el artículo se publicó el 9 de diciembre y la noticia de divulgación apareció el 13; RAS seleccionó la fecha de difusión D. Límite editorial: la portada y los esquemas RAS son visuales conceptuales, no imágenes del montaje ni evidencia experimental.",
+    "text": "Observan el movimiento de electrones en líquidos a escala de attosegundos\n\n1. Descubrimiento y despertar de la curiosidad\n\n¿Qué ocurre en los primeros instantes de una reacción química, antes de que los átomos hayan cambiado visiblemente de posición? Los electrones pueden redistribuirse en escalas temporales extraordinariamente breves.\n\nMondal y colaboradores muestran una forma de medir dinámica electrónica en líquidos mediante luz ultrarrápida. La novedad no es fotografiar electrones como objetos clásicos, sino extraer información temporal de señales de interferencia.\n\n2. Contexto y conocimientos fundamentales\n\nUn attosegundo (as) es 10⁻¹⁸ s. Un electrón en un material se describe cuánticamente mediante un estado o paquete de onda; no sigue necesariamente una trayectoria clásica localizable a cada instante.\n\n• Recolisión: un campo óptico libera parte del paquete electrónico y puede impulsarlo de regreso al entorno del ion.\n• Armónicos de alto orden: radiación emitida a frecuencias múltiplos de la luz excitadora.\n• Interferometría: superposición de señales cuya fase relativa permite inferir diferencias temporales.\n\nEn los líquidos, la densidad, el desorden y las interacciones entre moléculas dificultan el análisis.\n\n3. Importancia y trascendencia\n\nMuchas reacciones biológicas y químicas se producen en soluciones. Las técnicas ultrarrápidas establecidas en gases no bastaban para resolver los mismos procesos electrónicos en líquidos.\n\nUna medición temporal directamente relacionada con la energía de la radiación ofrece una manera de examinar los instantes iniciales de transferencia de carga. Todavía no reconstruye una reacción bioquímica completa.\n\n4. Explicación del descubrimiento o innovación\n\nSe utilizaron dos vías complementarias. En la primera, dos componentes de luz con fase controlada modificaron la emisión de armónicos pares en agua y etanol. El desplazamiento de los máximos permitió inferir cómo cambia el retardo temporal con la energía.\n\nEn la segunda vía, soluciones salinas mostraron mínimos de interferencia que variaban con la sustancia disuelta y su concentración. El equipo extrajo de la fase relativa otra estimación de variación de tiempo.\n\nContraste: la pendiente experimental del agua concuerda con la simulación de primeros principios dentro de la incertidumbre comunicada.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nSi dos ondas en un estanque se encuentran, pueden reforzarse o cancelarse. La ubicación de esos máximos y mínimos contiene información sobre cómo llegaron las ondas.\n\nEn el experimento, la analogía corresponde a ondas y fases asociadas a la radiación emitida. No se trata de olas en un estanque ni de una cámara que fotografíe el recorrido del electrón a cada attosegundo.\n\n6. Análisis comparativo: antes y después\n\nAntes | Aporte del estudio\nMedición de dinámica de recolisión bien desarrollada en gases | Medición con resolución de attosegundos en líquidos y soluciones\nDificultad de aislar la contribución líquida | Dos vías de interferometría para inferir retardos\nMecanismo apoyado por modelos | Contraste cuantitativo de agua experimental con cálculo ab initio\nComparación de capacidades experimentales; no implica que se mida toda reacción química.\n\n7. Metodología y evidencias verificadas\n\nEl montaje de dos colores utilizó pulsos de 1.800 nm y su segundo armónico de 900 nm en un chorro líquido. Se evaluó la dependencia energética de los máximos de emisión y, de manera complementaria, la interferencia soluto-disolvente.\n\nSistema y método | Pendiente temporal (as/eV)\nEtanol, dos colores | 208 ± 55\nAgua, dos colores | 124 ± 42\nAgua, simulación ab initio | 125 ± 48\nSolución salina, interferencia de emisiones | 113 ± 32\nPendientes y sus incertidumbres publicadas; indican cambio de retardo por electronvoltio, no la duración de una reacción completa.\n\nLa cercanía de los valores centrales para el agua, 124 y 125, y el solapamiento de sus intervalos respaldan la consistencia del contraste, sin demostrar identidad exacta.\n\n8. Aplicaciones prácticas y beneficiarios\n\nFísica ultrarrápida: examinar cómo un entorno líquido modifica estados electrónicos. Química física: investigar etapas tempranas de transferencia de carga. Materiales y fotocatálisis: formular preguntas sobre procesos iniciados por luz.\n\nLas aplicaciones se encuentran en investigación fundamental y dependen de montajes especializados y nuevos métodos de interpretación.\n\n9. Limitaciones, riesgos e interrogantes\n\n• Una pendiente as/eV no es una duración absoluta de desplazamiento.\n• El modelo cuántico empleado influye en la interpretación de la señal.\n• Los líquidos y soluciones seleccionados no representan todos los medios biológicos o químicos.\n• La técnica necesita láseres y espectrometría especializados.\n\nNo se afirma que permita observar una molécula biológica completa en tiempo real ni que exista un dispositivo clínico.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nEl progreso puede continuar con diferentes composiciones de solución, solutos y energías, combinando experimentos independientes con modelos cuánticos. A largo plazo podría informar investigaciones sobre fotocatálisis, transferencia electrónica o daño inducido por radiación.\n\nEn cada caso la primera tarea será comprobar qué señal mide realmente el experimento.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nMedir algo que no se veía antes amplía la ciencia; aprender a interpretar la medición es igualmente importante.\n\nComprueba lo aprendido\n¿Qué expresa 124 ± 42 as/eV en agua?\nA. Una pendiente temporal con incertidumbre, por unidad de energía.\nB. La duración total de una reacción del agua.\nC. La velocidad del electrón en metros por segundo.\nRespuesta: A. La unidad attosegundos por electronvoltio describe cómo varía el retardo con la energía.\n\n12. Respaldo científico y documental\n\nPublicación primaria: Angana Mondal, Nicolas Tancogne-Dejean, George Trenins y colaboradores. Attosecond interferometry of electron recollision in solutions. Nature, 9 de diciembre de 2026. DOI: 10.1038/s41586-026-11387-6.\n\nInstituciones: ETH Zürich, Max Planck Institute for the Structure and Dynamics of Matter, DESY y colaboradores internacionales. La difusión del 13 de diciembre explica la fecha RAS. Las pendientes y su significado se cotejaron con Nature y PubMed; financiación detallada en el artículo.\n\nNature — artículo original: https://www.nature.com/articles/s41586-026-11387-6\nPubMed — resumen y valores experimentales: https://pubmed.ncbi.nlm.nih.gov/43161486/",
     "images": [
       {
-        "src": "assets/informes/2026-12-13/portada-attosegundos.svg",
-        "caption": "Portada RAS original · dinámica electrónica ultrarrápida en líquidos.",
-        "role": "cover"
+        "src": "assets/informes/2026-12-13/portada-integral-v2.jpg",
+        "alt": "Sistema láser de pulsos ultracortos y dinámica electrónica en un líquido",
+        "caption": "Ilustración conceptual RAS generada para este informe · óptica ultrarrápida, dinámica electrónica y recolisión en líquidos. No es una fotografía del estudio."
       },
       {
         "src": "assets/informes/2026-12-13/esquema-recolision.svg",
         "caption": "Visual didáctico RAS · esquema conceptual de la recolisión electrónica.",
         "role": "internal",
-        "section": 6
+        "section": 4
       },
       {
         "src": "assets/informes/2026-12-13/cifras-attosegundos.svg",
@@ -147,9 +147,9 @@
         "section": 10
       }
     ],
-    "visual_status": "RAS-original-regularized",
-    "visual_note": "Regularización visual RAS: cabecera representativa y visuales internos asociados a secciones relevantes.",
-    "note": "Homologado a RAS-IA-MODELO-2.0 el 16/12/2026. Contenido histórico reorganizado en 12 secciones, conservando evidencia, fuentes, DOI, visuales y relación con el Boletín original.",
+    "visual_status": "RAS-editorial-reviewed",
+    "visual_note": "Portada integral renovada, imágenes conceptuales y diagramas/datos vinculados a la sección correspondiente. No representan fotografías del estudio.",
+    "note": "Reacondicionamiento editorial integral (16/12/2026): reformulación individual de las 12 secciones a partir del respaldo científico y documental, con evidencias, comparaciones, edición didáctica, fuentes enlazadas y audios coherentes; boletín original preservado.",
     "model": "RAS-IA-MODELO-2.0",
     "sections": [
       {
@@ -158,7 +158,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "El equipo consiguió cronometrar cómo un paquete de ondas electrónicas se libera en un líquido por la acción de un campo láser y vuelve a encontrarse con la especie de la que salió. Ese retorno, llamado recolisión, produce radiación de armónicos altos."
+            "text": "¿Qué ocurre en los primeros instantes de una reacción química, antes de que los átomos hayan cambiado visiblemente de posición? Los electrones pueden redistribuirse en escalas temporales extraordinariamente breves."
+          },
+          {
+            "type": "paragraph",
+            "text": "Mondal y colaboradores muestran una forma de medir dinámica electrónica en líquidos mediante luz ultrarrápida. La novedad no es fotografiar electrones como objetos clásicos, sino extraer información temporal de señales de interferencia."
           }
         ]
       },
@@ -168,7 +172,19 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Para situar el tema, partamos de la noticia original del Boletín RAS: Investigadores midieron por primera vez, con resolución de attosegundos, el recorrido de electrones que se separan y vuelven a colisionar dentro de líquidos y soluciones. Mediante interferometría óptica de dos colores obtuvieron pendientes temporales de 208 ± 55 attosegundos por electronvoltio en etanol y 124 ± 42 en agua; las simulaciones para agua dieron 125 ± 48. En soluciones salinas, una segunda estrategia independiente halló 113 ± 32. El artículo apareció en Nature el 9 de diciembre y fue difundido el día 13. La técnica abre una ventana para estudiar los instantes iniciales de reacciones químicas en su entorno líquido real. Un attosegundo equivale a 10⁻¹⁸ segundos."
+            "text": "Un **attosegundo (as)** es 10⁻¹⁸ s. Un electrón en un material se describe cuánticamente mediante un estado o paquete de onda; no sigue necesariamente una trayectoria clásica localizable a cada instante."
+          },
+          {
+            "type": "list",
+            "items": [
+              "**Recolisión:** un campo óptico libera parte del paquete electrónico y puede impulsarlo de regreso al entorno del ion.",
+              "**Armónicos de alto orden:** radiación emitida a frecuencias múltiplos de la luz excitadora.",
+              "**Interferometría:** superposición de señales cuya fase relativa permite inferir diferencias temporales."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "En los líquidos, la densidad, el desorden y las interacciones entre moléculas dificultan el análisis."
           }
         ]
       },
@@ -178,7 +194,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Los primeros pasos de la transferencia de carga, la fotoquímica, la catálisis y parte del daño inducido por radiación comienzan con movimiento electrónico ultrarrápido. Muchos procesos relevantes ocurren en agua o en disolventes, no en gases aislados. Poder observar esa escala temporal en líquidos acerca la instrumentación al entorno real de reacciones químicas y biológicas. No significa que ya pueda dirigirse una reacción a voluntad: proporciona una nueva forma de medir y poner a prueba modelos sobre cómo empieza."
+            "text": "Muchas reacciones biológicas y químicas se producen en soluciones. Las técnicas ultrarrápidas establecidas en gases no bastaban para resolver los mismos procesos electrónicos en líquidos."
+          },
+          {
+            "type": "paragraph",
+            "text": "Una medición temporal directamente relacionada con la energía de la radiación ofrece una manera de examinar los instantes iniciales de transferencia de carga. Todavía no reconstruye una reacción bioquímica completa."
           }
         ]
       },
@@ -188,7 +208,15 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "La fase y la intensidad de esa radiación conservan información sobre el tiempo de viaje del electrón. El avance fue extender una lectura con resolución de attosegundos a líquidos puros y soluciones acuosas, entornos densos donde la absorción, las colisiones y el desorden molecular habían dificultado esta medición."
+            "text": "Se utilizaron dos vías complementarias. En la primera, dos componentes de luz con fase controlada modificaron la emisión de armónicos pares en agua y etanol. El desplazamiento de los máximos permitió inferir cómo cambia el retardo temporal con la energía."
+          },
+          {
+            "type": "paragraph",
+            "text": "En la segunda vía, soluciones salinas mostraron mínimos de interferencia que variaban con la sustancia disuelta y su concentración. El equipo extrajo de la fase relativa otra estimación de variación de tiempo."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Contraste:** la pendiente experimental del agua concuerda con la simulación de primeros principios dentro de la incertidumbre comunicada."
           }
         ]
       },
@@ -198,7 +226,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Imagine una pelota lanzada desde una plataforma y obligada por un viento oscilante a regresar. Si el viento cambia de forma conocida y se registra el instante y la energía con que la pelota vuelve, puede reconstruirse parte de su viaje. Aquí la “pelota” es un paquete de ondas electrónico, el “viento” es el campo láser y la señal de retorno es la luz de armónicos altos. La analogía ayuda a entender el principio, pero el electrón se comporta cuánticamente y no sigue una trayectoria clásica única."
+            "text": "Si dos ondas en un estanque se encuentran, pueden reforzarse o cancelarse. La ubicación de esos máximos y mínimos contiene información sobre cómo llegaron las ondas."
+          },
+          {
+            "type": "paragraph",
+            "text": "En el experimento, la analogía corresponde a ondas y fases asociadas a la radiación emitida. No se trata de olas en un estanque ni de una cámara que fotografíe el recorrido del electrón a cada attosegundo."
           }
         ]
       },
@@ -207,8 +239,26 @@
         "title": "Análisis comparativo: antes y después",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "Hasta ahora, la espectroscopia de armónicos altos había mostrado recolisión en líquidos, pero no había relacionado de manera directa la energía de los fotones emitidos con el tiempo de tránsito del electrón. El estudio aporta dos observables independientes: una interferometría activa, que controla dos colores de luz, y otra pasiva, que aprovecha la interferencia entre la emisión del soluto y la del disolvente. La concordancia entre experimento y cálculo en agua fortalece la interpretación temporal."
+            "type": "table",
+            "headers": [
+              "Antes",
+              "Aporte del estudio"
+            ],
+            "rows": [
+              [
+                "Medición de dinámica de recolisión bien desarrollada en gases",
+                "Medición con resolución de attosegundos en líquidos y soluciones"
+              ],
+              [
+                "Dificultad de aislar la contribución líquida",
+                "Dos vías de interferometría para inferir retardos"
+              ],
+              [
+                "Mecanismo apoyado por modelos",
+                "Contraste cuantitativo de agua experimental con cálculo ab initio"
+              ]
+            ],
+            "caption": "Comparación de capacidades experimentales; no implica que se mida toda reacción química."
           }
         ]
       },
@@ -218,11 +268,37 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "En la vía activa, pulsos centrados en 1.800 nm se combinaron con un segundo armónico débil de 900 nm y se enfocaron sobre un chorro líquido plano. Al variar la fase entre ambos colores, el equipo siguió el desplazamiento de los máximos de armónicos pares con la energía emitida. Las pendientes medidas fueron 208 ± 55 as/eV en etanol y 124 ± 42 as/eV en agua; el cálculo ab initio para agua dio 125 ± 48 as/eV. En la vía pasiva, soluciones acuosas salinas produjeron mínimos de interferencia dependientes del soluto y de la concentración; de la fase relativa se obtuvo 113 ± 32 as/eV. Las cifras describen cómo varía el tiempo con la energía, no la duración total de una reacción."
+            "text": "El montaje de dos colores utilizó pulsos de 1.800 nm y su segundo armónico de 900 nm en un chorro líquido. Se evaluó la dependencia energética de los máximos de emisión y, de manera complementaria, la interferencia soluto-disolvente."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Sistema y método",
+              "Pendiente temporal (as/eV)"
+            ],
+            "rows": [
+              [
+                "Etanol, dos colores",
+                "208 ± 55"
+              ],
+              [
+                "Agua, dos colores",
+                "124 ± 42"
+              ],
+              [
+                "Agua, simulación ab initio",
+                "125 ± 48"
+              ],
+              [
+                "Solución salina, interferencia de emisiones",
+                "113 ± 32"
+              ]
+            ],
+            "caption": "Pendientes y sus incertidumbres publicadas; indican cambio de retardo por electronvoltio, no la duración de una reacción completa."
           },
           {
             "type": "paragraph",
-            "text": "Es investigación fundamental revisada por pares y publicada en Nature. La medición se realizó en un montaje óptico especializado y se contrastó con simulaciones de primeros principios y cálculos de órbitas cuánticas. El método está demostrado en agua, etanol y soluciones salinas seleccionadas; no es todavía una herramienta rutinaria de laboratorio químico, ni un sensor clínico o industrial. Su madurez es la de una plataforma experimental avanzada."
+            "text": "La cercanía de los valores centrales para el agua, 124 y 125, y el solapamiento de sus intervalos respaldan la consistencia del contraste, sin demostrar identidad exacta."
           }
         ]
       },
@@ -232,7 +308,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "- Química física: permite contrastar modelos de ionización, transporte y recombinación en fase líquida. - Catálisis y energía solar: puede ayudar a estudiar los pasos electrónicos iniciales de procesos fotocatalíticos, antes de optimizar materiales. - Biología y medicina radiológica: ofrece una vía de investigación para comprender etapas tempranas del daño por radiación en medios acuosos; no constituye un tratamiento. - Ciencia de materiales: facilita examinar transferencia de carga en interfaces y soluciones relevantes para dispositivos. - Formación científica: brinda un ejemplo verificable para explicar escalas temporales cuánticas sin presentar una ilustración como prueba experimental."
+            "text": "**Física ultrarrápida:** examinar cómo un entorno líquido modifica estados electrónicos. **Química física:** investigar etapas tempranas de transferencia de carga. **Materiales y fotocatálisis:** formular preguntas sobre procesos iniciados por luz."
+          },
+          {
+            "type": "paragraph",
+            "text": "Las aplicaciones se encuentran en investigación fundamental y dependen de montajes especializados y nuevos métodos de interpretación."
           }
         ]
       },
@@ -241,8 +321,17 @@
         "title": "Limitaciones, riesgos e interrogantes",
         "blocks": [
           {
+            "type": "list",
+            "items": [
+              "Una pendiente as/eV no es una duración absoluta de desplazamiento.",
+              "El modelo cuántico empleado influye en la interpretación de la señal.",
+              "Los líquidos y soluciones seleccionados no representan todos los medios biológicos o químicos.",
+              "La técnica necesita láseres y espectrometría especializados."
+            ]
+          },
+          {
             "type": "paragraph",
-            "text": "Falta comprobar la generalidad del método en mezclas complejas, líquidos biológicos e interfaces reales; cuantificar mejor cuánto dependen los resultados del modelo utilizado; y seguir la cadena desde el movimiento electrónico hasta cambios moleculares observables. También se requieren comparaciones independientes, calibraciones entre equipos y protocolos más accesibles. El estudio mide dinámica ultrarrápida: no demuestra por sí solo mejoras en catálisis, salud o tecnología."
+            "text": "No se afirma que permita observar una molécula biológica completa en tiempo real ni que exista un dispositivo clínico."
           }
         ]
       },
@@ -252,7 +341,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Si se amplía a más solutos, concentraciones e interfaces, la técnica podría mapear cómo el entorno molecular cambia el movimiento electrónico que precede a una reacción. Con mayor estabilidad instrumental y modelos más robustos, también podría comparar catalizadores o disolventes bajo condiciones controladas. Esas aplicaciones dependen de demostrar reproducibilidad entre laboratorios, separar señales superpuestas y vincular las observaciones electrónicas con productos químicos posteriores."
+            "text": "El progreso puede continuar con diferentes composiciones de solución, solutos y energías, combinando experimentos independientes con modelos cuánticos. A largo plazo podría informar investigaciones sobre fotocatálisis, transferencia electrónica o daño inducido por radiación."
+          },
+          {
+            "type": "paragraph",
+            "text": "En cada caso la primera tarea será comprobar qué señal mide realmente el experimento."
           }
         ]
       },
@@ -262,7 +355,19 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "La idea central de este Informe es aprender a distinguir entre lo que la evidencia ya permite afirmar y lo que todavía requiere comprobación. En **Observan el movimiento de electrones en líquidos a escala de attosegundos**, comprender el alcance real del hallazgo es tan importante como reconocer sus posibilidades. La mejor continuación es contrastar las evidencias con las preguntas abiertas y usar ese conocimiento como punto de partida para seguir aprendiendo."
+            "text": "Medir algo que no se veía antes amplía la ciencia; aprender a interpretar la medición es igualmente importante."
+          },
+          {
+            "type": "challenge",
+            "question": "¿Qué expresa 124 ± 42 as/eV en agua?",
+            "options": [
+              "Una pendiente temporal con incertidumbre, por unidad de energía.",
+              "La duración total de una reacción del agua.",
+              "La velocidad del electrón en metros por segundo."
+            ],
+            "answer": 0,
+            "explanation": "La unidad attosegundos por electronvoltio describe cómo varía el retardo con la energía.",
+            "retry": "Revisa la explicación y las evidencias del informe; inténtalo de nuevo."
           }
         ]
       },
@@ -272,13 +377,30 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Artículo primario: Angana Mondal, Nicolas Tancogne-Dejean, George Trenins, Sona Achotian, Meng Han, Tadas Balčiūnas, Zhong Yin, Angel Rubio, Mariana Rossi, Ofer Neufeld y Hans Jakob Wörner, “Attosecond interferometry of electron recollision in solutions”, Nature (2026). DOI: https://doi.org/10.1038/s41586-026-11387-6 Publicación científica: 9 de diciembre de 2026. Difusión usada por RAS: 13 de diciembre de 2026, mediante Phys.org. Instituciones principales: ETH Zürich; Max Planck Institute for the Structure and Dynamics of Matter; DESY/Center for Free-Electron Laser Science; Ruhr University Bochum; Technion; University of Cambridge; Kansas State University; Tohoku University y colaboradores. Financiamiento verificado: ETH Zürich; NCCR MUST/Fundación Nacional Suiza para la Ciencia; programa israelí de Ciencia y Tecnología Cuánticas; Alexander von Humboldt Foundation; U.S. Department of Energy (DE-FG02-86ER13491); ERC/Horizon Europe QUADYMM (101169761); JSPS KAKENHI JP25H00864. Estado del texto: artículo primario abierto y consultado. Discrepancia temporal: no hay contradicción: el artículo se publicó el 9 de diciembre y la noticia de divulgación apareció el 13; RAS seleccionó la fecha de difusión D. Límite editorial: la portada y los esquemas RAS son visuales conceptuales, no imágenes del montaje ni evidencia experimental."
+            "text": "**Publicación primaria:** Angana Mondal, Nicolas Tancogne-Dejean, George Trenins y colaboradores. Attosecond interferometry of electron recollision in solutions. Nature, 9 de diciembre de 2026. DOI: 10.1038/s41586-026-11387-6."
+          },
+          {
+            "type": "paragraph",
+            "text": "**Instituciones:** ETH Zürich, Max Planck Institute for the Structure and Dynamics of Matter, DESY y colaboradores internacionales. La difusión del 13 de diciembre explica la fecha RAS. Las pendientes y su significado se cotejaron con Nature y PubMed; financiación detallada en el artículo."
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "label": "Nature — artículo original",
+                "url": "https://www.nature.com/articles/s41586-026-11387-6"
+              },
+              {
+                "label": "PubMed — resumen y valores experimentales",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43161486/"
+              }
+            ]
           }
         ]
       }
     ],
-    "audio_script": "¿Qué hace especialmente interesante el tema de Observan el movimiento de electrones en líquidos a escala de attosegundos?\n\nEl equipo consiguió cronometrar cómo un paquete de ondas electrónicas se libera en un líquido por la acción de un campo láser y vuelve a encontrarse con la especie de la que salió. Ese retorno, llamado recolisión, produce radiación de armónicos altos.\n\nPara comprender su importancia, conviene quedarnos con esta idea: Los primeros pasos de la transferencia de carga, la fotoquímica, la catálisis y parte del daño inducido por radiación comienzan con movimiento electrónico ultrarrápido. Muchos procesos relevantes ocurren en agua o en disolventes, no en gases aislados. Poder observar esa escala temporal en líquidos acerca la instrumentación al entorno real de reacciones químicas y biológicas. No significa que ya pueda dirigirse una reacción a voluntad: proporciona una nueva forma de medir y poner a prueba modelos sobre cómo empieza.\n\nVeámoslo con una explicación sencilla. Imagine una pelota lanzada desde una plataforma y obligada por un viento oscilante a regresar. Si el viento cambia de forma conocida y se registra el instante y la energía con que la pelota vuelve, puede reconstruirse parte de su viaje. Aquí la “pelota” es un paquete de ondas electrónico, el “viento” es el campo láser y la señal de retorno es la luz de armónicos altos. La analogía ayuda a entender el principio, pero el electrón se comporta cuánticamente y no sigue una trayectoria clásica única.\n\nLa evidencia disponible se apoya en metodología y resultados concretos. En la vía activa, pulsos centrados en 1.800 nm se combinaron con un segundo armónico débil de 900 nm y se enfocaron sobre un chorro líquido plano. Al variar la fase entre ambos colores, el equipo siguió el desplazamiento de los máximos de armónicos pares con la energía emitida. Las pendientes medidas fueron 208 ± 55 as/eV en etanol y 124 ± 42 as/eV en agua; el cálculo ab initio para agua dio 125 ± 48 as/eV. En la vía pasiva, soluciones acuosas salinas produjeron mínimos de interferencia dependientes del soluto y de la concentración; de la fase relativa se obtuvo 113 ± 32 as/eV. Las cifras describen cómo varía el tiempo con la energía, no la duración total de una reacción.\n\nTambién hay límites que no debemos perder de vista. Falta comprobar la generalidad del método en mezclas complejas, líquidos biológicos e interfaces reales; cuantificar mejor cuánto dependen los resultados del modelo utilizado; y seguir la cadena desde el movimiento electrónico hasta cambios moleculares observables. También se requieren comparaciones independientes, calibraciones entre equipos y protocolos más accesibles. El estudio mide dinámica ultrarrápida: no demuestra por sí solo mejoras en catálisis, salud o tecnología.\n\nLa lección final es distinguir lo demostrado de lo que aún falta por verificar. Si este tema despertó tu curiosidad, revisa el Informe completo o amplía otra noticia del mismo Boletín en Rumbo al Saber.",
-    "feed_audio_script": "¿Por qué puede interesarte Observan el movimiento de electrones en líquidos a escala de attosegundos? Investigadores midieron por primera vez, con resolución de attosegundos, el recorrido de electrones que se separan y vuelven a colisionar dentro de líquidos y soluciones. Mediante interferometría óptica de dos colores obtuvieron pendientes temporales de 208 ± 55 attosegundos por electronvoltio en etanol y 124 ± 42 en agua; las simulaciones para agua dieron 125 ± 48. En soluciones salinas, una segunda estrategia independiente halló 113 ± 32. El artículo apareció en Nature el 9 de diciembre y fue… En Rumbo al Saber encontrarás una explicación ordenada, ejemplos, evidencias, limitaciones y perspectivas futuras. Abre el Informe para comprender el tema con mayor profundidad."
+    "audio_script": "Un attosegundo es una trillonésima de segundo. Es una escala apropiada para estudiar cambios electrónicos extremadamente rápidos. En líquidos, las moléculas cercanas y sus interacciones dificultaban obtener esa información. Un equipo liderado desde ETH Zúrich utilizó luz de dos colores para analizar cómo cambia la emisión de radiación con la energía. En agua obtuvo una pendiente de ciento veinticuatro attosegundos por electronvoltio, con incertidumbre de cuarenta y dos. Una simulación dio ciento veinticinco, con incertidumbre de cuarenta y ocho. Una segunda estrategia con soluciones salinas produjo una medida consistente. Estas cifras son pendientes temporales, no la duración total de una reacción. Como sucede con ondas que se superponen, la interferencia permite inferir información que no vemos directamente. Se abre una ventana de investigación en química ultrarrápida, todavía experimental. Sigue explorando Rumbo al Saber.",
+    "feed_audio_script": "¿Cómo medir instantes de una trillonésima de segundo dentro de un líquido? Conoce la interferometría de attosegundos, las dos estrategias experimentales y por qué los resultados pueden enriquecer la física y química del futuro."
   },
   "categories": [
     "Ciencia",

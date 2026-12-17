@@ -42,4 +42,6 @@ Este audio corresponde al tercer escenario de RAS-AUDIO-01:
 
 ## Historial de tareas concluidas
 
-- **16/12/2026 — Migración integral histórica a RAS-IA-MODELO-2.0: COMPLETADA.** Las ediciones del 01/12/2026 al 15/12/2026 quedaron homologadas al modelo 2.0 de 12 secciones; incluyen `report.model`, estructura de 12 secciones, texto equivalente, audio magistral, audio FEED, DOI y portada. El 02/12/2026 se conserva como caso patrón validado por el usuario.
+- **16/12/2026 — Migración estructural inicial a RAS-IA-MODELO-2.0.** Homologó la estructura, pero la revisión del usuario detectó que faltaba reformulación editorial sustantiva, portadas integrales y edición en varias fechas. No se considera cierre del pendiente editorial.
+
+- **16/12/2026 — Reacondicionamiento editorial integral histórico.** 14 ediciones (01 y 03–15/12), con 168 secciones reformuladas individualmente, fuentes directas, tablas, listas, énfasis, desafíos y audios. Conservación exacta de boletines y del informe patrón 02/12. Portadas 06, 07, 08, 09, 10, 13 y también 03, 04, 05 renovadas; capturas antiguas internas sustituidas por seis diagramas originales limpios. Estado: implementación terminada, pendiente de conformidad visual/editorial de Walther en el blog.

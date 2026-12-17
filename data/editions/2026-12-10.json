@@ -131,20 +131,20 @@
     "n": 2,
     "dossier_title": "Un atlas de 3,7 millones de células revela refugios inmunitarios ocultos en la piel",
     "doi": "10.1038/s41591-026-04738-3",
-    "note": "Homologado a RAS-IA-MODELO-2.0 el 16/12/2026. Contenido histórico reorganizado en 12 secciones, conservando evidencia, fuentes, DOI, visuales y relación con el Boletín original.",
-    "text": "1. Descubrimiento y despertar de la curiosidad\n\nUn equipo internacional construyó un atlas molecular y espacial de aproximadamente 3,7 millones de células humanas de la piel. El trabajo integró secuenciación unicelular, transcriptómica espacial, histología, datos clínicos e inteligencia artificial para relacionar la identidad de cada célula con su posición y con las células vecinas.\n\n2. Contexto y conocimientos fundamentales\n\nPara situar el tema, partamos de la noticia original del Boletín RAS: Investigadores del Wellcome Sanger Institute, Cambridge y colaboradores construyeron un atlas molecular de unos 3,7 millones de células de piel sana y afectada por eccema o psoriasis. Al integrar secuenciación unicelular, información espacial, histología e inteligencia artificial, identificaron 26 microambientes, incluidos nichos inmunitarios invisibles al microscopio convencional. Uno de ellos, en glándulas sebáceas, alberga células T de memoria que podrían contribuir a que la inflamación reaparezca en los mismos lugares. El recurso abierto, publicado en Nature Medicine, ofrece nuevos objetivos de investigación, pero todavía no constituye un tratamiento curativo.\n\n3. Importancia y trascendencia\n\nEl eccema y la psoriasis son enfermedades inflamatorias crónicas. Los tratamientos pueden controlar la inflamación, pero en muchas personas los síntomas regresan después de interrumpirlos.\n\nLa histología convencional permite observar la estructura general del tejido y las lesiones, pero no revela por sí sola toda la actividad genética ni las interacciones moleculares de cada célula. El nuevo atlas conecta esas dos escalas: la apariencia visible de la piel y la identidad molecular de millones de células.\n\nEsto permite investigar mejor por qué determinadas células inflamatorias persisten y cómo podrían participar en la reaparición de la enfermedad.\n\n4. Explicación del descubrimiento o innovación\n\nEl análisis agrupó esas relaciones en 26 nichos celulares o microambientes. Entre ellos apareció un nicho inmunitario asociado con las glándulas sebáceas que contenía células T de memoria residentes. Estas células permanecen en el tejido después de una respuesta inmunitaria y podrían contribuir a que el eccema o la psoriasis reaparezcan en los mismos lugares después de suspender el tratamiento.\n\nEl artículo primario fue publicado en Nature Medicine el 10 de diciembre de 2026.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nPuede imaginarse una ciudad donde, después de controlar un incendio, quedan pequeñas brasas escondidas dentro de determinados edificios. Desde lejos, la ciudad parece normal; un mapa térmico, en cambio, permite localizar dónde permanecen esas brasas.\n\nEn esta comparación, la histología convencional sería la vista general de la ciudad; la información molecular y espacial sería el mapa térmico; y las células inmunitarias persistentes serían las brasas. La analogía ayuda a comprender el concepto, pero no implica que el mecanismo biológico sea idéntico a un incendio.\n\n6. Análisis comparativo: antes y después\n\nAntes era posible estudiar por separado la lesión visible y las células que contiene. Este trabajo integra ambas perspectivas en un mismo mapa espacial y molecular.\n\nEl estudio identificó, entre otros hallazgos, un nicho rico en células T de memoria alrededor de la unidad sebácea, un nicho de células plasmáticas asociado con glándulas sudoríparas e interacciones celulares relacionadas con genes de riesgo para enfermedades inflamatorias.\n\nLa novedad demostrada es localizar y caracterizar esos microambientes. Todavía no se ha demostrado que eliminarlos cure el eccema o la psoriasis.\n\n7. Metodología y evidencias verificadas\n\nEl estudio reunió secuenciación de ARN de célula única, transcriptómica espacial, datos Visium, histología H&E y aprendizaje profundo.\n\nEl atlas unicelular reunió alrededor de 1,7 millones de células procedentes de 338 muestras. La transcriptómica espacial de alta resolución aportó cerca de dos millones de células distribuidas en 129 secciones de tejido, y una cohorte independiente añadió 53 secciones Visium.\n\nLos investigadores distinguieron 107 subconjuntos celulares mediante secuenciación, localizaron espacialmente 99 de ellos e identificaron 26 nichos celulares. En conjunto, el recurso integra aproximadamente 3,7 millones de células.\n\nEs un recurso de investigación humana construido con tejidos de personas con y sin enfermedad. Por ello, supera una simulación o un estudio exclusivamente animal.\n\nTambién incorpora muestras de distintos momentos y datos relacionados con tratamientos, lo que permite observar la persistencia de determinadas poblaciones celulares. Sin embargo, el trabajo sigue siendo principalmente descriptivo y asociativo: muestra qué células están presentes, dónde se encuentran y con qué señales se relacionan.\n\nTodavía no demuestra que bloquear un nicho concreto evite definitivamente la recaída ni constituye una prueba diagnóstica o tratamiento disponible.\n\n8. Aplicaciones prácticas y beneficiarios\n\nLas personas con eccema o psoriasis podrían beneficiarse en el futuro si estos hallazgos ayudan a diseñar tratamientos capaces de reducir recaídas persistentes.\n\nDermatólogos, patólogos e investigadores disponen de un recurso abierto que permite comparar lesiones aparentemente similares a nivel molecular y espacial. Los desarrolladores de medicamentos pueden usar el atlas para priorizar células, señales o nichos como posibles objetivos terapéuticos.\n\nEstos beneficios siguen siendo potenciales: el estudio no presenta un nuevo medicamento ni una herramienta clínica lista para uso rutinario.\n\n9. Limitaciones, riesgos e interrogantes\n\nFalta demostrar experimentalmente que los nichos identificados causan la recaída y no solo están asociados con ella. También se requiere confirmar los hallazgos en más pacientes, edades, regiones y tipos de piel.\n\nSerá necesario evaluar qué tratamientos pueden modificar o eliminar células persistentes sin dañar defensas necesarias, comprobar si estas señales permiten predecir la respuesta de cada paciente y desarrollar pruebas clínicas más accesibles que las tecnologías usadas para construir el atlas.\n\nEl artículo reconoce además limitaciones de sensibilidad espacial, cobertura incompleta de algunos genes y posibles efectos del muestreo.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nOtros equipos pueden utilizar el atlas para comparar dermatitis, psoriasis y otras enfermedades cutáneas, verificar si los mismos nichos aparecen en poblaciones más amplias y estudiar qué células persisten después de distintos tratamientos.\n\nA mediano plazo podrían diseñarse experimentos para alterar selectivamente las señales que mantienen células de memoria en esos microambientes. A largo plazo, y solo si se demuestra seguridad y eficacia, este conocimiento podría contribuir a tratamientos que reduzcan no solo la inflamación visible sino también la probabilidad de recaída.\n\nLa misma metodología podría adaptarse a otros tejidos y enfermedades.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nLa idea central de este Informe es aprender a distinguir entre lo que la evidencia ya permite afirmar y lo que todavía requiere comprobación. En el caso de **Un atlas de 3,7 millones de células revela refugios inmunitarios ocultos en la piel**, el valor del hallazgo no está en exagerar sus posibilidades, sino en comprender con precisión qué aporta, para quién puede ser útil y cuáles son todavía sus límites. La mejor continuación es volver sobre las evidencias, contrastarlas con las preguntas abiertas y usar ese conocimiento como punto de partida para seguir aprendiendo.\n\n12. Respaldo científico y documental\n\nEstado: AUTENTICADA.\n\nPublicación primaria: “Single-cell and spatial transcriptomic atlas of skin pathological niches”.\n\nRevista: Nature Medicine.\n\nDOI: 10.1038/s41591-026-04738-3.\n\nPublicación científica: 10 de diciembre de 2026.\n\nDifusión institucional: Wellcome Sanger Institute, 10 de diciembre de 2026.\n\nPrimer autor: Lloyd Steele.\n\nAutores sénior identificados: Mo Lotfollahi y Muzlifah Haniffa.\n\nInstituciones responsables: Wellcome Sanger Institute, Universidad de Cambridge y colaboradores internacionales.\n\nFinanciamiento confirmado: investigación financiada parcialmente por Wellcome; el artículo contiene la relación completa.\n\nNivel de evidencia: atlas multimodal de tejido humano, validaciones cruzadas y cohorte independiente; no es un ensayo terapéutico.\n\nCorrespondencia con el boletín: coinciden el número aproximado de células, los 26 nichos, las enfermedades estudiadas, la localización del nicho sebáceo y el carácter no terapéutico del resultado.\n\n“Refugio inmunitario” es una formulación divulgativa para describir un microambiente o nicho capaz de albergar células persistentes; no implica protección absoluta frente a todos los tratamientos.",
+    "note": "Reacondicionamiento editorial integral (16/12/2026): reformulación individual de las 12 secciones a partir del respaldo científico y documental, con evidencias, comparaciones, edición didáctica, fuentes enlazadas y audios coherentes; boletín original preservado.",
+    "text": "Un atlas de 3,7 millones de células revela refugios inmunitarios ocultos en la piel\n\n1. Descubrimiento y despertar de la curiosidad\n\n¿Por qué ciertas lesiones de eccema o psoriasis reaparecen en un lugar donde la piel parecía recuperada? El problema podría estar relacionado con células inmunitarias que permanecen en microambientes específicos.\n\nEl atlas de Steele y colaboradores combina información molecular y espacial de tejido humano. Permite identificar asociaciones invisibles a la observación convencional y formular hipótesis comprobables de recaída.\n\n2. Contexto y conocimientos fundamentales\n\nLa piel no es una superficie uniforme. Incluye capas, vasos, folículos, glándulas y células inmunes que colaboran para conservar la barrera protectora.\n\n• Transcriptómica unicelular: analiza qué genes expresan las células individualmente.\n• Transcriptómica espacial: conserva información sobre su ubicación en el tejido.\n• Nicho celular: vecindad de células y señales que crea un microambiente particular.\n• Células T de memoria residentes: células inmunes que permanecen en tejidos tras respuestas previas.\n\nIdentificar dónde están las células aporta información que se pierde cuando se estudian todas juntas.\n\n3. Importancia y trascendencia\n\nEl tratamiento de la inflamación puede controlar síntomas sin impedir definitivamente la recaída. Para investigar este problema hace falta entender qué poblaciones celulares persisten, dónde están y cómo se relacionan.\n\nEl atlas aporta un recurso abierto para orientar investigaciones de mecanismos y posibles dianas, no un tratamiento nuevo.\n\n4. Explicación del descubrimiento o innovación\n\nLos autores integraron perfiles de ARN, imágenes histológicas, análisis espacial y aprendizaje profundo. El método NicheCompass agrupó microambientes según composiciones celulares y características moleculares.\n\n• Glándulas sebáceas: se identificó un nicho con abundancia de células T de memoria residentes, relevante para investigar persistencia inflamatoria.\n• Glándulas sudoríparas: se identificó un nicho enriquecido en células plasmáticas.\n• Otros nichos: varios coincidieron con estructuras conocidas; otros detallaron asociaciones moleculares no reconocibles con histología convencional.\n\nLa persistencia o protección de determinadas células podría intervenir en la memoria inflamatoria. Es hipótesis biológica, no demostración de que eliminar esas células cure el eccema o la psoriasis.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nPiensa en una ciudad: un censo indica qué personas viven allí, pero no permite conocer cómo se agrupan en barrios. Una fotografía aérea muestra calles y edificios pero no funciones de sus habitantes.\n\nLa combinación de histología, perfiles moleculares y mapa espacial actúa como esas capas complementarias. El algoritmo organiza relaciones; los resultados todavía deben interpretarse biológicamente.\n\n6. Análisis comparativo: antes y después\n\nHistología convencional | Atlas molecular y espacial\nMuestra forma y arquitectura de tejido | Agrega identidad molecular y posición de células\nIdentifica lesiones y estructuras visibles | Detecta microambientes asociados a tipos de células\nPuede sugerir cambios inflamatorios | Permite examinar asociaciones y formular nuevas hipótesis\nMétodos complementarios; el atlas no sustituye una evaluación médica.\n\n7. Metodología y evidencias verificadas\n\nSe combinaron datos unicelulares, transcriptómica espacial de alta resolución, histología H&E y cohortes complementarias.\n\nIndicador | Valor consignado\nAtlas unicelular | ≈1,7 millones de células; 338 muestras\nComponente espacial | ≈2 millones de células; 129 secciones\nCohorte adicional | 53 secciones Visium\nSubconjuntos y microambientes | 107 subconjuntos identificados; 26 nichos en total\nCifras del trabajo y dossier RAS. No son cantidades de personas ni tasas de eficacia.\n\nEl total aproximado de 3,7 millones de células y los 26 nichos se corroboran con el artículo y el comunicado Sanger. La identificación espacial y molecular ofrece una base para hipótesis mecanísticas; el estudio no fue un ensayo de intervención.\n\n8. Aplicaciones prácticas y beneficiarios\n\nDermatólogos e inmunólogos investigadores: estudiar persistencia de poblaciones y recaídas. Desarrolladores de herramientas bioinformáticas: usar información espacial para mejorar análisis de tejido. Docentes: mostrar cómo una misma muestra admite varias escalas de observación.\n\nUna aplicación futura podría ser examinar si ciertos nichos cambian tras el tratamiento; harían falta pruebas controladas y validación en pacientes diversos.\n\n9. Limitaciones, riesgos e interrogantes\n\n• Las muestras y regiones cutáneas examinadas no representan necesariamente todos los pacientes.\n• Las relaciones espaciales y la expresión de genes no demuestran por sí solas causalidad.\n• Los métodos de IA pueden depender de calidad de muestra, anotación y datos de entrenamiento.\n• No se ha demostrado que modificar el nicho evite permanentemente recaídas.\n\nNo se recomienda cambiar un tratamiento a partir de este atlas.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nEl recurso facilita diseñar experimentos sobre señales que mantienen células de memoria en tejidos. Podría integrarse con datos longitudinales antes, durante y después del tratamiento para evaluar qué nichos son más relevantes.\n\nUna potencial intervención dirigida deberá demostrar beneficio y seguridad de manera independiente.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nLa investigación recuerda que dos tejidos con apariencia parecida pueden tener microambientes celulares diferentes. La mejor ciencia reúne varias perspectivas antes de declarar que encontró una causa.\n\nComprueba lo aprendido\n¿Qué demuestra el nicho sebáceo enriquecido en células T de memoria?\nA. Que el eccema ya tiene cura.\nB. Que identifica una asociación espacial relevante para investigar las recaídas.\nC. Que toda glándula sebácea enferma contiene las mismas células.\nRespuesta: B. Es una observación molecular y espacial; el mecanismo causal de recaída requiere más comprobaciones.\n\n12. Respaldo científico y documental\n\nPublicación primaria: Lloyd Steele, April R. Foster, Chloe Admane y colaboradores; Mo Lotfollahi y Muzlifah Haniffa. Single-cell and spatial transcriptomic atlas of skin pathological niches. Nature Medicine, 10 de diciembre de 2026. DOI: 10.1038/s41591-026-04738-3.\n\nInstituciones: Wellcome Sanger Institute, University of Cambridge y colaboradores. Respaldo editorial: INFORME AMPLIATORIO BOLETIN.pdf, informe del día 10. Se consultaron artículo, PubMed y comunicado institucional; financiación parcial de Wellcome, según el respaldo.\n\nNature Medicine — atlas y metodología: https://www.nature.com/articles/s41591-026-04738-3\nSanger Institute — explicación institucional: https://www.sanger.ac.uk/news_item/new-skin-map-could-hold-the-key-to-curative-eczema-and-psoriasis-treatments/\nPubMed — datos bibliográficos y resumen: https://pubmed.ncbi.nlm.nih.gov/43167388/",
     "source_doc": "INFORME AMPLIATORIO BOLETIN.pdf · págs. 86–91",
     "images": [
       {
-        "src": "assets/informes/2026-12-10/portada-atlas-piel.svg",
-        "caption": "Portada RAS original · atlas celular y espacial de la piel.",
-        "role": "cover"
+        "src": "assets/informes/2026-12-10/portada-integral-v2.jpg",
+        "alt": "Capas de piel humana, células y nichos inmunitarios",
+        "caption": "Ilustración conceptual RAS generada para este informe · estructura espacial de la piel, diversidad celular y nichos inmunitarios. No es una fotografía del estudio."
       },
       {
         "src": "assets/informes/2026-12-10/capas-mapa-piel.svg",
         "caption": "Visual didáctico RAS · capas de información integradas para construir el atlas.",
         "role": "internal",
-        "section": 3
+        "section": 4
       },
       {
         "src": "assets/informes/2026-12-10/cifras-atlas-piel.svg",
@@ -153,8 +153,8 @@
         "section": 7
       }
     ],
-    "visual_status": "RAS-original",
-    "visual_note": "Regularizado contra RAS-IA-MODELO-1.0: portada uniforme y dos visuales internos ubicados por sección.",
+    "visual_status": "RAS-editorial-reviewed",
+    "visual_note": "Portada integral renovada, imágenes conceptuales y diagramas/datos vinculados a la sección correspondiente. No representan fotografías del estudio.",
     "model": "RAS-IA-MODELO-2.0",
     "sections": [
       {
@@ -163,7 +163,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Un equipo internacional construyó un atlas molecular y espacial de aproximadamente 3,7 millones de células humanas de la piel. El trabajo integró secuenciación unicelular, transcriptómica espacial, histología, datos clínicos e inteligencia artificial para relacionar la identidad de cada célula con su posición y con las células vecinas."
+            "text": "¿Por qué ciertas lesiones de eccema o psoriasis reaparecen en un lugar donde la piel parecía recuperada? El problema podría estar relacionado con células inmunitarias que permanecen en microambientes específicos."
+          },
+          {
+            "type": "paragraph",
+            "text": "El atlas de Steele y colaboradores combina información molecular y espacial de tejido humano. Permite identificar asociaciones invisibles a la observación convencional y formular hipótesis comprobables de recaída."
           }
         ]
       },
@@ -173,7 +177,20 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Para situar el tema, partamos de la noticia original del Boletín RAS: Investigadores del Wellcome Sanger Institute, Cambridge y colaboradores construyeron un atlas molecular de unos 3,7 millones de células de piel sana y afectada por eccema o psoriasis. Al integrar secuenciación unicelular, información espacial, histología e inteligencia artificial, identificaron 26 microambientes, incluidos nichos inmunitarios invisibles al microscopio convencional. Uno de ellos, en glándulas sebáceas, alberga células T de memoria que podrían contribuir a que la inflamación reaparezca en los mismos lugares. El recurso abierto, publicado en Nature Medicine, ofrece nuevos objetivos de investigación, pero todavía no constituye un tratamiento curativo."
+            "text": "La piel no es una superficie uniforme. Incluye capas, vasos, folículos, glándulas y células inmunes que colaboran para conservar la barrera protectora."
+          },
+          {
+            "type": "list",
+            "items": [
+              "**Transcriptómica unicelular:** analiza qué genes expresan las células individualmente.",
+              "**Transcriptómica espacial:** conserva información sobre su ubicación en el tejido.",
+              "**Nicho celular:** vecindad de células y señales que crea un microambiente particular.",
+              "**Células T de memoria residentes:** células inmunes que permanecen en tejidos tras respuestas previas."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Identificar dónde están las células aporta información que se pierde cuando se estudian todas juntas."
           }
         ]
       },
@@ -183,15 +200,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "El eccema y la psoriasis son enfermedades inflamatorias crónicas. Los tratamientos pueden controlar la inflamación, pero en muchas personas los síntomas regresan después de interrumpirlos."
+            "text": "El tratamiento de la inflamación puede controlar síntomas sin impedir definitivamente la recaída. Para investigar este problema hace falta entender qué poblaciones celulares persisten, dónde están y cómo se relacionan."
           },
           {
             "type": "paragraph",
-            "text": "La histología convencional permite observar la estructura general del tejido y las lesiones, pero no revela por sí sola toda la actividad genética ni las interacciones moleculares de cada célula. El nuevo atlas conecta esas dos escalas: la apariencia visible de la piel y la identidad molecular de millones de células."
-          },
-          {
-            "type": "paragraph",
-            "text": "Esto permite investigar mejor por qué determinadas células inflamatorias persisten y cómo podrían participar en la reaparición de la enfermedad."
+            "text": "El atlas aporta un recurso abierto para orientar investigaciones de mecanismos y posibles dianas, no un tratamiento nuevo."
           }
         ]
       },
@@ -201,11 +214,19 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "El análisis agrupó esas relaciones en 26 nichos celulares o microambientes. Entre ellos apareció un nicho inmunitario asociado con las glándulas sebáceas que contenía células T de memoria residentes. Estas células permanecen en el tejido después de una respuesta inmunitaria y podrían contribuir a que el eccema o la psoriasis reaparezcan en los mismos lugares después de suspender el tratamiento."
+            "text": "Los autores integraron perfiles de ARN, imágenes histológicas, análisis espacial y aprendizaje profundo. El método NicheCompass agrupó microambientes según composiciones celulares y características moleculares."
+          },
+          {
+            "type": "list",
+            "items": [
+              "**Glándulas sebáceas:** se identificó un nicho con abundancia de células T de memoria residentes, relevante para investigar persistencia inflamatoria.",
+              "**Glándulas sudoríparas:** se identificó un nicho enriquecido en células plasmáticas.",
+              "**Otros nichos:** varios coincidieron con estructuras conocidas; otros detallaron asociaciones moleculares no reconocibles con histología convencional."
+            ]
           },
           {
             "type": "paragraph",
-            "text": "El artículo primario fue publicado en Nature Medicine el 10 de diciembre de 2026."
+            "text": "La persistencia o protección de determinadas células podría intervenir en la memoria inflamatoria. Es hipótesis biológica, no demostración de que eliminar esas células cure el eccema o la psoriasis."
           }
         ]
       },
@@ -215,11 +236,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Puede imaginarse una ciudad donde, después de controlar un incendio, quedan pequeñas brasas escondidas dentro de determinados edificios. Desde lejos, la ciudad parece normal; un mapa térmico, en cambio, permite localizar dónde permanecen esas brasas."
+            "text": "Piensa en una ciudad: un censo indica qué personas viven allí, pero no permite conocer cómo se agrupan en barrios. Una fotografía aérea muestra calles y edificios pero no funciones de sus habitantes."
           },
           {
             "type": "paragraph",
-            "text": "En esta comparación, la histología convencional sería la vista general de la ciudad; la información molecular y espacial sería el mapa térmico; y las células inmunitarias persistentes serían las brasas. La analogía ayuda a comprender el concepto, pero no implica que el mecanismo biológico sea idéntico a un incendio."
+            "text": "La combinación de histología, perfiles moleculares y mapa espacial actúa como esas capas complementarias. El algoritmo organiza relaciones; los resultados todavía deben interpretarse biológicamente."
           }
         ]
       },
@@ -228,16 +249,26 @@
         "title": "Análisis comparativo: antes y después",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "Antes era posible estudiar por separado la lesión visible y las células que contiene. Este trabajo integra ambas perspectivas en un mismo mapa espacial y molecular."
-          },
-          {
-            "type": "paragraph",
-            "text": "El estudio identificó, entre otros hallazgos, un nicho rico en células T de memoria alrededor de la unidad sebácea, un nicho de células plasmáticas asociado con glándulas sudoríparas e interacciones celulares relacionadas con genes de riesgo para enfermedades inflamatorias."
-          },
-          {
-            "type": "paragraph",
-            "text": "La novedad demostrada es localizar y caracterizar esos microambientes. Todavía no se ha demostrado que eliminarlos cure el eccema o la psoriasis."
+            "type": "table",
+            "headers": [
+              "Histología convencional",
+              "Atlas molecular y espacial"
+            ],
+            "rows": [
+              [
+                "Muestra forma y arquitectura de tejido",
+                "Agrega identidad molecular y posición de células"
+              ],
+              [
+                "Identifica lesiones y estructuras visibles",
+                "Detecta microambientes asociados a tipos de células"
+              ],
+              [
+                "Puede sugerir cambios inflamatorios",
+                "Permite examinar asociaciones y formular nuevas hipótesis"
+              ]
+            ],
+            "caption": "Métodos complementarios; el atlas no sustituye una evaluación médica."
           }
         ]
       },
@@ -247,27 +278,37 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "El estudio reunió secuenciación de ARN de célula única, transcriptómica espacial, datos Visium, histología H&E y aprendizaje profundo."
+            "text": "Se combinaron datos unicelulares, transcriptómica espacial de alta resolución, histología H&E y cohortes complementarias."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Indicador",
+              "Valor consignado"
+            ],
+            "rows": [
+              [
+                "Atlas unicelular",
+                "≈1,7 millones de células; 338 muestras"
+              ],
+              [
+                "Componente espacial",
+                "≈2 millones de células; 129 secciones"
+              ],
+              [
+                "Cohorte adicional",
+                "53 secciones Visium"
+              ],
+              [
+                "Subconjuntos y microambientes",
+                "107 subconjuntos identificados; 26 nichos en total"
+              ]
+            ],
+            "caption": "Cifras del trabajo y dossier RAS. No son cantidades de personas ni tasas de eficacia."
           },
           {
             "type": "paragraph",
-            "text": "El atlas unicelular reunió alrededor de 1,7 millones de células procedentes de 338 muestras. La transcriptómica espacial de alta resolución aportó cerca de dos millones de células distribuidas en 129 secciones de tejido, y una cohorte independiente añadió 53 secciones Visium."
-          },
-          {
-            "type": "paragraph",
-            "text": "Los investigadores distinguieron 107 subconjuntos celulares mediante secuenciación, localizaron espacialmente 99 de ellos e identificaron 26 nichos celulares. En conjunto, el recurso integra aproximadamente 3,7 millones de células."
-          },
-          {
-            "type": "paragraph",
-            "text": "Es un recurso de investigación humana construido con tejidos de personas con y sin enfermedad. Por ello, supera una simulación o un estudio exclusivamente animal."
-          },
-          {
-            "type": "paragraph",
-            "text": "También incorpora muestras de distintos momentos y datos relacionados con tratamientos, lo que permite observar la persistencia de determinadas poblaciones celulares. Sin embargo, el trabajo sigue siendo principalmente descriptivo y asociativo: muestra qué células están presentes, dónde se encuentran y con qué señales se relacionan."
-          },
-          {
-            "type": "paragraph",
-            "text": "Todavía no demuestra que bloquear un nicho concreto evite definitivamente la recaída ni constituye una prueba diagnóstica o tratamiento disponible."
+            "text": "El total aproximado de 3,7 millones de células y los 26 nichos se corroboran con el artículo y el comunicado Sanger. La identificación espacial y molecular ofrece una base para hipótesis mecanísticas; el estudio no fue un ensayo de intervención."
           }
         ]
       },
@@ -277,15 +318,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Las personas con eccema o psoriasis podrían beneficiarse en el futuro si estos hallazgos ayudan a diseñar tratamientos capaces de reducir recaídas persistentes."
+            "text": "**Dermatólogos e inmunólogos investigadores:** estudiar persistencia de poblaciones y recaídas. **Desarrolladores de herramientas bioinformáticas:** usar información espacial para mejorar análisis de tejido. **Docentes:** mostrar cómo una misma muestra admite varias escalas de observación."
           },
           {
             "type": "paragraph",
-            "text": "Dermatólogos, patólogos e investigadores disponen de un recurso abierto que permite comparar lesiones aparentemente similares a nivel molecular y espacial. Los desarrolladores de medicamentos pueden usar el atlas para priorizar células, señales o nichos como posibles objetivos terapéuticos."
-          },
-          {
-            "type": "paragraph",
-            "text": "Estos beneficios siguen siendo potenciales: el estudio no presenta un nuevo medicamento ni una herramienta clínica lista para uso rutinario."
+            "text": "Una aplicación futura podría ser examinar si ciertos nichos cambian tras el tratamiento; harían falta pruebas controladas y validación en pacientes diversos."
           }
         ]
       },
@@ -294,16 +331,17 @@
         "title": "Limitaciones, riesgos e interrogantes",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "Falta demostrar experimentalmente que los nichos identificados causan la recaída y no solo están asociados con ella. También se requiere confirmar los hallazgos en más pacientes, edades, regiones y tipos de piel."
+            "type": "list",
+            "items": [
+              "Las muestras y regiones cutáneas examinadas no representan necesariamente todos los pacientes.",
+              "Las relaciones espaciales y la expresión de genes no demuestran por sí solas causalidad.",
+              "Los métodos de IA pueden depender de calidad de muestra, anotación y datos de entrenamiento.",
+              "No se ha demostrado que modificar el nicho evite permanentemente recaídas."
+            ]
           },
           {
             "type": "paragraph",
-            "text": "Será necesario evaluar qué tratamientos pueden modificar o eliminar células persistentes sin dañar defensas necesarias, comprobar si estas señales permiten predecir la respuesta de cada paciente y desarrollar pruebas clínicas más accesibles que las tecnologías usadas para construir el atlas."
-          },
-          {
-            "type": "paragraph",
-            "text": "El artículo reconoce además limitaciones de sensibilidad espacial, cobertura incompleta de algunos genes y posibles efectos del muestreo."
+            "text": "No se recomienda cambiar un tratamiento a partir de este atlas."
           }
         ]
       },
@@ -313,15 +351,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Otros equipos pueden utilizar el atlas para comparar dermatitis, psoriasis y otras enfermedades cutáneas, verificar si los mismos nichos aparecen en poblaciones más amplias y estudiar qué células persisten después de distintos tratamientos."
+            "text": "El recurso facilita diseñar experimentos sobre señales que mantienen células de memoria en tejidos. Podría integrarse con datos longitudinales antes, durante y después del tratamiento para evaluar qué nichos son más relevantes."
           },
           {
             "type": "paragraph",
-            "text": "A mediano plazo podrían diseñarse experimentos para alterar selectivamente las señales que mantienen células de memoria en esos microambientes. A largo plazo, y solo si se demuestra seguridad y eficacia, este conocimiento podría contribuir a tratamientos que reduzcan no solo la inflamación visible sino también la probabilidad de recaída."
-          },
-          {
-            "type": "paragraph",
-            "text": "La misma metodología podría adaptarse a otros tejidos y enfermedades."
+            "text": "Una potencial intervención dirigida deberá demostrar beneficio y seguridad de manera independiente."
           }
         ]
       },
@@ -331,7 +365,19 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "La idea central de este Informe es aprender a distinguir entre lo que la evidencia ya permite afirmar y lo que todavía requiere comprobación. En el caso de **Un atlas de 3,7 millones de células revela refugios inmunitarios ocultos en la piel**, el valor del hallazgo no está en exagerar sus posibilidades, sino en comprender con precisión qué aporta, para quién puede ser útil y cuáles son todavía sus límites. La mejor continuación es volver sobre las evidencias, contrastarlas con las preguntas abiertas y usar ese conocimiento como punto de partida para seguir aprendiendo."
+            "text": "La investigación recuerda que dos tejidos con apariencia parecida pueden tener microambientes celulares diferentes. La mejor ciencia reúne varias perspectivas antes de declarar que encontró una causa."
+          },
+          {
+            "type": "challenge",
+            "question": "¿Qué demuestra el nicho sebáceo enriquecido en células T de memoria?",
+            "options": [
+              "Que el eccema ya tiene cura.",
+              "Que identifica una asociación espacial relevante para investigar las recaídas.",
+              "Que toda glándula sebácea enferma contiene las mismas células."
+            ],
+            "answer": 1,
+            "explanation": "Es una observación molecular y espacial; el mecanismo causal de recaída requiere más comprobaciones.",
+            "retry": "Revisa la explicación y las evidencias del informe; inténtalo de nuevo."
           }
         ]
       },
@@ -341,61 +387,34 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Estado: AUTENTICADA."
+            "text": "**Publicación primaria:** Lloyd Steele, April R. Foster, Chloe Admane y colaboradores; Mo Lotfollahi y Muzlifah Haniffa. Single-cell and spatial transcriptomic atlas of skin pathological niches. Nature Medicine, 10 de diciembre de 2026. DOI: 10.1038/s41591-026-04738-3."
           },
           {
             "type": "paragraph",
-            "text": "Publicación primaria: “Single-cell and spatial transcriptomic atlas of skin pathological niches”."
+            "text": "**Instituciones:** Wellcome Sanger Institute, University of Cambridge y colaboradores. Respaldo editorial: INFORME AMPLIATORIO BOLETIN.pdf, informe del día 10. Se consultaron artículo, PubMed y comunicado institucional; financiación parcial de Wellcome, según el respaldo."
           },
           {
-            "type": "paragraph",
-            "text": "Revista: Nature Medicine."
-          },
-          {
-            "type": "paragraph",
-            "text": "DOI: 10.1038/s41591-026-04738-3."
-          },
-          {
-            "type": "paragraph",
-            "text": "Publicación científica: 10 de diciembre de 2026."
-          },
-          {
-            "type": "paragraph",
-            "text": "Difusión institucional: Wellcome Sanger Institute, 10 de diciembre de 2026."
-          },
-          {
-            "type": "paragraph",
-            "text": "Primer autor: Lloyd Steele."
-          },
-          {
-            "type": "paragraph",
-            "text": "Autores sénior identificados: Mo Lotfollahi y Muzlifah Haniffa."
-          },
-          {
-            "type": "paragraph",
-            "text": "Instituciones responsables: Wellcome Sanger Institute, Universidad de Cambridge y colaboradores internacionales."
-          },
-          {
-            "type": "paragraph",
-            "text": "Financiamiento confirmado: investigación financiada parcialmente por Wellcome; el artículo contiene la relación completa."
-          },
-          {
-            "type": "paragraph",
-            "text": "Nivel de evidencia: atlas multimodal de tejido humano, validaciones cruzadas y cohorte independiente; no es un ensayo terapéutico."
-          },
-          {
-            "type": "paragraph",
-            "text": "Correspondencia con el boletín: coinciden el número aproximado de células, los 26 nichos, las enfermedades estudiadas, la localización del nicho sebáceo y el carácter no terapéutico del resultado."
-          },
-          {
-            "type": "paragraph",
-            "text": "“Refugio inmunitario” es una formulación divulgativa para describir un microambiente o nicho capaz de albergar células persistentes; no implica protección absoluta frente a todos los tratamientos."
+            "type": "links",
+            "items": [
+              {
+                "label": "Nature Medicine — atlas y metodología",
+                "url": "https://www.nature.com/articles/s41591-026-04738-3"
+              },
+              {
+                "label": "Sanger Institute — explicación institucional",
+                "url": "https://www.sanger.ac.uk/news_item/new-skin-map-could-hold-the-key-to-curative-eczema-and-psoriasis-treatments/"
+              },
+              {
+                "label": "PubMed — datos bibliográficos y resumen",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43167388/"
+              }
+            ]
           }
         ]
       }
     ],
-    "audio_script": "¿Qué hace especialmente interesante el tema de Un atlas de 3,7 millones de células revela refugios inmunitarios ocultos en la piel?\n\nUn equipo internacional construyó un atlas molecular y espacial de aproximadamente 3,7 millones de células humanas de la piel. El trabajo integró secuenciación unicelular, transcriptómica espacial, histología, datos clínicos e inteligencia artificial para relacionar la identidad de cada célula con su posición y con las células vecinas.\n\nPara comprender su importancia, conviene quedarnos con esta idea: El eccema y la psoriasis son enfermedades inflamatorias crónicas. Los tratamientos pueden controlar la inflamación, pero en muchas personas los síntomas regresan después de interrumpirlos. La histología convencional permite observar la estructura general del tejido y las lesiones, pero no revela por sí sola toda la actividad genética ni las interacciones moleculares de cada célula. El nuevo atlas conecta esas dos escalas: la apariencia visible de la piel y la identidad molecular de millones de células. Esto permite investigar mejor por qué determinadas células inflamatorias persisten y cómo podrían participar en…\n\nVeámoslo con una explicación sencilla. Puede imaginarse una ciudad donde, después de controlar un incendio, quedan pequeñas brasas escondidas dentro de determinados edificios. Desde lejos, la ciudad parece normal; un mapa térmico, en cambio, permite localizar dónde permanecen esas brasas. En esta comparación, la histología convencional sería la vista general de la ciudad; la información molecular y espacial sería el mapa térmico; y las células inmunitarias persistentes serían las brasas. La analogía ayuda a comprender el concepto, pero no implica que el mecanismo biológico sea idéntico a un incendio.\n\nLa evidencia disponible se apoya en metodología y resultados concretos. El estudio reunió secuenciación de ARN de célula única, transcriptómica espacial, datos Visium, histología H&E y aprendizaje profundo. El atlas unicelular reunió alrededor de 1,7 millones de células procedentes de 338 muestras. La transcriptómica espacial de alta resolución aportó cerca de dos millones de células distribuidas en 129 secciones de tejido, y una cohorte independiente añadió 53 secciones Visium. Los investigadores distinguieron 107 subconjuntos celulares mediante secuenciación, localizaron espacialmente 99 de ellos e identificaron 26 nichos celulares. En conjunto, el recurso integra aproximadamente 3,7 millones de células.\n\nTambién hay límites que no debemos perder de vista. Falta demostrar experimentalmente que los nichos identificados causan la recaída y no solo están asociados con ella. También se requiere confirmar los hallazgos en más pacientes, edades, regiones y tipos de piel. Será necesario evaluar qué tratamientos pueden modificar o eliminar células persistentes sin dañar defensas necesarias, comprobar si estas señales permiten predecir la respuesta de cada paciente y desarrollar pruebas clínicas más accesibles que las tecnologías usadas para construir el atlas. El artículo reconoce además limitaciones de sensibilidad espacial, cobertura incompleta de algunos genes y…\n\nLa lección final es sencilla: comprender bien un avance exige valorar tanto lo demostrado como lo que todavía falta por verificar. Si este tema despertó tu curiosidad, puedes revisar el Informe completo o ampliar otra noticia del mismo Boletín en Rumbo al Saber.",
-    "feed_audio_script": "¿Por qué puede interesarte Un atlas de 3,7 millones de células revela refugios inmunitarios ocultos en la piel? Investigadores del Wellcome Sanger Institute, Cambridge y colaboradores construyeron un atlas molecular de unos 3,7 millones de células de piel sana y afectada por eccema o psoriasis. Al integrar secuenciación unicelular, información espacial, histología e inteligencia artificial, identificaron 26 microambientes, incluidos nichos inmunitarios invisibles al microscopio convencional. Uno de ellos, en glándulas sebáceas, alberga células T de memoria que podrían contribuir a que la inflamación reaparezca en los mismos… En el Informe Ampliatorio de Rumbo al Saber encontrarás una explicación ordenada, ejemplos didácticos, evidencias, limitaciones y perspectivas futuras. Abre el Informe para comprender el tema con mayor profundidad."
+    "audio_script": "¿Por qué una lesión inflamatoria vuelve a aparecer en la misma zona? Un atlas de piel humana permite estudiar esa pregunta con una precisión nueva. Los investigadores combinaron datos moleculares de aproximadamente tres millones setecientas mil células con información sobre su posición. Imagina el censo de una ciudad unido a un mapa de sus barrios: así se entiende qué células conviven. Identificaron veintiséis microambientes, entre ellos un nicho de glándulas sebáceas con células T de memoria y otro en glándulas sudoríparas con células plasmáticas. Es posible que esas poblaciones ayuden a explicar la persistencia inflamatoria, pero el atlas no demuestra una cura. El recurso permite formular preguntas y diseñar experimentos futuros. Lo valioso es pasar de observar la superficie a entender el tejido con varias capas de información. Sigue aprendiendo en Rumbo al Saber.",
+    "feed_audio_script": "Un atlas molecular de 3,7 millones de células revela 26 microambientes cutáneos. Explora cómo la ubicación de células inmunitarias ayuda a formular nuevas preguntas sobre eccema y psoriasis, sin confundir investigación con cura."
   },
   "categories": [
     "Medicina y Salud",

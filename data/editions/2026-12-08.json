@@ -131,19 +131,19 @@
     "n": 3,
     "dossier_title": "Proponen un registro universal para vigilar la inteligencia artificial médica",
     "doi": "10.1038/s41586-026-11510-7",
-    "text": "1. Descubrimiento y despertar de la curiosidad\n\nUn consorcio de 54 instituciones de 11 países creó MedLog, un formato abierto para registrar lo que sucede cada vez que una inteligencia artificial participa en una actividad médica.\n\n2. Contexto y conocimientos fundamentales\n\nPara situar el tema, partamos de la noticia original del Boletín RAS: Un equipo internacional presentó MedLog, un protocolo común para registrar cada interacción de una inteligencia artificial médica con profesionales, pacientes, otros algoritmos o procesos automáticos. Organiza nueve campos sobre modelo, usuario, entradas, resultados y consecuencias. Fue aplicado en cuatro entornos reales de Estados Unidos, Suiza y Vietnam: alertas de deterioro intensivo, seguimiento del tétanos, control de sepsis y predicción de asistencia. Los registros revelaron degradación durante clima severo, fatiga ante alertas y cambios en pruebas solicitadas. Facilita auditorías continuas, pero aún no demuestra por sí mismo mejores resultados clínicos.\n\n3. Importancia y trascendencia\n\nUna IA puede funcionar bien durante una evaluación controlada y comportarse de manera diferente cuando entra en un hospital:\n\ncambian los pacientes;\n\nlos datos pueden llegar incompletos;\n\naparecen situaciones no incluidas en el entrenamiento;\n\nlos profesionales pueden ignorar alertas repetitivas;\n\nun resultado puede modificar decisiones posteriores.\n\nSin un registro común resulta difícil reconstruir qué ocurrió y determinar si el problema provino del modelo, los datos, el flujo de trabajo o el entorno.\n\n4. Explicación del descubrimiento o innovación\n\nLa idea se parece a una caja negra: no se limita a guardar la respuesta del modelo. También registra quién utilizó el sistema, qué información recibió, qué produjo, qué sucedió después y cómo reaccionaron profesionales o pacientes.\n\nMedLog fue probado en cuatro sistemas reales y, en todos ellos, reveló comportamientos que sus desarrolladores no habían identificado previamente.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nSupongamos que una IA advierte que un paciente de cuidados intensivos puede empeorar.\n\n```mermaid\n\nflowchart TD\n\nA[\"Datos clínicos disponibles\"] --> B[\"Modelo genera alerta\"]\n\nB --> C[\"Profesional recibe la alerta\"]\n\nC --> D[\"Decisión o intervención\"]\n\nD --> E[\"Evolución del paciente\"]\n\nE --> F[\"Registro y retroalimentación\"]\n\n```\n\nMedLog busca conservar toda esa secuencia. Así puede detectarse, por ejemplo, si el modelo deja de alertar cuando transcurre demasiado tiempo desde el último análisis de sangre.\n\n6. Análisis comparativo: antes y después\n\nMedLog propone pasar de una evaluación aislada previa al lanzamiento a una vigilancia continua durante el uso real.\n\nAntes | Con MedLog Se mide principalmente el rendimiento previo | Se observa también el comportamiento real Cada sistema guarda datos diferentes | Se propone una estructura común Es difícil reconstruir una decisión | Cada interacción deja una secuencia trazable Los efectos posteriores pueden quedar separados | Se vinculan resultados, consecuencias y comentarios\n\nNo sustituye la supervisión clínica, la validación regulatoria ni las auditorías humanas.\n\n7. Metodología y evidencias verificadas\n\nLa propuesta organiza cada evento mediante nueve campos principales:\n\nCampo | Qué documenta Encabezado | Identificación y momento del evento Modelo | Sistema y versión utilizados Usuario | Persona, organización o sistema que lo empleó Objetivo | Paciente, tarea o proceso analizado Entradas | Información proporcionada al modelo Artefactos | Documentos u objetos relacionados Salidas | Predicción, recomendación o respuesta Resultados | Qué ocurrió posteriormente Retroalimentación | Correcciones o reacciones humanas\n\nLos cuatro despliegues fueron:\n\nBerna, Suiza: alertas de fallo circulatorio o respiratorio en cuidados intensivos.\n\nCiudad Ho Chi Minh, Vietnam: predicción del progreso del tétanos mediante datos de sensores portátiles.\n\nSan Diego, Estados Unidos: preparación automática de informes sobre calidad de atención de sepsis.\n\nNueva York, Estados Unidos: predicción de inasistencia a consultas.\n\nLa comunicación institucional informa que el trabajo comprendió desde miles hasta millones de registros según el despliegue. El artículo no presenta estos pilotos como ensayos destinados a demostrar una reducción de mortalidad o una mejora clínica directa.\n\nMedLog ya superó la etapa puramente conceptual porque fue incorporado a cuatro sistemas sanitarios reales.\n\nSu madurez puede resumirse así:\n\nDimensión | Estado Protocolo técnico | Desarrollado Código y especificación | Disponibles para adopción Pruebas en entornos reales | Cuatro despliegues Adopción internacional amplia | En proceso Mejora demostrada de resultados clínicos | No demostrada Estándar regulatorio obligatorio | No\n\n8. Aplicaciones prácticas y beneficiarios\n\nPacientes: mayor posibilidad de identificar fallos, sesgos o degradación antes de que se generalicen.\n\nProfesionales sanitarios: comprensión de por qué aparecen determinadas alertas y cómo interactúan con su trabajo.\n\nHospitales: evidencia para comparar versiones, investigar incidentes y decidir si un modelo debe mantenerse.\n\nDesarrolladores: datos reales para corregir comportamientos no previstos.\n\nReguladores y auditores: trazabilidad más uniforme entre instituciones.\n\nInvestigadores: posibilidad de estudiar cómo funciona la IA médica fuera del laboratorio.\n\n9. Limitaciones, riesgos e interrogantes\n\nLas principales limitaciones son:\n\nlos cuatro pilotos no representan todos los sistemas sanitarios;\n\nalgunas observaciones fueron retrospectivas u observacionales;\n\nregistrar una secuencia no demuestra automáticamente causalidad;\n\nun registro incompleto puede ofrecer una imagen engañosa;\n\nla conservación de entradas y resultados puede crear riesgos de privacidad;\n\nhospitales y proveedores deben acordar qué conservar, durante cuánto tiempo y quién puede consultarlo;\n\nqueda por demostrar que utilizar MedLog conduce a mejores resultados para los pacientes.\n\nTambién debe vigilarse que las métricas no incentiven a registrar únicamente las interacciones más favorables.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nSi se adopta de forma amplia, MedLog podría permitir:\n\ndetectar cambios de rendimiento entre hospitales;\n\ndescubrir sesgos para determinados grupos;\n\ncomparar versiones de un modelo;\n\ninvestigar incidentes;\n\nvigilar agentes de IA que ejecuten varias tareas;\n\ncrear indicadores comunes de seguridad.\n\nEse potencial depende de que los registros sean interoperables, estén completos y se protejan contra manipulaciones o accesos indebidos.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nLa idea central de este Informe es aprender a distinguir entre lo que la evidencia ya permite afirmar y lo que todavía requiere comprobación. En el caso de **Proponen un registro universal para vigilar la inteligencia artificial médica**, el valor del hallazgo no está en exagerar sus posibilidades, sino en comprender con precisión qué aporta, para quién puede ser útil y cuáles son todavía sus límites. La mejor continuación es volver sobre las evidencias, contrastarlas con las preguntas abiertas y usar ese conocimiento como punto de partida para seguir aprendiendo.\n\n12. Respaldo científico y documental\n\nEl artículo identifica a Ayush Noori como primer autor y a Marinka Zitnik e Isaac Kohane como responsables principales. Participaron instituciones sanitarias, académicas y tecnológicas de varios países.\n\nEl financiamiento declarado combina fondos públicos, académicos, filantrópicos y empresariales, incluidos NSF, Gates Foundation, Chan Zuckerberg Initiative, Cancer Research UK, NIHR, ETH Zúrich y diversas compañías farmacéuticas y tecnológicas. Algunos autores declararon relaciones laborales con Google DeepMind, Microsoft Research, Epic y otras entidades; estas vinculaciones deben considerarse al evaluar la adopción del protocolo.\n\nDiferencias y cautelas documentales\n\nEl artículo de Nature es la fuente primaria exacta.\n\nLa comunicación de Harvard aporta detalles de implementación y financiamiento.\n\nLa versión publicada es anticipada: puede recibir correcciones editoriales antes de convertirse en versión final.\n\nLos despliegues demostraron capacidad para encontrar problemas, no una mejora causal de la salud.\n\nLos diagramas y tablas anteriores son representaciones didácticas; no constituyen nueva evidencia ni reproducen pantallas reales de pacientes.\n\nNo se incorporó una fotografía porque no añadía evidencia indispensable y podía confundirse con un hospital o paciente participante real.",
+    "text": "Proponen un registro universal para vigilar la inteligencia artificial médica\n\n1. Descubrimiento y despertar de la curiosidad\n\n¿Cómo sabría un hospital que una herramienta de inteligencia artificial funciona peor durante una situación que no se parecía a sus datos de entrenamiento? Si nadie conserva el rastro de lo que el modelo hizo y lo que sucedió después, el problema puede pasar inadvertido.\n\nMedLog propone un registro común de eventos para comenzar a responder esa pregunta de forma sistemática.\n\n2. Contexto y conocimientos fundamentales\n\nUn modelo de IA recibe entradas y genera salidas: por ejemplo, una estimación de riesgo. En el entorno clínico hay además una persona, una decisión y un posible resultado posterior.\n\n• Registro de eventos: guarda datos estructurados de cada interacción.\n• Deriva: cambio de las condiciones o los datos respecto de los que hicieron funcionar bien al modelo.\n• Trazabilidad: posibilidad de reconstruir qué versión intervino, con qué información y qué ocurrió después.\n\nEl registro no es una historia clínica duplicada ni una certificación automática de calidad.\n\n3. Importancia y trascendencia\n\nEvaluar una IA una sola vez antes de instalarla no basta. Cambios de población, procesos, clima o software pueden alterar su desempeño; las decisiones inducidas por la IA también pueden modificar el propio flujo asistencial.\n\nLa investigación propone una infraestructura para vigilancia continua, comparable a los registros de eventos de los sistemas informáticos, que puede apoyar auditorías y correcciones.\n\n4. Explicación del descubrimiento o innovación\n\nMedLog crea eventos compatibles cuando la IA interactúa con profesionales, pacientes, algoritmos o procesos automatizados. La estructura permite conectar entradas y salidas con consecuencias y retroalimentación sin depender de un fabricante concreto.\n\n1. Captura: identificar modelo, versión y contexto.\n2. Seguimiento: registrar entrada, salida y artefactos relevantes.\n3. Evaluación: vincular desenlaces y correcciones humanas.\n\nLos autores describen técnicas de muestreo según riesgo, políticas de retención y almacenamiento temporal para conectividad intermitente. Son medidas operativas que deben adaptarse a políticas de privacidad y seguridad.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nImagina una caja negra de aviación aplicada, como analogía, a una decisión automatizada: no impide por sí sola un incidente, pero ayuda a reconstruirlo.\n\nEn un ejemplo didáctico, una predicción de inasistencia se vuelve menos fiable durante tormentas. Al reunir eventos y desenlaces, el equipo puede detectar el desajuste y revisar el modelo antes de confiar ciegamente en él.\n\n6. Análisis comparativo: antes y después\n\nRegistro aislado o evaluación inicial | MedLog\nPuede guardar solo la predicción | Registra contexto, actuación y resultado posterior\nDistintos formatos por aplicación | Nueve campos comunes para comparar sistemas\nProblemas difíciles de reconstruir | Permite auditar comportamientos y cambios en el flujo\nNo prueba un beneficio clínico | Tampoco lo prueba: posibilita evaluarlo con diseños adecuados\nContraste conceptual; la auditoría no sustituye el ensayo de eficacia.\n\n7. Metodología y evidencias verificadas\n\nEl artículo presenta cuatro despliegues reales y el protocolo con nueve categorías.\n\nCampos | Función\nEncabezado, modelo y usuario | Identificación, momento, versión y actor\nObjetivo, entradas y artefactos | Contextualizar paciente o tarea, información y objetos asociados\nSalidas, resultados y retroalimentación | Relacionar respuesta con consecuencias y correcciones\nNueve campos agrupados para facilitar su comprensión. Fuente: Noori y colaboradores.\n\nDespliegue | Tarea examinada\nCuidados intensivos, Suiza | Alertas de deterioro; aumento de pruebas de laboratorio tras alertas\nVietnam | Seguimiento del tétanos mediante sensores\nEstados Unidos | Informes automáticos de calidad de sepsis\nEstados Unidos | Predicción de asistencia; desempeño degradado con clima severo\nCasos de implementación, no cuatro ensayos de eficacia clínica.\n\nSe comprobó que los registros permiten descubrir comportamientos que requieren atención. No se midió una reducción causal de mortalidad.\n\n8. Aplicaciones prácticas y beneficiarios\n\nEquipos técnicos hospitalarios: diagnosticar errores o cambios de comportamiento tras una actualización. Profesionales clínicos y comités de seguridad: revisar consecuencias y carga de trabajo. Auditores: documentar versiones, decisiones y correcciones.\n\nUn caso aplicable sería observar si una alerta se ignora repetidamente o causa acciones innecesarias; los responsables podrían revisar umbrales y evaluar sus cambios. No se debe incorporar información personal fuera de una gobernanza autorizada.\n\n9. Limitaciones, riesgos e interrogantes\n\n• Los registros sanitarios son sensibles: acceso, minimización de datos, retención y seguridad necesitan controles.\n• Una salida registrada no siempre permite saber por qué el modelo produjo una recomendación.\n• El resultado posterior puede depender de muchos factores; correlación no implica causalidad.\n• Interoperabilidad, adopción y calidad de datos pueden variar.\n\nMedLog no es un estándar regulatorio obligatorio ni una prueba de mejores desenlaces.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nLa investigación futura puede establecer indicadores compartidos, comparar modelos entre instituciones y analizar cambios de versión mediante evaluaciones controladas. Los flujos con varios agentes pueden beneficiarse de trazas que conecten sus etapas.\n\nSi se integra con sistemas existentes, necesitará participación de clínicos, ingenieros, responsables de privacidad y pacientes.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nLa IA responsable no termina cuando el algoritmo responde; comienza también la tarea de conocer qué consecuencias tuvo su respuesta.\n\nComprueba lo aprendido\n¿Qué conclusión se desprende de los cuatro despliegues?\nA. MedLog ya reduce por sí mismo la mortalidad.\nB. Los registros permiten descubrir comportamientos y estudiar resultados, sin demostrar todavía beneficio clínico causal.\nC. La IA ya puede funcionar sin supervisión.\nRespuesta: B. La trazabilidad permite evaluar y mejorar; no reemplaza el juicio clínico ni los estudios de resultados.\n\n12. Respaldo científico y documental\n\nPublicación primaria: Ayush Noori, A. E. Boussina, H. H. Bich y colaboradores. A universal log for medical AI. Nature, 8 de diciembre de 2026. DOI: 10.1038/s41586-026-11510-7. Versión anticipada revisada, sujeta a edición.\n\nInstituciones: consorcio internacional con Harvard Medical School y colaboradores. Se cotejó el documento editorial Dic.08.docx con Nature, PubMed y la comunicación de Harvard. La financiación y las relaciones declaradas por autores se detallan en la publicación.\n\nNature — protocolo y despliegues: https://www.nature.com/articles/s41586-026-11510-7\nHarvard Medical School — aplicación real: https://hms.harvard.edu/news/monitoring-medical-ai-real-world\nPubMed — registro bibliográfico: https://pubmed.ncbi.nlm.nih.gov/43154588/",
     "source_doc": "Dic.08.docx",
     "images": [
       {
-        "src": "assets/informes/2026-12-08/portada-registro-ia-medica.svg",
-        "caption": "Portada RAS original · registro universal para vigilancia de inteligencia artificial médica.",
-        "role": "cover"
+        "src": "assets/informes/2026-12-08/portada-integral-v2.jpg",
+        "alt": "Profesionales de salud examinando un registro de sistemas de IA",
+        "caption": "Ilustración conceptual RAS generada para este informe · trazabilidad de IA clínica, supervisión humana y seguridad. No es una fotografía del estudio."
       },
       {
         "src": "assets/informes/2026-12-08/flujo-registro-alerta.svg",
         "caption": "Visual didáctico RAS · flujo de registro, análisis y seguimiento de alertas clínicas de IA.",
         "role": "internal",
-        "section": 6
+        "section": 4
       },
       {
         "src": "assets/informes/2026-12-08/beneficios-registro.svg",
@@ -152,9 +152,9 @@
         "section": 8
       }
     ],
-    "visual_status": "RAS-original-regularized",
-    "visual_note": "Regularización visual RAS: cabecera representativa y visuales internos asociados a secciones relevantes.",
-    "note": "Homologado a RAS-IA-MODELO-2.0 el 16/12/2026. Contenido histórico reorganizado en 12 secciones, conservando evidencia, fuentes, DOI, visuales y relación con el Boletín original.",
+    "visual_status": "RAS-editorial-reviewed",
+    "visual_note": "Portada integral renovada, imágenes conceptuales y diagramas/datos vinculados a la sección correspondiente. No representan fotografías del estudio.",
+    "note": "Reacondicionamiento editorial integral (16/12/2026): reformulación individual de las 12 secciones a partir del respaldo científico y documental, con evidencias, comparaciones, edición didáctica, fuentes enlazadas y audios coherentes; boletín original preservado.",
     "model": "RAS-IA-MODELO-2.0",
     "sections": [
       {
@@ -163,7 +163,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Un consorcio de 54 instituciones de 11 países creó MedLog, un formato abierto para registrar lo que sucede cada vez que una inteligencia artificial participa en una actividad médica."
+            "text": "¿Cómo sabría un hospital que una herramienta de inteligencia artificial funciona peor durante una situación que no se parecía a sus datos de entrenamiento? Si nadie conserva el rastro de lo que el modelo hizo y lo que sucedió después, el problema puede pasar inadvertido."
+          },
+          {
+            "type": "paragraph",
+            "text": "MedLog propone un registro común de eventos para comenzar a responder esa pregunta de forma sistemática."
           }
         ]
       },
@@ -173,7 +177,19 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Para situar el tema, partamos de la noticia original del Boletín RAS: Un equipo internacional presentó MedLog, un protocolo común para registrar cada interacción de una inteligencia artificial médica con profesionales, pacientes, otros algoritmos o procesos automáticos. Organiza nueve campos sobre modelo, usuario, entradas, resultados y consecuencias. Fue aplicado en cuatro entornos reales de Estados Unidos, Suiza y Vietnam: alertas de deterioro intensivo, seguimiento del tétanos, control de sepsis y predicción de asistencia. Los registros revelaron degradación durante clima severo, fatiga ante alertas y cambios en pruebas solicitadas. Facilita auditorías continuas, pero aún no demuestra por sí mismo mejores resultados clínicos."
+            "text": "Un modelo de IA recibe entradas y genera salidas: por ejemplo, una estimación de riesgo. En el entorno clínico hay además una persona, una decisión y un posible resultado posterior."
+          },
+          {
+            "type": "list",
+            "items": [
+              "**Registro de eventos:** guarda datos estructurados de cada interacción.",
+              "**Deriva:** cambio de las condiciones o los datos respecto de los que hicieron funcionar bien al modelo.",
+              "**Trazabilidad:** posibilidad de reconstruir qué versión intervino, con qué información y qué ocurrió después."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "El registro no es una historia clínica duplicada ni una certificación automática de calidad."
           }
         ]
       },
@@ -183,31 +199,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Una IA puede funcionar bien durante una evaluación controlada y comportarse de manera diferente cuando entra en un hospital:"
+            "text": "Evaluar una IA una sola vez antes de instalarla no basta. Cambios de población, procesos, clima o software pueden alterar su desempeño; las decisiones inducidas por la IA también pueden modificar el propio flujo asistencial."
           },
           {
             "type": "paragraph",
-            "text": "cambian los pacientes;"
-          },
-          {
-            "type": "paragraph",
-            "text": "los datos pueden llegar incompletos;"
-          },
-          {
-            "type": "paragraph",
-            "text": "aparecen situaciones no incluidas en el entrenamiento;"
-          },
-          {
-            "type": "paragraph",
-            "text": "los profesionales pueden ignorar alertas repetitivas;"
-          },
-          {
-            "type": "paragraph",
-            "text": "un resultado puede modificar decisiones posteriores."
-          },
-          {
-            "type": "paragraph",
-            "text": "Sin un registro común resulta difícil reconstruir qué ocurrió y determinar si el problema provino del modelo, los datos, el flujo de trabajo o el entorno."
+            "text": "La investigación propone **una infraestructura para vigilancia continua**, comparable a los registros de eventos de los sistemas informáticos, que puede apoyar auditorías y correcciones."
           }
         ]
       },
@@ -217,11 +213,20 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "La idea se parece a una caja negra: no se limita a guardar la respuesta del modelo. También registra quién utilizó el sistema, qué información recibió, qué produjo, qué sucedió después y cómo reaccionaron profesionales o pacientes."
+            "text": "MedLog crea eventos compatibles cuando la IA interactúa con profesionales, pacientes, algoritmos o procesos automatizados. La estructura permite conectar entradas y salidas con consecuencias y retroalimentación sin depender de un fabricante concreto."
+          },
+          {
+            "type": "list",
+            "items": [
+              "**Captura:** identificar modelo, versión y contexto.",
+              "**Seguimiento:** registrar entrada, salida y artefactos relevantes.",
+              "**Evaluación:** vincular desenlaces y correcciones humanas."
+            ],
+            "ordered": true
           },
           {
             "type": "paragraph",
-            "text": "MedLog fue probado en cuatro sistemas reales y, en todos ellos, reveló comportamientos que sus desarrolladores no habían identificado previamente."
+            "text": "Los autores describen técnicas de muestreo según riesgo, políticas de retención y almacenamiento temporal para conectividad intermitente. Son medidas operativas que deben adaptarse a políticas de privacidad y seguridad."
           }
         ]
       },
@@ -231,43 +236,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Supongamos que una IA advierte que un paciente de cuidados intensivos puede empeorar."
+            "text": "Imagina una caja negra de aviación aplicada, como analogía, a una decisión automatizada: no impide por sí sola un incidente, pero ayuda a reconstruirlo."
           },
           {
             "type": "paragraph",
-            "text": "```mermaid"
-          },
-          {
-            "type": "paragraph",
-            "text": "flowchart TD"
-          },
-          {
-            "type": "paragraph",
-            "text": "A[\"Datos clínicos disponibles\"] --> B[\"Modelo genera alerta\"]"
-          },
-          {
-            "type": "paragraph",
-            "text": "B --> C[\"Profesional recibe la alerta\"]"
-          },
-          {
-            "type": "paragraph",
-            "text": "C --> D[\"Decisión o intervención\"]"
-          },
-          {
-            "type": "paragraph",
-            "text": "D --> E[\"Evolución del paciente\"]"
-          },
-          {
-            "type": "paragraph",
-            "text": "E --> F[\"Registro y retroalimentación\"]"
-          },
-          {
-            "type": "paragraph",
-            "text": "```"
-          },
-          {
-            "type": "paragraph",
-            "text": "MedLog busca conservar toda esa secuencia. Así puede detectarse, por ejemplo, si el modelo deja de alertar cuando transcurre demasiado tiempo desde el último análisis de sangre."
+            "text": "En un ejemplo didáctico, una predicción de inasistencia se vuelve menos fiable durante tormentas. Al reunir eventos y desenlaces, el equipo puede detectar el desajuste y revisar el modelo antes de confiar ciegamente en él."
           }
         ]
       },
@@ -276,16 +249,30 @@
         "title": "Análisis comparativo: antes y después",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "MedLog propone pasar de una evaluación aislada previa al lanzamiento a una vigilancia continua durante el uso real."
-          },
-          {
-            "type": "paragraph",
-            "text": "Antes | Con MedLog Se mide principalmente el rendimiento previo | Se observa también el comportamiento real Cada sistema guarda datos diferentes | Se propone una estructura común Es difícil reconstruir una decisión | Cada interacción deja una secuencia trazable Los efectos posteriores pueden quedar separados | Se vinculan resultados, consecuencias y comentarios"
-          },
-          {
-            "type": "paragraph",
-            "text": "No sustituye la supervisión clínica, la validación regulatoria ni las auditorías humanas."
+            "type": "table",
+            "headers": [
+              "Registro aislado o evaluación inicial",
+              "MedLog"
+            ],
+            "rows": [
+              [
+                "Puede guardar solo la predicción",
+                "Registra contexto, actuación y resultado posterior"
+              ],
+              [
+                "Distintos formatos por aplicación",
+                "Nueve campos comunes para comparar sistemas"
+              ],
+              [
+                "Problemas difíciles de reconstruir",
+                "Permite auditar comportamientos y cambios en el flujo"
+              ],
+              [
+                "No prueba un beneficio clínico",
+                "Tampoco lo prueba: posibilita evaluarlo con diseños adecuados"
+              ]
+            ],
+            "caption": "Contraste conceptual; la auditoría no sustituye el ensayo de eficacia."
           }
         ]
       },
@@ -295,47 +282,59 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "La propuesta organiza cada evento mediante nueve campos principales:"
+            "text": "El artículo presenta cuatro despliegues reales y el protocolo con nueve categorías."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Campos",
+              "Función"
+            ],
+            "rows": [
+              [
+                "Encabezado, modelo y usuario",
+                "Identificación, momento, versión y actor"
+              ],
+              [
+                "Objetivo, entradas y artefactos",
+                "Contextualizar paciente o tarea, información y objetos asociados"
+              ],
+              [
+                "Salidas, resultados y retroalimentación",
+                "Relacionar respuesta con consecuencias y correcciones"
+              ]
+            ],
+            "caption": "Nueve campos agrupados para facilitar su comprensión. Fuente: Noori y colaboradores."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Despliegue",
+              "Tarea examinada"
+            ],
+            "rows": [
+              [
+                "Cuidados intensivos, Suiza",
+                "Alertas de deterioro; aumento de pruebas de laboratorio tras alertas"
+              ],
+              [
+                "Vietnam",
+                "Seguimiento del tétanos mediante sensores"
+              ],
+              [
+                "Estados Unidos",
+                "Informes automáticos de calidad de sepsis"
+              ],
+              [
+                "Estados Unidos",
+                "Predicción de asistencia; desempeño degradado con clima severo"
+              ]
+            ],
+            "caption": "Casos de implementación, no cuatro ensayos de eficacia clínica."
           },
           {
             "type": "paragraph",
-            "text": "Campo | Qué documenta Encabezado | Identificación y momento del evento Modelo | Sistema y versión utilizados Usuario | Persona, organización o sistema que lo empleó Objetivo | Paciente, tarea o proceso analizado Entradas | Información proporcionada al modelo Artefactos | Documentos u objetos relacionados Salidas | Predicción, recomendación o respuesta Resultados | Qué ocurrió posteriormente Retroalimentación | Correcciones o reacciones humanas"
-          },
-          {
-            "type": "paragraph",
-            "text": "Los cuatro despliegues fueron:"
-          },
-          {
-            "type": "paragraph",
-            "text": "Berna, Suiza: alertas de fallo circulatorio o respiratorio en cuidados intensivos."
-          },
-          {
-            "type": "paragraph",
-            "text": "Ciudad Ho Chi Minh, Vietnam: predicción del progreso del tétanos mediante datos de sensores portátiles."
-          },
-          {
-            "type": "paragraph",
-            "text": "San Diego, Estados Unidos: preparación automática de informes sobre calidad de atención de sepsis."
-          },
-          {
-            "type": "paragraph",
-            "text": "Nueva York, Estados Unidos: predicción de inasistencia a consultas."
-          },
-          {
-            "type": "paragraph",
-            "text": "La comunicación institucional informa que el trabajo comprendió desde miles hasta millones de registros según el despliegue. El artículo no presenta estos pilotos como ensayos destinados a demostrar una reducción de mortalidad o una mejora clínica directa."
-          },
-          {
-            "type": "paragraph",
-            "text": "MedLog ya superó la etapa puramente conceptual porque fue incorporado a cuatro sistemas sanitarios reales."
-          },
-          {
-            "type": "paragraph",
-            "text": "Su madurez puede resumirse así:"
-          },
-          {
-            "type": "paragraph",
-            "text": "Dimensión | Estado Protocolo técnico | Desarrollado Código y especificación | Disponibles para adopción Pruebas en entornos reales | Cuatro despliegues Adopción internacional amplia | En proceso Mejora demostrada de resultados clínicos | No demostrada Estándar regulatorio obligatorio | No"
+            "text": "Se comprobó que los registros permiten descubrir comportamientos que requieren atención. No se midió una reducción causal de mortalidad."
           }
         ]
       },
@@ -345,27 +344,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Pacientes: mayor posibilidad de identificar fallos, sesgos o degradación antes de que se generalicen."
+            "text": "**Equipos técnicos hospitalarios:** diagnosticar errores o cambios de comportamiento tras una actualización. **Profesionales clínicos y comités de seguridad:** revisar consecuencias y carga de trabajo. **Auditores:** documentar versiones, decisiones y correcciones."
           },
           {
             "type": "paragraph",
-            "text": "Profesionales sanitarios: comprensión de por qué aparecen determinadas alertas y cómo interactúan con su trabajo."
-          },
-          {
-            "type": "paragraph",
-            "text": "Hospitales: evidencia para comparar versiones, investigar incidentes y decidir si un modelo debe mantenerse."
-          },
-          {
-            "type": "paragraph",
-            "text": "Desarrolladores: datos reales para corregir comportamientos no previstos."
-          },
-          {
-            "type": "paragraph",
-            "text": "Reguladores y auditores: trazabilidad más uniforme entre instituciones."
-          },
-          {
-            "type": "paragraph",
-            "text": "Investigadores: posibilidad de estudiar cómo funciona la IA médica fuera del laboratorio."
+            "text": "Un caso aplicable sería observar si una alerta se ignora repetidamente o causa acciones innecesarias; los responsables podrían revisar umbrales y evaluar sus cambios. No se debe incorporar información personal fuera de una gobernanza autorizada."
           }
         ]
       },
@@ -374,40 +357,17 @@
         "title": "Limitaciones, riesgos e interrogantes",
         "blocks": [
           {
-            "type": "paragraph",
-            "text": "Las principales limitaciones son:"
+            "type": "list",
+            "items": [
+              "Los registros sanitarios son sensibles: acceso, minimización de datos, retención y seguridad necesitan controles.",
+              "Una salida registrada no siempre permite saber por qué el modelo produjo una recomendación.",
+              "El resultado posterior puede depender de muchos factores; correlación no implica causalidad.",
+              "Interoperabilidad, adopción y calidad de datos pueden variar."
+            ]
           },
           {
             "type": "paragraph",
-            "text": "los cuatro pilotos no representan todos los sistemas sanitarios;"
-          },
-          {
-            "type": "paragraph",
-            "text": "algunas observaciones fueron retrospectivas u observacionales;"
-          },
-          {
-            "type": "paragraph",
-            "text": "registrar una secuencia no demuestra automáticamente causalidad;"
-          },
-          {
-            "type": "paragraph",
-            "text": "un registro incompleto puede ofrecer una imagen engañosa;"
-          },
-          {
-            "type": "paragraph",
-            "text": "la conservación de entradas y resultados puede crear riesgos de privacidad;"
-          },
-          {
-            "type": "paragraph",
-            "text": "hospitales y proveedores deben acordar qué conservar, durante cuánto tiempo y quién puede consultarlo;"
-          },
-          {
-            "type": "paragraph",
-            "text": "queda por demostrar que utilizar MedLog conduce a mejores resultados para los pacientes."
-          },
-          {
-            "type": "paragraph",
-            "text": "También debe vigilarse que las métricas no incentiven a registrar únicamente las interacciones más favorables."
+            "text": "MedLog no es un estándar regulatorio obligatorio ni una prueba de mejores desenlaces."
           }
         ]
       },
@@ -417,35 +377,11 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "Si se adopta de forma amplia, MedLog podría permitir:"
+            "text": "La investigación futura puede establecer indicadores compartidos, comparar modelos entre instituciones y analizar cambios de versión mediante evaluaciones controladas. Los flujos con varios agentes pueden beneficiarse de trazas que conecten sus etapas."
           },
           {
             "type": "paragraph",
-            "text": "detectar cambios de rendimiento entre hospitales;"
-          },
-          {
-            "type": "paragraph",
-            "text": "descubrir sesgos para determinados grupos;"
-          },
-          {
-            "type": "paragraph",
-            "text": "comparar versiones de un modelo;"
-          },
-          {
-            "type": "paragraph",
-            "text": "investigar incidentes;"
-          },
-          {
-            "type": "paragraph",
-            "text": "vigilar agentes de IA que ejecuten varias tareas;"
-          },
-          {
-            "type": "paragraph",
-            "text": "crear indicadores comunes de seguridad."
-          },
-          {
-            "type": "paragraph",
-            "text": "Ese potencial depende de que los registros sean interoperables, estén completos y se protejan contra manipulaciones o accesos indebidos."
+            "text": "Si se integra con sistemas existentes, necesitará participación de clínicos, ingenieros, responsables de privacidad y pacientes."
           }
         ]
       },
@@ -455,7 +391,19 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "La idea central de este Informe es aprender a distinguir entre lo que la evidencia ya permite afirmar y lo que todavía requiere comprobación. En el caso de **Proponen un registro universal para vigilar la inteligencia artificial médica**, el valor del hallazgo no está en exagerar sus posibilidades, sino en comprender con precisión qué aporta, para quién puede ser útil y cuáles son todavía sus límites. La mejor continuación es volver sobre las evidencias, contrastarlas con las preguntas abiertas y usar ese conocimiento como punto de partida para seguir aprendiendo."
+            "text": "La IA responsable no termina cuando el algoritmo responde; comienza también la tarea de conocer qué consecuencias tuvo su respuesta."
+          },
+          {
+            "type": "challenge",
+            "question": "¿Qué conclusión se desprende de los cuatro despliegues?",
+            "options": [
+              "MedLog ya reduce por sí mismo la mortalidad.",
+              "Los registros permiten descubrir comportamientos y estudiar resultados, sin demostrar todavía beneficio clínico causal.",
+              "La IA ya puede funcionar sin supervisión."
+            ],
+            "answer": 1,
+            "explanation": "La trazabilidad permite evaluar y mejorar; no reemplaza el juicio clínico ni los estudios de resultados.",
+            "retry": "Revisa la explicación y las evidencias del informe; inténtalo de nuevo."
           }
         ]
       },
@@ -465,45 +413,34 @@
         "blocks": [
           {
             "type": "paragraph",
-            "text": "El artículo identifica a Ayush Noori como primer autor y a Marinka Zitnik e Isaac Kohane como responsables principales. Participaron instituciones sanitarias, académicas y tecnológicas de varios países."
+            "text": "**Publicación primaria:** Ayush Noori, A. E. Boussina, H. H. Bich y colaboradores. A universal log for medical AI. Nature, 8 de diciembre de 2026. DOI: 10.1038/s41586-026-11510-7. Versión anticipada revisada, sujeta a edición."
           },
           {
             "type": "paragraph",
-            "text": "El financiamiento declarado combina fondos públicos, académicos, filantrópicos y empresariales, incluidos NSF, Gates Foundation, Chan Zuckerberg Initiative, Cancer Research UK, NIHR, ETH Zúrich y diversas compañías farmacéuticas y tecnológicas. Algunos autores declararon relaciones laborales con Google DeepMind, Microsoft Research, Epic y otras entidades; estas vinculaciones deben considerarse al evaluar la adopción del protocolo."
+            "text": "**Instituciones:** consorcio internacional con Harvard Medical School y colaboradores. Se cotejó el documento editorial Dic.08.docx con Nature, PubMed y la comunicación de Harvard. La financiación y las relaciones declaradas por autores se detallan en la publicación."
           },
           {
-            "type": "paragraph",
-            "text": "Diferencias y cautelas documentales"
-          },
-          {
-            "type": "paragraph",
-            "text": "El artículo de Nature es la fuente primaria exacta."
-          },
-          {
-            "type": "paragraph",
-            "text": "La comunicación de Harvard aporta detalles de implementación y financiamiento."
-          },
-          {
-            "type": "paragraph",
-            "text": "La versión publicada es anticipada: puede recibir correcciones editoriales antes de convertirse en versión final."
-          },
-          {
-            "type": "paragraph",
-            "text": "Los despliegues demostraron capacidad para encontrar problemas, no una mejora causal de la salud."
-          },
-          {
-            "type": "paragraph",
-            "text": "Los diagramas y tablas anteriores son representaciones didácticas; no constituyen nueva evidencia ni reproducen pantallas reales de pacientes."
-          },
-          {
-            "type": "paragraph",
-            "text": "No se incorporó una fotografía porque no añadía evidencia indispensable y podía confundirse con un hospital o paciente participante real."
+            "type": "links",
+            "items": [
+              {
+                "label": "Nature — protocolo y despliegues",
+                "url": "https://www.nature.com/articles/s41586-026-11510-7"
+              },
+              {
+                "label": "Harvard Medical School — aplicación real",
+                "url": "https://hms.harvard.edu/news/monitoring-medical-ai-real-world"
+              },
+              {
+                "label": "PubMed — registro bibliográfico",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43154588/"
+              }
+            ]
           }
         ]
       }
     ],
-    "audio_script": "¿Qué hace especialmente interesante el tema de Proponen un registro universal para vigilar la inteligencia artificial médica?\n\nUn consorcio de 54 instituciones de 11 países creó MedLog, un formato abierto para registrar lo que sucede cada vez que una inteligencia artificial participa en una actividad médica.\n\nPara comprender su importancia, conviene quedarnos con esta idea: Una IA puede funcionar bien durante una evaluación controlada y comportarse de manera diferente cuando entra en un hospital: cambian los pacientes; los datos pueden llegar incompletos; aparecen situaciones no incluidas en el entrenamiento; los profesionales pueden ignorar alertas repetitivas; un resultado puede modificar decisiones posteriores. Sin un registro común resulta difícil reconstruir qué ocurrió y determinar si el problema provino del modelo, los datos, el flujo de trabajo o el entorno.\n\nVeámoslo con una explicación sencilla. Supongamos que una IA advierte que un paciente de cuidados intensivos puede empeorar. ```mermaid flowchart TD A[\"Datos clínicos disponibles\"] --> B[\"Modelo genera alerta\"] B --> C[\"Profesional recibe la alerta\"] C --> D[\"Decisión o intervención\"] D --> E[\"Evolución del paciente\"] E --> F[\"Registro y retroalimentación\"] ``` MedLog busca conservar toda esa secuencia. Así puede detectarse, por ejemplo, si el modelo deja de alertar cuando transcurre demasiado tiempo desde el último análisis de sangre.\n\nLa evidencia disponible se apoya en metodología y resultados concretos. La propuesta organiza cada evento mediante nueve campos principales: Campo | Qué documenta Encabezado | Identificación y momento del evento Modelo | Sistema y versión utilizados Usuario | Persona, organización o sistema que lo empleó Objetivo | Paciente, tarea o proceso analizado Entradas | Información proporcionada al modelo Artefactos | Documentos u objetos relacionados Salidas | Predicción, recomendación o respuesta Resultados | Qué ocurrió posteriormente Retroalimentación | Correcciones o reacciones humanas Los cuatro despliegues fueron: Berna, Suiza: alertas de fallo circulatorio o respiratorio en cuidados intensivos. Ciudad Ho Chi Minh, Vietnam: predicción del progreso del tétanos mediante datos de…\n\nTambién hay límites que no debemos perder de vista. Las principales limitaciones son: los cuatro pilotos no representan todos los sistemas sanitarios; algunas observaciones fueron retrospectivas u observacionales; registrar una secuencia no demuestra automáticamente causalidad; un registro incompleto puede ofrecer una imagen engañosa; la conservación de entradas y resultados puede crear riesgos de privacidad; hospitales y proveedores deben acordar qué conservar, durante cuánto tiempo y quién puede consultarlo; queda por demostrar que utilizar MedLog conduce a mejores resultados para los pacientes. También debe vigilarse que las métricas no incentiven a registrar…\n\nLa lección final es sencilla: comprender bien un avance exige valorar tanto lo demostrado como lo que todavía falta por verificar. Si este tema despertó tu curiosidad, puedes revisar el Informe completo o ampliar otra noticia del mismo Boletín en Rumbo al Saber.",
-    "feed_audio_script": "¿Por qué puede interesarte Proponen un registro universal para vigilar la inteligencia artificial médica? Un equipo internacional presentó MedLog, un protocolo común para registrar cada interacción de una inteligencia artificial médica con profesionales, pacientes, otros algoritmos o procesos automáticos. Organiza nueve campos sobre modelo, usuario, entradas, resultados y consecuencias. Fue aplicado en cuatro entornos reales de Estados Unidos, Suiza y Vietnam: alertas de deterioro intensivo, seguimiento del tétanos, control de sepsis y predicción de asistencia. Los registros revelaron degradación durante clima severo,… En el Informe Ampliatorio de Rumbo al Saber encontrarás una explicación ordenada, ejemplos didácticos, evidencias, limitaciones y perspectivas futuras. Abre el Informe para comprender el tema con mayor profundidad."
+    "audio_script": "Cuando un sistema de IA médica emite una alerta, ¿sabemos qué ocurrió después? MedLog plantea guardar un rastro estructurado de la versión del modelo, las entradas, salidas y consecuencias. Es como una caja negra, no porque resuelva los problemas, sino porque permite investigarlos. El protocolo se aplicó en cuatro contextos reales: cuidados intensivos, tétanos, sepsis y predicción de asistencia. Se detectaron cambios de comportamiento, entre ellos peores predicciones de asistencia durante clima severo y más pruebas de laboratorio tras alertas intensivas. No prueba que los pacientes vivan más: ayuda a construir la evidencia necesaria. La privacidad y la supervisión humana siguen siendo esenciales. El futuro de la IA médica requiere no solo predicciones, sino también responsabilidad y aprendizaje continuo. Sigue explorando Rumbo al Saber.",
+    "feed_audio_script": "¿Quién vigila a la inteligencia artificial cuando ya funciona en un hospital? Conoce MedLog, sus nueve campos, cuatro aplicaciones reales y cómo la trazabilidad puede mejorar las auditorías sin reemplazar al personal sanitario."
   },
   "categories": [
     "Tecnología",
