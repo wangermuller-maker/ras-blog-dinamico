@@ -340,7 +340,17 @@ function renderStructuredReport(report,images=[]){
       const tag=b.ordered?'ol':'ul';
       return `<${tag}>${b.items.map(x=>`<li>${formattedText(x)}</li>`).join('')}</${tag}>`;
     }
-    if(b.type==='table')return `<div class="v2-table-wrap" role="region" aria-label="${escapeAttr(b.caption||'Tabla comparativa')}" tabindex="0"><table class="ras-table v2-table"><thead><tr>${b.headers.map(h=>`<th scope="col">${formattedText(h)}</th>`).join('')}</tr></thead><tbody>${b.rows.map(row=>`<tr>${row.map((c,i)=>i===0?`<th scope="row">${formattedText(c)}</th>`:`<td>${formattedText(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="v2-table-caption">${formattedText(b.caption||'')}</p>`;
+    if(b.type==='table'){
+      // El modelo exige headers y rows; tolerar tablas previas que incluyan los encabezados como primera fila.
+      const raw=Array.isArray(b.rows)?b.rows.filter(Array.isArray):[];
+      const hasHeaders=Array.isArray(b.headers)&&b.headers.length>0;
+      const headers=hasHeaders?b.headers:(raw[0]||[]);
+      const rows=hasHeaders?raw:raw.slice(1);
+      if(!headers.length)return '<p class="v2-table-caption">Tabla no disponible; consulta el texto del informe.</p>';
+      const width=Math.max(headers.length,...rows.map(row=>row.length));
+      const cols=Array.from({length:width},(_,i)=>headers[i]??'');
+      return `<div class="v2-table-wrap" role="region" aria-label="${escapeAttr(b.caption||'Tabla comparativa')}" tabindex="0"><table class="ras-table v2-table"><thead><tr>${cols.map(h=>`<th scope="col">${formattedText(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(row=>`<tr>${cols.map((_,i)=>i===0?`<th scope="row">${formattedText(row[i]??'')}</th>`:`<td>${formattedText(row[i]??'')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${b.caption?`<p class="v2-table-caption">${formattedText(b.caption)}</p>`:''}`;
+    }
     if(b.type==='links')return `<ul class="v2-source-links">${b.items.map(x=>/^https:\/\//i.test(x.url)?`<li><a href="${escapeAttr(x.url)}" target="_blank" rel="noopener noreferrer">${formattedText(x.label)}</a></li>`:`<li>${formattedText(x.label)}</li>`).join('')}</ul>`;
     if(b.type==='challenge')return `<div class="v2-challenge"><h3>Comprueba lo aprendido</h3><p>${formattedText(b.question)}</p><fieldset><legend class="v2-sr-only">Selecciona tu respuesta</legend>${b.options.map((x,i)=>`<label class="v2-option"><input type="radio" name="ras-challenge" data-correct="${i===b.answer}" onchange="checkReportChallenge(this)"> <span>${formattedText(x)}</span></label>`).join('')}</fieldset><p class="v2-feedback" role="status" aria-live="polite" data-explanation="${escapeAttr(b.explanation)}" data-retry="${escapeAttr(b.retry||'')}"></p></div>`;
     return '';

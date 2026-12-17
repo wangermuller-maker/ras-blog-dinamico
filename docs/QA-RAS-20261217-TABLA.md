@@ -1,0 +1,5 @@
+# QA-RAS — Incidencia 17/12/2026: apertura de informe 16/12
+
+Walther observó «Cannot read properties of undefined (reading 'map')» al abrir la edición 16/12 incluso tras Ctrl+F5. Causa confirmada: la sección 6 contenía una tabla con `rows` incluida la cabecera, sin `headers`, y el visor accedía a `b.headers.map`. Se normalizó el dato según RAS-IA-MODELO-2.0, preservando cuatro filas de evidencia y su encabezado, se añadió leyenda y enlaces DOI del propio documento, y se reforzó la presentación de conceptos clave. El texto y boletín originales se mantienen; no se modifican los datos científicos.
+
+Prevención: el visor admite tablas heredadas con encabezado incluido como primera fila de rows, tolera celdas faltantes sin abortar el informe y muestra un aviso si la tabla carece de encabezados. La especificación del modelo incorpora explícitamente el contrato de tablas y la comprobación de renderización antes de publicar. Verificar la apertura de la edición 16/12 y que las demás ediciones permanezcan accesibles. No se cambia el horario ni flujo automatizado.

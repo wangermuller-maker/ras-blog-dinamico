@@ -11,7 +11,8 @@
     "duplicate_bulletin_summary_in_report_text": false,
     "paragraphs": "Párrafos breves, completos y coherentes; sin cortes de líneas artificiales. Destacar conceptos clave en negrita, usar viñetas semánticas para casos y numeración para secuencias. Evitar tecnicismos y cifras innecesarias.",
     "visual_policy": "Portada que represente el informe integral y visuales internos junto a lo que explican. Comparaciones, tablas y gráficos cuando aporten; rotular ilustraciones como didácticas, diferenciar gráficos de datos reales. Legibilidad en móviles, tabletas, laptops y escritorios.",
-    "structured_report": "Para el blog: report.model, report.sections con n/title/blocks de tipo paragraph, list, table, challenge o links; report.text equivalente en texto plano; report.images con section numerada; report.audio_script y report.feed_audio_script. No duplicar fuente, resumen ni CTA dentro del cuerpo."
+    "structured_report": "Para el blog: report.model, report.sections con n/title/blocks de tipo paragraph, list, table, challenge o links; report.text equivalente en texto plano; report.images con section numerada; report.audio_script y report.feed_audio_script. No duplicar fuente, resumen ni CTA dentro del cuerpo.",
+    "table_schema": "Cada bloque table debe contener headers (array de encabezados), rows (array de filas de datos, sin repetir encabezados, con tantas celdas como headers) y caption opcional. Nunca usar rows como único campo si se dispone de encabezados. Comprobar el esquema antes de publicar."
   },
   "header": {
     "rendered_by_blog": true,
@@ -110,6 +111,7 @@
     "diferenciar evidencia, hipótesis y aplicación",
     "exposición magistral coherente con el texto",
     "dos acciones de continuidad para lectores",
-    "validación en móvil, tableta y escritorio"
+    "validación en móvil, tableta y escritorio",
+    "cada tabla tiene headers, rows y número de columnas consistente; comprobar renderizado de los doce bloques de sección y apertura del informe en el Blog publicado"
   ]
 }
