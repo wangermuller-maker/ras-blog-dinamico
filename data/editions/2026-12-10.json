@@ -1,1 +1,416 @@
-{"date":"2026-12-10","state":"Publicado","featured_news":2,"bulletin":{"date":"2026-12-10","date_label":"Jueves, 10 de diciembre de 2026.","news":[{"n":1,"country":"Internacional","title":"BepiColombo ya opera con dos naves independientes alrededor de Mercurio.","body":"Tras ocho años de viaje, BepiColombo confirmó la separación exitosa de sus dos orbitadores alrededor de Mercurio: el Mercury Planetary Orbiter de la ESA y Mio de la agencia japonesa JAXA. La telemetría recibida durante la noche del 9 al 10 de diciembre indicó que ambas naves quedaron saludables, independientes y comunicándose con la Tierra. Es la primera misión que situará simultáneamente dos observatorios alrededor del planeta, permitiendo estudiar su superficie, interior, campo magnético y entorno espacial desde perspectivas complementarias. La fase científica comenzará en abril de 2027, después de preparar y revisar los instrumentos.","source":"ESA / JAXA — Equipos BepiColombo MPO y Mio — Operación espacial confirmada por telemetría."},{"n":2,"country":"Reino Unido","title":"Un atlas de 3,7 millones de células revela refugios inmunitarios ocultos en la piel.","body":"Investigadores del Wellcome Sanger Institute, Cambridge y colaboradores construyeron un atlas molecular de unos 3,7 millones de células de piel sana y afectada por eccema o psoriasis. Al integrar secuenciación unicelular, información espacial, histología e inteligencia artificial, identificaron 26 microambientes, incluidos nichos inmunitarios invisibles al microscopio convencional. Uno de ellos, en glándulas sebáceas, alberga células T de memoria que podrían contribuir a que la inflamación reaparezca en los mismos lugares. El recurso abierto, publicado en Nature Medicine, ofrece nuevos objetivos de investigación, pero todavía no constituye un tratamiento curativo.","source":"Nature Medicine / Wellcome Sanger Institute — Lloyd Steele, Mo Lotfollahi, Muzlifah Haniffa y colaboradores — Atlas humano multimodal y recurso abierto."},{"n":3,"country":"Estados Unidos","title":"Un robot logra ubicarse sin GPS usando imágenes aéreas.","body":"Ingenieros del MIT desarrollaron Meridian, un sistema que permite a un robot localizarse sin GPS comparando su cámara terrestre con imágenes aéreas. El algoritmo convierte ambas vistas en patrones de líneas y puntos, incorpora la distancia recorrida y busca una coincidencia compatible con el movimiento. Un pequeño vehículo fue probado en diversos parques, bosques y el campus del MIT, incluso con imágenes de estaciones distintas, y estimó su posición con un error aproximado de dos metros. Publicada en IEEE Robotics and Automation Letters, la técnica no requiere entrenamiento previo del lugar y podría apoyar exploración remota o planetaria, aunque aún es experimental.","source":"IEEE Robotics and Automation Letters / MIT — Mason Peterson, Jonathan How y colaboradores — Prototipo robótico experimental."},{"n":4,"country":"Estados Unidos","title":"Reducen drásticamente el cálculo necesario para estimar la formación de ciclones.","body":"Investigadores combinaron el muestreo de sucesos raros con un emulador meteorológico neuronal para estimar con menor costo la probabilidad de que una perturbación tropical se intensifique. Aplicado a 98 condiciones iniciales del Atlántico de 2022, el método resolvió tasas que variaban casi tres órdenes de magnitud y coincidió con un muestreo directo independiente dentro de un 3 % en promedio. Usó catorce veces menos cálculo como media y hasta 140 veces menos en ambientes poco favorables. Publicado en npj Climate and Atmospheric Science, el avance puede mejorar la investigación probabilística, pero todavía no sustituye pronósticos operativos ni alertas oficiales.","source":"npj Climate and Atmospheric Science — John S. Schreck, William E. Chapman y colaboradores — Emulación meteorológica y validación computacional."},{"n":5,"country":"Alemania","title":"Una inteligencia artificial propone cientos de nuevos materiales topológicos.","body":"Un equipo alemán desarrolló un sistema generativo y predictivo para explorar materiales topológicos, prometedores para sensores, electrónica avanzada y tecnologías cuánticas. El modelo produjo 12.052 estructuras cristalinas y filtró 9.985 como probables candidatas. Luego se aplicaron cálculos de teoría funcional de la densidad a 1.033 estructuras; 629 pudieron clasificarse sin ambigüedad y 523 mostraron carácter topológico. Publicado en npj Computational Materials, el trabajo reduce la búsqueda y ofrece candidatos concretos, pero la validación fue computacional: aún se necesita sintetizarlos, comprobar su estabilidad y medir sus propiedades reales.","source":"npj Computational Materials — Luis Brocai, Thomas D. Kühne, Hossein Mirhosseini y colaboradores — Generación y validación por cálculos DFT."},{"n":6,"country":"Estados Unidos","title":"Integran una referencia atómica y conversión óptica en un solo chip.","body":"Investigadores de Caltech, UC Santa Bárbara y el Laboratorio de Propulsión a Chorro integraron en un chip de nitruro de silicio la conversión de frecuencia óptica y una referencia atómica. Mediante un proceso fotogalvánico ajustable, conectaron luz infrarroja de circuitos fotónicos con una transición visible del rubidio y estabilizaron un micropeine de frecuencias y un resonador integrado. El dispositivo funciona sin cristales no lineales externos ni grandes sistemas ópticos. Publicado en Nature Communications, acerca referencias de frecuencia compactas y resistentes para metrología y navegación, aunque requiere integración y pruebas fuera del laboratorio.","source":"Nature Communications — Peng Liu, Mingxiao Li, Kerry J. Vahala y colaboradores — Demostración fotónica integrada."},{"n":7,"country":"Estados Unidos","title":"Un fósil adelanta el origen de la audición aérea en animales terrestres.","body":"Un cráneo fósil de Araeoscelis, pariente de los reptiles que vivió hace más de 270 millones de años, conserva la evidencia más antigua conocida de una adaptación para oír sonidos transmitidos por el aire. Investigadores del Smithsonian generaron casi 2.300 imágenes de microtomografía y reconstruyeron el cráneo, hallando un hueso del oído que ya no estaba completamente fusionado y podía moverse más que en animales anteriores. Publicado en Palaeontology, el hallazgo adelanta más de 25 millones de años el origen del oído reptiliano moderno. Es una inferencia anatómica de un fósil; modelos biomecánicos y nuevos especímenes deberán precisar cuánto podía escuchar.","source":"Palaeontology / Smithsonian Institution — Kelsey Jenkins y Hans Sues — Microtomografía y análisis paleontológico."},{"n":8,"country":"Estados Unidos","title":"Las rocas lunares revelan cuándo disminuyó el gran bombardeo temprano.","body":"Científicos de la NASA analizaron rocas de las llanuras volcánicas de la cara visible de la Luna usando temperaturas superficiales del Lunar Reconnaissance Orbiter y mapas de edades obtenidas contando cráteres. La abundancia de rocas disminuye con la antigüedad y cae de forma marcada en terrenos de unos 3.500 millones de años o más. El patrón puede indicar que el intenso bombardeo del sistema solar temprano comenzó a disminuir entonces, aunque también influye el regolito que amortigua impactos. Publicado en Geophysical Research Letters, el estudio ayudará a elegir muestras para que futuras misiones reconstruyan la historia lunar y distingan entre ambas explicaciones.","source":"Geophysical Research Letters / NASA LRO — Equipo científico lunar de NASA — Observación remota y análisis geológico."},{"n":9,"country":"Suiza / Francia","title":"Convierten mapas históricos en mediciones detalladas del cambio urbano.","body":"Investigadores de ETH Zúrich y organismos franceses crearon un marco de aprendizaje profundo para alinear grandes colecciones de mapas históricos, extraer objetos y medir cambios urbanos. Aplicado a planos de París entre 1868 y 1937, transformó comparaciones visuales dispersas en un análisis cuantitativo de dónde y cuándo cambiaron calles, edificios y otros elementos. Publicado en Nature Communications, el método modular puede apoyar historia urbana, planificación y estudios ambientales al recuperar información anterior a los satélites. Su adaptación a otras ciudades dependerá de la calidad, escala, simbología y conservación de los mapas disponibles.","source":"Nature Communications / ETH Zúrich / IGN-LASTIG — Sidi Wu, Yizi Chen, Julien Perret, Lorenz Hurni y colaboradores — Análisis computacional de cartografía histórica."},{"n":10,"country":"Estados Unidos","title":"La inteligencia artificial distingue reglas para encapsular diferentes tipos de ARN.","body":"Un equipo del Instituto Tecnológico de Georgia entrenó modelos para predecir si cuatro lípidos formarán nanopartículas que encapsulen ARN mensajero o ARN de interferencia. Usó 4.002 formulaciones y propiedades químicas de sus componentes. Con el mismo tipo de carga empleado al entrenar, el área bajo la curva alcanzó 0,83 para ARN mensajero y 0,79 para ARN de interferencia; al intercambiar la carga cayó a 0,48 y 0,55. Publicado en Communications Chemistry, el resultado muestra que las reglas de ensamblaje no se transfieren automáticamente entre distintos ARN y puede reducir ensayos, pero predice formación inicial, no eficacia, seguridad ni desempeño clínico.","source":"Communications Chemistry / Georgia Institute of Technology — Kevin D. Tynes, Harsh Shrivastava y Le Song — Modelado sobre 4.002 formulaciones."}],"day_today":"El 10 de diciembre de 1901 se entregaron por primera vez los Premios Nobel, creados conforme al testamento de Alfred Nobel para reconocer aportes que ofrecieran el mayor beneficio a la humanidad. Desde entonces, la ceremonia de premiación se realiza tradicionalmente cada 10 de diciembre, aniversario de su fallecimiento.","quote":"“Nada en la vida debe ser temido; solamente debe ser comprendido.” — Marie Curie.","hashtags":"#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias","cta":"Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.","sources":[{"n":1,"text":"ESA / JAXA — Equipos BepiColombo MPO y Mio — Operación espacial confirmada por telemetría."},{"n":2,"text":"Nature Medicine / Wellcome Sanger Institute — Lloyd Steele, Mo Lotfollahi, Muzlifah Haniffa y colaboradores — Atlas humano multimodal y recurso abierto."},{"n":3,"text":"IEEE Robotics and Automation Letters / MIT — Mason Peterson, Jonathan How y colaboradores — Prototipo robótico experimental."},{"n":4,"text":"npj Climate and Atmospheric Science — John S. Schreck, William E. Chapman y colaboradores — Emulación meteorológica y validación computacional."},{"n":5,"text":"npj Computational Materials — Luis Brocai, Thomas D. Kühne, Hossein Mirhosseini y colaboradores — Generación y validación por cálculos DFT."},{"n":6,"text":"Nature Communications — Peng Liu, Mingxiao Li, Kerry J. Vahala y colaboradores — Demostración fotónica integrada."},{"n":7,"text":"Palaeontology / Smithsonian Institution — Kelsey Jenkins y Hans Sues — Microtomografía y análisis paleontológico."},{"n":8,"text":"Geophysical Research Letters / NASA LRO — Equipo científico lunar de NASA — Observación remota y análisis geológico."},{"n":9,"text":"Nature Communications / ETH Zúrich / IGN-LASTIG — Sidi Wu, Yizi Chen, Julien Perret, Lorenz Hurni y colaboradores — Análisis computacional de cartografía histórica."},{"n":10,"text":"Communications Chemistry / Georgia Institute of Technology — Kevin D. Tynes, Harsh Shrivastava y Le Song — Modelado sobre 4.002 formulaciones."}],"sources_raw":"01- ESA / JAXA — Equipos BepiColombo MPO y Mio — Operación espacial confirmada por telemetría. 02- Nature Medicine / Wellcome Sanger Institute — Lloyd Steele, Mo Lotfollahi, Muzlifah Haniffa y colaboradores — Atlas humano multimodal y recurso abierto. 03- IEEE Robotics and Automation Letters / MIT — Mason Peterson, Jonathan How y colaboradores — Prototipo robótico experimental. 04- npj Climate and Atmospheric Science — John S. Schreck, William E. Chapman y colaboradores — Emulación meteorológica y validación computacional. 05- npj Computational Materials — Luis Brocai, Thomas D. Kühne, Hossein Mirhosseini y colaboradores — Generación y validación por cálculos DFT. 06- Nature Communications — Peng Liu, Mingxiao Li, Kerry J. Vahala y colaboradores — Demostración fotónica integrada. 07- Palaeontology / Smithsonian Institution — Kelsey Jenkins y Hans Sues — Microtomografía y análisis paleontológico. 08- Geophysical Research Letters / NASA LRO — Equipo científico lunar de NASA — Observación remota y análisis geológico. 09- Nature Communications / ETH Zúrich / IGN-LASTIG — Sidi Wu, Yizi Chen, Julien Perret, Lorenz Hurni y colaboradores — Análisis computacional de cartografía histórica. 10- Communications Chemistry / Georgia Institute of Technology — Kevin D. Tynes, Harsh Shrivastava y Le Song — Modelado sobre 4.002 formulaciones.","report_marker":"[[RAS_ENLACE_INFORME_DIA]]"},"report":{"status":"literal","n":2,"dossier_title":"Un atlas de 3,7 millones de células revela refugios inmunitarios ocultos en la piel","doi":"10.1038/s41591-026-04738-3","note":"Informe original generado por la automatización RAS del 11/12; su existencia e identidad están verificadas, pero esta sesión no recuperó el texto íntegro. Normalizado el 15/12/2026: retirado encabezado/resumen antiguo y reordenadas las 10 secciones.","text":"1. Qué ocurrió\n\nUn equipo internacional construyó un atlas molecular y espacial de aproximadamente 3,7 millones de células humanas de la piel. El trabajo integró secuenciación unicelular, transcriptómica espacial, histología, datos clínicos e inteligencia artificial para relacionar la identidad de cada célula con su posición y con las células vecinas.\n\nEl análisis agrupó esas relaciones en 26 nichos celulares o microambientes. Entre ellos apareció un nicho inmunitario asociado con las glándulas sebáceas que contenía células T de memoria residentes. Estas células permanecen en el tejido después de una respuesta inmunitaria y podrían contribuir a que el eccema o la psoriasis reaparezcan en los mismos lugares después de suspender el tratamiento.\n\nEl artículo primario fue publicado en Nature Medicine el 10 de diciembre de 2026.\n\n2. Por qué importa\n\nEl eccema y la psoriasis son enfermedades inflamatorias crónicas. Los tratamientos pueden controlar la inflamación, pero en muchas personas los síntomas regresan después de interrumpirlos.\n\nLa histología convencional permite observar la estructura general del tejido y las lesiones, pero no revela por sí sola toda la actividad genética ni las interacciones moleculares de cada célula. El nuevo atlas conecta esas dos escalas: la apariencia visible de la piel y la identidad molecular de millones de células.\n\nEsto permite investigar mejor por qué determinadas células inflamatorias persisten y cómo podrían participar en la reaparición de la enfermedad.\n\n3. Qué cambia\n\nAntes era posible estudiar por separado la lesión visible y las células que contiene. Este trabajo integra ambas perspectivas en un mismo mapa espacial y molecular.\n\nEl estudio identificó, entre otros hallazgos, un nicho rico en células T de memoria alrededor de la unidad sebácea, un nicho de células plasmáticas asociado con glándulas sudoríparas e interacciones celulares relacionadas con genes de riesgo para enfermedades inflamatorias.\n\nLa novedad demostrada es localizar y caracterizar esos microambientes. Todavía no se ha demostrado que eliminarlos cure el eccema o la psoriasis.\n\n4. Ejemplo sencillo\n\nPuede imaginarse una ciudad donde, después de controlar un incendio, quedan pequeñas brasas escondidas dentro de determinados edificios. Desde lejos, la ciudad parece normal; un mapa térmico, en cambio, permite localizar dónde permanecen esas brasas.\n\nEn esta comparación, la histología convencional sería la vista general de la ciudad; la información molecular y espacial sería el mapa térmico; y las células inmunitarias persistentes serían las brasas. La analogía ayuda a comprender el concepto, pero no implica que el mecanismo biológico sea idéntico a un incendio.\n\n5. Metodología y cifras verificadas\n\nEl estudio reunió secuenciación de ARN de célula única, transcriptómica espacial, datos Visium, histología H&E y aprendizaje profundo.\n\nEl atlas unicelular reunió alrededor de 1,7 millones de células procedentes de 338 muestras. La transcriptómica espacial de alta resolución aportó cerca de dos millones de células distribuidas en 129 secciones de tejido, y una cohorte independiente añadió 53 secciones Visium.\n\nLos investigadores distinguieron 107 subconjuntos celulares mediante secuenciación, localizaron espacialmente 99 de ellos e identificaron 26 nichos celulares. En conjunto, el recurso integra aproximadamente 3,7 millones de células.\n\n6. Grado de avance\n\nEs un recurso de investigación humana construido con tejidos de personas con y sin enfermedad. Por ello, supera una simulación o un estudio exclusivamente animal.\n\nTambién incorpora muestras de distintos momentos y datos relacionados con tratamientos, lo que permite observar la persistencia de determinadas poblaciones celulares. Sin embargo, el trabajo sigue siendo principalmente descriptivo y asociativo: muestra qué células están presentes, dónde se encuentran y con qué señales se relacionan.\n\nTodavía no demuestra que bloquear un nicho concreto evite definitivamente la recaída ni constituye una prueba diagnóstica o tratamiento disponible.\n\n7. Beneficiarios potenciales\n\nLas personas con eccema o psoriasis podrían beneficiarse en el futuro si estos hallazgos ayudan a diseñar tratamientos capaces de reducir recaídas persistentes.\n\nDermatólogos, patólogos e investigadores disponen de un recurso abierto que permite comparar lesiones aparentemente similares a nivel molecular y espacial. Los desarrolladores de medicamentos pueden usar el atlas para priorizar células, señales o nichos como posibles objetivos terapéuticos.\n\nEstos beneficios siguen siendo potenciales: el estudio no presenta un nuevo medicamento ni una herramienta clínica lista para uso rutinario.\n\n8. Potencial futuro condicionado\n\nOtros equipos pueden utilizar el atlas para comparar dermatitis, psoriasis y otras enfermedades cutáneas, verificar si los mismos nichos aparecen en poblaciones más amplias y estudiar qué células persisten después de distintos tratamientos.\n\nA mediano plazo podrían diseñarse experimentos para alterar selectivamente las señales que mantienen células de memoria en esos microambientes. A largo plazo, y solo si se demuestra seguridad y eficacia, este conocimiento podría contribuir a tratamientos que reduzcan no solo la inflamación visible sino también la probabilidad de recaída.\n\nLa misma metodología podría adaptarse a otros tejidos y enfermedades.\n\n9. Qué falta\n\nFalta demostrar experimentalmente que los nichos identificados causan la recaída y no solo están asociados con ella. También se requiere confirmar los hallazgos en más pacientes, edades, regiones y tipos de piel.\n\nSerá necesario evaluar qué tratamientos pueden modificar o eliminar células persistentes sin dañar defensas necesarias, comprobar si estas señales permiten predecir la respuesta de cada paciente y desarrollar pruebas clínicas más accesibles que las tecnologías usadas para construir el atlas.\n\nEl artículo reconoce además limitaciones de sensibilidad espacial, cobertura incompleta de algunos genes y posibles efectos del muestreo.\n\n10. Respaldo documental\n\nEstado: AUTENTICADA.\n\nPublicación primaria: “Single-cell and spatial transcriptomic atlas of skin pathological niches”.\n\nRevista: Nature Medicine.\n\nDOI: 10.1038/s41591-026-04738-3.\n\nPublicación científica: 10 de diciembre de 2026.\n\nDifusión institucional: Wellcome Sanger Institute, 10 de diciembre de 2026.\n\nPrimer autor: Lloyd Steele.\n\nAutores sénior identificados: Mo Lotfollahi y Muzlifah Haniffa.\n\nInstituciones responsables: Wellcome Sanger Institute, Universidad de Cambridge y colaboradores internacionales.\n\nFinanciamiento confirmado: investigación financiada parcialmente por Wellcome; el artículo contiene la relación completa.\n\nNivel de evidencia: atlas multimodal de tejido humano, validaciones cruzadas y cohorte independiente; no es un ensayo terapéutico.\n\nCorrespondencia con el boletín: coinciden el número aproximado de células, los 26 nichos, las enfermedades estudiadas, la localización del nicho sebáceo y el carácter no terapéutico del resultado.\n\n“Refugio inmunitario” es una formulación divulgativa para describir un microambiente o nicho capaz de albergar células persistentes; no implica protección absoluta frente a todos los tratamientos.","source_doc":"INFORME AMPLIATORIO BOLETIN.pdf · págs. 86–91","images":[{"src":"assets/informes/2026-12-10/portada-atlas-piel.svg","caption":"Portada RAS original · atlas celular y espacial de la piel.","role":"cover"},{"src":"assets/informes/2026-12-10/capas-mapa-piel.svg","caption":"Visual didáctico RAS · capas de información integradas para construir el atlas.","role":"internal","section":2},{"src":"assets/informes/2026-12-10/cifras-atlas-piel.svg","caption":"Visual didáctico RAS · cifras centrales verificadas del atlas.","role":"internal","section":5}],"visual_status":"RAS-original","visual_note":"Regularizado contra RAS-IA-MODELO-1.0: portada uniforme y dos visuales internos ubicados por sección."},"categories":["Medicina y Salud","Genómica","Inmunología"],"slug":"un-atlas-de-3-7-millones-de-celulas-revela-refugios-inmunitarios-ocultos-en-la-piel","seo":{"title":"Un atlas de 3,7 millones de células revela refugios inmunitarios ","description":"Investigadores del Wellcome Sanger Institute, Cambridge y colaboradores construyeron un atlas molecular de unos 3,7 millones de células de piel sana y afec…","keywords":["Medicina y Salud","Genómica","Inmunología","Reino Unido"]}}
+{
+  "date": "2026-12-10",
+  "state": "Publicado",
+  "featured_news": 2,
+  "bulletin": {
+    "date": "2026-12-10",
+    "date_label": "Jueves, 10 de diciembre de 2026.",
+    "news": [
+      {
+        "n": 1,
+        "country": "Internacional",
+        "title": "BepiColombo ya opera con dos naves independientes alrededor de Mercurio.",
+        "body": "Tras ocho años de viaje, BepiColombo confirmó la separación exitosa de sus dos orbitadores alrededor de Mercurio: el Mercury Planetary Orbiter de la ESA y Mio de la agencia japonesa JAXA. La telemetría recibida durante la noche del 9 al 10 de diciembre indicó que ambas naves quedaron saludables, independientes y comunicándose con la Tierra. Es la primera misión que situará simultáneamente dos observatorios alrededor del planeta, permitiendo estudiar su superficie, interior, campo magnético y entorno espacial desde perspectivas complementarias. La fase científica comenzará en abril de 2027, después de preparar y revisar los instrumentos.",
+        "source": "ESA / JAXA — Equipos BepiColombo MPO y Mio — Operación espacial confirmada por telemetría."
+      },
+      {
+        "n": 2,
+        "country": "Reino Unido",
+        "title": "Un atlas de 3,7 millones de células revela refugios inmunitarios ocultos en la piel.",
+        "body": "Investigadores del Wellcome Sanger Institute, Cambridge y colaboradores construyeron un atlas molecular de unos 3,7 millones de células de piel sana y afectada por eccema o psoriasis. Al integrar secuenciación unicelular, información espacial, histología e inteligencia artificial, identificaron 26 microambientes, incluidos nichos inmunitarios invisibles al microscopio convencional. Uno de ellos, en glándulas sebáceas, alberga células T de memoria que podrían contribuir a que la inflamación reaparezca en los mismos lugares. El recurso abierto, publicado en Nature Medicine, ofrece nuevos objetivos de investigación, pero todavía no constituye un tratamiento curativo.",
+        "source": "Nature Medicine / Wellcome Sanger Institute — Lloyd Steele, Mo Lotfollahi, Muzlifah Haniffa y colaboradores — Atlas humano multimodal y recurso abierto."
+      },
+      {
+        "n": 3,
+        "country": "Estados Unidos",
+        "title": "Un robot logra ubicarse sin GPS usando imágenes aéreas.",
+        "body": "Ingenieros del MIT desarrollaron Meridian, un sistema que permite a un robot localizarse sin GPS comparando su cámara terrestre con imágenes aéreas. El algoritmo convierte ambas vistas en patrones de líneas y puntos, incorpora la distancia recorrida y busca una coincidencia compatible con el movimiento. Un pequeño vehículo fue probado en diversos parques, bosques y el campus del MIT, incluso con imágenes de estaciones distintas, y estimó su posición con un error aproximado de dos metros. Publicada en IEEE Robotics and Automation Letters, la técnica no requiere entrenamiento previo del lugar y podría apoyar exploración remota o planetaria, aunque aún es experimental.",
+        "source": "IEEE Robotics and Automation Letters / MIT — Mason Peterson, Jonathan How y colaboradores — Prototipo robótico experimental."
+      },
+      {
+        "n": 4,
+        "country": "Estados Unidos",
+        "title": "Reducen drásticamente el cálculo necesario para estimar la formación de ciclones.",
+        "body": "Investigadores combinaron el muestreo de sucesos raros con un emulador meteorológico neuronal para estimar con menor costo la probabilidad de que una perturbación tropical se intensifique. Aplicado a 98 condiciones iniciales del Atlántico de 2022, el método resolvió tasas que variaban casi tres órdenes de magnitud y coincidió con un muestreo directo independiente dentro de un 3 % en promedio. Usó catorce veces menos cálculo como media y hasta 140 veces menos en ambientes poco favorables. Publicado en npj Climate and Atmospheric Science, el avance puede mejorar la investigación probabilística, pero todavía no sustituye pronósticos operativos ni alertas oficiales.",
+        "source": "npj Climate and Atmospheric Science — John S. Schreck, William E. Chapman y colaboradores — Emulación meteorológica y validación computacional."
+      },
+      {
+        "n": 5,
+        "country": "Alemania",
+        "title": "Una inteligencia artificial propone cientos de nuevos materiales topológicos.",
+        "body": "Un equipo alemán desarrolló un sistema generativo y predictivo para explorar materiales topológicos, prometedores para sensores, electrónica avanzada y tecnologías cuánticas. El modelo produjo 12.052 estructuras cristalinas y filtró 9.985 como probables candidatas. Luego se aplicaron cálculos de teoría funcional de la densidad a 1.033 estructuras; 629 pudieron clasificarse sin ambigüedad y 523 mostraron carácter topológico. Publicado en npj Computational Materials, el trabajo reduce la búsqueda y ofrece candidatos concretos, pero la validación fue computacional: aún se necesita sintetizarlos, comprobar su estabilidad y medir sus propiedades reales.",
+        "source": "npj Computational Materials — Luis Brocai, Thomas D. Kühne, Hossein Mirhosseini y colaboradores — Generación y validación por cálculos DFT."
+      },
+      {
+        "n": 6,
+        "country": "Estados Unidos",
+        "title": "Integran una referencia atómica y conversión óptica en un solo chip.",
+        "body": "Investigadores de Caltech, UC Santa Bárbara y el Laboratorio de Propulsión a Chorro integraron en un chip de nitruro de silicio la conversión de frecuencia óptica y una referencia atómica. Mediante un proceso fotogalvánico ajustable, conectaron luz infrarroja de circuitos fotónicos con una transición visible del rubidio y estabilizaron un micropeine de frecuencias y un resonador integrado. El dispositivo funciona sin cristales no lineales externos ni grandes sistemas ópticos. Publicado en Nature Communications, acerca referencias de frecuencia compactas y resistentes para metrología y navegación, aunque requiere integración y pruebas fuera del laboratorio.",
+        "source": "Nature Communications — Peng Liu, Mingxiao Li, Kerry J. Vahala y colaboradores — Demostración fotónica integrada."
+      },
+      {
+        "n": 7,
+        "country": "Estados Unidos",
+        "title": "Un fósil adelanta el origen de la audición aérea en animales terrestres.",
+        "body": "Un cráneo fósil de Araeoscelis, pariente de los reptiles que vivió hace más de 270 millones de años, conserva la evidencia más antigua conocida de una adaptación para oír sonidos transmitidos por el aire. Investigadores del Smithsonian generaron casi 2.300 imágenes de microtomografía y reconstruyeron el cráneo, hallando un hueso del oído que ya no estaba completamente fusionado y podía moverse más que en animales anteriores. Publicado en Palaeontology, el hallazgo adelanta más de 25 millones de años el origen del oído reptiliano moderno. Es una inferencia anatómica de un fósil; modelos biomecánicos y nuevos especímenes deberán precisar cuánto podía escuchar.",
+        "source": "Palaeontology / Smithsonian Institution — Kelsey Jenkins y Hans Sues — Microtomografía y análisis paleontológico."
+      },
+      {
+        "n": 8,
+        "country": "Estados Unidos",
+        "title": "Las rocas lunares revelan cuándo disminuyó el gran bombardeo temprano.",
+        "body": "Científicos de la NASA analizaron rocas de las llanuras volcánicas de la cara visible de la Luna usando temperaturas superficiales del Lunar Reconnaissance Orbiter y mapas de edades obtenidas contando cráteres. La abundancia de rocas disminuye con la antigüedad y cae de forma marcada en terrenos de unos 3.500 millones de años o más. El patrón puede indicar que el intenso bombardeo del sistema solar temprano comenzó a disminuir entonces, aunque también influye el regolito que amortigua impactos. Publicado en Geophysical Research Letters, el estudio ayudará a elegir muestras para que futuras misiones reconstruyan la historia lunar y distingan entre ambas explicaciones.",
+        "source": "Geophysical Research Letters / NASA LRO — Equipo científico lunar de NASA — Observación remota y análisis geológico."
+      },
+      {
+        "n": 9,
+        "country": "Suiza / Francia",
+        "title": "Convierten mapas históricos en mediciones detalladas del cambio urbano.",
+        "body": "Investigadores de ETH Zúrich y organismos franceses crearon un marco de aprendizaje profundo para alinear grandes colecciones de mapas históricos, extraer objetos y medir cambios urbanos. Aplicado a planos de París entre 1868 y 1937, transformó comparaciones visuales dispersas en un análisis cuantitativo de dónde y cuándo cambiaron calles, edificios y otros elementos. Publicado en Nature Communications, el método modular puede apoyar historia urbana, planificación y estudios ambientales al recuperar información anterior a los satélites. Su adaptación a otras ciudades dependerá de la calidad, escala, simbología y conservación de los mapas disponibles.",
+        "source": "Nature Communications / ETH Zúrich / IGN-LASTIG — Sidi Wu, Yizi Chen, Julien Perret, Lorenz Hurni y colaboradores — Análisis computacional de cartografía histórica."
+      },
+      {
+        "n": 10,
+        "country": "Estados Unidos",
+        "title": "La inteligencia artificial distingue reglas para encapsular diferentes tipos de ARN.",
+        "body": "Un equipo del Instituto Tecnológico de Georgia entrenó modelos para predecir si cuatro lípidos formarán nanopartículas que encapsulen ARN mensajero o ARN de interferencia. Usó 4.002 formulaciones y propiedades químicas de sus componentes. Con el mismo tipo de carga empleado al entrenar, el área bajo la curva alcanzó 0,83 para ARN mensajero y 0,79 para ARN de interferencia; al intercambiar la carga cayó a 0,48 y 0,55. Publicado en Communications Chemistry, el resultado muestra que las reglas de ensamblaje no se transfieren automáticamente entre distintos ARN y puede reducir ensayos, pero predice formación inicial, no eficacia, seguridad ni desempeño clínico.",
+        "source": "Communications Chemistry / Georgia Institute of Technology — Kevin D. Tynes, Harsh Shrivastava y Le Song — Modelado sobre 4.002 formulaciones."
+      }
+    ],
+    "day_today": "El 10 de diciembre de 1901 se entregaron por primera vez los Premios Nobel, creados conforme al testamento de Alfred Nobel para reconocer aportes que ofrecieran el mayor beneficio a la humanidad. Desde entonces, la ceremonia de premiación se realiza tradicionalmente cada 10 de diciembre, aniversario de su fallecimiento.",
+    "quote": "“Nada en la vida debe ser temido; solamente debe ser comprendido.” — Marie Curie.",
+    "hashtags": "#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias",
+    "cta": "Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.",
+    "sources": [
+      {
+        "n": 1,
+        "text": "ESA / JAXA — Equipos BepiColombo MPO y Mio — Operación espacial confirmada por telemetría."
+      },
+      {
+        "n": 2,
+        "text": "Nature Medicine / Wellcome Sanger Institute — Lloyd Steele, Mo Lotfollahi, Muzlifah Haniffa y colaboradores — Atlas humano multimodal y recurso abierto."
+      },
+      {
+        "n": 3,
+        "text": "IEEE Robotics and Automation Letters / MIT — Mason Peterson, Jonathan How y colaboradores — Prototipo robótico experimental."
+      },
+      {
+        "n": 4,
+        "text": "npj Climate and Atmospheric Science — John S. Schreck, William E. Chapman y colaboradores — Emulación meteorológica y validación computacional."
+      },
+      {
+        "n": 5,
+        "text": "npj Computational Materials — Luis Brocai, Thomas D. Kühne, Hossein Mirhosseini y colaboradores — Generación y validación por cálculos DFT."
+      },
+      {
+        "n": 6,
+        "text": "Nature Communications — Peng Liu, Mingxiao Li, Kerry J. Vahala y colaboradores — Demostración fotónica integrada."
+      },
+      {
+        "n": 7,
+        "text": "Palaeontology / Smithsonian Institution — Kelsey Jenkins y Hans Sues — Microtomografía y análisis paleontológico."
+      },
+      {
+        "n": 8,
+        "text": "Geophysical Research Letters / NASA LRO — Equipo científico lunar de NASA — Observación remota y análisis geológico."
+      },
+      {
+        "n": 9,
+        "text": "Nature Communications / ETH Zúrich / IGN-LASTIG — Sidi Wu, Yizi Chen, Julien Perret, Lorenz Hurni y colaboradores — Análisis computacional de cartografía histórica."
+      },
+      {
+        "n": 10,
+        "text": "Communications Chemistry / Georgia Institute of Technology — Kevin D. Tynes, Harsh Shrivastava y Le Song — Modelado sobre 4.002 formulaciones."
+      }
+    ],
+    "sources_raw": "01- ESA / JAXA — Equipos BepiColombo MPO y Mio — Operación espacial confirmada por telemetría. 02- Nature Medicine / Wellcome Sanger Institute — Lloyd Steele, Mo Lotfollahi, Muzlifah Haniffa y colaboradores — Atlas humano multimodal y recurso abierto. 03- IEEE Robotics and Automation Letters / MIT — Mason Peterson, Jonathan How y colaboradores — Prototipo robótico experimental. 04- npj Climate and Atmospheric Science — John S. Schreck, William E. Chapman y colaboradores — Emulación meteorológica y validación computacional. 05- npj Computational Materials — Luis Brocai, Thomas D. Kühne, Hossein Mirhosseini y colaboradores — Generación y validación por cálculos DFT. 06- Nature Communications — Peng Liu, Mingxiao Li, Kerry J. Vahala y colaboradores — Demostración fotónica integrada. 07- Palaeontology / Smithsonian Institution — Kelsey Jenkins y Hans Sues — Microtomografía y análisis paleontológico. 08- Geophysical Research Letters / NASA LRO — Equipo científico lunar de NASA — Observación remota y análisis geológico. 09- Nature Communications / ETH Zúrich / IGN-LASTIG — Sidi Wu, Yizi Chen, Julien Perret, Lorenz Hurni y colaboradores — Análisis computacional de cartografía histórica. 10- Communications Chemistry / Georgia Institute of Technology — Kevin D. Tynes, Harsh Shrivastava y Le Song — Modelado sobre 4.002 formulaciones.",
+    "report_marker": "[[RAS_ENLACE_INFORME_DIA]]"
+  },
+  "report": {
+    "status": "homologado",
+    "n": 2,
+    "dossier_title": "Un atlas de 3,7 millones de células revela refugios inmunitarios ocultos en la piel",
+    "doi": "10.1038/s41591-026-04738-3",
+    "note": "Homologado a RAS-IA-MODELO-2.0 el 16/12/2026. Contenido histórico reorganizado en 12 secciones, conservando evidencia, fuentes, DOI, visuales y relación con el Boletín original.",
+    "text": "1. Descubrimiento y despertar de la curiosidad\n\nUn equipo internacional construyó un atlas molecular y espacial de aproximadamente 3,7 millones de células humanas de la piel. El trabajo integró secuenciación unicelular, transcriptómica espacial, histología, datos clínicos e inteligencia artificial para relacionar la identidad de cada célula con su posición y con las células vecinas.\n\n2. Contexto y conocimientos fundamentales\n\nPara situar el tema, partamos de la noticia original del Boletín RAS: Investigadores del Wellcome Sanger Institute, Cambridge y colaboradores construyeron un atlas molecular de unos 3,7 millones de células de piel sana y afectada por eccema o psoriasis. Al integrar secuenciación unicelular, información espacial, histología e inteligencia artificial, identificaron 26 microambientes, incluidos nichos inmunitarios invisibles al microscopio convencional. Uno de ellos, en glándulas sebáceas, alberga células T de memoria que podrían contribuir a que la inflamación reaparezca en los mismos lugares. El recurso abierto, publicado en Nature Medicine, ofrece nuevos objetivos de investigación, pero todavía no constituye un tratamiento curativo.\n\n3. Importancia y trascendencia\n\nEl eccema y la psoriasis son enfermedades inflamatorias crónicas. Los tratamientos pueden controlar la inflamación, pero en muchas personas los síntomas regresan después de interrumpirlos.\n\nLa histología convencional permite observar la estructura general del tejido y las lesiones, pero no revela por sí sola toda la actividad genética ni las interacciones moleculares de cada célula. El nuevo atlas conecta esas dos escalas: la apariencia visible de la piel y la identidad molecular de millones de células.\n\nEsto permite investigar mejor por qué determinadas células inflamatorias persisten y cómo podrían participar en la reaparición de la enfermedad.\n\n4. Explicación del descubrimiento o innovación\n\nEl análisis agrupó esas relaciones en 26 nichos celulares o microambientes. Entre ellos apareció un nicho inmunitario asociado con las glándulas sebáceas que contenía células T de memoria residentes. Estas células permanecen en el tejido después de una respuesta inmunitaria y podrían contribuir a que el eccema o la psoriasis reaparezcan en los mismos lugares después de suspender el tratamiento.\n\nEl artículo primario fue publicado en Nature Medicine el 10 de diciembre de 2026.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nPuede imaginarse una ciudad donde, después de controlar un incendio, quedan pequeñas brasas escondidas dentro de determinados edificios. Desde lejos, la ciudad parece normal; un mapa térmico, en cambio, permite localizar dónde permanecen esas brasas.\n\nEn esta comparación, la histología convencional sería la vista general de la ciudad; la información molecular y espacial sería el mapa térmico; y las células inmunitarias persistentes serían las brasas. La analogía ayuda a comprender el concepto, pero no implica que el mecanismo biológico sea idéntico a un incendio.\n\n6. Análisis comparativo: antes y después\n\nAntes era posible estudiar por separado la lesión visible y las células que contiene. Este trabajo integra ambas perspectivas en un mismo mapa espacial y molecular.\n\nEl estudio identificó, entre otros hallazgos, un nicho rico en células T de memoria alrededor de la unidad sebácea, un nicho de células plasmáticas asociado con glándulas sudoríparas e interacciones celulares relacionadas con genes de riesgo para enfermedades inflamatorias.\n\nLa novedad demostrada es localizar y caracterizar esos microambientes. Todavía no se ha demostrado que eliminarlos cure el eccema o la psoriasis.\n\n7. Metodología y evidencias verificadas\n\nEl estudio reunió secuenciación de ARN de célula única, transcriptómica espacial, datos Visium, histología H&E y aprendizaje profundo.\n\nEl atlas unicelular reunió alrededor de 1,7 millones de células procedentes de 338 muestras. La transcriptómica espacial de alta resolución aportó cerca de dos millones de células distribuidas en 129 secciones de tejido, y una cohorte independiente añadió 53 secciones Visium.\n\nLos investigadores distinguieron 107 subconjuntos celulares mediante secuenciación, localizaron espacialmente 99 de ellos e identificaron 26 nichos celulares. En conjunto, el recurso integra aproximadamente 3,7 millones de células.\n\nEs un recurso de investigación humana construido con tejidos de personas con y sin enfermedad. Por ello, supera una simulación o un estudio exclusivamente animal.\n\nTambién incorpora muestras de distintos momentos y datos relacionados con tratamientos, lo que permite observar la persistencia de determinadas poblaciones celulares. Sin embargo, el trabajo sigue siendo principalmente descriptivo y asociativo: muestra qué células están presentes, dónde se encuentran y con qué señales se relacionan.\n\nTodavía no demuestra que bloquear un nicho concreto evite definitivamente la recaída ni constituye una prueba diagnóstica o tratamiento disponible.\n\n8. Aplicaciones prácticas y beneficiarios\n\nLas personas con eccema o psoriasis podrían beneficiarse en el futuro si estos hallazgos ayudan a diseñar tratamientos capaces de reducir recaídas persistentes.\n\nDermatólogos, patólogos e investigadores disponen de un recurso abierto que permite comparar lesiones aparentemente similares a nivel molecular y espacial. Los desarrolladores de medicamentos pueden usar el atlas para priorizar células, señales o nichos como posibles objetivos terapéuticos.\n\nEstos beneficios siguen siendo potenciales: el estudio no presenta un nuevo medicamento ni una herramienta clínica lista para uso rutinario.\n\n9. Limitaciones, riesgos e interrogantes\n\nFalta demostrar experimentalmente que los nichos identificados causan la recaída y no solo están asociados con ella. También se requiere confirmar los hallazgos en más pacientes, edades, regiones y tipos de piel.\n\nSerá necesario evaluar qué tratamientos pueden modificar o eliminar células persistentes sin dañar defensas necesarias, comprobar si estas señales permiten predecir la respuesta de cada paciente y desarrollar pruebas clínicas más accesibles que las tecnologías usadas para construir el atlas.\n\nEl artículo reconoce además limitaciones de sensibilidad espacial, cobertura incompleta de algunos genes y posibles efectos del muestreo.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nOtros equipos pueden utilizar el atlas para comparar dermatitis, psoriasis y otras enfermedades cutáneas, verificar si los mismos nichos aparecen en poblaciones más amplias y estudiar qué células persisten después de distintos tratamientos.\n\nA mediano plazo podrían diseñarse experimentos para alterar selectivamente las señales que mantienen células de memoria en esos microambientes. A largo plazo, y solo si se demuestra seguridad y eficacia, este conocimiento podría contribuir a tratamientos que reduzcan no solo la inflamación visible sino también la probabilidad de recaída.\n\nLa misma metodología podría adaptarse a otros tejidos y enfermedades.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nLa idea central de este Informe es aprender a distinguir entre lo que la evidencia ya permite afirmar y lo que todavía requiere comprobación. En el caso de **Un atlas de 3,7 millones de células revela refugios inmunitarios ocultos en la piel**, el valor del hallazgo no está en exagerar sus posibilidades, sino en comprender con precisión qué aporta, para quién puede ser útil y cuáles son todavía sus límites. La mejor continuación es volver sobre las evidencias, contrastarlas con las preguntas abiertas y usar ese conocimiento como punto de partida para seguir aprendiendo.\n\n12. Respaldo científico y documental\n\nEstado: AUTENTICADA.\n\nPublicación primaria: “Single-cell and spatial transcriptomic atlas of skin pathological niches”.\n\nRevista: Nature Medicine.\n\nDOI: 10.1038/s41591-026-04738-3.\n\nPublicación científica: 10 de diciembre de 2026.\n\nDifusión institucional: Wellcome Sanger Institute, 10 de diciembre de 2026.\n\nPrimer autor: Lloyd Steele.\n\nAutores sénior identificados: Mo Lotfollahi y Muzlifah Haniffa.\n\nInstituciones responsables: Wellcome Sanger Institute, Universidad de Cambridge y colaboradores internacionales.\n\nFinanciamiento confirmado: investigación financiada parcialmente por Wellcome; el artículo contiene la relación completa.\n\nNivel de evidencia: atlas multimodal de tejido humano, validaciones cruzadas y cohorte independiente; no es un ensayo terapéutico.\n\nCorrespondencia con el boletín: coinciden el número aproximado de células, los 26 nichos, las enfermedades estudiadas, la localización del nicho sebáceo y el carácter no terapéutico del resultado.\n\n“Refugio inmunitario” es una formulación divulgativa para describir un microambiente o nicho capaz de albergar células persistentes; no implica protección absoluta frente a todos los tratamientos.",
+    "source_doc": "INFORME AMPLIATORIO BOLETIN.pdf · págs. 86–91",
+    "images": [
+      {
+        "src": "assets/informes/2026-12-10/portada-atlas-piel.svg",
+        "caption": "Portada RAS original · atlas celular y espacial de la piel.",
+        "role": "cover"
+      },
+      {
+        "src": "assets/informes/2026-12-10/capas-mapa-piel.svg",
+        "caption": "Visual didáctico RAS · capas de información integradas para construir el atlas.",
+        "role": "internal",
+        "section": 3
+      },
+      {
+        "src": "assets/informes/2026-12-10/cifras-atlas-piel.svg",
+        "caption": "Visual didáctico RAS · cifras centrales verificadas del atlas.",
+        "role": "internal",
+        "section": 7
+      }
+    ],
+    "visual_status": "RAS-original",
+    "visual_note": "Regularizado contra RAS-IA-MODELO-1.0: portada uniforme y dos visuales internos ubicados por sección.",
+    "model": "RAS-IA-MODELO-2.0",
+    "sections": [
+      {
+        "n": 1,
+        "title": "Descubrimiento y despertar de la curiosidad",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Un equipo internacional construyó un atlas molecular y espacial de aproximadamente 3,7 millones de células humanas de la piel. El trabajo integró secuenciación unicelular, transcriptómica espacial, histología, datos clínicos e inteligencia artificial para relacionar la identidad de cada célula con su posición y con las células vecinas."
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Contexto y conocimientos fundamentales",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Para situar el tema, partamos de la noticia original del Boletín RAS: Investigadores del Wellcome Sanger Institute, Cambridge y colaboradores construyeron un atlas molecular de unos 3,7 millones de células de piel sana y afectada por eccema o psoriasis. Al integrar secuenciación unicelular, información espacial, histología e inteligencia artificial, identificaron 26 microambientes, incluidos nichos inmunitarios invisibles al microscopio convencional. Uno de ellos, en glándulas sebáceas, alberga células T de memoria que podrían contribuir a que la inflamación reaparezca en los mismos lugares. El recurso abierto, publicado en Nature Medicine, ofrece nuevos objetivos de investigación, pero todavía no constituye un tratamiento curativo."
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Importancia y trascendencia",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El eccema y la psoriasis son enfermedades inflamatorias crónicas. Los tratamientos pueden controlar la inflamación, pero en muchas personas los síntomas regresan después de interrumpirlos."
+          },
+          {
+            "type": "paragraph",
+            "text": "La histología convencional permite observar la estructura general del tejido y las lesiones, pero no revela por sí sola toda la actividad genética ni las interacciones moleculares de cada célula. El nuevo atlas conecta esas dos escalas: la apariencia visible de la piel y la identidad molecular de millones de células."
+          },
+          {
+            "type": "paragraph",
+            "text": "Esto permite investigar mejor por qué determinadas células inflamatorias persisten y cómo podrían participar en la reaparición de la enfermedad."
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Explicación del descubrimiento o innovación",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El análisis agrupó esas relaciones en 26 nichos celulares o microambientes. Entre ellos apareció un nicho inmunitario asociado con las glándulas sebáceas que contenía células T de memoria residentes. Estas células permanecen en el tejido después de una respuesta inmunitaria y podrían contribuir a que el eccema o la psoriasis reaparezcan en los mismos lugares después de suspender el tratamiento."
+          },
+          {
+            "type": "paragraph",
+            "text": "El artículo primario fue publicado en Nature Medicine el 10 de diciembre de 2026."
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Analogías, ejemplos e ilustraciones didácticas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Puede imaginarse una ciudad donde, después de controlar un incendio, quedan pequeñas brasas escondidas dentro de determinados edificios. Desde lejos, la ciudad parece normal; un mapa térmico, en cambio, permite localizar dónde permanecen esas brasas."
+          },
+          {
+            "type": "paragraph",
+            "text": "En esta comparación, la histología convencional sería la vista general de la ciudad; la información molecular y espacial sería el mapa térmico; y las células inmunitarias persistentes serían las brasas. La analogía ayuda a comprender el concepto, pero no implica que el mecanismo biológico sea idéntico a un incendio."
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Análisis comparativo: antes y después",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Antes era posible estudiar por separado la lesión visible y las células que contiene. Este trabajo integra ambas perspectivas en un mismo mapa espacial y molecular."
+          },
+          {
+            "type": "paragraph",
+            "text": "El estudio identificó, entre otros hallazgos, un nicho rico en células T de memoria alrededor de la unidad sebácea, un nicho de células plasmáticas asociado con glándulas sudoríparas e interacciones celulares relacionadas con genes de riesgo para enfermedades inflamatorias."
+          },
+          {
+            "type": "paragraph",
+            "text": "La novedad demostrada es localizar y caracterizar esos microambientes. Todavía no se ha demostrado que eliminarlos cure el eccema o la psoriasis."
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Metodología y evidencias verificadas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El estudio reunió secuenciación de ARN de célula única, transcriptómica espacial, datos Visium, histología H&E y aprendizaje profundo."
+          },
+          {
+            "type": "paragraph",
+            "text": "El atlas unicelular reunió alrededor de 1,7 millones de células procedentes de 338 muestras. La transcriptómica espacial de alta resolución aportó cerca de dos millones de células distribuidas en 129 secciones de tejido, y una cohorte independiente añadió 53 secciones Visium."
+          },
+          {
+            "type": "paragraph",
+            "text": "Los investigadores distinguieron 107 subconjuntos celulares mediante secuenciación, localizaron espacialmente 99 de ellos e identificaron 26 nichos celulares. En conjunto, el recurso integra aproximadamente 3,7 millones de células."
+          },
+          {
+            "type": "paragraph",
+            "text": "Es un recurso de investigación humana construido con tejidos de personas con y sin enfermedad. Por ello, supera una simulación o un estudio exclusivamente animal."
+          },
+          {
+            "type": "paragraph",
+            "text": "También incorpora muestras de distintos momentos y datos relacionados con tratamientos, lo que permite observar la persistencia de determinadas poblaciones celulares. Sin embargo, el trabajo sigue siendo principalmente descriptivo y asociativo: muestra qué células están presentes, dónde se encuentran y con qué señales se relacionan."
+          },
+          {
+            "type": "paragraph",
+            "text": "Todavía no demuestra que bloquear un nicho concreto evite definitivamente la recaída ni constituye una prueba diagnóstica o tratamiento disponible."
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Aplicaciones prácticas y beneficiarios",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Las personas con eccema o psoriasis podrían beneficiarse en el futuro si estos hallazgos ayudan a diseñar tratamientos capaces de reducir recaídas persistentes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dermatólogos, patólogos e investigadores disponen de un recurso abierto que permite comparar lesiones aparentemente similares a nivel molecular y espacial. Los desarrolladores de medicamentos pueden usar el atlas para priorizar células, señales o nichos como posibles objetivos terapéuticos."
+          },
+          {
+            "type": "paragraph",
+            "text": "Estos beneficios siguen siendo potenciales: el estudio no presenta un nuevo medicamento ni una herramienta clínica lista para uso rutinario."
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Limitaciones, riesgos e interrogantes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Falta demostrar experimentalmente que los nichos identificados causan la recaída y no solo están asociados con ella. También se requiere confirmar los hallazgos en más pacientes, edades, regiones y tipos de piel."
+          },
+          {
+            "type": "paragraph",
+            "text": "Será necesario evaluar qué tratamientos pueden modificar o eliminar células persistentes sin dañar defensas necesarias, comprobar si estas señales permiten predecir la respuesta de cada paciente y desarrollar pruebas clínicas más accesibles que las tecnologías usadas para construir el atlas."
+          },
+          {
+            "type": "paragraph",
+            "text": "El artículo reconoce además limitaciones de sensibilidad espacial, cobertura incompleta de algunos genes y posibles efectos del muestreo."
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Perspectivas futuras y nuevas oportunidades",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Otros equipos pueden utilizar el atlas para comparar dermatitis, psoriasis y otras enfermedades cutáneas, verificar si los mismos nichos aparecen en poblaciones más amplias y estudiar qué células persisten después de distintos tratamientos."
+          },
+          {
+            "type": "paragraph",
+            "text": "A mediano plazo podrían diseñarse experimentos para alterar selectivamente las señales que mantienen células de memoria en esos microambientes. A largo plazo, y solo si se demuestra seguridad y eficacia, este conocimiento podría contribuir a tratamientos que reduzcan no solo la inflamación visible sino también la probabilidad de recaída."
+          },
+          {
+            "type": "paragraph",
+            "text": "La misma metodología podría adaptarse a otros tejidos y enfermedades."
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Reflexión magistral y motivación para seguir aprendiendo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La idea central de este Informe es aprender a distinguir entre lo que la evidencia ya permite afirmar y lo que todavía requiere comprobación. En el caso de **Un atlas de 3,7 millones de células revela refugios inmunitarios ocultos en la piel**, el valor del hallazgo no está en exagerar sus posibilidades, sino en comprender con precisión qué aporta, para quién puede ser útil y cuáles son todavía sus límites. La mejor continuación es volver sobre las evidencias, contrastarlas con las preguntas abiertas y usar ese conocimiento como punto de partida para seguir aprendiendo."
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Respaldo científico y documental",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Estado: AUTENTICADA."
+          },
+          {
+            "type": "paragraph",
+            "text": "Publicación primaria: “Single-cell and spatial transcriptomic atlas of skin pathological niches”."
+          },
+          {
+            "type": "paragraph",
+            "text": "Revista: Nature Medicine."
+          },
+          {
+            "type": "paragraph",
+            "text": "DOI: 10.1038/s41591-026-04738-3."
+          },
+          {
+            "type": "paragraph",
+            "text": "Publicación científica: 10 de diciembre de 2026."
+          },
+          {
+            "type": "paragraph",
+            "text": "Difusión institucional: Wellcome Sanger Institute, 10 de diciembre de 2026."
+          },
+          {
+            "type": "paragraph",
+            "text": "Primer autor: Lloyd Steele."
+          },
+          {
+            "type": "paragraph",
+            "text": "Autores sénior identificados: Mo Lotfollahi y Muzlifah Haniffa."
+          },
+          {
+            "type": "paragraph",
+            "text": "Instituciones responsables: Wellcome Sanger Institute, Universidad de Cambridge y colaboradores internacionales."
+          },
+          {
+            "type": "paragraph",
+            "text": "Financiamiento confirmado: investigación financiada parcialmente por Wellcome; el artículo contiene la relación completa."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nivel de evidencia: atlas multimodal de tejido humano, validaciones cruzadas y cohorte independiente; no es un ensayo terapéutico."
+          },
+          {
+            "type": "paragraph",
+            "text": "Correspondencia con el boletín: coinciden el número aproximado de células, los 26 nichos, las enfermedades estudiadas, la localización del nicho sebáceo y el carácter no terapéutico del resultado."
+          },
+          {
+            "type": "paragraph",
+            "text": "“Refugio inmunitario” es una formulación divulgativa para describir un microambiente o nicho capaz de albergar células persistentes; no implica protección absoluta frente a todos los tratamientos."
+          }
+        ]
+      }
+    ],
+    "audio_script": "¿Qué hace especialmente interesante el tema de Un atlas de 3,7 millones de células revela refugios inmunitarios ocultos en la piel?\n\nUn equipo internacional construyó un atlas molecular y espacial de aproximadamente 3,7 millones de células humanas de la piel. El trabajo integró secuenciación unicelular, transcriptómica espacial, histología, datos clínicos e inteligencia artificial para relacionar la identidad de cada célula con su posición y con las células vecinas.\n\nPara comprender su importancia, conviene quedarnos con esta idea: El eccema y la psoriasis son enfermedades inflamatorias crónicas. Los tratamientos pueden controlar la inflamación, pero en muchas personas los síntomas regresan después de interrumpirlos. La histología convencional permite observar la estructura general del tejido y las lesiones, pero no revela por sí sola toda la actividad genética ni las interacciones moleculares de cada célula. El nuevo atlas conecta esas dos escalas: la apariencia visible de la piel y la identidad molecular de millones de células. Esto permite investigar mejor por qué determinadas células inflamatorias persisten y cómo podrían participar en…\n\nVeámoslo con una explicación sencilla. Puede imaginarse una ciudad donde, después de controlar un incendio, quedan pequeñas brasas escondidas dentro de determinados edificios. Desde lejos, la ciudad parece normal; un mapa térmico, en cambio, permite localizar dónde permanecen esas brasas. En esta comparación, la histología convencional sería la vista general de la ciudad; la información molecular y espacial sería el mapa térmico; y las células inmunitarias persistentes serían las brasas. La analogía ayuda a comprender el concepto, pero no implica que el mecanismo biológico sea idéntico a un incendio.\n\nLa evidencia disponible se apoya en metodología y resultados concretos. El estudio reunió secuenciación de ARN de célula única, transcriptómica espacial, datos Visium, histología H&E y aprendizaje profundo. El atlas unicelular reunió alrededor de 1,7 millones de células procedentes de 338 muestras. La transcriptómica espacial de alta resolución aportó cerca de dos millones de células distribuidas en 129 secciones de tejido, y una cohorte independiente añadió 53 secciones Visium. Los investigadores distinguieron 107 subconjuntos celulares mediante secuenciación, localizaron espacialmente 99 de ellos e identificaron 26 nichos celulares. En conjunto, el recurso integra aproximadamente 3,7 millones de células.\n\nTambién hay límites que no debemos perder de vista. Falta demostrar experimentalmente que los nichos identificados causan la recaída y no solo están asociados con ella. También se requiere confirmar los hallazgos en más pacientes, edades, regiones y tipos de piel. Será necesario evaluar qué tratamientos pueden modificar o eliminar células persistentes sin dañar defensas necesarias, comprobar si estas señales permiten predecir la respuesta de cada paciente y desarrollar pruebas clínicas más accesibles que las tecnologías usadas para construir el atlas. El artículo reconoce además limitaciones de sensibilidad espacial, cobertura incompleta de algunos genes y…\n\nLa lección final es sencilla: comprender bien un avance exige valorar tanto lo demostrado como lo que todavía falta por verificar. Si este tema despertó tu curiosidad, puedes revisar el Informe completo o ampliar otra noticia del mismo Boletín en Rumbo al Saber.",
+    "feed_audio_script": "¿Por qué puede interesarte Un atlas de 3,7 millones de células revela refugios inmunitarios ocultos en la piel? Investigadores del Wellcome Sanger Institute, Cambridge y colaboradores construyeron un atlas molecular de unos 3,7 millones de células de piel sana y afectada por eccema o psoriasis. Al integrar secuenciación unicelular, información espacial, histología e inteligencia artificial, identificaron 26 microambientes, incluidos nichos inmunitarios invisibles al microscopio convencional. Uno de ellos, en glándulas sebáceas, alberga células T de memoria que podrían contribuir a que la inflamación reaparezca en los mismos… En el Informe Ampliatorio de Rumbo al Saber encontrarás una explicación ordenada, ejemplos didácticos, evidencias, limitaciones y perspectivas futuras. Abre el Informe para comprender el tema con mayor profundidad."
+  },
+  "categories": [
+    "Medicina y Salud",
+    "Genómica",
+    "Inmunología"
+  ],
+  "slug": "un-atlas-de-3-7-millones-de-celulas-revela-refugios-inmunitarios-ocultos-en-la-piel",
+  "seo": {
+    "title": "Un atlas de 3,7 millones de células revela refugios inmunitarios ",
+    "description": "Investigadores del Wellcome Sanger Institute, Cambridge y colaboradores construyeron un atlas molecular de unos 3,7 millones de células de piel sana y afec…",
+    "keywords": [
+      "Medicina y Salud",
+      "Genómica",
+      "Inmunología",
+      "Reino Unido"
+    ]
+  }
+}
