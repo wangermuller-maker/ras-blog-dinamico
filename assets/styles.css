@@ -222,3 +222,17 @@ figcaption{color:var(--muted);font-size:13px;line-height:1.4;margin-top:6px}
 .wa-share-status p{margin:0}.wa-share-status textarea{display:block;width:100%;box-sizing:border-box;resize:vertical;margin:10px 0;font:inherit;border:1px solid #b7ccdf;border-radius:6px;padding:9px;background:#fff;color:#223448}
 
 .wa-share-status .btn{margin-top:9px}
+
+/* QA RAS: la cuadrícula y el selector no deben ensanchar la vista móvil. */
+@media(max-width:850px){
+  .article{grid-template-columns:minmax(0,1fr)}
+  .article>.article-main,.article>.sidebar,.article .sidebar>.cta{min-width:0;max-width:100%}
+  .article .request-select{min-width:0;max-width:100%}
+  .article-main{overflow-wrap:anywhere}
+  .article .sidebar{overflow-wrap:anywhere}
+}
+@media(max-width:560px){
+  .article-main{padding:16px}
+  .article-main h1{line-height:1.25}
+  .article .bulletin-news.featured{padding-right:8px}
+}
