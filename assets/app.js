@@ -35,6 +35,28 @@ async function route(){
   }
   $('#app').innerHTML=homeTemplate();
   setupHome();
+  if(h==='#archive') focusArchiveCalendar();
+}
+
+function openArchive(){
+  if(location.hash==='#archive') focusArchiveCalendar();
+  else location.hash='#archive';
+}
+
+function focusArchiveCalendar(){
+  const calendar=$('#calendar'),app=$('#app');
+  if(!calendar||!app)return;
+  // En pantallas estrechas el archivo se presenta antes del feed, sin desplazar toda la página.
+  // El calendario conserva sus controles, estado y selección de fechas.
+  if(window.matchMedia('(max-width:850px)').matches){
+    app.prepend(calendar);
+    calendar.classList.add('archive-calendar');
+  }
+  requestAnimationFrame(()=>{
+    if(location.hash==='#archive'&&calendar.isConnected){
+      calendar.scrollIntoView({block:'start',inline:'nearest',behavior:'instant'});
+    }
+  });
 }
 
 function homeTemplate(){return `
@@ -42,7 +64,7 @@ function homeTemplate(){return `
   <div class="slider" id="slider" aria-label="Noticias destacadas"></div>
   <div class="hero-side">
     <div class="cta"><strong>Explora por categorías</strong><p>Filtra los Informes Ampliatorios por tema y continúa navegando entre contenidos relacionados.</p><button class="btn" onclick="openCategories()">Ver categorías</button></div>
-    <div class="cta"><strong>Archivo de Boletines</strong><p>Elige una fecha publicada para abrir el Boletín Diario de Noticias correspondiente.</p><button class="btn" onclick="document.querySelector('#calendar').scrollIntoView({behavior:'smooth'})">Abrir calendario</button></div>
+    <div class="cta"><strong>Archivo de Boletines</strong><p>Elige una fecha publicada para abrir el Boletín Diario de Noticias correspondiente.</p><button class="btn" onclick="openArchive()">Abrir calendario</button></div>
   </div>
 </section>
 <div class="toolbar">

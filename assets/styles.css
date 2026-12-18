@@ -236,3 +236,8 @@ figcaption{color:var(--muted);font-size:13px;line-height:1.4;margin-top:6px}
   .article-main h1{line-height:1.25}
   .article .bulletin-news.featured{padding-right:8px}
 }
+
+/* QA RAS: Archivo directo en móvil, calendario antes del feed. */
+@media(max-width:850px){
+  .archive-calendar{margin-bottom:18px;min-width:0;max-width:100%;scroll-margin-top:8px}
+}
