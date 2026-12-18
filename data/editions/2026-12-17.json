@@ -282,7 +282,7 @@
     "feed_audio_script": "Un plástico que comienza con CO₂ del aire, se endurece cuando recibe un golpe y puede desmontarse para recuperar sus componentes: esa es la demostración publicada por RIKEN en *Science*. Funciona en laboratorio a temperatura ambiente y abre una nueva ruta para materiales circulares. El reto ahora es demostrar durabilidad, escala y un balance ambiental realmente favorable.",
     "images": [
       {
-        "src": "assets/informes/2026-12-17/portada-co2-plastico.png",
+        "src": "assets/informes/2026-12-17/portada-co2-plastico.png?v=20261218-restaurada",
         "caption": "Portada RAS original · síntesis conceptual del plástico supramolecular de CO₂, su respuesta al impacto y su ciclo de recuperación.",
         "role": "cover"
       },
