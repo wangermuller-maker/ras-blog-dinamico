@@ -1,3 +1,5 @@
+const reportSearchText=new Map();
+let reportSearchJob=null,reportSearchFailures=0;
 let CATALOG=[],filtered=[],page=1,perPage=6,activeCategory='Todas',sliderIndex=0,sliderTimer=null,sliderPaused=false,calendarDate=new Date(2026,11,1);
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 
@@ -68,12 +70,12 @@ function homeTemplate(){return `
   </div>
 </section>
 <div class="toolbar">
-  <input id="q" placeholder="Buscar por palabras, tema o parte del título…" aria-label="Buscar informes">
+  <input id="q" placeholder="Buscar en todos los informes…" aria-label="Buscar informes">
   <select id="cat" aria-label="Filtrar por categoría"><option>Todas</option></select>
 </div>
 <div class="layout">
   <main>
-    <h2 class="section-title" id="feedTitle">Informes Ampliatorios</h2>
+    <h2 class="section-title" id="feedTitle">Informes Ampliatorios</h2><p id="searchStatus" role="status" aria-live="polite" hidden></p>
     <div class="feed" id="feed"></div>
     <div class="pagination" id="pager"></div>
   </main>
@@ -88,8 +90,16 @@ function setupHome(){
   buildSlider();
   const cats=allCats();
   $('#cat').innerHTML=['Todas',...cats].map(c=>`<option ${c===activeCategory?'selected':''}>${c}</option>`).join('');
-  $('#cat').onchange=e=>{activeCategory=e.target.value;page=1;renderFeed()};
-  $('#q').oninput=()=>{page=1;renderFeed()};
+  $('#cat').onchange=e=>{activeCategory=e.target.value;$('#q').value='';page=1;renderFeed()};
+  $('#q').oninput=()=>{
+    page=1;
+    if($('#q').value.trim()){
+      activeCategory='Todas';
+      $('#cat').value='Todas';
+      ensureReportSearchIndex();
+    }
+    renderFeed();
+  };
   buildCalendar();
   renderFeed();
 }
@@ -102,7 +112,7 @@ function renderCategories(){
 function selectCategory(c){
   activeCategory=c; page=1; closeCategories();
   if(!location.hash.startsWith('#home')) location.hash='#home';
-  setTimeout(()=>{if($('#cat')){$('#cat').value=c;renderFeed();$('#feedTitle')?.scrollIntoView({behavior:'smooth'})}},80);
+  setTimeout(()=>{if($('#cat')){$('#cat').value=c;$('#q').value='';renderFeed();$('#feedTitle')?.scrollIntoView({behavior:'smooth'})}},80);
 }
 function openCategories(){$('#catModal').classList.add('open')}
 function closeCategories(){$('#catModal').classList.remove('open')}
@@ -135,13 +145,54 @@ function tokenMatch(hay,q){
   const h=norm(hay), tokens=norm(q).split(/\s+/).filter(Boolean);
   return tokens.every(t=>h.includes(t));
 }
+function reportTextStrings(value){
+  if(typeof value==='string')return value;
+  if(Array.isArray(value))return value.map(reportTextStrings).join(' ');
+  if(value&&typeof value==='object')return Object.entries(value)
+    .filter(([key])=>!['type','id','n','src','role','correct','section'].includes(key))
+    .map(([,val])=>reportTextStrings(val)).join(' ');
+  return '';
+}
+function reportSearchCorpus(report){
+  return reportTextStrings([report?.dossier_title,report?.text,report?.sections,report?.tables,
+    report?.doi,report?.source_doc,(report?.images||[]).map(img=>img.caption||'')]);
+}
+function ensureReportSearchIndex(){
+  if(reportSearchJob)return reportSearchJob;
+  const pending=CATALOG.filter(item=>!reportSearchText.has(item.date));
+  if(!pending.length){reportSearchFailures=0;return;}
+  reportSearchFailures=0;
+  let next=0;
+  const worker=async()=>{
+    while(next<pending.length){
+      const item=pending[next++];
+      try{
+        const edition=await loadEdition(item.date);
+        if(!edition.report)throw new Error('Informe no disponible');
+        reportSearchText.set(item.date,reportSearchCorpus(edition.report));
+      }catch(_){reportSearchFailures++}
+    }
+  };
+  reportSearchJob=Promise.all(Array.from({length:Math.min(4,pending.length)},worker)).then(()=>{
+    reportSearchJob=null;
+    if($('#q')?.value.trim()){page=1;renderFeed();}
+  });
+  return reportSearchJob;
+}
 function renderFeed(){
-  const q=$('#q')?.value||'';
-  filtered=CATALOG.filter(i=>(activeCategory==='Todas'||i.categories.includes(activeCategory))&&(!q||tokenMatch(`${i.title} ${i.summary} ${i.categories.join(' ')} ${i.country}`,q)));
+  const q=($('#q')?.value||'').trim();
+  filtered=CATALOG.filter(i=>q
+    ?tokenMatch(`${i.title} ${i.summary} ${i.categories.join(' ')} ${i.country} ${i.doi||''} ${reportSearchText.get(i.date)||''}`,q)
+    :(activeCategory==='Todas'||i.categories.includes(activeCategory)));
   const start=(page-1)*perPage;
-  $('#feedTitle').textContent=activeCategory==='Todas'?'Informes Ampliatorios':`Categoría: ${activeCategory}`;
+  $('#feedTitle').textContent=q?'Resultados de búsqueda · Todos los informes':activeCategory==='Todas'?'Informes Ampliatorios':`Categoría: ${activeCategory}`;
+  const status=$('#searchStatus');
+  if(status){
+    status.hidden=!q;
+    status.textContent=!q?'':reportSearchJob?'Buscando también en el contenido completo de los informes…':reportSearchFailures?`Búsqueda parcial: ${reportSearchFailures} informes no pudieron consultarse. Vuelve a escribir la consulta para reintentar.`:`${filtered.length} informe${filtered.length===1?'':'s'} coincidente${filtered.length===1?'':'s'}.`;
+  }
   const shown=filtered.slice(start,start+perPage);
-  $('#feed').innerHTML=shown.map(card).join('')||'<p>No hay publicaciones coincidentes. Prueba con menos palabras o términos relacionados.</p>';
+  $('#feed').innerHTML=shown.map(card).join('')||(q&&reportSearchJob?'<p>Buscando coincidencias…</p>':'<p>No hay publicaciones coincidentes. Prueba con menos palabras o términos relacionados.</p>');
   hydrateCovers(shown);
   const pages=Math.max(1,Math.ceil(filtered.length/perPage));
   $('#pager').innerHTML=Array.from({length:pages},(_,k)=>`<button onclick="goPage(${k+1})" ${k+1===page?'class="active-page"':''}>${k+1}</button>`).join('')
