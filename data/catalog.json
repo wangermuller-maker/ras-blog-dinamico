@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "items": [
     {
       "date": "2026-12-01",
@@ -472,6 +472,36 @@
       },
       "social_version": 1,
       "instagram_version": 1
+    },
+    {
+      "date": "2026-12-17",
+      "state": "Publicado",
+      "featured_news": 1,
+      "title": "Convierten dióxido de carbono del aire en un plástico reciclable que se endurece con los golpes",
+      "summary": "Investigadores de RIKEN combinaron aminas y guanidinas para capturar dióxido de carbono del aire, donde representa apenas 0,045%, y convertirlo a temperatura ambiente en plásticos supramoleculares. Una formulación permaneció blanda durante el uso normal, pero aumentó bruscamente su rigidez ante impactos y superó a un material comercial en las pruebas comparativas. El proceso no necesita alta presión ni catalizadores, toleró hasta 140 °C y permite recuperar los componentes; durante el reciclaje, el carbono queda fijado como carbonato de calcio. Es una validación de laboratorio publicada en Science: falta escalar la fabricación y medir su huella completa.",
+      "categories": [
+        "Cambio climático",
+        "Materiales",
+        "Economía circular",
+        "Innovación"
+      ],
+      "slug": "co2-aire-plastico-supramolecular-reciclable",
+      "cover": "assets/informes/2026-12-17/portada-co2-plastico.png",
+      "doi": "10.1126/science.aeg3072",
+      "country": "Japón",
+      "edition": "data/editions/2026-12-17.json",
+      "seo": {
+        "title": "Un plástico reciclable creado con CO₂ del aire",
+        "description": "RIKEN transforma CO₂ del aire en un plástico supramolecular que responde al impacto y puede desmontarse para recuperar sus componentes.",
+        "keywords": [
+          "CO2",
+          "Materiales",
+          "Economía circular",
+          "Innovación",
+          "Japón"
+        ]
+      },
+      "social_version": 1
     }
   ]
 }
