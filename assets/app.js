@@ -21,12 +21,18 @@ function cleanupSlider(){
   if(sliderTimer){ clearInterval(sliderTimer); sliderTimer=null; }
   sliderPaused=false;
 }
-function route(){
+async function route(){
   cleanupSlider();
   stopRasAudio();
   const h=location.hash||'#home';
-  if(h.startsWith('#article=')) return showArticle(h.split('=')[1]);
-  if(h.startsWith('#edition=')) return showEdition(h.split('=')[1]);
+  if(h.startsWith('#article=')||h.startsWith('#edition=')){
+    const date=h.split('=')[1];
+    if(h.startsWith('#article=')) await showArticle(date);
+    else await showEdition(date);
+    // Después de montar la publicación, no heredar el desplazamiento de la vista anterior.
+    if(location.hash===h) window.scrollTo({top:0,left:0,behavior:'instant'});
+    return;
+  }
   $('#app').innerHTML=homeTemplate();
   setupHome();
 }
