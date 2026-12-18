@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-17",
+  "state": "Publicado",
+  "featured_news": 1,
+  "bulletin": {
+    "date": "2026-12-17",
+    "date_label": "Jueves 17 de diciembre de 2026",
+    "news": [
+      {
+        "n": 1,
+        "country": "Japón",
+        "title": "Convierten dióxido de carbono del aire en un plástico reciclable que se endurece con los golpes",
+        "body": "Investigadores de RIKEN combinaron aminas y guanidinas para capturar dióxido de carbono del aire, donde representa apenas 0,045%, y convertirlo a temperatura ambiente en plásticos supramoleculares. Una formulación permaneció blanda durante el uso normal, pero aumentó bruscamente su rigidez ante impactos y superó a un material comercial en las pruebas comparativas. El proceso no necesita alta presión ni catalizadores, toleró hasta 140 °C y permite recuperar los componentes; durante el reciclaje, el carbono queda fijado como carbonato de calcio. Es una validación de laboratorio publicada en Science: falta escalar la fabricación y medir su huella completa."
+      },
+      {
+        "n": 2,
+        "country": "Ámbito internacional",
+        "title": "Los arrecifes expuestos repetidamente al calor se recuperan antes, pero pierden diversidad",
+        "body": "Un análisis mundial de 1.864 sitios coralinos entre 1995 y 2023 encontró dos efectos distintos. Una ola de calor marina intensa aumentó el daño y dificultó la recuperación; en cambio, los arrecifes sometidos repetidamente a estos episodios tendieron a sufrir impactos menores y a recuperarse antes y con mayor rapidez. Esa aparente resistencia tuvo un costo: disminuyeron la diversidad de géneros y los límites máximos de cobertura coralina. El estudio, publicado en Nature Communications, no indica que los arrecifes estén a salvo, sino que se reorganizan hacia comunidades tolerantes al calor que podrían ser más vulnerables a enfermedades u otras perturbaciones."
+      },
+      {
+        "n": 3,
+        "country": "Estados Unidos",
+        "title": "Una terapia génica corrige alteraciones conductuales y cerebrales ligadas al síndrome de Phelan-McDermid",
+        "body": "Científicos del MIT diseñaron una versión compacta y funcional del gen SHANK3 para transportarla al cerebro mediante un vector viral. En ratones y titíes con alteraciones de SHANK3, una sola administración mejoró interacción social, respuesta a objetos nuevos, movimiento, señales neuronales y conectividad cerebral; el seguimiento de un modelo durante cuatro años no reveló problemas importantes atribuidos al vector. El estudio apareció en Nature el 9 de diciembre y fue difundido el día 17. La terapia ya está en evaluación clínica, pero los resultados descritos siguen siendo preclínicos: no prueban todavía beneficio ni seguridad en personas."
+      },
+      {
+        "n": 4,
+        "country": "Estados Unidos",
+        "title": "Reducen casi a la mitad la memoria necesaria para adaptar modelos de IA en dispositivos pequeños",
+        "body": "Investigadores de MIT CSAIL y Harvard desarrollaron LARS, un método que resume las activaciones intermedias que un modelo conserva mientras aprende, en vez de almacenar cálculos para cada elemento de una secuencia. Frente a técnicas eficientes de referencia, redujo 23% la memoria en GPU y 47,8% en CPU; en pruebas con contextos largos ahorró unos 10 gigabytes y disminuyó cerca de 22% la energía por paso de entrenamiento, manteniendo rendimiento competitivo con una ligera pérdida de precisión en algunos casos. El trabajo fue evaluado en AACL-IJCNLP y difundido el 17 de diciembre; facilita adaptación local, pero no elimina otras limitaciones de cómputo."
+      },
+      {
+        "n": 5,
+        "country": "Estados Unidos",
+        "title": "Construyen una cúpula ultraligera con nanofibras procedentes de algas",
+        "body": "El MIT Media Lab empleó un brazo robótico y electrohilado para depositar nanofibras de alginato, derivado de algas pardas, sobre una estructura reutilizable de aluminio. El prototipo es una cúpula de 3,25 metros cuyas membranas utilizan unos 2 gramos de material por metro cuadrado, aproximadamente 175 veces menos que una lámina ligera de ETFE. El proceso consume menos de un vatio y, al final del uso, la membrana puede disolverse con agua mientras el armazón se conserva. El trabajo fue presentado y publicado en ACADIA 2026 y difundido el 17 de diciembre; por ahora las membranas son frágiles, solubles y adecuadas principalmente para interiores o exposiciones."
+      },
+      {
+        "n": 6,
+        "country": "Australia",
+        "title": "Nanocables detectan luz infrarroja extremadamente débil sin alimentación externa",
+        "body": "Un equipo de la Universidad Nacional Australiana fabricó una matriz de nanocables con núcleo de arseniuro de indio y galio y cubierta de óxido de indio y estaño. Su arquitectura confina la luz y separa rápidamente las cargas, por lo que funciona a cero voltios y reduce el ruido eléctrico. El dispositivo detectó 118,1 picovatios a temperatura ambiente y 6,5 picovatios a 223 kelvin, equivalentes en la prueba a dos fotones por pulso, y produjo imágenes infrarrojas con iluminación muy baja. Publicado en Advanced Functional Materials y difundido el día 17, es un prototipo de laboratorio para visión nocturna, comunicaciones y diagnóstico; aún falta integrarlo en cámaras completas."
+      },
+      {
+        "n": 7,
+        "country": "Suecia",
+        "title": "Un cristal fotónico tolera miles de veces más energía para conectar computadoras cuánticas",
+        "body": "Investigadores de la Universidad Tecnológica de Chalmers probaron cerca del cero absoluto un cristal optomecánico de silicio unido al chip circundante, diseño que evacua mejor el calor generado por la luz. Comparado con estructuras suspendidas, redujo 18 decibelios el efecto termoóptico, resistió cerca de 100 veces mejor ese calentamiento y operó con más de 3.000 veces la energía óptica manteniendo bajo el ruido. La pieza busca convertir señales de microondas cuánticas en luz para enlazar procesadores por fibra. El estudio fue publicado el 2 de diciembre en Nature Communications y difundido el día 17; todavía no demostró transferencia cuántica completa."
+      },
+      {
+        "n": 8,
+        "country": "Estados Unidos",
+        "title": "Un sistema conversacional predice y explica funciones de proteínas a partir de su secuencia",
+        "body": "ProteinChat recibe la secuencia de aminoácidos de una proteína y genera explicaciones en lenguaje natural sobre su posible función, y permite preguntas sucesivas. El equipo de la Universidad de California en San Diego y colaboradores lo entrenó con más de 1,5 millones de pares de proteínas, instrucciones y respuestas de Swiss-Prot. En evaluaciones humanas y automáticas superó varios métodos de referencia; en cinco tareas de clasificación alcanzó valores de exactitud y F1 entre 0,94 y 0,98, aunque algunas predicciones nuevas requieren comprobación experimental. El artículo y el código fueron publicados el 17 de diciembre en Nature Structural & Molecular Biology."
+      },
+      {
+        "n": 9,
+        "country": "Estados Unidos",
+        "title": "Diez detectores ultrafinos ya miden partículas en los límites de la heliosfera",
+        "body": "La misión IMAP de la NASA incorporó diez detectores de silicio sobre aislante de apenas 25 micrómetros en su instrumento Heavy Ion Telescope. En vez de adelgazar discos completos y muy frágiles, el nuevo diseño elimina el centro de una capa gruesa y conserva un marco que sostiene la zona activa uniforme. Esa estructura mejora la resolución de energía y permite distinguir partículas solares de aproximadamente 0,5 a 5 megaelectronvoltios por nucleón. La NASA informó el 17 de diciembre que los diez dispositivos están funcionando correctamente en el espacio; es una aplicación operativa de una tecnología financiada y validada, no solo una propuesta de laboratorio."
+      },
+      {
+        "n": 10,
+        "country": "Ámbito internacional",
+        "title": "El clima explica mejor que la tectónica la forma de miles de ríos de roca",
+        "body": "Geólogos de la Universidad de Glasgow analizaron más de 72.000 cuencas de ríos que cortan lechos rocosos, distribuidas sobre 85 millones de kilómetros cuadrados, cerca de 60% de la superficie continental. El estudio encontró que la curvatura longitudinal de los cauces se relaciona principalmente con patrones climáticos y de escorrentía, más que con la actividad tectónica que eleva las montañas. Publicado en Science el 17 de diciembre, el resultado modifica un supuesto central de la geomorfología y puede mejorar modelos de erosión y respuesta a lluvias cambiantes. No predice por sí solo inundaciones locales: requiere combinarse con topografía, suelos y datos regionales."
+      }
+    ],
+    "day_today": "El 17 de diciembre de 1903, Orville y Wilbur Wright realizaron en Kitty Hawk, Carolina del Norte, los primeros vuelos controlados y sostenidos de una máquina motorizada más pesada que el aire.",
+    "quote": {
+      "text": "Lo que no puedo crear, no lo comprendo.",
+      "author": "Richard P. Feynman"
+    },
+    "hashtags": [
+      "#RumboAlSaber",
+      "#MenteCuriosa",
+      "#CienciayCultura",
+      "#BuenasNoticias"
+    ],
+    "cta": "Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.",
+    "sources": [
+      "01- Science y RIKEN — Hong, Aida y colaboradores — DOI 10.1126/science.aeg3072 — estudio experimental publicado el 17/12.",
+      "02- Nature Communications — Walker y van Woesik — DOI 10.1038/s41467-026-81180-6 — análisis mundial publicado el 17/12.",
+      "03- Nature y MIT McGovern Institute — Menegas, Gao y colaboradores — DOI 10.1038/s41586-026-11397-4 — artículo del 09/12, difusión del 17/12.",
+      "04- AACL-IJCNLP 2026 y MIT CSAIL — Tenison, Ahn, Kim y colaboradores — artículo de conferencia de noviembre, difusión del 17/12.",
+      "05- ACADIA 2026 y MIT Media Lab — Mutis, Velho, Wan y colaboradores — prototipo y artículo de octubre, difusión del 17/12.",
+      "06- Advanced Functional Materials y TMOS/ANU — Dhanawansha y colaboradores — DOI 10.1002/adfm.78931 — dispositivo experimental, difusión del 17/12.",
+      "07- Nature Communications y Chalmers University of Technology — Kolvik y colaboradores — DOI 10.1038/s41467-026-79092-6 — artículo del 02/12, difusión del 17/12.",
+      "08- Nature Structural & Molecular Biology — Guo, Huo, Cheng y colaboradores — DOI 10.1038/s41594-026-01943-z — artículo y código publicados el 17/12.",
+      "09- NASA HESTO, JPL y Goddard — equipo IMAP/HIT — diez detectores operativos comunicados el 17/12.",
+      "10- Science y University of Glasgow — Smith y colaboradores — DOI 10.1126/science.aej3898 — análisis global publicado el 17/12."
+    ],
+    "report_marker": "[[RAS_ENLACE_INFORME_DIA]]"
+  },
+  "report": {
+    "model": "RAS-IA-MODELO-2.0",
+    "status": "editorialmente_cerrado",
+    "n": 1,
+    "dossier_title": "Convierten dióxido de carbono del aire en un plástico reciclable que se endurece con los golpes",
+    "doi": "10.1126/science.aeg3072",
+    "source_doc": "https://docs.google.com/document/d/1uxmhd2SZxYNhhnCVhmzU5P3JV2sdqwXgIj5Hh0il7mk/edit",
+    "primary_source": "Hong, Y. et al. Supramolecular plastics from carbon dioxide. Science 394, 1330–1336 (2026).",
+    "publication_date": "2026-12-17",
+    "dissemination_date": "2026-12-17 (divulgación); 2026-12-18 (comunicado RIKEN en Japón)",
+    "sections": [
+      {
+        "n": 1,
+        "title": "Descubrimiento y despertar de la curiosidad",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "¿Puede una fracción diminuta del aire convertirse en un material útil? Un equipo encabezado por Yang Hong y Takuzo Aida, en RIKEN, mostró que sí: combinó compuestos que reaccionan con dióxido de carbono (CO₂) y obtuvo plásticos supramoleculares a temperatura ambiente. El resultado llama la atención por tres motivos unidos en una misma demostración: el carbono puede proceder incluso del aire, una de las formulaciones se vuelve mucho más rígida cuando recibe un golpe y los componentes del material pueden recuperarse al final de su uso."
+          },
+          {
+            "type": "paragraph",
+            "text": "La palabra “supramolecular” significa que la red no depende únicamente de enlaces químicos permanentes. Sus unidades se mantienen asociadas por muchas interacciones reversibles, aquí descritas como puentes salinos. Esa arquitectura permite que el material se reorganice bajo carga y que después pueda desmontarse de manera controlada. No es todavía un plástico comercial ni una solución climática por sí sola: es una prueba de laboratorio publicada en *Science* que integra captura, función mecánica y reciclabilidad."
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Contexto y conocimientos fundamentales",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El CO₂ es una molécula estable. Esa estabilidad ayuda a que persista en la atmósfera, pero también dificulta usarla como materia prima sin gastar mucha energía. En el aire representa alrededor del 0,045 %, por lo que cada molécula útil está muy diluida entre nitrógeno, oxígeno y otros gases. Muchos procesos de captura separan primero el CO₂ y luego lo transforman; el trabajo de RIKEN explora una ruta en la que captura y formación del material están estrechamente vinculadas."
+          },
+          {
+            "type": "paragraph",
+            "text": "Los investigadores emplearon aminas, sustancias capaces de reaccionar con CO₂, y guanidinas, grupos que favorecen asociaciones iónicas fuertes. El CO₂ participa en la formación de unidades de carbamato; la atracción entre cargas positivas y negativas organiza esas unidades en una red sólida. Como los enlaces son colectivos pero reversibles, el comportamiento final puede ajustarse cambiando la composición, sin recurrir necesariamente a una cadena covalente convencional."
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Importancia y trascendencia",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La importancia científica reside en combinar propiedades que suelen tratarse por separado. Capturar CO₂ diluido es difícil; fabricar un material resistente suele implicar química y energía adicionales; reciclarlo sin degradar sus componentes es otro desafío. El estudio demuestra que una misma lógica molecular puede atender los tres frentes. Además, el proceso comunicado funciona a temperatura ambiente, no requiere alta presión ni catalizadores y produjo materiales que conservaron estabilidad térmica hasta 140 °C en los ensayos reportados."
+          },
+          {
+            "type": "paragraph",
+            "text": "La trascendencia ambiental depende de condiciones aún no resueltas. Convertir CO₂ en plástico no garantiza automáticamente una reducción neta de emisiones: se deberá contabilizar el origen y cantidad de los reactivos, la energía, la duración del producto, el transporte, el reciclaje y el destino final del carbono. El valor actual es haber ampliado el espacio de diseño de materiales circulares y haber ofrecido una ruta experimental verificable que puede compararse con alternativas."
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Explicación del descubrimiento o innovación",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Con CO₂ puro, la formación del material ocurrió en segundos; con aire ambiental, cuya concentración de CO₂ es mucho menor, tomó horas. La diferencia es coherente con la disponibilidad de moléculas reactivas, no con un mecanismo distinto. El producto es un poli(guanidinio carbamato) supramolecular: una red de unidades cargadas que se atraen como muchos cierres diminutos distribuidos por todo el material."
+          },
+          {
+            "type": "paragraph",
+            "text": "Una composición mostró una respuesta especialmente didáctica. Durante una deformación lenta se comportó de forma relativamente blanda; bajo una carga rápida, las asociaciones internas no tuvieron tiempo suficiente para reorganizarse y el material se volvió mucho más rígido. RIKEN comunicó una rigidez aproximada seis veces mayor que la de un material comercial usado en la comparación de impacto. La propiedad se conoce como endurecimiento por velocidad: la respuesta depende de cuán rápido se aplica la fuerza."
+          },
+          {
+            "type": "paragraph",
+            "text": "Al final del ciclo, el tratamiento con hidróxido de calcio permite recuperar los componentes orgánicos y transforma el CO₂ incorporado en carbonato de calcio, un sólido mineral. Esta recuperación no equivale todavía a un circuito industrial repetido muchas veces, pero demuestra químicamente que la red puede desmontarse y que el carbono puede quedar en una forma estable."
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Analogías, ejemplos e ilustraciones didácticas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Imagine una multitud unida por velcro. Si se tira lentamente, cada persona puede acomodarse y el conjunto cede. Si recibe un empujón súbito, muchas uniones actúan al mismo tiempo y el grupo ofrece una resistencia mayor. La red supramolecular funciona de manera parecida: los puentes salinos pueden reorganizarse durante una carga lenta, pero responden colectivamente ante una carga rápida."
+          },
+          {
+            "type": "paragraph",
+            "text": "Otra analogía útil es una construcción desmontable. Un plástico convencional puede parecer una pared fijada con cemento: resistente, pero difícil de separar en piezas intactas. Este material se acerca más a un sistema de bloques con conectores múltiples. El conjunto es sólido porque hay muchísimos contactos, aunque cada contacto individual pueda deshacerse bajo condiciones adecuadas. La analogía explica la reciclabilidad química, pero no debe confundirse con evidencia de que el material ya soporte años de humedad, radiación solar o uso real."
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Análisis comparativo: antes y después",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Antes de este trabajo, numerosas rutas utilizaban CO₂ concentrado, presión, calor o catalizadores, y la captura desde aire solía constituir una etapa distinta. También existen polímeros con respuesta al impacto y materiales reciclables, pero integrar captura desde aire, desempeño mecánico adaptable y recuperación química en una sola familia era una combinación menos común."
+          },
+          {
+            "type": "paragraph",
+            "text": "Después de la publicación existe una demostración de laboratorio que enlaza esos objetivos. No sustituye de inmediato a los plásticos petroquímicos: cambia la pregunta de investigación. Ya no se trata solo de si el CO₂ puede incorporarse a un polímero, sino de cómo ajustar las interacciones reversibles para obtener propiedades útiles, recuperar componentes y cuantificar el costo ambiental del ciclo completo. El avance es conceptual y experimental; el “después” industrial dependerá de pruebas de escala, durabilidad y economía."
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Metodología y evidencias verificadas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El equipo sintetizó una familia de materiales variando aminas y guanidinas, observó la captura y formación del sólido con CO₂ puro y con aire, y caracterizó propiedades térmicas y mecánicas. La publicación primaria informa formación en segundos con CO₂ puro y en horas con aire. El comunicado institucional señala una fracción atmosférica aproximada de 0,045 %, estabilidad hasta 140 °C y, para una formulación, una rigidez bajo impacto cercana a seis veces la de la referencia comercial comparada."
+          },
+          {
+            "type": "paragraph",
+            "text": "Para evaluar la circularidad química, los autores trataron el material con hidróxido de calcio. La reacción permitió recuperar los precursores orgánicos y mineralizar el CO₂ como carbonato de calcio. La evidencia respalda síntesis, caracterización y recuperación en laboratorio; no respalda todavía producción masiva, balance climático favorable o seguridad prolongada en una aplicación concreta. Es importante distinguir las mediciones del artículo de las inferencias sobre futuros productos."
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Aplicaciones prácticas y beneficiarios",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Si la tecnología supera las pruebas posteriores, podría interesar a diseñadores de protecciones, embalajes resistentes al impacto, piezas que deban ser flexibles en uso ordinario y rígidas durante una colisión, y fabricantes que buscan recuperar materias primas al final de la vida útil. Los gestores de residuos podrían beneficiarse de materiales diseñados desde el origen para desmontarse químicamente, siempre que la recolección y el tratamiento sean viables."
+          },
+          {
+            "type": "paragraph",
+            "text": "Los beneficiarios potenciales no son automáticos. Consumidores y trabajadores necesitarían productos seguros y durables; las industrias requerirían suministro constante de reactivos y procesos reproducibles; las comunidades obtendrían beneficios ambientales solo si el análisis de ciclo de vida muestra menos emisiones, toxicidad y residuos que las alternativas. El CO₂ utilizado es abundante, pero los demás insumos y la infraestructura también cuentan."
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Limitaciones, riesgos e interrogantes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El estudio no resuelve la resistencia prolongada al agua y la humedad, el envejecimiento por luz ultravioleta, los ciclos repetidos de impacto, la abrasión ni la compatibilidad con procesos industriales de moldeo. Tampoco establece costos a escala, disponibilidad sostenible de aminas y guanidinas, toxicidad de formulaciones, número de ciclos de recuperación o desempeño del material reciclado frente al original."
+          },
+          {
+            "type": "paragraph",
+            "text": "Quedan preguntas climáticas esenciales: ¿cuánto CO₂ se incorpora por kilogramo de material?, ¿qué emisiones generan los reactivos y el hidróxido de calcio?, ¿cuánta energía consume la captura desde aire durante horas?, ¿el carbonato de calcio permanecerá estable y tendrá un destino útil? Sin estas respuestas, sería exagerado llamar al material “carbono negativo”. La formulación responsable es “plástico de CO₂ demostrado en laboratorio y diseñado para recuperación química”."
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Perspectivas futuras y nuevas oportunidades",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los próximos pasos razonables son optimizar la velocidad de formación desde aire, ensayar fuentes de CO₂ más concentradas, medir resistencia a humedad y envejecimiento, comparar formulaciones, repetir muchos ciclos de reciclaje y fabricar piezas de mayor tamaño. Paralelamente, un análisis de ciclo de vida deberá comparar esta ruta con plásticos convencionales, otros materiales supramoleculares y alternativas reutilizables."
+          },
+          {
+            "type": "paragraph",
+            "text": "La plataforma puede abrir investigación más allá de una formulación. Al modificar los grupos moleculares y la densidad de puentes salinos, podrían programarse flexibilidad, respuesta a impactos, autorreparación o desmontaje selectivo. Cada posibilidad es una hipótesis que necesita experimentos; el logro del estudio es proporcionar una arquitectura química y un conjunto de resultados desde los cuales formularlas con mayor precisión."
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Reflexión magistral y motivación para seguir aprendiendo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Este avance recuerda que una limitación puede convertirse en criterio de diseño. La estabilidad del CO₂, su baja concentración atmosférica y la reversibilidad de los enlaces parecen obstáculos. El equipo no intentó ignorarlos: hizo que la captura formara parte de la estructura y convirtió la reversibilidad en una herramienta para responder al impacto y recuperar componentes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Aprender ciencia también significa mantener juntas la admiración y la cautela. Es válido entusiasmarse por un material nacido del aire, pero el pensamiento crítico pregunta cuánto dura, cuánto cuesta y qué balance ambiental deja. La curiosidad abre la puerta; la medición decide si una idea merece cruzarla. Ese tránsito, de una intuición elegante a una solución comprobada en contexto, es donde la investigación futura puede producir su mayor valor."
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Respaldo científico y documental",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La fuente primaria es el artículo de Yang Hong, Ying Feng, Zhenghong Chen, Kiyoshi Morishita, Yunlei Zhang, Motonobu Kuwayama y Takuzo Aida, “Supramolecular plastics from carbon dioxide”, publicado el 17 de diciembre de 2026 en *Science*, volumen 394, número 6830, páginas 1330–1336; DOI 10.1126/science.aeg3072. La afiliación principal comunicada corresponde al RIKEN Center for Emergent Matter Science, Japón."
+          },
+          {
+            "type": "paragraph",
+            "text": "La fecha científica coincide con la edición del boletín: 17 de diciembre de 2026. La comunicación institucional de RIKEN aparece fechada el 18 de diciembre en Japón, mientras que canales de divulgación difundieron el hallazgo el 17; esta diferencia horaria se declara para no confundir publicación del artículo con publicación del comunicado. El artículo y la ficha bibliográfica respaldan autores, título, revista, fecha, páginas y DOI; el comunicado institucional respalda la explicación accesible, las cifras destacadas y las observaciones sobre reciclaje. El financiamiento no se consigna aquí porque no fue verificado de forma suficiente en el texto accesible."
+          }
+        ]
+      }
+    ],
+    "text": "1. Descubrimiento y despertar de la curiosidad\n\n¿Puede una fracción diminuta del aire convertirse en un material útil? Un equipo encabezado por Yang Hong y Takuzo Aida, en RIKEN, mostró que sí: combinó compuestos que reaccionan con dióxido de carbono (CO₂) y obtuvo plásticos supramoleculares a temperatura ambiente. El resultado llama la atención por tres motivos unidos en una misma demostración: el carbono puede proceder incluso del aire, una de las formulaciones se vuelve mucho más rígida cuando recibe un golpe y los componentes del material pueden recuperarse al final de su uso.\n\nLa palabra “supramolecular” significa que la red no depende únicamente de enlaces químicos permanentes. Sus unidades se mantienen asociadas por muchas interacciones reversibles, aquí descritas como puentes salinos. Esa arquitectura permite que el material se reorganice bajo carga y que después pueda desmontarse de manera controlada. No es todavía un plástico comercial ni una solución climática por sí sola: es una prueba de laboratorio publicada en *Science* que integra captura, función mecánica y reciclabilidad.\n\n2. Contexto y conocimientos fundamentales\n\nEl CO₂ es una molécula estable. Esa estabilidad ayuda a que persista en la atmósfera, pero también dificulta usarla como materia prima sin gastar mucha energía. En el aire representa alrededor del 0,045 %, por lo que cada molécula útil está muy diluida entre nitrógeno, oxígeno y otros gases. Muchos procesos de captura separan primero el CO₂ y luego lo transforman; el trabajo de RIKEN explora una ruta en la que captura y formación del material están estrechamente vinculadas.\n\nLos investigadores emplearon aminas, sustancias capaces de reaccionar con CO₂, y guanidinas, grupos que favorecen asociaciones iónicas fuertes. El CO₂ participa en la formación de unidades de carbamato; la atracción entre cargas positivas y negativas organiza esas unidades en una red sólida. Como los enlaces son colectivos pero reversibles, el comportamiento final puede ajustarse cambiando la composición, sin recurrir necesariamente a una cadena covalente convencional.\n\n3. Importancia y trascendencia\n\nLa importancia científica reside en combinar propiedades que suelen tratarse por separado. Capturar CO₂ diluido es difícil; fabricar un material resistente suele implicar química y energía adicionales; reciclarlo sin degradar sus componentes es otro desafío. El estudio demuestra que una misma lógica molecular puede atender los tres frentes. Además, el proceso comunicado funciona a temperatura ambiente, no requiere alta presión ni catalizadores y produjo materiales que conservaron estabilidad térmica hasta 140 °C en los ensayos reportados.\n\nLa trascendencia ambiental depende de condiciones aún no resueltas. Convertir CO₂ en plástico no garantiza automáticamente una reducción neta de emisiones: se deberá contabilizar el origen y cantidad de los reactivos, la energía, la duración del producto, el transporte, el reciclaje y el destino final del carbono. El valor actual es haber ampliado el espacio de diseño de materiales circulares y haber ofrecido una ruta experimental verificable que puede compararse con alternativas.\n\n4. Explicación del descubrimiento o innovación\n\nCon CO₂ puro, la formación del material ocurrió en segundos; con aire ambiental, cuya concentración de CO₂ es mucho menor, tomó horas. La diferencia es coherente con la disponibilidad de moléculas reactivas, no con un mecanismo distinto. El producto es un poli(guanidinio carbamato) supramolecular: una red de unidades cargadas que se atraen como muchos cierres diminutos distribuidos por todo el material.\n\nUna composición mostró una respuesta especialmente didáctica. Durante una deformación lenta se comportó de forma relativamente blanda; bajo una carga rápida, las asociaciones internas no tuvieron tiempo suficiente para reorganizarse y el material se volvió mucho más rígido. RIKEN comunicó una rigidez aproximada seis veces mayor que la de un material comercial usado en la comparación de impacto. La propiedad se conoce como endurecimiento por velocidad: la respuesta depende de cuán rápido se aplica la fuerza.\n\nAl final del ciclo, el tratamiento con hidróxido de calcio permite recuperar los componentes orgánicos y transforma el CO₂ incorporado en carbonato de calcio, un sólido mineral. Esta recuperación no equivale todavía a un circuito industrial repetido muchas veces, pero demuestra químicamente que la red puede desmontarse y que el carbono puede quedar en una forma estable.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nImagine una multitud unida por velcro. Si se tira lentamente, cada persona puede acomodarse y el conjunto cede. Si recibe un empujón súbito, muchas uniones actúan al mismo tiempo y el grupo ofrece una resistencia mayor. La red supramolecular funciona de manera parecida: los puentes salinos pueden reorganizarse durante una carga lenta, pero responden colectivamente ante una carga rápida.\n\nOtra analogía útil es una construcción desmontable. Un plástico convencional puede parecer una pared fijada con cemento: resistente, pero difícil de separar en piezas intactas. Este material se acerca más a un sistema de bloques con conectores múltiples. El conjunto es sólido porque hay muchísimos contactos, aunque cada contacto individual pueda deshacerse bajo condiciones adecuadas. La analogía explica la reciclabilidad química, pero no debe confundirse con evidencia de que el material ya soporte años de humedad, radiación solar o uso real.\n\n6. Análisis comparativo: antes y después\n\nAntes de este trabajo, numerosas rutas utilizaban CO₂ concentrado, presión, calor o catalizadores, y la captura desde aire solía constituir una etapa distinta. También existen polímeros con respuesta al impacto y materiales reciclables, pero integrar captura desde aire, desempeño mecánico adaptable y recuperación química en una sola familia era una combinación menos común.\n\nDespués de la publicación existe una demostración de laboratorio que enlaza esos objetivos. No sustituye de inmediato a los plásticos petroquímicos: cambia la pregunta de investigación. Ya no se trata solo de si el CO₂ puede incorporarse a un polímero, sino de cómo ajustar las interacciones reversibles para obtener propiedades útiles, recuperar componentes y cuantificar el costo ambiental del ciclo completo. El avance es conceptual y experimental; el “después” industrial dependerá de pruebas de escala, durabilidad y economía.\n\n7. Metodología y evidencias verificadas\n\nEl equipo sintetizó una familia de materiales variando aminas y guanidinas, observó la captura y formación del sólido con CO₂ puro y con aire, y caracterizó propiedades térmicas y mecánicas. La publicación primaria informa formación en segundos con CO₂ puro y en horas con aire. El comunicado institucional señala una fracción atmosférica aproximada de 0,045 %, estabilidad hasta 140 °C y, para una formulación, una rigidez bajo impacto cercana a seis veces la de la referencia comercial comparada.\n\nPara evaluar la circularidad química, los autores trataron el material con hidróxido de calcio. La reacción permitió recuperar los precursores orgánicos y mineralizar el CO₂ como carbonato de calcio. La evidencia respalda síntesis, caracterización y recuperación en laboratorio; no respalda todavía producción masiva, balance climático favorable o seguridad prolongada en una aplicación concreta. Es importante distinguir las mediciones del artículo de las inferencias sobre futuros productos.\n\n8. Aplicaciones prácticas y beneficiarios\n\nSi la tecnología supera las pruebas posteriores, podría interesar a diseñadores de protecciones, embalajes resistentes al impacto, piezas que deban ser flexibles en uso ordinario y rígidas durante una colisión, y fabricantes que buscan recuperar materias primas al final de la vida útil. Los gestores de residuos podrían beneficiarse de materiales diseñados desde el origen para desmontarse químicamente, siempre que la recolección y el tratamiento sean viables.\n\nLos beneficiarios potenciales no son automáticos. Consumidores y trabajadores necesitarían productos seguros y durables; las industrias requerirían suministro constante de reactivos y procesos reproducibles; las comunidades obtendrían beneficios ambientales solo si el análisis de ciclo de vida muestra menos emisiones, toxicidad y residuos que las alternativas. El CO₂ utilizado es abundante, pero los demás insumos y la infraestructura también cuentan.\n\n9. Limitaciones, riesgos e interrogantes\n\nEl estudio no resuelve la resistencia prolongada al agua y la humedad, el envejecimiento por luz ultravioleta, los ciclos repetidos de impacto, la abrasión ni la compatibilidad con procesos industriales de moldeo. Tampoco establece costos a escala, disponibilidad sostenible de aminas y guanidinas, toxicidad de formulaciones, número de ciclos de recuperación o desempeño del material reciclado frente al original.\n\nQuedan preguntas climáticas esenciales: ¿cuánto CO₂ se incorpora por kilogramo de material?, ¿qué emisiones generan los reactivos y el hidróxido de calcio?, ¿cuánta energía consume la captura desde aire durante horas?, ¿el carbonato de calcio permanecerá estable y tendrá un destino útil? Sin estas respuestas, sería exagerado llamar al material “carbono negativo”. La formulación responsable es “plástico de CO₂ demostrado en laboratorio y diseñado para recuperación química”.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nLos próximos pasos razonables son optimizar la velocidad de formación desde aire, ensayar fuentes de CO₂ más concentradas, medir resistencia a humedad y envejecimiento, comparar formulaciones, repetir muchos ciclos de reciclaje y fabricar piezas de mayor tamaño. Paralelamente, un análisis de ciclo de vida deberá comparar esta ruta con plásticos convencionales, otros materiales supramoleculares y alternativas reutilizables.\n\nLa plataforma puede abrir investigación más allá de una formulación. Al modificar los grupos moleculares y la densidad de puentes salinos, podrían programarse flexibilidad, respuesta a impactos, autorreparación o desmontaje selectivo. Cada posibilidad es una hipótesis que necesita experimentos; el logro del estudio es proporcionar una arquitectura química y un conjunto de resultados desde los cuales formularlas con mayor precisión.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nEste avance recuerda que una limitación puede convertirse en criterio de diseño. La estabilidad del CO₂, su baja concentración atmosférica y la reversibilidad de los enlaces parecen obstáculos. El equipo no intentó ignorarlos: hizo que la captura formara parte de la estructura y convirtió la reversibilidad en una herramienta para responder al impacto y recuperar componentes.\n\nAprender ciencia también significa mantener juntas la admiración y la cautela. Es válido entusiasmarse por un material nacido del aire, pero el pensamiento crítico pregunta cuánto dura, cuánto cuesta y qué balance ambiental deja. La curiosidad abre la puerta; la medición decide si una idea merece cruzarla. Ese tránsito, de una intuición elegante a una solución comprobada en contexto, es donde la investigación futura puede producir su mayor valor.\n\n12. Respaldo científico y documental\n\nLa fuente primaria es el artículo de Yang Hong, Ying Feng, Zhenghong Chen, Kiyoshi Morishita, Yunlei Zhang, Motonobu Kuwayama y Takuzo Aida, “Supramolecular plastics from carbon dioxide”, publicado el 17 de diciembre de 2026 en *Science*, volumen 394, número 6830, páginas 1330–1336; DOI 10.1126/science.aeg3072. La afiliación principal comunicada corresponde al RIKEN Center for Emergent Matter Science, Japón.\n\nLa fecha científica coincide con la edición del boletín: 17 de diciembre de 2026. La comunicación institucional de RIKEN aparece fechada el 18 de diciembre en Japón, mientras que canales de divulgación difundieron el hallazgo el 17; esta diferencia horaria se declara para no confundir publicación del artículo con publicación del comunicado. El artículo y la ficha bibliográfica respaldan autores, título, revista, fecha, páginas y DOI; el comunicado institucional respalda la explicación accesible, las cifras destacadas y las observaciones sobre reciclaje. El financiamiento no se consigna aquí porque no fue verificado de forma suficiente en el texto accesible.",
+    "audio_script": "Hoy exploramos una pregunta sorprendente: ¿puede el aire convertirse en un plástico útil? Un equipo de RIKEN respondió con una prueba de laboratorio publicada en *Science*. Combinó aminas y guanidinas para capturar dióxido de carbono y formar una red supramolecular, es decir, un material sostenido por muchas interacciones reversibles. Con CO₂ puro se formó en segundos; desde aire, donde el gas ronda el 0,045 %, tomó horas. Una formulación se mantiene relativamente blanda ante esfuerzos lentos, pero se rigidiza cuando recibe un impacto. Además, el material puede desmontarse químicamente para recuperar sus componentes y convertir el carbono en carbonato de calcio. La idea es prometedora, aunque todavía faltan pruebas de humedad, envejecimiento, escalado, costo y ciclo de vida. La lección central es doble: una arquitectura molecular inteligente puede unir captura, función y reciclaje; y una solución ambiental solo se confirma cuando se mide todo su recorrido, desde los reactivos hasta el destino final.",
+    "feed_audio_script": "Un plástico que comienza con CO₂ del aire, se endurece cuando recibe un golpe y puede desmontarse para recuperar sus componentes: esa es la demostración publicada por RIKEN en *Science*. Funciona en laboratorio a temperatura ambiente y abre una nueva ruta para materiales circulares. El reto ahora es demostrar durabilidad, escala y un balance ambiental realmente favorable.",
+    "images": [
+      {
+        "src": "assets/informes/2026-12-17/portada-co2-plastico.png",
+        "caption": "Portada RAS original · síntesis conceptual del plástico supramolecular de CO₂, su respuesta al impacto y su ciclo de recuperación.",
+        "role": "cover"
+      },
+      {
+        "src": "assets/informes/2026-12-17/esquema-co2-plastico.svg",
+        "caption": "Esquema conceptual RAS · captura, ensamblaje, función y reciclaje.",
+        "role": "section",
+        "section": 4
+      },
+      {
+        "src": "assets/informes/2026-12-17/cifras-co2-plastico.svg",
+        "caption": "Gráfico RAS derivado de cifras verificadas en el artículo y el comunicado institucional.",
+        "role": "section",
+        "section": 7
+      }
+    ],
+    "visual_status": "complete",
+    "visual_note": "Portada RAS original y dos visuales internos; no son fotografías ni evidencia experimental.",
+    "note": "Informe normalizado al modelo aprobado RAS-IA-MODELO-2.0."
+  },
+  "categories": [
+    "Cambio climático",
+    "Materiales",
+    "Economía circular",
+    "Innovación"
+  ],
+  "seo": {
+    "title": "Un plástico reciclable creado con CO₂ del aire",
+    "description": "RIKEN transforma CO₂ del aire en un plástico supramolecular que responde al impacto y puede desmontarse para recuperar sus componentes.",
+    "keywords": [
+      "CO2",
+      "plástico supramolecular",
+      "reciclaje químico",
+      "materiales inteligentes",
+      "RIKEN",
+      "Science"
+    ]
+  },
+  "qa": {
+    "schema": "RAS-EDITION-1.0",
+    "report_model": "RAS-IA-MODELO-2.0",
+    "report_sections": 12,
+    "report_normalized": true,
+    "bulletin_news": 10,
+    "body_average_characters": 665.3,
+    "duplicate_reference": "2026-12-16",
+    "integrity": "verified",
+    "audio_script": true,
+    "feed_audio_script": true,
+    "visuals": 3,
+    "visual_qa": "conforme"
+  },
+  "social": {
+    "path": "share/2026-12-17/",
+    "image": "assets/informes/2026-12-17/social-card.png",
+    "version": 1,
+    "status": "ready"
+  }
+}
