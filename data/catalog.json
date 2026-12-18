@@ -440,7 +440,8 @@
         ]
       },
       "social_version": 2,
-      "instagram_version": 1
+      "instagram_version": 1,
+      "instagram_path": "share/2026-12-15/instagram/"
     },
     {
       "date": "2026-12-16",
@@ -471,7 +472,8 @@
         ]
       },
       "social_version": 1,
-      "instagram_version": 1
+      "instagram_version": 2,
+      "instagram_path": "share/2026-12-16/instagram/"
     },
     {
       "date": "2026-12-17",
@@ -501,7 +503,7 @@
           "Japón"
         ]
       },
-      "social_version": 1
+      "social_version": 2
     }
   ]
 }

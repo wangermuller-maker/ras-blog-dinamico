@@ -520,8 +520,10 @@ function socialUrl(date,channel='default'){
   if(!date)return location.href;
   const base=`${location.origin}${location.pathname.replace(/index\.html$/,'')}`;
   const item=CATALOG.find(x=>x.date===date);
-  if(channel==='instagram' && item?.instagram_version){
-    return `${base}share/${date}/instagram/?v=${item.instagram_version}`;
+  // La versión por sí sola no garantiza que exista una página especial de Instagram.
+  const instagramPath=`share/${date}/instagram/`;
+  if(channel==='instagram' && item?.instagram_version && item?.instagram_path===instagramPath){
+    return `${base}${instagramPath}?v=${item.instagram_version}`;
   }
   const v=item?.social_version||1;
   return `${base}share/${date}/?v=${v}`;
