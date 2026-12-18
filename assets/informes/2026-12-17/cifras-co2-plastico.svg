@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Cifras verificadas del plástico producido con dióxido de carbono</title>
+  <desc id="desc">Tarjetas con concentración del CO2 atmosférico, tiempo de formación, estabilidad térmica, respuesta al impacto y DOI.</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#061a31"/><stop offset="1" stop-color="#123d59"/></linearGradient><filter id="s"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-opacity=".3"/></filter></defs>
+  <rect width="1600" height="900" rx="34" fill="url(#bg)"/>
+  <text x="800" y="80" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="46" font-weight="700">Cinco datos para dimensionar el avance</text>
+  <text x="800" y="124" text-anchor="middle" fill="#b9ddeb" font-family="Arial,sans-serif" font-size="25">Resultados de laboratorio publicados en Science · 17 de diciembre de 2026</text>
+  <g font-family="Arial,sans-serif" filter="url(#s)">
+    <rect x="80" y="190" width="440" height="245" rx="30" fill="#0d3553" stroke="#50ded0" stroke-width="4"/>
+    <text x="300" y="285" text-anchor="middle" fill="#70f0e2" font-size="66" font-weight="700">0,045 %</text>
+    <text x="300" y="340" text-anchor="middle" fill="#fff" font-size="27" font-weight="700">CO₂ aproximado en el aire</text>
+    <text x="300" y="380" text-anchor="middle" fill="#c5e8f3" font-size="23">suficiente para formar el material</text>
+
+    <rect x="580" y="190" width="440" height="245" rx="30" fill="#0d3553" stroke="#50ded0" stroke-width="4"/>
+    <text x="800" y="275" text-anchor="middle" fill="#70f0e2" font-size="55" font-weight="700">segundos / horas</text>
+    <text x="800" y="337" text-anchor="middle" fill="#fff" font-size="27" font-weight="700">CO₂ puro / aire ambiental</text>
+    <text x="800" y="380" text-anchor="middle" fill="#c5e8f3" font-size="23">diferencia por concentración disponible</text>
+
+    <rect x="1080" y="190" width="440" height="245" rx="30" fill="#0d3553" stroke="#ffca58" stroke-width="4"/>
+    <text x="1300" y="285" text-anchor="middle" fill="#ffd36e" font-size="66" font-weight="700">140 °C</text>
+    <text x="1300" y="340" text-anchor="middle" fill="#fff" font-size="27" font-weight="700">estabilidad térmica</text>
+    <text x="1300" y="380" text-anchor="middle" fill="#c5e8f3" font-size="23">en los ensayos reportados</text>
+
+    <rect x="220" y="505" width="520" height="245" rx="30" fill="#0d3553" stroke="#ffca58" stroke-width="4"/>
+    <text x="480" y="600" text-anchor="middle" fill="#ffd36e" font-size="66" font-weight="700">≈ 6×</text>
+    <text x="480" y="655" text-anchor="middle" fill="#fff" font-size="27" font-weight="700">más rígido bajo impacto</text>
+    <text x="480" y="697" text-anchor="middle" fill="#c5e8f3" font-size="23">en la comparación comunicada por RIKEN</text>
+
+    <rect x="860" y="505" width="520" height="245" rx="30" fill="#0d3553" stroke="#50ded0" stroke-width="4"/>
+    <text x="1120" y="588" text-anchor="middle" fill="#70f0e2" font-size="31" font-weight="700">Science 394, 1330–1336</text>
+    <text x="1120" y="642" text-anchor="middle" fill="#fff" font-size="25" font-weight="700">DOI 10.1126/science.aeg3072</text>
+    <text x="1120" y="692" text-anchor="middle" fill="#c5e8f3" font-size="22">artículo científico primario</text>
+  </g>
+  <text x="800" y="838" text-anchor="middle" fill="#b9ddeb" font-family="Arial,sans-serif" font-size="22">Alcance: prueba de laboratorio; faltan durabilidad, escalado y análisis de ciclo de vida.</text>
+</svg>
