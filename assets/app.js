@@ -529,8 +529,11 @@ function socialUrl(date,channel='default'){
   return `${base}share/${date}/?v=${v}`;
 }
 function socialCopy(item,date,channel='default'){
-  // Instagram ya muestra el titular, resumen e imagen en la tarjeta del enlace.
-  if(channel==='instagram') return `Descubre el Informe Ampliatorio en Rumbo al Saber.\n${socialUrl(date,channel)}`;
+  // Las tarjetas de Meta ya presentan imagen, titular y resumen.
+  const invitation='Descubre el Informe Ampliatorio en Rumbo al Saber.';
+  // Facebook recibe el enlace en el propio cuadro de compartir: no duplicarlo en el comentario.
+  if(channel==='facebook')return invitation;
+  if(channel==='instagram'||channel==='whatsapp')return `${invitation}\n${socialUrl(date,channel)}`;
   const cats=(item?.categories||[]).slice(0,2).join(' · ');
   return `💡 ${item?.title||document.title}\n\n${short(item?.summary||'',260)}\n\n${cats?cats+'\n\n':''}Conoce el Informe Ampliatorio completo en Rumbo al Saber y sigue explorando contenidos relacionados.\n${socialUrl(date,channel)}`;
 }
@@ -560,7 +563,7 @@ function showWhatsAppCopyStatus(text,copied){
 }
 async function copyWhatsAppMessage(){
   const date=currentArticleDate(),item=date?CATALOG.find(x=>x.date===date):null;
-  const text=socialCopy(item,date),copied=await copySocialText(text);
+  const text=socialCopy(item,date,'whatsapp'),copied=await copySocialText(text);
   showWhatsAppCopyStatus(text,copied);
 }
 function showInstagramCopyStatus(text,copied){
@@ -589,10 +592,10 @@ async function share(net){
   const date=currentArticleDate();
   const item=date?CATALOG.find(x=>x.date===date):null;
   const url=socialUrl(date);
-  const text=socialCopy(item,date);
+  const text=socialCopy(item,date,net);
   if(net==='facebook'){
     const copied=await copySocialText(text);
-    if(copied) alert('Texto social RAS copiado. En Facebook, pégalo con Ctrl+V en “¿Qué estás pensando?” antes de publicar.');
+    if(copied) alert('Invitación breve copiada. En Facebook, pégala con Ctrl+V antes de publicar. El enlace ya se incluye en la tarjeta compartida.');
     window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url),'_blank','noopener');
     return;
   }
