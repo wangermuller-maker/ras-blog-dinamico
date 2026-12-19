@@ -529,6 +529,8 @@ function socialUrl(date,channel='default'){
   return `${base}share/${date}/?v=${v}`;
 }
 function socialCopy(item,date,channel='default'){
+  // Instagram ya muestra el titular, resumen e imagen en la tarjeta del enlace.
+  if(channel==='instagram') return `Descubre el Informe Ampliatorio en Rumbo al Saber.\n${socialUrl(date,channel)}`;
   const cats=(item?.categories||[]).slice(0,2).join(' · ');
   return `💡 ${item?.title||document.title}\n\n${short(item?.summary||'',260)}\n\n${cats?cats+'\n\n':''}Conoce el Informe Ampliatorio completo en Rumbo al Saber y sigue explorando contenidos relacionados.\n${socialUrl(date,channel)}`;
 }
