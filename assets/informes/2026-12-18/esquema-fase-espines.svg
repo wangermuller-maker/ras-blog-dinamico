@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+<title id="t">Cómo los electrones sincronizan los espines nucleares</title>
+<desc id="d">Esquema conceptual del experimento de fase bloqueada en un punto cuántico de silicio.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06172e"/><stop offset="1" stop-color="#123d5b"/></linearGradient><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0l12 6-12 6z" fill="#50e3d5"/></marker></defs>
+<rect width="1600" height="900" rx="36" fill="url(#bg)"/>
+<text x="800" y="82" text-anchor="middle" fill="#fff" font-family="Arial" font-size="46" font-weight="700">Del desorden a una fase común</text>
+<text x="800" y="126" text-anchor="middle" fill="#b9ddec" font-family="Arial" font-size="24">Esquema conceptual RAS del experimento en un punto cuántico de silicio</text>
+<g font-family="Arial">
+<rect x="80" y="205" width="420" height="430" rx="32" fill="#0d3352" stroke="#b65cff" stroke-width="4"/>
+<text x="290" y="260" text-anchor="middle" fill="#fff" font-size="30" font-weight="700">Espines desordenados</text>
+<g stroke="#e079ff" stroke-width="9" stroke-linecap="round">
+<path d="M175 390l45-70"/><path d="M270 345l-10 90"/><path d="M365 390l65 30"/><path d="M190 505l-40-65"/><path d="M315 520l60-70"/><path d="M420 530l-65-15"/>
+</g>
+<g fill="#e079ff"><circle cx="175" cy="390" r="20"/><circle cx="270" cy="345" r="20"/><circle cx="365" cy="390" r="20"/><circle cx="190" cy="505" r="20"/><circle cx="315" cy="520" r="20"/><circle cx="420" cy="530" r="20"/></g>
+<rect x="590" y="205" width="420" height="430" rx="32" fill="#0d3352" stroke="#50e3d5" stroke-width="4"/>
+<text x="800" y="260" text-anchor="middle" fill="#fff" font-size="30" font-weight="700">Electrones impulsados</text>
+<ellipse cx="800" cy="430" rx="145" ry="75" fill="none" stroke="#50e3d5" stroke-width="16"/>
+<circle cx="660" cy="410" r="24" fill="#a9fff7"/><circle cx="940" cy="450" r="24" fill="#a9fff7"/>
+<path d="M670 355c75-85 185-85 255 0" fill="none" stroke="#ff69cd" stroke-width="12" marker-end="url(#a)"/>
+<text x="800" y="545" text-anchor="middle" fill="#c8e9f3" font-size="24">Pulsos eléctricos + acoplamiento</text>
+<text x="800" y="580" text-anchor="middle" fill="#c8e9f3" font-size="24">entre movimiento y espín</text>
+<rect x="1100" y="205" width="420" height="430" rx="32" fill="#0d3352" stroke="#50e3d5" stroke-width="4"/>
+<text x="1310" y="260" text-anchor="middle" fill="#fff" font-size="30" font-weight="700">Fase bloqueada</text>
+<g stroke="#54f0e1" stroke-width="9" stroke-linecap="round">
+<path d="M1175 400l55-55"/><path d="M1270 400l55-55"/><path d="M1365 400l55-55"/><path d="M1200 515l55-55"/><path d="M1295 515l55-55"/><path d="M1390 515l55-55"/>
+</g>
+<g fill="#54f0e1"><circle cx="1175" cy="400" r="20"/><circle cx="1270" cy="400" r="20"/><circle cx="1365" cy="400" r="20"/><circle cx="1200" cy="515" r="20"/><circle cx="1295" cy="515" r="20"/><circle cx="1390" cy="515" r="20"/></g>
+<path d="M510 420h60" stroke="#50e3d5" stroke-width="10" marker-end="url(#a)"/><path d="M1020 420h60" stroke="#50e3d5" stroke-width="10" marker-end="url(#a)"/>
+<rect x="210" y="710" width="1180" height="110" rx="28" fill="#0a2944" stroke="#40758b" stroke-width="2"/>
+<text x="800" y="753" text-anchor="middle" fill="#fff" font-size="28" font-weight="700">Resultado: los núcleos comparten una referencia de fase interna</text>
+<text x="800" y="794" text-anchor="middle" fill="#c8e9f3" font-size="23">No es un computador completo: es control colectivo demostrado en un dispositivo criogénico.</text>
+</g></svg>
