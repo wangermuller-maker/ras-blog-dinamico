@@ -533,7 +533,12 @@ function socialCopy(item,date,channel='default'){
   const invitation='Descubre el Informe Ampliatorio en Rumbo al Saber.';
   // Facebook recibe el enlace en el propio cuadro de compartir: no duplicarlo en el comentario.
   if(channel==='facebook')return invitation;
-  if(channel==='instagram'||channel==='whatsapp')return `${invitation}\n${socialUrl(date,channel)}`;
+  // Instagram escritorio puede omitir og:description. Conservar un extracto breve en el mensaje.
+  if(channel==='instagram'){
+    const excerpt=short((item?.seo?.description||item?.summary||'').trim(),220);
+    return `${excerpt?excerpt+'\n\n':''}${invitation}\n${socialUrl(date,channel)}`;
+  }
+  if(channel==='whatsapp')return `${invitation}\n${socialUrl(date,channel)}`;
   const cats=(item?.categories||[]).slice(0,2).join(' · ');
   return `💡 ${item?.title||document.title}\n\n${short(item?.summary||'',260)}\n\n${cats?cats+'\n\n':''}Conoce el Informe Ampliatorio completo en Rumbo al Saber y sigue explorando contenidos relacionados.\n${socialUrl(date,channel)}`;
 }
