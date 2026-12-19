@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
     {
       "date": "2026-12-01",
@@ -506,6 +506,35 @@
         ]
       },
       "social_version": 3
+    },
+    {
+      "date": "2026-12-18",
+      "state": "Publicado",
+      "featured_news": 1,
+      "title": "Sincronizan miles de espines nucleares de silicio usando el movimiento de electrones",
+      "summary": "Físicos de la Universidad de Rochester lograron que un conjunto de núcleos de silicio-29 dentro de un punto cuántico se alineara y precesara con una fase común, sin emplear una referencia externa de microondas. Pulsos eléctricos movieron los electrones y aprovecharon su acoplamiento espín-órbita para que actuaran como coordinadores de los pequeños imanes nucleares. La sincronización permitió medir su precesión coherente y la pérdida de fase, y podría reducir el ruido que perjudica a los cúbits electrónicos. Publicado en Science el 17 y difundido el 18, es un experimento criogénico en chip: todavía no demuestra un computador cuántico más fiable a escala.",
+      "categories": [
+        "Computación cuántica",
+        "Física",
+        "Semiconductores",
+        "Innovación"
+      ],
+      "slug": "sincronizan-espines-nucleares-silicio",
+      "cover": "assets/informes/2026-12-18/portada-espines-silicio.png",
+      "doi": "10.1126/science.aek1747",
+      "country": "Estados Unidos",
+      "edition": "data/editions/2026-12-18.json",
+      "seo": {
+        "title": "Sincronizan espines nucleares en un chip de silicio",
+        "description": "Electrones impulsados ordenan miles de espines nucleares sin una referencia externa de microondas.",
+        "keywords": [
+          "Computación cuántica",
+          "Física",
+          "Semiconductores",
+          "Estados Unidos"
+        ]
+      },
+      "social_version": 1
     }
   ]
 }
