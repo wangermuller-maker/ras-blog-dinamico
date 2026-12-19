@@ -525,9 +525,11 @@ function socialUrl(date,channel='default'){
   if(channel==='instagram' && item?.instagram_version && item?.instagram_path===instagramPath){
     return `${base}${instagramPath}?v=${item.instagram_version}`;
   }
+  const whatsappVersion=item?.whatsapp_version;
   const whatsappPath=`share/${date}/whatsapp/`;
-  if(channel==='whatsapp' && item?.whatsapp_version && item?.whatsapp_path===whatsappPath){
-    return `${base}${whatsappPath}?v=${item.whatsapp_version}`;
+  const versionedWhatsAppPath=`${whatsappPath}v${whatsappVersion}/`;
+  if(channel==='whatsapp' && Number.isInteger(whatsappVersion) && whatsappVersion>0 && [whatsappPath,versionedWhatsAppPath].includes(item?.whatsapp_path)){
+    return `${base}${item.whatsapp_path}?v=${whatsappVersion}`;
   }
   const v=item?.social_version||1;
   return `${base}share/${date}/?v=${v}`;
@@ -541,7 +543,7 @@ function socialCopy(item,date,channel='default'){
     return `${excerpt?excerpt+'\n\n':''}${invitation}\n${socialUrl(date,channel)}`;
   }
   const cats=(item?.categories||[]).slice(0,2).join(' · ');
-  return `💡 ${item?.title||document.title}\n\n${short(item?.summary||'',260)}\n\n${cats?cats+'\n\n':''}Conoce el Informe Ampliatorio completo en Rumbo al Saber y sigue explorando contenidos relacionados.\n${socialUrl(date,channel)}`;
+  return `${channel==='whatsapp'?'':'💡 '}${item?.title||document.title}\n\n${short(item?.summary||'',260)}\n\n${cats?cats+'\n\n':''}Conoce el Informe Ampliatorio completo en Rumbo al Saber y sigue explorando contenidos relacionados.\n${socialUrl(date,channel)}`;
 }
 async function copySocialText(text){
   try{await navigator.clipboard.writeText(text);return true}catch(_){return false}
