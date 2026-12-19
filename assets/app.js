@@ -531,8 +531,9 @@ function socialUrl(date,channel='default'){
 function socialCopy(item,date,channel='default'){
   // Las tarjetas de Meta ya presentan imagen, titular y resumen.
   const invitation='Descubre el Informe Ampliatorio en Rumbo al Saber.';
-  // Facebook recibe el enlace en el propio cuadro de compartir: no duplicarlo en el comentario.
-  if(channel==='facebook')return invitation;
+  // Facebook no siempre conserva la tarjeta del enlace abierto por el botón Compartir.
+  // Incluir la URL también en el portapapeles para que pueda generar la vista previa al pegar.
+  if(channel==='facebook')return `${invitation}\n${socialUrl(date,channel)}`;
   // Instagram escritorio puede omitir og:description. Conservar un extracto breve en el mensaje.
   if(channel==='instagram'){
     const excerpt=short((item?.seo?.description||item?.summary||'').trim(),220);
@@ -600,7 +601,7 @@ async function share(net){
   const text=socialCopy(item,date,net);
   if(net==='facebook'){
     const copied=await copySocialText(text);
-    if(copied) alert('Invitación breve copiada. En Facebook, pégala con Ctrl+V antes de publicar. El enlace ya se incluye en la tarjeta compartida.');
+    if(copied) alert('Invitación y enlace copiados. En Facebook, pégalos con Ctrl+V y espera a que aparezca la tarjeta de previsualización antes de publicar.');
     window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url),'_blank','noopener');
     return;
   }
