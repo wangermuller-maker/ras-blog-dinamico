@@ -531,15 +531,11 @@ function socialUrl(date,channel='default'){
 function socialCopy(item,date,channel='default'){
   // Las tarjetas de Meta ya presentan imagen, titular y resumen.
   const invitation='Descubre el Informe Ampliatorio en Rumbo al Saber.';
-  // Facebook no siempre conserva la tarjeta del enlace abierto por el botón Compartir.
-  // Incluir la URL también en el portapapeles para que pueda generar la vista previa al pegar.
-  if(channel==='facebook')return `${invitation}\n${socialUrl(date,channel)}`;
   // Instagram escritorio puede omitir og:description. Conservar un extracto breve en el mensaje.
   if(channel==='instagram'){
     const excerpt=short((item?.seo?.description||item?.summary||'').trim(),220);
     return `${excerpt?excerpt+'\n\n':''}${invitation}\n${socialUrl(date,channel)}`;
   }
-  if(channel==='whatsapp')return `${invitation}\n${socialUrl(date,channel)}`;
   const cats=(item?.categories||[]).slice(0,2).join(' · ');
   return `💡 ${item?.title||document.title}\n\n${short(item?.summary||'',260)}\n\n${cats?cats+'\n\n':''}Conoce el Informe Ampliatorio completo en Rumbo al Saber y sigue explorando contenidos relacionados.\n${socialUrl(date,channel)}`;
 }
@@ -601,7 +597,7 @@ async function share(net){
   const text=socialCopy(item,date,net);
   if(net==='facebook'){
     const copied=await copySocialText(text);
-    if(copied) alert('Invitación y enlace copiados. En Facebook, pégalos con Ctrl+V y espera a que aparezca la tarjeta de previsualización antes de publicar.');
+    if(copied) alert('Texto social y enlace RAS copiados. En Facebook, pégalos con Ctrl+V en “¿Qué estás pensando?” y espera a que aparezca la tarjeta antes de publicar.');
     window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(url),'_blank','noopener');
     return;
   }
