@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+<title id="t">Datos verificados del experimento de espines nucleares en silicio</title>
+<desc id="d">Tarjetas con material, escala, publicación y alcance del estudio.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07182f"/><stop offset="1" stop-color="#15445d"/></linearGradient></defs>
+<rect width="1600" height="900" rx="36" fill="url(#bg)"/>
+<text x="800" y="82" text-anchor="middle" fill="#fff" font-family="Arial" font-size="46" font-weight="700">Qué se demostró y qué no</text>
+<text x="800" y="126" text-anchor="middle" fill="#b9ddec" font-family="Arial" font-size="24">Resultados publicados en Science · DOI 10.1126/science.aek1747</text>
+<g font-family="Arial">
+<rect x="80" y="190" width="440" height="250" rx="30" fill="#0d3452" stroke="#50e3d5" stroke-width="4"/>
+<text x="300" y="285" text-anchor="middle" fill="#65f1e3" font-size="63" font-weight="700">²⁹Si</text>
+<text x="300" y="345" text-anchor="middle" fill="#fff" font-size="27" font-weight="700">núcleos de silicio-29</text>
+<text x="300" y="390" text-anchor="middle" fill="#c7e8f2" font-size="22">conjunto dentro de un punto cuántico</text>
+<rect x="580" y="190" width="440" height="250" rx="30" fill="#0d3452" stroke="#b85cff" stroke-width="4"/>
+<text x="800" y="285" text-anchor="middle" fill="#e085ff" font-size="56" font-weight="700">≈ 8.000</text>
+<text x="800" y="345" text-anchor="middle" fill="#fff" font-size="27" font-weight="700">espines estimados</text>
+<text x="800" y="390" text-anchor="middle" fill="#c7e8f2" font-size="22">escala del dispositivo descrito</text>
+<rect x="1080" y="190" width="440" height="250" rx="30" fill="#0d3452" stroke="#50e3d5" stroke-width="4"/>
+<text x="1300" y="285" text-anchor="middle" fill="#65f1e3" font-size="46" font-weight="700">sin microondas</text>
+<text x="1300" y="345" text-anchor="middle" fill="#fff" font-size="27" font-weight="700">como referencia de fase</text>
+<text x="1300" y="390" text-anchor="middle" fill="#c7e8f2" font-size="22">usa acoplamiento espín-órbita interno</text>
+<rect x="210" y="520" width="520" height="235" rx="30" fill="#0d3452" stroke="#ffce62" stroke-width="4"/>
+<text x="470" y="603" text-anchor="middle" fill="#ffd66f" font-size="43" font-weight="700">Science 394</text>
+<text x="470" y="655" text-anchor="middle" fill="#fff" font-size="26" font-weight="700">páginas 1363–1366</text>
+<text x="470" y="701" text-anchor="middle" fill="#c7e8f2" font-size="22">publicación científica: 17/12/2026</text>
+<rect x="870" y="520" width="520" height="235" rx="30" fill="#0d3452" stroke="#ffce62" stroke-width="4"/>
+<text x="1130" y="601" text-anchor="middle" fill="#ffd66f" font-size="39" font-weight="700">prueba criogénica</text>
+<text x="1130" y="655" text-anchor="middle" fill="#fff" font-size="26" font-weight="700">control colectivo en chip</text>
+<text x="1130" y="701" text-anchor="middle" fill="#c7e8f2" font-size="22">no es todavía un procesador escalable</text>
+<text x="800" y="840" text-anchor="middle" fill="#b9ddec" font-size="22">Visual RAS derivado del artículo y del comunicado institucional; no es evidencia experimental.</text>
+</g></svg>
