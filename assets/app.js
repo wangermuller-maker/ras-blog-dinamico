@@ -525,6 +525,10 @@ function socialUrl(date,channel='default'){
   if(channel==='instagram' && item?.instagram_version && item?.instagram_path===instagramPath){
     return `${base}${instagramPath}?v=${item.instagram_version}`;
   }
+  const whatsappPath=`share/${date}/whatsapp/`;
+  if(channel==='whatsapp' && item?.whatsapp_version && item?.whatsapp_path===whatsappPath){
+    return `${base}${whatsappPath}?v=${item.whatsapp_version}`;
+  }
   const v=item?.social_version||1;
   return `${base}share/${date}/?v=${v}`;
 }
@@ -549,7 +553,7 @@ function showWhatsAppCopyStatus(text,copied){
   panel.replaceChildren();
   const message=document.createElement('p');
   message.textContent=copied
-    ? 'Mensaje copiado. Si WhatsApp ya está abierto, cambia a esa pestaña, elige el destinatario y pega el mensaje (Ctrl+V o Pegar). Revisa la vista previa antes de enviarlo.'
+    ? 'Mensaje copiado. Si WhatsApp no abre la selección de destinatarios, elige el chat manualmente y pega el mensaje (Ctrl+V o Pegar). Espera a que aparezca la vista previa antes de enviarlo.'
     : 'No se pudo copiar automáticamente. Copia el mensaje de este cuadro y pégalo en el chat de WhatsApp que ya tienes abierto.';
   panel.append(message);
   if(!copied){
@@ -608,10 +612,8 @@ async function share(net){
     return;
   }
   if(net==='whatsapp'){
-    const mobile=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
-    const target=mobile
-      ? 'https://wa.me/?text='+encodeURIComponent(text)
-      : 'https://web.whatsapp.com/send?text='+encodeURIComponent(text);
+    // Sin número preasignado; WhatsApp se encarga de la selección de chat.
+    const target='https://wa.me/?text='+encodeURIComponent(text);
     const copying=copySocialText(text);
     window.open(target,'_blank','noopener');
     copying.then(copied=>showWhatsAppCopyStatus(text,copied));
