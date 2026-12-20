@@ -334,15 +334,15 @@
   },
   "qa": {
     "coverage": "10/10",
-    "round1_list1": "completada",
-    "round1_list2": "completada",
-    "round2_list1": "completada",
-    "round2_list2": "completada",
-    "final_sweep": "ejecutado",
+    "round1_list1": "no completada de forma exhaustivamente verificable",
+    "round1_list2": "no completada de forma exhaustivamente verificable",
+    "round2_list1": "no completada",
+    "round2_list2": "no completada",
+    "final_sweep": "ejecutado como recuperación por fecha, sin certificación de agotamiento",
     "dedup_reference": "RAS - Boletín - 2026-12-18",
     "average_body_chars": 655.5,
     "marker_count": 1,
-    "notes": "Dos rondas documentadas por grupos y barrido final; Phys.org se usó como localizador y se priorizaron publicaciones primarias."
+    "notes": "Se alcanzó 10/10 mediante fuentes autorizadas y autenticación primaria, pero el registro disponible no demuestra el recorrido exhaustivo fuente por fuente de las cuatro rondas. La selección individual permanece validada; no se afirma agotamiento."
   },
   "integrity": {
     "schema": "RAS-EDITION-1.0",
