@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "items": [
     {
       "date": "2026-12-01",
@@ -532,6 +532,36 @@
           "Física",
           "Semiconductores",
           "Estados Unidos"
+        ]
+      },
+      "social_version": 1
+    },
+    {
+      "date": "2026-12-19",
+      "state": "Publicado",
+      "featured_news": 1,
+      "title": "Un interruptor de ADN activa señales reparadoras solo ante una señal molecular",
+      "summary": "Investigadores diseñaron DARS, un interruptor de ADN que mantiene inactivo un activador de receptores celulares hasta reconocer una secuencia específica. Al detectar el microARN-122, biomarcador que aumenta tras daño hepático, el sistema liberó la señal del receptor c-Met y favoreció la reparación del hígado en ratones. También controló FGFR1 y combinó dos entradas lógicas. El trabajo, publicado el 19 de diciembre en Nature Communications, demuestra control en células y en un modelo animal; todavía no es una terapia humana y deberá probar seguridad, distribución y duración.",
+      "categories": [
+        "Medicina y Salud",
+        "Biotecnología",
+        "ADN programable",
+        "Regeneración"
+      ],
+      "slug": "interruptor-adn-activa-senales-reparadoras",
+      "cover": "assets/informes/2026-12-19/portada-dars.svg",
+      "doi": "10.1038/s41467-026-81217-w",
+      "country": "China",
+      "edition": "data/editions/2026-12-19.json",
+      "seo": {
+        "title": "Un interruptor de ADN activa señales reparadoras",
+        "description": "DARS reconoce una secuencia asociada a lesión y activa receptores de reparación en células y ratones.",
+        "keywords": [
+          "DARS",
+          "ADN programable",
+          "c-Met",
+          "regeneración",
+          "China"
         ]
       },
       "social_version": 1
