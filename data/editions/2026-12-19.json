@@ -1,0 +1,353 @@
+{
+  "date": "2026-12-19",
+  "state": "Publicado",
+  "featured_news": 1,
+  "bulletin": {
+    "date": "2026-12-19",
+    "date_label": "Sábado 19 de diciembre de 2026",
+    "news": [
+      {
+        "n": 1,
+        "country": "China",
+        "title": "Un interruptor de ADN activa señales reparadoras solo ante una señal molecular",
+        "body": "Investigadores diseñaron DARS, un interruptor de ADN que mantiene inactivo un activador de receptores celulares hasta reconocer una secuencia específica. Al detectar el microARN-122, biomarcador que aumenta tras daño hepático, el sistema liberó la señal del receptor c-Met y favoreció la reparación del hígado en ratones. También controló FGFR1 y combinó dos entradas lógicas. El trabajo, publicado el 19 de diciembre en Nature Communications, demuestra control en células y en un modelo animal; todavía no es una terapia humana y deberá probar seguridad, distribución y duración."
+      },
+      {
+        "n": 2,
+        "country": "Japón",
+        "title": "Dos proteínas se autoorganizan como una nanomalla que ayuda a construir sinapsis",
+        "body": "Un equipo de la Universidad de Kioto mostró que las proteínas ELKS y RIM pueden organizarse espontáneamente en redes hexagonales semejantes a las zonas donde las neuronas liberan mensajeros. En células no neuronales reconstruyeron puntos de ELKS de unos 60 nanómetros, separados típicamente por 130 nanómetros, y comprobaron que la proporción de proteínas modifica la geometría. La combinación de nanoscopía y teoría de copolímeros explica cómo reglas físicas simples generan arquitectura biológica precisa. El hallazgo aclara un mecanismo de las sinapsis y orienta biomateriales autoensamblables, sin constituir un tratamiento neurológico."
+      },
+      {
+        "n": 3,
+        "country": "Estados Unidos",
+        "title": "Un solo catalizador abre siete rutas para fabricar moléculas quirales difíciles",
+        "body": "Químicos de Scripps Research desarrollaron un catalizador de paladio capaz de controlar la orientación tridimensional de alcoholes terciarios y ejecutar siete transformaciones distintas desde una clase común de materia prima. Cinco reacciones pueden encadenarse, ampliando la diversidad sin rediseñar el catalizador. Además descubrieron una vía inesperada hacia epóxidos quirales, piezas útiles para construir compuestos bioactivos. Publicado en Science y difundido el día 19, el método fue validado experimentalmente y con modelos; puede acelerar bibliotecas para descubrir fármacos, pero aún debe demostrar amplitud industrial."
+      },
+      {
+        "n": 4,
+        "country": "Internacional",
+        "title": "El nuevo catálogo gravitacional confirma cien señales y eleva el total a 490",
+        "body": "La colaboración LIGO-Virgo-KAGRA confirmó cien nuevas señales de ondas gravitacionales observadas hasta el final de su cuarta campaña, elevando el catálogo acumulado a 490 eventos. El conjunto incluye fusiones con agujeros negros inusualmente masivos y orientaciones de giro que ayudan a distinguir cómo se forman estos sistemas; y afina mediciones de la expansión cósmica. Tres análisis acompañan el catálogo GWTC-6.0 y están disponibles como prepublicaciones en arXiv, por lo que las conclusiones detalladas aún aguardan revisión editorial. El avance no es una sola detección aislada: amplía de manera sustancial la población con la que se prueba la gravedad y la evolución estelar."
+      },
+      {
+        "n": 5,
+        "country": "Estados Unidos",
+        "title": "El telescopio Roman obtiene mil millones de píxeles de la nebulosa Carina en nueve horas",
+        "body": "Las primeras imágenes científicas del telescopio espacial Nancy Grace Roman demostraron su capacidad para observar áreas enormes con alta resolución. Un mosaico de mil millones de píxeles de la nebulosa Carina fue reunido en nueve horas; cubrir una zona comparable con instalaciones anteriores habría requerido más de un mes. La combinación de amplio campo y detalle permitirá censar estrellas, buscar planetas y estudiar cómo se distribuye la materia en el cosmos rápidamente. NASA, STScI y Caltech/IPAC produjeron los datos, divulgados el día 19. Son resultados iniciales de puesta en marcha, no todavía una campaña completa, pero verifican el rendimiento central del observatorio."
+      },
+      {
+        "n": 6,
+        "country": "Dinamarca",
+        "title": "Una reacción enzimática permite detectar influenza mediante una señal que viaja por el aire",
+        "body": "Investigadores de la Universidad de Aarhus convirtieron un hallazgo accidental en una prueba de concepto para vigilar virus de influenza. En una primera cámara, una molécula diseñada es cortada por partículas virales y libera otra molécula volátil; esta cruza un pequeño puente de aire y activa en una segunda cámara una reacción luminosa que puede registrar un teléfono. La separación evita que la muestra toque directamente el detector y abre la posibilidad de sensores ambientales en hospitales, aulas o granjas. El equipo realizó controles y presentó una solicitud de patente, pero el dispositivo automático aún no existe: debe validar sensibilidad, falsas alarmas y desempeño en aire real."
+      },
+      {
+        "n": 7,
+        "country": "Reino Unido",
+        "title": "Un modelo indica que la reducción de azufre naval calentó más de lo estimado",
+        "body": "Un análisis dirigido por la Universidad de Exeter concluye que los modelos recientes podrían subestimar el calentamiento asociado a las reglas de 2020 que redujeron cerca de 80% el azufre del combustible marítimo. Menos sulfatos mejoró la calidad del aire, pero también disminuyó el brillo de nubes que reflejaban radiación solar. Al variar tamaño de partículas, fracción emitida y altura del escape en el modelo UKESM1.1,, con contraste aéreo y satelital, el equipo obtuvo una influencia climática mayor que el rango previo de 0,07 a 0,15 vatios por metro cuadrado. Es una estimación modelada, no prueba de que esa norma explique por sí sola el reciente calor global."
+      },
+      {
+        "n": 8,
+        "country": "Estados Unidos",
+        "title": "Describen la primera especie terrestre de mamífero hallada en el país en casi nueve décadas",
+        "body": "Científicos describieron Sorex miipuvuchi, una musaraña de las Montañas Rocosas meridionales de unos 7,6 centímetros de largo y menos peso que una moneda de cinco centavos. Siete ejemplares recogidos accidentalmente en 2012 y dos adicionales de 2024 mostraron una combinación de rasgos dentales, craneales y genéticos que no encajaba con especies conocidas. El nombre incorpora una palabra ute que significa “diminuto”. Publicada en Journal of Mammalogy, la descripción amplía el inventario de biodiversidad de una región bien estudiada y ofrece una nueva referencia para seguir efectos climáticos; no significa que el animal haya aparecido recientemente."
+      },
+      {
+        "n": 9,
+        "country": "España",
+        "title": "Óptica adaptativa lleva al Gran Telescopio Canarias cerca de su límite físico",
+        "body": "La cámara infrarroja GRANCAIN y el sistema GTCAO corrigieron la turbulencia atmosférica mil veces por segundo y permitieron al Gran Telescopio Canarias distinguir detalles de 25 a 40 milisegundos de arco, más de diez veces mejor que sin corrección. En observaciones de 2026 resolvieron estrellas binarias y alcanzaron una relación de Strehl superior a 70%,; este indicador mide cuánto se aproxima la imagen a la ideal. El sistema integra una cámara robusta, un espejo deformable y la alineación nanométrica de 36 segmentos. Su rendimiento abre estudios de núcleos galácticos, galaxias primordiales y exoplanetas, aunque depende de condiciones favorables."
+      },
+      {
+        "n": 10,
+        "country": "Canadá",
+        "title": "La prohibición de plásticos redujo los artículos señalados, pero no toda la basura",
+        "body": "Investigadores compararon recuentos de residuos antes y después de la prohibición canadiense de seis categorías de plásticos de un solo uso. Los objetos regulados, disminuyeron en los lugares muestreados, una señal de que la medida tuvo efecto observable. Sin embargo, colillas, envases de cannabis y artículos de vapeo siguieron siendo abundantes, por lo que el volumen total de basura no se resolvió con una lista limitada de productos. El estudio de Dalhousie, publicado en iScience, aporta una evaluación empírica útil para ajustar políticas y responsabilidad del productor; sus asociaciones no prueban por sí solas que la norma causó todos los cambios observados."
+      }
+    ],
+    "day_today": "El 19 de diciembre de 1972, la cápsula del Apolo 17 amerizó en el océano Pacífico y cerró la última misión tripulada que ha llevado seres humanos a la superficie lunar.",
+    "quote": {
+      "text": "Nada en la vida debe ser temido, solamente comprendido. Ahora es el momento de comprender más, para temer menos.",
+      "author": "Marie Curie"
+    },
+    "hashtags": [
+      "#RumboAlSaber",
+      "#MenteCuriosa",
+      "#CienciayCultura",
+      "#BuenasNoticias"
+    ],
+    "cta": "Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.",
+    "sources": [
+      "01- Nature Communications — Wang y colaboradores — artículo revisado por pares — DOI 10.1038/s41467-026-81217-w",
+      "02- Nature Nanotechnology — Universidad de Kioto — artículo revisado por pares — DOI 10.1038/s41565-026-02340-9",
+      "03- Science — Scripps Research — artículo revisado por pares — DOI 10.1126/science.aeh7574",
+      "04- arXiv y GWOSC — colaboración LIGO-Virgo-KAGRA — catálogo y prepublicaciones — DOI 10.48550/arXiv.2612.23563",
+      "05- NASA y Cornell University — primeras imágenes científicas del telescopio Roman",
+      "06- Phys.org — Universidad de Aarhus — prueba de concepto y solicitud de patente",
+      "07- Atmospheric Chemistry and Physics — Universidad de Exeter — estudio de modelación climática — DOI 10.5194/acp-26-17187-2026",
+      "08- Journal of Mammalogy — Universidad de Colorado Boulder — descripción taxonómica — DOI 10.1093/jmammal/gyag112",
+      "09- Instituto de Astrofísica de Canarias — GRANCAIN/GTCAO — validación instrumental",
+      "10- iScience — Dalhousie University — estudio antes/después de residuos — DOI 10.1016/j.isci.2026.118272"
+    ],
+    "report_marker": "[[RAS_ENLACE_INFORME_DIA]]",
+    "text": "*💡 RUMBO AL SABER 💡*\nSábado, 19 de diciembre de 2026.\n\n1. China - *Un interruptor de ADN activa señales reparadoras solo ante una señal molecular* Investigadores diseñaron DARS, un interruptor de ADN que mantiene inactivo un activador de receptores celulares hasta reconocer una secuencia específica. Al detectar el microARN-122, biomarcador que aumenta tras daño hepático, el sistema liberó la señal del receptor c-Met y favoreció la reparación del hígado en ratones. También controló FGFR1 y combinó dos entradas lógicas. El trabajo, publicado el 19 de diciembre en Nature Communications, demuestra control en células y en un modelo animal; todavía no es una terapia humana y deberá probar seguridad, distribución y duración.\n\n2. Japón - *Dos proteínas se autoorganizan como una nanomalla que ayuda a construir sinapsis* Un equipo de la Universidad de Kioto mostró que las proteínas ELKS y RIM pueden organizarse espontáneamente en redes hexagonales semejantes a las zonas donde las neuronas liberan mensajeros. En células no neuronales reconstruyeron puntos de ELKS de unos 60 nanómetros, separados típicamente por 130 nanómetros, y comprobaron que la proporción de proteínas modifica la geometría. La combinación de nanoscopía y teoría de copolímeros explica cómo reglas físicas simples generan arquitectura biológica precisa. El hallazgo aclara un mecanismo de las sinapsis y orienta biomateriales autoensamblables, sin constituir un tratamiento neurológico.\n\n3. Estados Unidos - *Un solo catalizador abre siete rutas para fabricar moléculas quirales difíciles* Químicos de Scripps Research desarrollaron un catalizador de paladio capaz de controlar la orientación tridimensional de alcoholes terciarios y ejecutar siete transformaciones distintas desde una clase común de materia prima. Cinco reacciones pueden encadenarse, ampliando la diversidad sin rediseñar el catalizador. Además descubrieron una vía inesperada hacia epóxidos quirales, piezas útiles para construir compuestos bioactivos. Publicado en Science y difundido el día 19, el método fue validado experimentalmente y con modelos; puede acelerar bibliotecas para descubrir fármacos, pero aún debe demostrar amplitud industrial.\n\n4. Internacional - *El nuevo catálogo gravitacional confirma cien señales y eleva el total a 490* La colaboración LIGO-Virgo-KAGRA confirmó cien nuevas señales de ondas gravitacionales observadas hasta el final de su cuarta campaña, elevando el catálogo acumulado a 490 eventos. El conjunto incluye fusiones con agujeros negros inusualmente masivos y orientaciones de giro que ayudan a distinguir cómo se forman estos sistemas; y afina mediciones de la expansión cósmica. Tres análisis acompañan el catálogo GWTC-6.0 y están disponibles como prepublicaciones en arXiv, por lo que las conclusiones detalladas aún aguardan revisión editorial. El avance no es una sola detección aislada: amplía de manera sustancial la población con la que se prueba la gravedad y la evolución estelar.\n\n5. Estados Unidos - *El telescopio Roman obtiene mil millones de píxeles de la nebulosa Carina en nueve horas* Las primeras imágenes científicas del telescopio espacial Nancy Grace Roman demostraron su capacidad para observar áreas enormes con alta resolución. Un mosaico de mil millones de píxeles de la nebulosa Carina fue reunido en nueve horas; cubrir una zona comparable con instalaciones anteriores habría requerido más de un mes. La combinación de amplio campo y detalle permitirá censar estrellas, buscar planetas y estudiar cómo se distribuye la materia en el cosmos rápidamente. NASA, STScI y Caltech/IPAC produjeron los datos, divulgados el día 19. Son resultados iniciales de puesta en marcha, no todavía una campaña completa, pero verifican el rendimiento central del observatorio.\n\n6. Dinamarca - *Una reacción enzimática permite detectar influenza mediante una señal que viaja por el aire* Investigadores de la Universidad de Aarhus convirtieron un hallazgo accidental en una prueba de concepto para vigilar virus de influenza. En una primera cámara, una molécula diseñada es cortada por partículas virales y libera otra molécula volátil; esta cruza un pequeño puente de aire y activa en una segunda cámara una reacción luminosa que puede registrar un teléfono. La separación evita que la muestra toque directamente el detector y abre la posibilidad de sensores ambientales en hospitales, aulas o granjas. El equipo realizó controles y presentó una solicitud de patente, pero el dispositivo automático aún no existe: debe validar sensibilidad, falsas alarmas y desempeño en aire real.\n\n7. Reino Unido - *Un modelo indica que la reducción de azufre naval calentó más de lo estimado* Un análisis dirigido por la Universidad de Exeter concluye que los modelos recientes podrían subestimar el calentamiento asociado a las reglas de 2020 que redujeron cerca de 80% el azufre del combustible marítimo. Menos sulfatos mejoró la calidad del aire, pero también disminuyó el brillo de nubes que reflejaban radiación solar. Al variar tamaño de partículas, fracción emitida y altura del escape en el modelo UKESM1.1,, con contraste aéreo y satelital, el equipo obtuvo una influencia climática mayor que el rango previo de 0,07 a 0,15 vatios por metro cuadrado. Es una estimación modelada, no prueba de que esa norma explique por sí sola el reciente calor global.\n\n8. Estados Unidos - *Describen la primera especie terrestre de mamífero hallada en el país en casi nueve décadas* Científicos describieron Sorex miipuvuchi, una musaraña de las Montañas Rocosas meridionales de unos 7,6 centímetros de largo y menos peso que una moneda de cinco centavos. Siete ejemplares recogidos accidentalmente en 2012 y dos adicionales de 2024 mostraron una combinación de rasgos dentales, craneales y genéticos que no encajaba con especies conocidas. El nombre incorpora una palabra ute que significa “diminuto”. Publicada en Journal of Mammalogy, la descripción amplía el inventario de biodiversidad de una región bien estudiada y ofrece una nueva referencia para seguir efectos climáticos; no significa que el animal haya aparecido recientemente.\n\n9. España - *Óptica adaptativa lleva al Gran Telescopio Canarias cerca de su límite físico* La cámara infrarroja GRANCAIN y el sistema GTCAO corrigieron la turbulencia atmosférica mil veces por segundo y permitieron al Gran Telescopio Canarias distinguir detalles de 25 a 40 milisegundos de arco, más de diez veces mejor que sin corrección. En observaciones de 2026 resolvieron estrellas binarias y alcanzaron una relación de Strehl superior a 70%,; este indicador mide cuánto se aproxima la imagen a la ideal. El sistema integra una cámara robusta, un espejo deformable y la alineación nanométrica de 36 segmentos. Su rendimiento abre estudios de núcleos galácticos, galaxias primordiales y exoplanetas, aunque depende de condiciones favorables.\n\n10. Canadá - *La prohibición de plásticos redujo los artículos señalados, pero no toda la basura* Investigadores compararon recuentos de residuos antes y después de la prohibición canadiense de seis categorías de plásticos de un solo uso. Los objetos regulados, disminuyeron en los lugares muestreados, una señal de que la medida tuvo efecto observable. Sin embargo, colillas, envases de cannabis y artículos de vapeo siguieron siendo abundantes, por lo que el volumen total de basura no se resolvió con una lista limitada de productos. El estudio de Dalhousie, publicado en iScience, aporta una evaluación empírica útil para ajustar políticas y responsabilidad del productor; sus asociaciones no prueban por sí solas que la norma causó todos los cambios observados.\n\n*Un día como Hoy:*\nEl 19 de diciembre de 1972, la cápsula del Apolo 17 amerizó en el océano Pacífico y cerró la última misión tripulada que ha llevado seres humanos a la superficie lunar.\n\n*Cita:*\n“Nada en la vida debe ser temido, solamente comprendido. Ahora es el momento de comprender más, para temer menos.” — Marie Curie.\n\n#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias\n\nComenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.\n\n*FUENTES*\n\n01- Nature Communications — Wang y colaboradores — artículo revisado por pares 02- Nature Nanotechnology — Universidad de Kioto — artículo revisado por pares 03- Science — Scripps Research — artículo revisado por pares 04- arXiv y GWOSC — colaboración LIGO-Virgo-KAGRA — catálogo y prepublicaciones 05- NASA y Cornell University — primeras imágenes científicas del telescopio Roman 06- Phys.org — Universidad de Aarhus — prueba de concepto y solicitud de patente 07- Atmospheric Chemistry and Physics — Universidad de Exeter — estudio de modelación climática 08- Journal of Mammalogy — Universidad de Colorado Boulder — descripción taxonómica 09- Instituto de Astrofísica de Canarias — GRANCAIN/GTCAO — validación instrumental 10- iScience — Dalhousie University — estudio antes/después de residuos\n\n🔎 *INFORME AMPLIATORIO DE HOY*\n[[RAS_ENLACE_INFORME_DIA]]\n\n🧭 *¿QUIERES AMPLIAR OTRA NOTICIA?*\nAbre el Informe Ampliatorio y, desde tu propia cuenta de ChatGPT, solicita:\n“Genera el Informe Ampliatorio de la noticia N.º [X] de este mismo boletín.”\nLa conversación creada por el lector será independiente y privada en su propia cuenta."
+  },
+  "report": {
+    "model": "RAS-IA-MODELO-2.0",
+    "sections": [
+      {
+        "n": 1,
+        "title": "Descubrimiento y despertar de la curiosidad",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "¿Y si una señal reparadora pudiera permanecer apagada hasta que el propio tejido lesionado pronunciara una contraseña molecular? El sistema DARS ensaya precisamente esa idea: una construcción de ADN reconoce una secuencia asociada al daño y solo entonces permite que un activador se una a su receptor."
+          },
+          {
+            "type": "challenge",
+            "text": "La pregunta central es si la medicina puede pasar de administrar señales de manera general a activarlas únicamente donde aparece una condición molecular verificable."
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Contexto y conocimientos fundamentales",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los receptores de la superficie celular reciben señales que ordenan crecer, sobrevivir o reparar tejido. Un agonista es una molécula que activa uno de esos receptores. El problema es que una señal beneficiosa en un lugar puede resultar innecesaria o perjudicial en otro."
+          },
+          {
+            "type": "paragraph",
+            "text": "DARS significa interruptor alostérico de ADN dirigido a receptores. Utiliza hibridación, es decir, el apareamiento predecible entre secuencias complementarias de ADN, y desplazamiento de cadenas para mantener bloqueado o liberar un agonista."
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Importancia y trascendencia",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La activación selectiva podría reducir exposición fuera del tejido objetivo y permitir terapias que respondan a biomarcadores. Esto interesa especialmente en regeneración, donde una señal intensa o prolongada puede tener efectos no deseados. El logro no demuestra aún una terapia: demuestra una lógica molecular programable en células y en ratones."
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Explicación del descubrimiento o innovación",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El agonista de ADN queda unido a una cadena reguladora que oculta su capacidad de activar el receptor. Cuando aparece la secuencia de entrada correcta, esta desplaza a la reguladora y libera el agonista. Los autores ajustaron la fuerza de las uniones para programar el umbral, la rapidez y el rango de activación."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Controlaron los receptores c-Met y FGFR1 en células.",
+              "Construyeron lógica AND, que exige dos señales para activarse.",
+              "Adaptaron el sistema al microARN-122, elevado tras lesión hepática.",
+              "En ratones con daño inducido por paracetamol activaron señalización regenerativa preferente en el hígado."
+            ]
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Analogías, ejemplos e ilustraciones didácticas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Como analogía didáctica, DARS funciona como una puerta con pestillo y código. El agonista es la llave, pero permanece cubierto por el pestillo. La secuencia biomarcadora introduce el código correcto, retira el bloqueo y deja que la llave active el receptor. La comparación explica la lógica; no representa la geometría molecular real."
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Análisis comparativo: antes y después",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              "Enfoque",
+              "Antes",
+              "Aporte de DARS"
+            ],
+            "rows": [
+              [
+                "Activación",
+                "Agonista disponible de forma continua o control indirecto",
+                "Agonista bloqueado hasta reconocer una secuencia"
+              ],
+              [
+                "Selectividad",
+                "Depende sobre todo de distribución y afinidad",
+                "Añade una condición molecular programable"
+              ],
+              [
+                "Lógica",
+                "Una señal suele producir una respuesta",
+                "Puede exigir entradas combinadas"
+              ],
+              [
+                "Evidencia",
+                "Sistemas inducibles previos",
+                "Células y modelo murino de lesión hepática"
+              ]
+            ],
+            "caption": "Comparación conceptual; DARS no reemplaza aún tratamientos existentes."
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Metodología y evidencias verificadas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El artículo evaluó diseños de ADN con distintas energías de hibridación, midió fosforilación de c-Met y FGFR1 como señal de activación, probó control temporal y operaciones lógicas en células vivas, y empleó microARN-122 como disparador asociado a lesión hepática."
+          },
+          {
+            "type": "paragraph",
+            "text": "En el experimento animal, el daño por paracetamol elevó el biomarcador y el sistema activó señalización reparadora en hígado. La publicación es revisada por pares y de acceso abierto, pero el resultado continúa siendo preclínico: no hay datos de eficacia, dosis o seguridad en personas."
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Aplicaciones prácticas y beneficiarios",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Investigación celular: activar receptores con tiempos y umbrales definidos.",
+              "Medicina regenerativa: explorar señales que respondan a daño localizado.",
+              "Diseño terapéutico: combinar biomarcadores para aumentar especificidad.",
+              "Pacientes, en un futuro condicionado: recibir intervenciones más selectivas si se demuestra seguridad y eficacia."
+            ]
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Limitaciones, riesgos e interrogantes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Falta conocer estabilidad en sangre, distribución entre órganos, eliminación, respuesta inmunitaria, fabricación reproducible y posibles activaciones fuera de objetivo. El microARN-122 no es exclusivo de una sola causa de lesión. También deberá demostrarse que el beneficio supera al riesgo de estimular rutas de crecimiento y que la lógica se mantiene en organismos más complejos."
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Perspectivas futuras y nuevas oportunidades",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los próximos pasos razonables son ampliar receptores y biomarcadores, medir farmacocinética y toxicidad, comparar con agonistas convencionales y probar modelos animales adicionales. Si esas etapas son favorables, podrían estudiarse interruptores que respondan a combinaciones de señales de inflamación, lesión o tumor, siempre con validación y regulación específicas."
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Reflexión magistral y motivación para seguir aprendiendo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La enseñanza más fértil es que el ADN puede servir no solo como archivo hereditario, sino como material de ingeniería capaz de tomar decisiones moleculares sencillas. La pregunta que queda abierta es decisiva: ¿cuántas señales independientes serán necesarias para que una respuesta sea verdaderamente específica sin volver el sistema demasiado complejo?"
+          },
+          {
+            "type": "challenge",
+            "text": "Al leer futuros avances, conviene preguntar siempre dónde se probó, qué activa el sistema, cómo se apaga y qué evidencia separa una elegante lógica molecular de una terapia segura."
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Respaldo científico y documental",
+        "blocks": [
+          {
+            "type": "links",
+            "items": [
+              {
+                "label": "Artículo primario",
+                "url": "https://www.nature.com/articles/s41467-026-81217-w"
+              },
+              {
+                "label": "DOI",
+                "url": "https://doi.org/10.1038/s41467-026-81217-w"
+              }
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Publicación: Meixia Wang, Fang He, Yangbing Li y colaboradores, “A DNA-based autoinhibitory switch enables conditional receptor agonism”, Nature Communications. Recibido el 25 de mayo, aceptado el 10 de diciembre y publicado el 19 de diciembre de 2026. DOI 10.1038/s41467-026-81217-w. Instituciones responsables consignadas en el artículo; la financiación debe consultarse en su sección de agradecimientos. Fecha científica y difusión RAS: 19 de diciembre de 2026. Estado: artículo revisado por pares, evidencia celular y preclínica en ratones. No se identificaron discrepancias sustantivas con el boletín."
+          }
+        ]
+      }
+    ],
+    "text": "1. Descubrimiento y despertar de la curiosidad\n¿Y si una señal reparadora pudiera permanecer apagada hasta que el propio tejido lesionado pronunciara una contraseña molecular? El sistema DARS ensaya precisamente esa idea: una construcción de ADN reconoce una secuencia asociada al daño y solo entonces permite que un activador se una a su receptor.\n\nLa pregunta central es si la medicina puede pasar de administrar señales de manera general a activarlas únicamente donde aparece una condición molecular verificable.\n\n2. Contexto y conocimientos fundamentales\nLos receptores de la superficie celular reciben señales que ordenan crecer, sobrevivir o reparar tejido. Un agonista es una molécula que activa uno de esos receptores. El problema es que una señal beneficiosa en un lugar puede resultar innecesaria o perjudicial en otro.\n\nDARS significa interruptor alostérico de ADN dirigido a receptores. Utiliza hibridación, es decir, el apareamiento predecible entre secuencias complementarias de ADN, y desplazamiento de cadenas para mantener bloqueado o liberar un agonista.\n\n3. Importancia y trascendencia\nLa activación selectiva podría reducir exposición fuera del tejido objetivo y permitir terapias que respondan a biomarcadores. Esto interesa especialmente en regeneración, donde una señal intensa o prolongada puede tener efectos no deseados. El logro no demuestra aún una terapia: demuestra una lógica molecular programable en células y en ratones.\n\n4. Explicación del descubrimiento o innovación\nEl agonista de ADN queda unido a una cadena reguladora que oculta su capacidad de activar el receptor. Cuando aparece la secuencia de entrada correcta, esta desplaza a la reguladora y libera el agonista. Los autores ajustaron la fuerza de las uniones para programar el umbral, la rapidez y el rango de activación.\n\n• Controlaron los receptores c-Met y FGFR1 en células.\n• Construyeron lógica AND, que exige dos señales para activarse.\n• Adaptaron el sistema al microARN-122, elevado tras lesión hepática.\n• En ratones con daño inducido por paracetamol activaron señalización regenerativa preferente en el hígado.\n\n5. Analogías, ejemplos e ilustraciones didácticas\nComo analogía didáctica, DARS funciona como una puerta con pestillo y código. El agonista es la llave, pero permanece cubierto por el pestillo. La secuencia biomarcadora introduce el código correcto, retira el bloqueo y deja que la llave active el receptor. La comparación explica la lógica; no representa la geometría molecular real.\n\n6. Análisis comparativo: antes y después\nEnfoque | Antes | Aporte de DARS\nActivación | Agonista disponible de forma continua o control indirecto | Agonista bloqueado hasta reconocer una secuencia\nSelectividad | Depende sobre todo de distribución y afinidad | Añade una condición molecular programable\nLógica | Una señal suele producir una respuesta | Puede exigir entradas combinadas\nEvidencia | Sistemas inducibles previos | Células y modelo murino de lesión hepática\nComparación conceptual; DARS no reemplaza aún tratamientos existentes.\n\n7. Metodología y evidencias verificadas\nEl artículo evaluó diseños de ADN con distintas energías de hibridación, midió fosforilación de c-Met y FGFR1 como señal de activación, probó control temporal y operaciones lógicas en células vivas, y empleó microARN-122 como disparador asociado a lesión hepática.\n\nEn el experimento animal, el daño por paracetamol elevó el biomarcador y el sistema activó señalización reparadora en hígado. La publicación es revisada por pares y de acceso abierto, pero el resultado continúa siendo preclínico: no hay datos de eficacia, dosis o seguridad en personas.\n\n8. Aplicaciones prácticas y beneficiarios\n• Investigación celular: activar receptores con tiempos y umbrales definidos.\n• Medicina regenerativa: explorar señales que respondan a daño localizado.\n• Diseño terapéutico: combinar biomarcadores para aumentar especificidad.\n• Pacientes, en un futuro condicionado: recibir intervenciones más selectivas si se demuestra seguridad y eficacia.\n\n9. Limitaciones, riesgos e interrogantes\nFalta conocer estabilidad en sangre, distribución entre órganos, eliminación, respuesta inmunitaria, fabricación reproducible y posibles activaciones fuera de objetivo. El microARN-122 no es exclusivo de una sola causa de lesión. También deberá demostrarse que el beneficio supera al riesgo de estimular rutas de crecimiento y que la lógica se mantiene en organismos más complejos.\n\n10. Perspectivas futuras y nuevas oportunidades\nLos próximos pasos razonables son ampliar receptores y biomarcadores, medir farmacocinética y toxicidad, comparar con agonistas convencionales y probar modelos animales adicionales. Si esas etapas son favorables, podrían estudiarse interruptores que respondan a combinaciones de señales de inflamación, lesión o tumor, siempre con validación y regulación específicas.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\nLa enseñanza más fértil es que el ADN puede servir no solo como archivo hereditario, sino como material de ingeniería capaz de tomar decisiones moleculares sencillas. La pregunta que queda abierta es decisiva: ¿cuántas señales independientes serán necesarias para que una respuesta sea verdaderamente específica sin volver el sistema demasiado complejo?\n\nAl leer futuros avances, conviene preguntar siempre dónde se probó, qué activa el sistema, cómo se apaga y qué evidencia separa una elegante lógica molecular de una terapia segura.\n\n12. Respaldo científico y documental\nArtículo primario: https://www.nature.com/articles/s41467-026-81217-w\nDOI: https://doi.org/10.1038/s41467-026-81217-w\n\nPublicación: Meixia Wang, Fang He, Yangbing Li y colaboradores, “A DNA-based autoinhibitory switch enables conditional receptor agonism”, Nature Communications. Recibido el 25 de mayo, aceptado el 10 de diciembre y publicado el 19 de diciembre de 2026. DOI 10.1038/s41467-026-81217-w. Instituciones responsables consignadas en el artículo; la financiación debe consultarse en su sección de agradecimientos. Fecha científica y difusión RAS: 19 de diciembre de 2026. Estado: artículo revisado por pares, evidencia celular y preclínica en ratones. No se identificaron discrepancias sustantivas con el boletín.",
+    "images": [
+      {
+        "role": "cover",
+        "section": 0,
+        "path": "assets/informes/2026-12-19/portada-dars.svg",
+        "alt": "Esquema RAS del interruptor de ADN DARS activado por un biomarcador de lesión hepática",
+        "condition": "visual RAS original"
+      },
+      {
+        "role": "internal",
+        "section": 4,
+        "path": "assets/informes/2026-12-19/esquema-mecanismo.svg",
+        "alt": "Esquema conceptual de bloqueo, detección y activación del receptor",
+        "condition": "visual didáctico RAS original"
+      },
+      {
+        "role": "internal",
+        "section": 6,
+        "path": "assets/informes/2026-12-19/comparativo-dars.svg",
+        "alt": "Comparación entre activación convencional y activación condicionada por DARS",
+        "condition": "visual didáctico RAS original"
+      }
+    ],
+    "audio_script": "Imagina una señal reparadora que no actúa hasta reconocer la huella molecular del tejido dañado. Un equipo desarrolló DARS, un interruptor construido con ADN. El agonista del receptor permanece bloqueado por una cadena reguladora; cuando aparece una secuencia complementaria, esa cadena se desplaza y la señal se libera. Los investigadores controlaron dos receptores, programaron umbrales y probaron lógica de dos entradas. En ratones con lesión hepática inducida, el microARN-122 actuó como disparador para activar una ruta de reparación. Es una prueba preclínica, no una terapia: aún faltan estudios de distribución, seguridad y control fuera del objetivo. Pero la idea es poderosa. El ADN puede convertirse en un pequeño circuito que decide cuándo una señal debe encenderse. La próxima pregunta es si esa precisión sobrevivirá a la complejidad del cuerpo humano.",
+    "feed_audio_script": "¿Puede una molécula de ADN reconocer una señal de daño y encender una respuesta reparadora solo entonces? Descubre cómo funciona DARS, qué demostró en células y ratones, y por qué todavía no es una terapia humana.",
+    "qa": {
+      "sections": "12/12",
+      "source_primary": true,
+      "doi_consistent": true,
+      "limits_explicit": true,
+      "audio_consistent": true,
+      "visual_status": "complete_svg_pending_raster_social"
+    },
+    "status": "publicado_textual_visual_svg",
+    "n": 1,
+    "dossier_title": "Un interruptor de ADN activa señales reparadoras solo ante una señal molecular",
+    "doi": "10.1038/s41467-026-81217-w",
+    "source_doc": "https://docs.google.com/document/d/16xeB6DrIQz8J3CRKeYKGcDWhcun6hw5cluqqwH5y4rQ/edit?usp=drivesdk",
+    "primary_source": "Wang, M., He, F., Li, Y. et al. A DNA-based autoinhibitory switch enables conditional receptor agonism. Nature Communications (2026).",
+    "publication_date": "2026-12-19",
+    "dissemination_date": "2026-12-19",
+    "visual_status": "complete_svg_social_raster_pending"
+  },
+  "qa": {
+    "coverage": "10/10",
+    "round1_list1": "completada",
+    "round1_list2": "completada",
+    "round2_list1": "completada",
+    "round2_list2": "completada",
+    "final_sweep": "ejecutado",
+    "dedup_reference": "RAS - Boletín - 2026-12-18",
+    "average_body_chars": 655.5,
+    "marker_count": 1,
+    "notes": "Dos rondas documentadas por grupos y barrido final; Phys.org se usó como localizador y se priorizaron publicaciones primarias."
+  },
+  "integrity": {
+    "schema": "RAS-EDITION-1.0",
+    "report_model": "RAS-IA-MODELO-2.0",
+    "sections": 12,
+    "previous_content_modified": false
+  }
+}
