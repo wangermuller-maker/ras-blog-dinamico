@@ -293,7 +293,7 @@
       {
         "role": "cover",
         "section": 0,
-        "path": "assets/informes/2026-12-19/portada-dars.svg",
+        "path": "assets/informes/2026-12-19/portada-dars-social.png",
         "alt": "Esquema RAS del interruptor de ADN DARS activado por un biomarcador de lesión hepática",
         "condition": "visual RAS original"
       },
@@ -320,9 +320,9 @@
       "doi_consistent": true,
       "limits_explicit": true,
       "audio_consistent": true,
-      "visual_status": "complete_svg_pending_raster_social"
+      "visual_status": "complete"
     },
-    "status": "publicado_textual_visual_svg",
+    "status": "editorialmente_cerrado",
     "n": 1,
     "dossier_title": "Un interruptor de ADN activa señales reparadoras solo ante una señal molecular",
     "doi": "10.1038/s41467-026-81217-w",
@@ -330,7 +330,7 @@
     "primary_source": "Wang, M., He, F., Li, Y. et al. A DNA-based autoinhibitory switch enables conditional receptor agonism. Nature Communications (2026).",
     "publication_date": "2026-12-19",
     "dissemination_date": "2026-12-19",
-    "visual_status": "complete_svg_social_raster_pending"
+    "visual_status": "complete"
   },
   "qa": {
     "coverage": "10/10",
@@ -349,5 +349,14 @@
     "report_model": "RAS-IA-MODELO-2.0",
     "sections": 12,
     "previous_content_modified": false
+  },
+  "social": {
+    "url": "share/2026-12-19/",
+    "image": "assets/informes/2026-12-19/portada-dars-social.png",
+    "width": 1200,
+    "height": 630,
+    "type": "image/png",
+    "social_version": 2,
+    "return_to": "#article=2026-12-19"
   }
 }
