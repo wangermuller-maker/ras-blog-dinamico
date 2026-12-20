@@ -549,7 +549,7 @@
         "Regeneración"
       ],
       "slug": "interruptor-adn-activa-senales-reparadoras",
-      "cover": "assets/informes/2026-12-19/portada-dars.svg",
+      "cover": "assets/informes/2026-12-19/portada-dars-social.png",
       "doi": "10.1038/s41467-026-81217-w",
       "country": "China",
       "edition": "data/editions/2026-12-19.json",
@@ -564,7 +564,7 @@
           "China"
         ]
       },
-      "social_version": 1
+      "social_version": 2
     }
   ]
 }
