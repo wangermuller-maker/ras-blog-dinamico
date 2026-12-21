@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "items": [
     {
       "date": "2026-12-01",
@@ -565,6 +565,36 @@
         ]
       },
       "social_version": 2
+    },
+    {
+      "date": "2026-12-20",
+      "state": "Publicado con difusión WhatsApp pendiente de enlace diario",
+      "featured_news": 1,
+      "title": "Capturan los pasos fugaces con que el calor empieza a desarmar los PFAS",
+      "summary": "Investigadores capturaron intermediarios fugaces durante la degradación térmica de PFAS mediante espectrometría de masas, marcaje isotópico y trampas químicas. El mapa experimental puede orientar tratamientos más controlables, pero no demuestra destrucción completa: todavía falta cerrar el balance del flúor y evaluar subproductos.",
+      "categories": [
+        "Medioambiente",
+        "Química",
+        "Contaminación",
+        "PFAS"
+      ],
+      "slug": "pasos-fugaces-degradacion-termica-pfas",
+      "cover": "assets/informes/2026-12-20/portada-pfas-social.png",
+      "doi": "10.1038/s41467-026-80229-w",
+      "country": "Estados Unidos",
+      "edition": "data/editions/2026-12-20.json",
+      "seo": {
+        "title": "Cómo empiezan a degradarse los PFAS bajo calor",
+        "description": "Intermediarios fugaces revelan pasos de la degradación térmica de PFAS y los límites que aún impiden hablar de destrucción completa.",
+        "keywords": [
+          "PFAS",
+          "contaminación",
+          "química ambiental",
+          "espectrometría",
+          "Estados Unidos"
+        ]
+      },
+      "social_version": 1
     }
   ]
 }
