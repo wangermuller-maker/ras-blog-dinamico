@@ -595,6 +595,36 @@
         ]
       },
       "social_version": 1
+    },
+    {
+      "date": "2026-12-21",
+      "state": "Publicado con difusión WhatsApp pendiente de enlace diario",
+      "featured_news": 1,
+      "title": "Una memoria cuántica conserva fotones durante decenas de segundos",
+      "summary": "Un cristal de europio conservó cúbits fotónicos con una vida característica de 27,6 segundos; a 5,6 segundos mantuvo 88,0 % de fidelidad, por encima del límite clásico, y aún produjo señal a nivel de un fotón tras 42 segundos. Es un avance de laboratorio para repetidores cuánticos, no una red global terminada.",
+      "categories": [
+        "Computación cuántica",
+        "Física",
+        "Fotónica",
+        "Comunicaciones"
+      ],
+      "slug": "memoria-cuantica-fotones-decenas-segundos",
+      "cover": "assets/informes/2026-12-21/portada-memoria-cuantica-social.png",
+      "doi": "10.1038/s41467-026-80188-2",
+      "country": "China",
+      "edition": "data/editions/2026-12-21.json",
+      "seo": {
+        "title": "Una memoria cuántica conserva fotones durante decenas de segundos",
+        "description": "Un cristal de europio guarda cúbits fotónicos durante decenas de segundos y supera el límite clásico de fidelidad.",
+        "keywords": [
+          "memoria cuántica",
+          "fotones",
+          "europio",
+          "repetidores cuánticos",
+          "China"
+        ]
+      },
+      "social_version": 1
     }
   ]
 }
