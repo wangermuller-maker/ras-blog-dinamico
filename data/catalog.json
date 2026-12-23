@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "items": [
     {
       "date": "2026-12-01",
@@ -622,6 +622,36 @@
           "europio",
           "repetidores cuánticos",
           "China"
+        ]
+      },
+      "social_version": 1
+    },
+    {
+      "date": "2026-12-22",
+      "state": "Publicado con difusión WhatsApp pendiente de enlace diario",
+      "featured_news": 1,
+      "title": "Desviar vuelos alrededor de estelas cálidas reduce 70 % su impacto modelado",
+      "summary": "Un ensayo operacional en 25 vuelos comerciales evaluó pequeños desvíos para evitar regiones con estelas de calentamiento. El modelo estimó 70 ± 8 % menos forzamiento, con 2,8 % más combustible y 1,7 minutos adicionales. La maniobra fue real; el beneficio climático fue modelado y aún requiere validación a escala de flota.",
+      "categories": [
+        "Cambio climático",
+        "Aviación",
+        "Atmósfera",
+        "Innovación"
+      ],
+      "slug": "desviar-vuelos-estelas-calidas-impacto-modelado",
+      "cover": "assets/informes/2026-12-22/portada-estelas-social.png",
+      "doi": "10.1038/s41467-026-80170-y",
+      "country": "Alemania, Reino Unido y Francia",
+      "edition": "data/editions/2026-12-22.json",
+      "seo": {
+        "title": "Desviar vuelos alrededor de estelas cálidas reduce 70 % su impacto modelado",
+        "description": "Un ensayo en 25 vuelos muestra que pequeños desvíos pueden reducir 70 % el efecto climático modelado de estelas cálidas.",
+        "keywords": [
+          "estelas de condensación",
+          "aviación",
+          "clima",
+          "contrail avoidance",
+          "DLR"
         ]
       },
       "social_version": 1
