@@ -1,0 +1,439 @@
+{
+  "date": "2026-12-22",
+  "state": "Publicado con difusión WhatsApp pendiente de enlace diario",
+  "featured_news": 1,
+  "categories": [
+    "Cambio climático",
+    "Aviación",
+    "Atmósfera",
+    "Innovación"
+  ],
+  "seo": {
+    "title": "Desviar vuelos alrededor de estelas cálidas reduce 70 % su impacto modelado",
+    "description": "Un ensayo en 25 vuelos muestra que pequeños desvíos pueden reducir 70 % el efecto climático modelado de estelas cálidas.",
+    "keywords": [
+      "estelas de condensación",
+      "aviación",
+      "clima",
+      "contrail avoidance",
+      "DLR"
+    ]
+  },
+  "bulletin": {
+    "date": "2026-12-22",
+    "date_label": "Martes, 22 de diciembre de 2026",
+    "news": [
+      {
+        "n": 1,
+        "country": "Alemania, Reino Unido y Francia",
+        "title": "Desviar vuelos alrededor de estelas cálidas reduce 70 % su impacto modelado",
+        "body": "Un ensayo operacional modificó previamente las rutas verticales y laterales de 25 vuelos comerciales de TUIfly para evitar zonas donde se predecían estelas de condensación con efecto de calentamiento. Dentro del modelo empleado, los cambios redujeron 70 ± 8 % el forzamiento energético de esas estelas, a cambio de 2,8 % más combustible y 1,7 minutos adicionales por vuelo. Participaron DLR, universidades europeas, TUI y organismos de control aéreo. La prueba demuestra viabilidad operativa, no una reducción climática ya medida a escala de flota: faltan más vuelos, mejores pronósticos y verificar el balance entre CO₂ adicional y calentamiento evitado."
+      },
+      {
+        "n": 2,
+        "country": "Estados Unidos",
+        "title": "Una IA reduce cerca de 60 % el desgaste de electrolizadores de hidrógeno verde",
+        "body": "Investigadores del MIT y Georgia Tech desarrollaron un sistema de aprendizaje que decide cuándo acelerar, ralentizar o detener un electrolizador alimentado con electricidad variable. En pruebas con un dispositivo real, la estrategia redujo aproximadamente 60 % la degradación frente a un controlador que solo optimizaba el precio de la electricidad, sin abandonar los objetivos de producción. El método aprende de experimentos acelerados cómo distintas secuencias dañan los materiales y podría adaptarse a baterías y otros sistemas electroquímicos. Es una validación de laboratorio: todavía debe demostrar ahorro durante años, con equipos industriales, renovables reales y costos completos de operación."
+      },
+      {
+        "n": 3,
+        "country": "China",
+        "title": "Una antena portátil transmite datos a cientos de metros dentro de una mina",
+        "body": "Un equipo construyó una matriz de 25 antenas magnetoeléctricas compactas para emitir ondas de frecuencia ultrabaja, capaces de atravesar medios donde las comunicaciones habituales se atenúan. El prototipo transmitió señal a 660 metros y datos a 60 bits por segundo a lo largo de 420 metros en una mina; en aire, detectó un campo magnético a un kilómetro. La arquitectura reduce tamaño y consumo frente a antenas ULF convencionales y podría apoyar rescate de emergencia o exploración subterránea. Sigue siendo un prototipo experimental: la velocidad es modesta y deben probarse fiabilidad, interferencias, autonomía y despliegue en minas de distinta geología."
+      },
+      {
+        "n": 4,
+        "country": "China y Hong Kong",
+        "title": "Fotodetectores flexibles combinan gran sensibilidad, velocidad y temperaturas extremas",
+        "body": "Una película atómicamente delgada de diseleniuro de platino permitió fabricar más de 1.100 fotodetectores infrarrojos sobre mica flexible. Los dispositivos alcanzaron una responsividad de 132 amperios por vatio y un tiempo de respuesta de 37,5 picosegundos, además de producir imágenes y funcionar entre −150 y 400 °C. La combinación de ganancia fotoconductora y separación rápida de cargas supera una disyuntiva habitual entre sensibilidad y velocidad. El resultado puede beneficiar comunicaciones ópticas, imagen biomédica y sensores aeroespaciales, pero corresponde a matrices de laboratorio; faltan encapsulado, fabricación reproducible, pruebas prolongadas y comparación de costo con tecnologías establecidas."
+      },
+      {
+        "n": 5,
+        "country": "Italia",
+        "title": "Una sola capa atómica produce luz láser reconfigurable a temperatura ambiente",
+        "body": "Investigadores lograron emisión láser en acoplamiento fuerte a partir de una monocapa de disulfuro de tungsteno situada en una cavidad fotónica. Un estado que retiene la luz durante más tiempo permitió formar polaritones —partículas híbridas de luz y materia— y mantener una separación energética cercana a 60 milielectronvoltios a través del umbral láser. La emisión pudo reorganizarse modificando espacialmente la excitación y mostró una renormalización superior a 28 milielectronvoltios. La demostración abre opciones para circuitos fotónicos ultradelgados y reconfigurables, pero aún requiere integración eléctrica, estabilidad, fabricación uniforme y funcionamiento dentro de sistemas completos."
+      },
+      {
+        "n": 6,
+        "country": "China y Singapur",
+        "title": "Un sensor diminuto capta colores infrarrojos y los clasifica en el propio dispositivo",
+        "body": "Un dispositivo de fósforo negro de unos 400 micrómetros cuadrados integró reconstrucción espectral y cómputo convolucional sin recurrir a la óptica voluminosa habitual. El sensor recuperó señales entre 2 y 9 micrómetros, alcanzó resolución espectral aproximada de 12 nanómetros y clasificó patrones hiperespectrales con hasta 99,7 % de exactitud en las pruebas presentadas. Ajustar eléctricamente su respuesta permite reutilizar el mismo elemento para medir y procesar. La plataforma podría reducir tamaño y consumo en inspección, medicina y electrónica portátil; todavía debe probarse frente a conjuntos más variados, fabricación masiva, envejecimiento y condiciones ambientales reales."
+      },
+      {
+        "n": 7,
+        "country": "Estados Unidos",
+        "title": "Cellpose4 segmenta células desconocidas con menos errores y menos anotación manual",
+        "body": "Cellpose4 combina el marco Cellpose con modelos visuales fundamentales SAM y DINO para delinear células, núcleos y otras estructuras en imágenes biológicas que no se parecen a las usadas durante el entrenamiento. Los investigadores entrenaron el sistema con 22.826 imágenes y más de 3,34 millones de regiones; en el conjunto de prueba, sus variantes lograron tasas de error de 0,168 y 0,164, frente a 0,257 entre dos anotadores humanos. También se adaptó más rápido a nuevos datos bidimensionales y tridimensionales. El software puede acelerar microscopía y análisis biomédico, aunque no reemplaza la revisión experta y su rendimiento debe comprobarse en cada modalidad y laboratorio."
+      },
+      {
+        "n": 8,
+        "country": "Estados Unidos",
+        "title": "Motores económicos aprenden a sentir fuerzas sin sensores dedicados",
+        "body": "El sistema NeuralActuator modela con una red neuronal la fricción, holgura, calentamiento e histéresis de servomotores económicos, fenómenos que impiden estimar la fuerza únicamente a partir de la corriente. Entrenado con trayectorias de dos brazos y mediciones de referencia, predijo torque, contacto externo y régimen del motor en tiempo real sobre un brazo de cinco grados de libertad. El modelo también mejoró tareas de control por imitación y puede abaratar robots que necesitan reaccionar al contacto. El trabajo fue presentado en Robotics: Science and Systems y difundido por MIT CSAIL el día 22; falta validar durabilidad, seguridad y transferencia a más motores y robots."
+      },
+      {
+        "n": 9,
+        "country": "Estados Unidos",
+        "title": "Un cráneo de 270 millones de años adelanta el origen probable del tímpano en reptiles",
+        "body": "Tomografías de casi 2.300 cortes permitieron reconstruir un diminuto cráneo de Araeoscelis del Pérmico temprano. La forma del neurocráneo, un hueso auditivo todavía robusto pero más móvil y una posible abertura para un pequeño tímpano sugieren una fase inicial de audición aérea unos 25 millones de años antes de evidencias aceptadas previamente. El artículo científico apareció el 9 de diciembre y el Smithsonian difundió el hallazgo el día 22. La anatomía apoya una hipótesis evolutiva, no demuestra la sensibilidad exacta del animal; los autores proponen modelos mecánicos y nuevos fósiles para comprobar cuánto podía oír y cuán extendido estaba ese rasgo."
+      },
+      {
+        "n": 10,
+        "country": "China",
+        "title": "Hilos de metal líquido superan cien metros y acercan textiles electrónicos fabricables",
+        "body": "Investigadores descubrieron que la fuerza mecánica rompe localmente la película de óxido del metal líquido y permite fijarlo a fibras sin tratamientos químicos previos. Integraron el mecanismo en hilatura continua por fricción y produjeron hilos flexibles de tres capas, con núcleo, conductor líquido y cubierta, que conservaron desempeño eléctrico en longitudes superiores a 100 metros y resistieron la vibración del proceso. La técnica admite distintas fibras y puede facilitar sensores, calefacción o conexiones incorporadas a ropa. Es una demostración de fabricación escalable en laboratorio; faltan normas de seguridad, lavados repetidos, reparación, reciclaje y costos industriales verificados."
+      }
+    ],
+    "day_today": "El 22 de diciembre de 1938, Marjorie Courtenay-Latimer identificó en Sudáfrica un celacanto vivo, pez que la ciencia conocía hasta entonces principalmente por fósiles.",
+    "quote": "Nada en la vida debe ser temido, solamente comprendido. Ahora es el momento de comprender más, para temer menos. — Marie Curie.",
+    "hashtags": "#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias",
+    "cta": "Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.",
+    "sources": [
+      {
+        "n": 1,
+        "text": "Nature Communications — DLR, TUI y universidades europeas — ensayo operacional revisado por pares"
+      },
+      {
+        "n": 2,
+        "text": "Nature Chemical Engineering — MIT y Georgia Tech — experimento y control revisados por pares"
+      },
+      {
+        "n": 3,
+        "text": "Nature Communications — universidades e institutos de China — prototipo minero revisado por pares"
+      },
+      {
+        "n": 4,
+        "text": "Nature Communications — HUST, CUHK y colaboradores — matriz optoelectrónica revisada por pares"
+      },
+      {
+        "n": 5,
+        "text": "Nature Communications — CNR y colaboradores — experimento fotónico revisado por pares"
+      },
+      {
+        "n": 6,
+        "text": "Nature Communications — HUST, NTU y colaboradores — sensor computacional revisado por pares"
+      },
+      {
+        "n": 7,
+        "text": "Nature Methods — Allen Institute — método computacional abierto revisado por pares"
+      },
+      {
+        "n": 8,
+        "text": "Robotics: Science and Systems — MIT CSAIL y colaboradores — sistema robótico validado"
+      },
+      {
+        "n": 9,
+        "text": "Palaeontology — Smithsonian Institution — estudio fósil revisado por pares, difundido el 22"
+      },
+      {
+        "n": 10,
+        "text": "Nature Communications — universidades de China — plataforma textil revisada por pares"
+      }
+    ],
+    "report_marker": "[[RAS_ENLACE_INFORME_DIA]]",
+    "text": "*💡 RUMBO AL SABER 💡*\n\nMartes, 22 de diciembre de 2026.\n\n1. Alemania, Reino Unido y Francia - *Desviar vuelos alrededor de estelas cálidas reduce 70 % su impacto modelado* Un ensayo operacional modificó previamente las rutas verticales y laterales de 25 vuelos comerciales de TUIfly para evitar zonas donde se predecían estelas de condensación con efecto de calentamiento. Dentro del modelo empleado, los cambios redujeron 70 ± 8 % el forzamiento energético de esas estelas, a cambio de 2,8 % más combustible y 1,7 minutos adicionales por vuelo. Participaron DLR, universidades europeas, TUI y organismos de control aéreo. La prueba demuestra viabilidad operativa, no una reducción climática ya medida a escala de flota: faltan más vuelos, mejores pronósticos y verificar el balance entre CO₂ adicional y calentamiento evitado.\n\n2. Estados Unidos - *Una IA reduce cerca de 60 % el desgaste de electrolizadores de hidrógeno verde* Investigadores del MIT y Georgia Tech desarrollaron un sistema de aprendizaje que decide cuándo acelerar, ralentizar o detener un electrolizador alimentado con electricidad variable. En pruebas con un dispositivo real, la estrategia redujo aproximadamente 60 % la degradación frente a un controlador que solo optimizaba el precio de la electricidad, sin abandonar los objetivos de producción. El método aprende de experimentos acelerados cómo distintas secuencias dañan los materiales y podría adaptarse a baterías y otros sistemas electroquímicos. Es una validación de laboratorio: todavía debe demostrar ahorro durante años, con equipos industriales, renovables reales y costos completos de operación.\n\n3. China - *Una antena portátil transmite datos a cientos de metros dentro de una mina* Un equipo construyó una matriz de 25 antenas magnetoeléctricas compactas para emitir ondas de frecuencia ultrabaja, capaces de atravesar medios donde las comunicaciones habituales se atenúan. El prototipo transmitió señal a 660 metros y datos a 60 bits por segundo a lo largo de 420 metros en una mina; en aire, detectó un campo magnético a un kilómetro. La arquitectura reduce tamaño y consumo frente a antenas ULF convencionales y podría apoyar rescate de emergencia o exploración subterránea. Sigue siendo un prototipo experimental: la velocidad es modesta y deben probarse fiabilidad, interferencias, autonomía y despliegue en minas de distinta geología.\n\n4. China y Hong Kong - *Fotodetectores flexibles combinan gran sensibilidad, velocidad y temperaturas extremas* Una película atómicamente delgada de diseleniuro de platino permitió fabricar más de 1.100 fotodetectores infrarrojos sobre mica flexible. Los dispositivos alcanzaron una responsividad de 132 amperios por vatio y un tiempo de respuesta de 37,5 picosegundos, además de producir imágenes y funcionar entre −150 y 400 °C. La combinación de ganancia fotoconductora y separación rápida de cargas supera una disyuntiva habitual entre sensibilidad y velocidad. El resultado puede beneficiar comunicaciones ópticas, imagen biomédica y sensores aeroespaciales, pero corresponde a matrices de laboratorio; faltan encapsulado, fabricación reproducible, pruebas prolongadas y comparación de costo con tecnologías establecidas.\n\n5. Italia - *Una sola capa atómica produce luz láser reconfigurable a temperatura ambiente* Investigadores lograron emisión láser en acoplamiento fuerte a partir de una monocapa de disulfuro de tungsteno situada en una cavidad fotónica. Un estado que retiene la luz durante más tiempo permitió formar polaritones —partículas híbridas de luz y materia— y mantener una separación energética cercana a 60 milielectronvoltios a través del umbral láser. La emisión pudo reorganizarse modificando espacialmente la excitación y mostró una renormalización superior a 28 milielectronvoltios. La demostración abre opciones para circuitos fotónicos ultradelgados y reconfigurables, pero aún requiere integración eléctrica, estabilidad, fabricación uniforme y funcionamiento dentro de sistemas completos.\n\n6. China y Singapur - *Un sensor diminuto capta colores infrarrojos y los clasifica en el propio dispositivo* Un dispositivo de fósforo negro de unos 400 micrómetros cuadrados integró reconstrucción espectral y cómputo convolucional sin recurrir a la óptica voluminosa habitual. El sensor recuperó señales entre 2 y 9 micrómetros, alcanzó resolución espectral aproximada de 12 nanómetros y clasificó patrones hiperespectrales con hasta 99,7 % de exactitud en las pruebas presentadas. Ajustar eléctricamente su respuesta permite reutilizar el mismo elemento para medir y procesar. La plataforma podría reducir tamaño y consumo en inspección, medicina y electrónica portátil; todavía debe probarse frente a conjuntos más variados, fabricación masiva, envejecimiento y condiciones ambientales reales.\n\n7. Estados Unidos - *Cellpose4 segmenta células desconocidas con menos errores y menos anotación manual* Cellpose4 combina el marco Cellpose con modelos visuales fundamentales SAM y DINO para delinear células, núcleos y otras estructuras en imágenes biológicas que no se parecen a las usadas durante el entrenamiento. Los investigadores entrenaron el sistema con 22.826 imágenes y más de 3,34 millones de regiones; en el conjunto de prueba, sus variantes lograron tasas de error de 0,168 y 0,164, frente a 0,257 entre dos anotadores humanos. También se adaptó más rápido a nuevos datos bidimensionales y tridimensionales. El software puede acelerar microscopía y análisis biomédico, aunque no reemplaza la revisión experta y su rendimiento debe comprobarse en cada modalidad y laboratorio.\n\n8. Estados Unidos - *Motores económicos aprenden a sentir fuerzas sin sensores dedicados* El sistema NeuralActuator modela con una red neuronal la fricción, holgura, calentamiento e histéresis de servomotores económicos, fenómenos que impiden estimar la fuerza únicamente a partir de la corriente. Entrenado con trayectorias de dos brazos y mediciones de referencia, predijo torque, contacto externo y régimen del motor en tiempo real sobre un brazo de cinco grados de libertad. El modelo también mejoró tareas de control por imitación y puede abaratar robots que necesitan reaccionar al contacto. El trabajo fue presentado en Robotics: Science and Systems y difundido por MIT CSAIL el día 22; falta validar durabilidad, seguridad y transferencia a más motores y robots.\n\n9. Estados Unidos - *Un cráneo de 270 millones de años adelanta el origen probable del tímpano en reptiles* Tomografías de casi 2.300 cortes permitieron reconstruir un diminuto cráneo de Araeoscelis del Pérmico temprano. La forma del neurocráneo, un hueso auditivo todavía robusto pero más móvil y una posible abertura para un pequeño tímpano sugieren una fase inicial de audición aérea unos 25 millones de años antes de evidencias aceptadas previamente. El artículo científico apareció el 9 de diciembre y el Smithsonian difundió el hallazgo el día 22. La anatomía apoya una hipótesis evolutiva, no demuestra la sensibilidad exacta del animal; los autores proponen modelos mecánicos y nuevos fósiles para comprobar cuánto podía oír y cuán extendido estaba ese rasgo.\n\n10. China - *Hilos de metal líquido superan cien metros y acercan textiles electrónicos fabricables* Investigadores descubrieron que la fuerza mecánica rompe localmente la película de óxido del metal líquido y permite fijarlo a fibras sin tratamientos químicos previos. Integraron el mecanismo en hilatura continua por fricción y produjeron hilos flexibles de tres capas, con núcleo, conductor líquido y cubierta, que conservaron desempeño eléctrico en longitudes superiores a 100 metros y resistieron la vibración del proceso. La técnica admite distintas fibras y puede facilitar sensores, calefacción o conexiones incorporadas a ropa. Es una demostración de fabricación escalable en laboratorio; faltan normas de seguridad, lavados repetidos, reparación, reciclaje y costos industriales verificados.\n\n*Un día como Hoy:*\nEl 22 de diciembre de 1938, Marjorie Courtenay-Latimer identificó en Sudáfrica un celacanto vivo, pez que la ciencia conocía hasta entonces principalmente por fósiles.\n\n*Cita:*\n“Nada en la vida debe ser temido, solamente comprendido. Ahora es el momento de comprender más, para temer menos.” — Marie Curie.\n\n#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias\n\nComenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.\n\n*FUENTES*\n\n01- Nature Communications — DLR, TUI y universidades europeas — ensayo operacional revisado por pares 02- Nature Chemical Engineering — MIT y Georgia Tech — experimento y control revisados por pares 03- Nature Communications — universidades e institutos de China — prototipo minero revisado por pares 04- Nature Communications — HUST, CUHK y colaboradores — matriz optoelectrónica revisada por pares 05- Nature Communications — CNR y colaboradores — experimento fotónico revisado por pares 06- Nature Communications — HUST, NTU y colaboradores — sensor computacional revisado por pares 07- Nature Methods — Allen Institute — método computacional abierto revisado por pares 08- Robotics: Science and Systems — MIT CSAIL y colaboradores — sistema robótico validado 09- Palaeontology — Smithsonian Institution — estudio fósil revisado por pares, difundido el 22 10- Nature Communications — universidades de China — plataforma textil revisada por pares\n\n🔎 *INFORME AMPLIATORIO DE HOY*\n[[RAS_ENLACE_INFORME_DIA]]\n\n🧭 *¿QUIERES AMPLIAR OTRA NOTICIA?*\nAbre el Informe Ampliatorio y, desde tu propia cuenta de ChatGPT, solicita:\n“Genera el Informe Ampliatorio de la noticia N.º [X] de este mismo boletín.”\nLa conversación creada por el lector será independiente y privada en su propia cuenta."
+  },
+  "report": {
+    "model": "RAS-IA-MODELO-2.0",
+    "sections": [
+      {
+        "n": 1,
+        "title": "Descubrimiento y despertar de la curiosidad",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "¿Puede un avión evitar parte de su efecto climático sin cambiar de motor ni combustible? Veinticinco vuelos comerciales modificaron previamente su altura o trayectoria lateral para rodear regiones atmosféricas donde un modelo pronosticaba estelas persistentes con efecto de calentamiento."
+          },
+          {
+            "type": "challenge",
+            "question": "¿Qué demostró realmente la prueba?",
+            "options": [
+              "Una reducción climática global ya observada",
+              "Que los desvíos planificados pueden ejecutarse en vuelos comerciales y reducir el efecto modelado de sus estelas",
+              "Que toda estela enfría el clima"
+            ],
+            "answer": 1,
+            "explanation": "Se comprobó la viabilidad operacional; la reducción del calentamiento se calculó con un modelo y todavía no equivale a un efecto global medido.",
+            "retry": "Distingue la maniobra ejecutada del resultado climático modelado."
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Contexto y conocimientos fundamentales",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Las estelas se forman cuando el vapor y las partículas de los motores encuentran aire suficientemente frío y húmedo. Algunas desaparecen pronto; otras persisten y se extienden como nubes altas. Durante ciertas horas y lugares pueden retener más radiación infrarroja de la que reflejan, produciendo calentamiento neto."
+          },
+          {
+            "type": "paragraph",
+            "text": "El forzamiento energético expresa la energía adicional retenida o perdida por un efecto climático a lo largo del tiempo. No es una temperatura medida directamente ni una cantidad de CO₂: sirve para comparar la influencia estimada de una estela dentro de un modelo atmosférico."
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Importancia y trascendencia",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La aviación calienta el clima tanto por el CO₂ acumulado como por efectos no relacionados directamente con ese gas. Las estelas persistentes constituyen una parte importante de estos últimos, pero aparecen en regiones atmosféricas relativamente acotadas. Eso abre la posibilidad de evitarlas mediante cambios pequeños y selectivos."
+          },
+          {
+            "type": "paragraph",
+            "text": "Una intervención operacional puede aplicarse antes que la renovación completa de flotas, siempre que el combustible adicional no anule el beneficio. El estudio aporta datos de vuelos reales para evaluar esa compensación, aunque todavía no determina el resultado de una red aérea completa."
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Explicación del descubrimiento o innovación",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El equipo utilizó CoCiP, un modelo que predice dónde se formarían estelas y estima su efecto energético. Antes del despegue, planificadores propusieron cambios de nivel o rodeos laterales alrededor de los volúmenes de aire considerados más problemáticos."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pilotos, controladores y personal de seguridad ejecutaron las rutas dentro de operaciones comerciales. Después, los investigadores reconstruyeron los vuelos y compararon el escenario modificado con la trayectoria de referencia. El concepto no busca eliminar todas las estelas, sino concentrarse en las pocas que probablemente calienten más."
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Analogías, ejemplos e ilustraciones didácticas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Es parecido a evitar un tramo corto de carretera con niebla densa. El conductor acepta un pequeño rodeo porque la zona difícil está concentrada, no porque toda la ruta sea peligrosa. En aviación, el “tramo” es una capa atmosférica pronosticada y el costo del rodeo se mide en tiempo y combustible."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Pronóstico: localiza regiones con riesgo de estelas cálidas.",
+              "Planificación: propone cambio vertical o lateral compatible con la operación.",
+              "Ejecución y evaluación: compara consumo, tiempo y efecto climático modelado."
+            ]
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Análisis comparativo: antes y después",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              "Aspecto",
+              "Ruta de referencia",
+              "Prueba de evitación"
+            ],
+            "rows": [
+              [
+                "Estelas cálidas",
+                "Trayectoria sin ajuste específico",
+                "Desvío alrededor de regiones pronosticadas"
+              ],
+              [
+                "Forzamiento de estelas",
+                "Valor modelado de referencia",
+                "70 ± 8 % menor en los vuelos estudiados"
+              ],
+              [
+                "Combustible",
+                "Referencia",
+                "2,8 % más en promedio"
+              ],
+              [
+                "Duración",
+                "Referencia",
+                "1,7 minutos más en promedio"
+              ]
+            ],
+            "caption": "Resultados del marco de modelación aplicado a 25 vuelos; no representan toda la aviación."
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Metodología y evidencias verificadas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La campaña incluyó 25 vuelos comerciales de TUIfly en espacio aéreo europeo. Se aplicaron ajustes previos verticales y laterales y se verificó que podían integrarse en planificación, control y seguridad normales. La variabilidad meteorológica aportó una incertidumbre de ±8 puntos porcentuales a la reducción modelada del forzamiento."
+          },
+          {
+            "type": "paragraph",
+            "text": "El 70 % es el resultado de CoCiP para esos vuelos, no una medición directa de temperatura global. El aumento medio de combustible fue 2,8 % y el de tiempo 1,7 minutos. La publicación es revisada por pares y describe un ensayo operacional real apoyado por simulación climática."
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Aplicaciones prácticas y beneficiarios",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Aerolíneas: incorporar una variable climática adicional en la planificación de vuelos seleccionados.",
+              "Control aéreo: evaluar procedimientos que permitan cambios pequeños sin comprometer capacidad ni seguridad.",
+              "Investigadores climáticos: validar pronósticos de humedad, formación y duración de estelas con operaciones reales.",
+              "Pasajeros y sociedad: posible reducción de calentamiento no-CO₂, si el balance neto se confirma a escala."
+            ]
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Limitaciones, riesgos e interrogantes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Veinticinco vuelos no representan estaciones, rutas, aeronaves y sistemas de control de todo el mundo. Los pronósticos de humedad en altura conservan incertidumbre y una estela evitada puede ser reemplazada por otra si la atmósfera se predice mal. Además, cada desvío agrega CO₂ y costos."
+          },
+          {
+            "type": "paragraph",
+            "text": "El beneficio debe calcularse caso por caso y a horizontes temporales comparables. La prueba tampoco determina todavía cuántos vuelos podrían modificarse simultáneamente sin congestionar el espacio aéreo ni cómo verificar de forma independiente cada estela evitada."
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Perspectivas futuras y nuevas oportunidades",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los próximos pasos son ampliar campañas entre estaciones y regiones, mejorar observaciones de humedad, comparar modelos y automatizar decisiones con umbrales conservadores. También será necesario acordar métricas auditables para que aerolíneas y autoridades conozcan cuándo un desvío produce beneficio neto."
+          },
+          {
+            "type": "paragraph",
+            "text": "Si la validación confirma resultados, la evitación de estelas podría complementar combustibles sostenibles, aeronaves eficientes y reducción de CO₂. No los sustituiría: sería una intervención específica contra una fracción del impacto climático de la aviación."
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Reflexión magistral y motivación para seguir aprendiendo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Este ensayo muestra que una solución climática puede consistir en usar mejor la información disponible. No siempre hace falta transformar de inmediato toda la máquina; a veces, reconocer dónde ocurre el mayor daño permite actuar primero sobre los casos de mayor efecto."
+          },
+          {
+            "type": "challenge",
+            "question": "¿Por qué no basta informar una reducción modelada de 70 %?",
+            "options": [
+              "Porque todo modelo carece de utilidad",
+              "Porque debe contrastarse con combustible adicional, incertidumbre meteorológica y resultados a escala de flota",
+              "Porque las estelas nunca afectan el clima"
+            ],
+            "answer": 1,
+            "explanation": "El beneficio climático es un balance condicionado por pronóstico, emisiones adicionales y repetibilidad operacional.",
+            "retry": "Busca qué costos y validaciones acompañan al porcentaje principal."
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Respaldo científico y documental",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Fuente primaria: Simon Kirschler, Christiane Voigt, Dennis Piontek y colaboradores, “Operational feasibility of contrail avoidance by flight path adjustments”, Nature Communications. DOI: 10.1038/s41467-026-80170-y."
+          },
+          {
+            "type": "paragraph",
+            "text": "Instituciones principales: German Aerospace Center (DLR), Johannes Gutenberg University Mainz, TUI Airline, University of Reading, Imperial College London, Sorbonne Université/CNRS y organismos europeos de navegación. Publicado y difundido el 22 de diciembre de 2026. Financiación corroborada: programas alemanes, Horizon Europe, SESAR, Francia y NextGenerationEU. Estado: artículo revisado por pares, ensayo operacional y resultados climáticos modelados."
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "label": "Artículo primario",
+                "url": "https://doi.org/10.1038/s41467-026-80170-y"
+              },
+              {
+                "label": "Versión del editor",
+                "url": "https://www.nature.com/articles/s41467-026-80170-y"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "1. Descubrimiento y despertar de la curiosidad\n¿Puede un avión evitar parte de su efecto climático sin cambiar de motor ni combustible? Veinticinco vuelos comerciales modificaron previamente su altura o trayectoria lateral para rodear regiones atmosféricas donde un modelo pronosticaba estelas persistentes con efecto de calentamiento.\n¿Qué demostró realmente la prueba?\nSe comprobó la viabilidad operacional; la reducción del calentamiento se calculó con un modelo y todavía no equivale a un efecto global medido.\n\n2. Contexto y conocimientos fundamentales\nLas estelas se forman cuando el vapor y las partículas de los motores encuentran aire suficientemente frío y húmedo. Algunas desaparecen pronto; otras persisten y se extienden como nubes altas. Durante ciertas horas y lugares pueden retener más radiación infrarroja de la que reflejan, produciendo calentamiento neto.\nEl forzamiento energético expresa la energía adicional retenida o perdida por un efecto climático a lo largo del tiempo. No es una temperatura medida directamente ni una cantidad de CO₂: sirve para comparar la influencia estimada de una estela dentro de un modelo atmosférico.\n\n3. Importancia y trascendencia\nLa aviación calienta el clima tanto por el CO₂ acumulado como por efectos no relacionados directamente con ese gas. Las estelas persistentes constituyen una parte importante de estos últimos, pero aparecen en regiones atmosféricas relativamente acotadas. Eso abre la posibilidad de evitarlas mediante cambios pequeños y selectivos.\nUna intervención operacional puede aplicarse antes que la renovación completa de flotas, siempre que el combustible adicional no anule el beneficio. El estudio aporta datos de vuelos reales para evaluar esa compensación, aunque todavía no determina el resultado de una red aérea completa.\n\n4. Explicación del descubrimiento o innovación\nEl equipo utilizó CoCiP, un modelo que predice dónde se formarían estelas y estima su efecto energético. Antes del despegue, planificadores propusieron cambios de nivel o rodeos laterales alrededor de los volúmenes de aire considerados más problemáticos.\nPilotos, controladores y personal de seguridad ejecutaron las rutas dentro de operaciones comerciales. Después, los investigadores reconstruyeron los vuelos y compararon el escenario modificado con la trayectoria de referencia. El concepto no busca eliminar todas las estelas, sino concentrarse en las pocas que probablemente calienten más.\n\n5. Analogías, ejemplos e ilustraciones didácticas\nEs parecido a evitar un tramo corto de carretera con niebla densa. El conductor acepta un pequeño rodeo porque la zona difícil está concentrada, no porque toda la ruta sea peligrosa. En aviación, el “tramo” es una capa atmosférica pronosticada y el costo del rodeo se mide en tiempo y combustible.\n• Pronóstico: localiza regiones con riesgo de estelas cálidas.\n• Planificación: propone cambio vertical o lateral compatible con la operación.\n• Ejecución y evaluación: compara consumo, tiempo y efecto climático modelado.\n\n6. Análisis comparativo: antes y después\nAspecto | Ruta de referencia | Prueba de evitación\nEstelas cálidas | Trayectoria sin ajuste específico | Desvío alrededor de regiones pronosticadas\nForzamiento de estelas | Valor modelado de referencia | 70 ± 8 % menor en los vuelos estudiados\nCombustible | Referencia | 2,8 % más en promedio\nDuración | Referencia | 1,7 minutos más en promedio\n\n7. Metodología y evidencias verificadas\nLa campaña incluyó 25 vuelos comerciales de TUIfly en espacio aéreo europeo. Se aplicaron ajustes previos verticales y laterales y se verificó que podían integrarse en planificación, control y seguridad normales. La variabilidad meteorológica aportó una incertidumbre de ±8 puntos porcentuales a la reducción modelada del forzamiento.\nEl 70 % es el resultado de CoCiP para esos vuelos, no una medición directa de temperatura global. El aumento medio de combustible fue 2,8 % y el de tiempo 1,7 minutos. La publicación es revisada por pares y describe un ensayo operacional real apoyado por simulación climática.\n\n8. Aplicaciones prácticas y beneficiarios\n• Aerolíneas: incorporar una variable climática adicional en la planificación de vuelos seleccionados.\n• Control aéreo: evaluar procedimientos que permitan cambios pequeños sin comprometer capacidad ni seguridad.\n• Investigadores climáticos: validar pronósticos de humedad, formación y duración de estelas con operaciones reales.\n• Pasajeros y sociedad: posible reducción de calentamiento no-CO₂, si el balance neto se confirma a escala.\n\n9. Limitaciones, riesgos e interrogantes\nVeinticinco vuelos no representan estaciones, rutas, aeronaves y sistemas de control de todo el mundo. Los pronósticos de humedad en altura conservan incertidumbre y una estela evitada puede ser reemplazada por otra si la atmósfera se predice mal. Además, cada desvío agrega CO₂ y costos.\nEl beneficio debe calcularse caso por caso y a horizontes temporales comparables. La prueba tampoco determina todavía cuántos vuelos podrían modificarse simultáneamente sin congestionar el espacio aéreo ni cómo verificar de forma independiente cada estela evitada.\n\n10. Perspectivas futuras y nuevas oportunidades\nLos próximos pasos son ampliar campañas entre estaciones y regiones, mejorar observaciones de humedad, comparar modelos y automatizar decisiones con umbrales conservadores. También será necesario acordar métricas auditables para que aerolíneas y autoridades conozcan cuándo un desvío produce beneficio neto.\nSi la validación confirma resultados, la evitación de estelas podría complementar combustibles sostenibles, aeronaves eficientes y reducción de CO₂. No los sustituiría: sería una intervención específica contra una fracción del impacto climático de la aviación.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\nEste ensayo muestra que una solución climática puede consistir en usar mejor la información disponible. No siempre hace falta transformar de inmediato toda la máquina; a veces, reconocer dónde ocurre el mayor daño permite actuar primero sobre los casos de mayor efecto.\n¿Por qué no basta informar una reducción modelada de 70 %?\nEl beneficio climático es un balance condicionado por pronóstico, emisiones adicionales y repetibilidad operacional.\n\n12. Respaldo científico y documental\nFuente primaria: Simon Kirschler, Christiane Voigt, Dennis Piontek y colaboradores, “Operational feasibility of contrail avoidance by flight path adjustments”, Nature Communications. DOI: 10.1038/s41467-026-80170-y.\nInstituciones principales: German Aerospace Center (DLR), Johannes Gutenberg University Mainz, TUI Airline, University of Reading, Imperial College London, Sorbonne Université/CNRS y organismos europeos de navegación. Publicado y difundido el 22 de diciembre de 2026. Financiación corroborada: programas alemanes, Horizon Europe, SESAR, Francia y NextGenerationEU. Estado: artículo revisado por pares, ensayo operacional y resultados climáticos modelados.\nArtículo primario: https://doi.org/10.1038/s41467-026-80170-y\nVersión del editor: https://www.nature.com/articles/s41467-026-80170-y",
+    "images": [
+      {
+        "role": "cover",
+        "section": 0,
+        "path": "assets/informes/2026-12-22/portada-estelas-social.png",
+        "src": "assets/informes/2026-12-22/portada-estelas-social.png",
+        "alt": "Visual RAS de un avión desviando su ruta alrededor de una región propicia para estelas cálidas",
+        "caption": "Portada RAS original: planificación de vuelos para evitar estelas con calentamiento.",
+        "condition": "visual RAS original"
+      },
+      {
+        "role": "internal",
+        "section": 5,
+        "path": "assets/informes/2026-12-22/ruta-evitacion-estelas.svg",
+        "src": "assets/informes/2026-12-22/ruta-evitacion-estelas.svg",
+        "alt": "Esquema conceptual de pronóstico, desvío y evaluación de estelas",
+        "caption": "Esquema didáctico RAS; no representa una ruta específica.",
+        "condition": "esquema didáctico RAS original"
+      },
+      {
+        "role": "internal",
+        "section": 6,
+        "path": "assets/informes/2026-12-22/cifras-estelas.svg",
+        "src": "assets/informes/2026-12-22/cifras-estelas.svg",
+        "alt": "Tarjetas con reducción modelada, combustible y tiempo adicional",
+        "caption": "Cifras verificadas del artículo primario para 25 vuelos.",
+        "condition": "gráfico RAS original derivado de datos"
+      }
+    ],
+    "audio_script": "Imagina que un vuelo puede evitar parte de su efecto climático con un pequeño cambio de ruta. En 25 operaciones comerciales, planificadores, pilotos y controladores rodearon regiones donde un modelo pronosticaba estelas persistentes con calentamiento. CoCiP calculó una reducción de 70 por ciento, con una incertidumbre de ocho puntos; el precio fue 2,8 por ciento más combustible y 1,7 minutos adicionales. La maniobra fue real, pero el beneficio climático fue modelado. Por eso faltan campañas más grandes, mejores pronósticos de humedad y un balance verificable entre CO₂ adicional y estelas evitadas. La enseñanza es poderosa: dirigir la intervención hacia los pocos casos de mayor impacto puede complementar, nunca sustituir, la reducción de emisiones de la aviación.",
+    "feed_audio_script": "Veinticinco vuelos comerciales ensayaron pequeños desvíos para evitar estelas con efecto de calentamiento. El resultado modelado cayó 70 por ciento, con un costo modesto de tiempo y combustible. Descubre qué se comprobó realmente y qué falta antes de aplicarlo a una flota completa.",
+    "qa": {
+      "sections": "12/12",
+      "primary_source": "autenticada",
+      "limits": "explícitos",
+      "cta_in_text": false,
+      "preamble_in_text": false,
+      "visuals": 3
+    },
+    "status": "Publicado; normalización editorial completa",
+    "n": 1,
+    "dossier_title": "Desviar vuelos alrededor de estelas cálidas reduce 70 % su impacto modelado",
+    "doi": "10.1038/s41467-026-80170-y",
+    "source_doc": "Nature Communications — DLR, TUI y universidades europeas — ensayo operacional revisado por pares",
+    "primary_source": "Nature Communications",
+    "publication_date": "2026-12-22",
+    "dissemination_date": "2026-12-22",
+    "visual_status": "complete"
+  },
+  "qa": {
+    "coverage": "10/10",
+    "duplicate_reference": "RAS - Boletín - 2026-12-21",
+    "body_average_chars": 684.0,
+    "round1_list1": "no: se recorrieron los nueve grupos, sin agotar individualmente todas las fuentes",
+    "round1_list2": "no: barrido complementario sin certificación exhaustiva por fuente",
+    "round2_list1": "no: se revisaron candidatas alternativas, sin agotar individualmente todas las fuentes",
+    "round2_list2": "no: barrido complementario sin certificación exhaustiva por fuente",
+    "final_sweep": "no: no fue necesario al alcanzar 10 noticias validadas",
+    "editorial_note": "La meta cuantitativa se alcanzó; la exhaustividad absoluta de todas las fuentes no se certifica."
+  },
+  "integrity": {
+    "marker_count": 1,
+    "news_count": 10,
+    "report_sections": 12,
+    "duplicate_with_previous": false
+  },
+  "social": {
+    "version": 1,
+    "path": "share/2026-12-22/",
+    "cover": "assets/informes/2026-12-22/portada-estelas-social.png",
+    "url": "https://wangermuller-maker.github.io/ras-blog-dinamico/share/2026-12-22/?v=1",
+    "target": "https://wangermuller-maker.github.io/ras-blog-dinamico/#article=2026-12-22"
+  }
+}
