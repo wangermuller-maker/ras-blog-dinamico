@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "items": [
     {
       "date": "2026-12-01",
@@ -652,6 +652,35 @@
           "clima",
           "contrail avoidance",
           "DLR"
+        ]
+      },
+      "social_version": 1
+    },
+    {
+      "date": "2026-12-23",
+      "state": "Publicado con difusión WhatsApp pendiente de enlace diario",
+      "featured_news": 4,
+      "title": "Detectan microplásticos en huevos de tortuga marina antes de tocar la arena",
+      "summary": "Un equipo británico y panameño encontró microplásticos en huevos de tortuga golfina recogidos directamente de las hembras al ponerlos en dos playas del Pacífico de Panamá. En el conjunto analizado, se detectaron en el 86,2 % de los huevos de Malena y el 77,5 % de los de La Marinera. En Malena, los huevos en los que no se desarrolló el embrión contenían unas 2,3 veces más partículas que los recién puestos. El estudio aporta evidencia directa de transferencia materna. La diferencia entre grupos no demuestra que el plástico impidiera el desarrollo. El artículo se publicó el 18 de diciembre y la Universidad de Manchester difundió el hallazgo el 23.",
+      "categories": [
+        "Océanos",
+        "Contaminación",
+        "Microplásticos",
+        "Biodiversidad"
+      ],
+      "slug": "microplasticos-huevos-tortuga-golfina-panama",
+      "cover": "assets/informes/2026-12-23/portada-golfina.jpg",
+      "doi": "10.1016/j.marpolbul.2026.120701",
+      "country": "Panamá y Reino Unido",
+      "edition": "data/editions/2026-12-23.json",
+      "seo": {
+        "title": "Detectan microplásticos en huevos de tortuga marina antes de tocar la arena",
+        "description": "Un estudio en Panamá detectó microplásticos en huevos de tortuga golfina antes de que tocaran la arena. Aún se desconoce su efecto sobre el desarrollo.",
+        "keywords": [
+          "Océanos",
+          "Contaminación",
+          "Microplásticos",
+          "Biodiversidad"
         ]
       },
       "social_version": 1

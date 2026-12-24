@@ -1,0 +1,512 @@
+{
+  "schema": "RAS-EDITION-1.0",
+  "date": "2026-12-23",
+  "state": "Publicado con difusión WhatsApp pendiente de enlace diario",
+  "featured_news": 4,
+  "categories": [
+    "Océanos",
+    "Contaminación",
+    "Microplásticos",
+    "Biodiversidad"
+  ],
+  "seo": {
+    "title": "Detectan microplásticos en huevos de tortuga marina antes de tocar la arena",
+    "description": "Un estudio en Panamá detectó microplásticos en huevos de tortuga golfina antes de que tocaran la arena. Aún se desconoce su efecto sobre el desarrollo.",
+    "keywords": [
+      "Océanos",
+      "Contaminación",
+      "Microplásticos",
+      "Biodiversidad"
+    ]
+  },
+  "bulletin": {
+    "date": "2026-12-23",
+    "date_label": "Miércoles, 23 de diciembre de 2026",
+    "news": [
+      {
+        "n": 1,
+        "country": "Estados Unidos",
+        "title": "Un reloj cerebral ayuda al diamante mandarín a memorizar y repetir su canto",
+        "body": "Un equipo del MIT encontró que los diamantes mandarines usan un circuito cerebral que marca el paso del tiempo tanto al aprender un canto como al reproducirlo. Al ralentizar temporalmente la actividad del circuito mientras las aves jóvenes escuchaban un modelo, estas acabaron cantando con un ritmo más lento de adultas. La intervención permite separar el recuerdo de la secuencia de notas del recuerdo de cuánto dura. El trabajo, publicado en Nature, aporta evidencia experimental de cómo se aprende una secuencia auditiva precisa en aves. Queda por comprobar si otros animales usan un mecanismo comparable para aprender sonidos."
+      },
+      {
+        "n": 2,
+        "country": "Estados Unidos",
+        "title": "La corteza visual de ratones adultos aprende asociaciones con rapidez",
+        "body": "Investigadores del MIT observaron que ciertas neuronas de la corteza visual de ratones adultos cambiaron rápidamente sus conexiones cuando los animales aprendían a asociar un vídeo nuevo con una recompensa. Unas señales eléctricas sostenidas, llamadas potenciales de meseta, ayudaron a reforzar conexiones que habían estado activas segundos antes. Al reducir esas señales, los animales tuvieron dificultades para aprender la nueva asociación. El experimento, publicado en Nature, muestra que al menos una región de la corteza adulta puede aprender más deprisa de lo que sugería el modelo clásico. Falta determinar cuánto se generaliza a otras regiones y a personas."
+      },
+      {
+        "n": 3,
+        "country": "Estados Unidos",
+        "title": "Un mapa en tres dimensiones mide hasta 190 metros de lava en el Kīlauea",
+        "body": "El Observatorio Volcanológico de Hawái calculó cuánto cambió el relieve del cráter Halemaʻumaʻu al comparar un modelo de elevación previo a la erupción, iniciada en diciembre de 2024, con otro levantado tras el episodio 57. La lava acumulada alcanzó 103 metros de espesor medio y 190 metros en el punto más grueso. El mapa, difundido el 23 de diciembre, permite distinguir dónde se concentró el relleno del cráter y comparar la transformación con erupciones anteriores. Es una estimación por diferencia de alturas, útil para vigilar la evolución de la cumbre. El mapa describe la lava ya depositada y no anticipa dónde ocurrirá el próximo episodio."
+      },
+      {
+        "n": 4,
+        "country": "Panamá y Reino Unido",
+        "title": "Detectan microplásticos en huevos de tortuga marina antes de tocar la arena",
+        "body": "Un equipo británico y panameño encontró microplásticos en huevos de tortuga golfina recogidos directamente de las hembras al ponerlos en dos playas del Pacífico de Panamá. En el conjunto analizado, se detectaron en el 86,2 % de los huevos de Malena y el 77,5 % de los de La Marinera. En Malena, los huevos en los que no se desarrolló el embrión contenían unas 2,3 veces más partículas que los recién puestos. El estudio aporta evidencia directa de transferencia materna. La diferencia entre grupos no demuestra que el plástico impidiera el desarrollo. El artículo se publicó el 18 de diciembre y la Universidad de Manchester difundió el hallazgo el 23."
+      },
+      {
+        "n": 5,
+        "country": "Estados Unidos",
+        "title": "Dos personas controlan mejor una rodilla biónica tras una intervención y entrenamiento",
+        "body": "Un piloto del MIT y sus colaboradores evaluó a dos personas con amputación por encima de la rodilla antes y después de una cirugía que restableció la coordinación entre músculos residuales que tiran en direcciones opuestas. Tras entrenar con una rodilla biónica, ambas mejoraron el control de la prótesis en tareas como levantarse de una silla y subir escalones. También hubo indicios de que percibían mejor la posición del miembro y sentían la prótesis más integrada al cuerpo. La publicación en Science Translational Medicine aporta una prueba de viabilidad. Con dos participantes, aún no se puede estimar el beneficio esperado en la población ni separar del todo el efecto del entrenamiento."
+      },
+      {
+        "n": 6,
+        "country": "Mar de China Meridional",
+        "title": "El sedimento de tres atolones registra carbono que queda enterrado",
+        "body": "Un estudio encontró que los sedimentos de tres atolones del mar de China Meridional conservan carbono orgánico procedente en gran parte de organismos del arrecife. El equipo estimó un enterramiento medio de 5,52 gramos de carbono por metro cuadrado al año, ponderado por el área de cada zona. Las lagunas retuvieron más por unidad de superficie que las laderas y las plataformas estudiadas. El hallazgo incorpora un componente que suele faltar al evaluar el carbono de los arrecifes. Todavía falta integrar lo enterrado con el intercambio de dióxido de carbono entre mar y aire para determinar el balance climático completo."
+      },
+      {
+        "n": 7,
+        "country": "Estados Unidos",
+        "title": "La acidez agrícola puede reducir la captura de CO₂ asociada con la disolución de rocas",
+        "body": "En una cuenca agrícola de Pensilvania, un equipo analizó la química del agua para estimar cuánto dióxido de carbono puede retirar la disolución natural de minerales en suelos. Frente a condiciones no agrícolas, los ácidos fuertes asociados con la fertilización y la lluvia ácida redujeron la captura estimada un 12 % para la caliza y un 22 % para los silicatos. En ese balance no convirtieron el proceso en fuente neta de CO₂. El resultado ayuda a diseñar pruebas de captura con roca triturada. El estudio, publicado el 1 de octubre y difundido el 23 de diciembre, estudió una cuenca existente: no fue un ensayo de aplicación de roca al campo."
+      },
+      {
+        "n": 8,
+        "country": "Estados Unidos y Reino Unido",
+        "title": "Los satélites revelan cambios en el deshielo y en los sedimentos de ríos árticos",
+        "body": "Un estudio de seis desembocaduras árticas comparó imágenes satelitales de varias temporadas para seguir la ruptura del hielo marino y la expansión de las aguas turbias que llevan sedimentos al océano. En algunas costas, esas aguas llegaron antes en primavera, y el tiempo de deshielo se acortó cerca de varias desembocaduras rusas. Las tendencias cambiaron de un río a otro, por lo que un único calendario de deshielo puede ocultar diferencias importantes. Los datos pueden mejorar los modelos costeros, aunque la nubosidad y el hielo limitan lo observable. El trabajo apareció el 1 de octubre y se difundió el 23 de diciembre."
+      },
+      {
+        "n": 9,
+        "country": "España",
+        "title": "El suelo intacto de una cueva revela cómo se organizaba un refugio de la Edad del Hielo",
+        "body": "En La Garma, Cantabria, la ubicación y las huellas de miles de restos permitieron reconstruir actividades de un refugio de unos cinco metros cuadrados utilizado hace más de 17.000 años. Los arqueólogos identificaron zonas alrededor del hogar y señales de despiece, extracción de médula y manejo de residuos. El ciervo fue el animal más representado. La conservación del lugar permite relacionar cada hallazgo con el espacio donde apareció, una ventaja poco habitual para estudiar la vida cotidiana de cazadores-recolectores. El artículo se publicó el 16 de diciembre y se difundió el 23. La distribución respalda una interpretación del uso del espacio, con incertidumbre sobre la duración de la ocupación."
+      },
+      {
+        "n": 10,
+        "country": "Estados Unidos",
+        "title": "Un chip experimental reduce la corriente al calcular dentro de su memoria",
+        "body": "Un equipo probó matrices de memristores, componentes que guardan información como cambios de resistencia eléctrica y pueden participar en el cálculo. Al estabilizar resistencias altas mediante electrodos de aleación, los dispositivos trabajaron con corrientes menores, con lo que disminuyó la energía necesaria para operar la matriz. La idea podría ayudar a procesar datos sin mover continuamente la información entre memoria y procesador. El estudio experimental apareció el 14 de diciembre y Nature Materials publicó su explicación el 23. Queda por comprobar el ahorro del sistema completo, incluidos circuitos auxiliares, así como la durabilidad y la fabricación a mayor escala."
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "text": "Nature — MIT — experimento de aprendizaje vocal revisado por pares"
+      },
+      {
+        "n": 2,
+        "text": "Nature — MIT — experimento causal en ratones revisado por pares"
+      },
+      {
+        "n": 3,
+        "text": "USGS — Observatorio Volcanológico de Hawái — mapa de elevación y espesores"
+      },
+      {
+        "n": 4,
+        "text": "Marine Pollution Bulletin — Universidad de Manchester y colaboradores de Panamá — estudio de campo revisado por pares"
+      },
+      {
+        "n": 5,
+        "text": "Science Translational Medicine — MIT y colaboradores — piloto revisado por pares"
+      },
+      {
+        "n": 6,
+        "text": "Communications Earth & Environment — equipo de investigación de los atolones de Xisha — artículo aceptado y publicado en versión temprana"
+      },
+      {
+        "n": 7,
+        "text": "Journal of Geophysical Research: Biogeosciences — Penn State y colaboradores — estudio de cuenca revisado por pares"
+      },
+      {
+        "n": 8,
+        "text": "Journal of Geophysical Research: Oceans — Penn State y colaboradores — análisis satelital revisado por pares"
+      },
+      {
+        "n": 9,
+        "text": "PLOS One — Universidad de La Rioja e instituciones colaboradoras de Cantabria — estudio arqueológico revisado por pares"
+      },
+      {
+        "n": 10,
+        "text": "Nature Materials — Y. Xu, W. Song, Z. Wang y colaboradores — demostración de hardware revisada por pares"
+      }
+    ],
+    "day_today": "El 23 de diciembre de 1954, en Boston, el equipo de Joseph Murray realizó el primer trasplante de riñón exitoso en humanos. El donante y el receptor eran hermanos gemelos idénticos.",
+    "quote": "“En el campo de la observación, el azar solo favorece a las mentes preparadas.” — Louis Pasteur.",
+    "hashtags": "#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias",
+    "cta": "Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.",
+    "text": "*💡 RUMBO AL SABER 💡*\n\nMiércoles, 23 de diciembre de 2026.\n\n1. Estados Unidos - *Un reloj cerebral ayuda al diamante mandarín a memorizar y repetir su canto* Un equipo del MIT encontró que los diamantes mandarines usan un circuito cerebral que marca el paso del tiempo tanto al aprender un canto como al reproducirlo. Al ralentizar temporalmente la actividad del circuito mientras las aves jóvenes escuchaban un modelo, estas acabaron cantando con un ritmo más lento de adultas. La intervención permite separar el recuerdo de la secuencia de notas del recuerdo de cuánto dura. El trabajo, publicado en Nature, aporta evidencia experimental de cómo se aprende una secuencia auditiva precisa en aves. Queda por comprobar si otros animales usan un mecanismo comparable para aprender sonidos.\n\n2. Estados Unidos - *La corteza visual de ratones adultos aprende asociaciones con rapidez* Investigadores del MIT observaron que ciertas neuronas de la corteza visual de ratones adultos cambiaron rápidamente sus conexiones cuando los animales aprendían a asociar un vídeo nuevo con una recompensa. Unas señales eléctricas sostenidas, llamadas potenciales de meseta, ayudaron a reforzar conexiones que habían estado activas segundos antes. Al reducir esas señales, los animales tuvieron dificultades para aprender la nueva asociación. El experimento, publicado en Nature, muestra que al menos una región de la corteza adulta puede aprender más deprisa de lo que sugería el modelo clásico. Falta determinar cuánto se generaliza a otras regiones y a personas.\n\n3. Estados Unidos - *Un mapa en tres dimensiones mide hasta 190 metros de lava en el Kīlauea* El Observatorio Volcanológico de Hawái calculó cuánto cambió el relieve del cráter Halemaʻumaʻu al comparar un modelo de elevación previo a la erupción, iniciada en diciembre de 2024, con otro levantado tras el episodio 57. La lava acumulada alcanzó 103 metros de espesor medio y 190 metros en el punto más grueso. El mapa, difundido el 23 de diciembre, permite distinguir dónde se concentró el relleno del cráter y comparar la transformación con erupciones anteriores. Es una estimación por diferencia de alturas, útil para vigilar la evolución de la cumbre. El mapa describe la lava ya depositada y no anticipa dónde ocurrirá el próximo episodio.\n\n4. Panamá y Reino Unido - *Detectan microplásticos en huevos de tortuga marina antes de tocar la arena* Un equipo británico y panameño encontró microplásticos en huevos de tortuga golfina recogidos directamente de las hembras al ponerlos en dos playas del Pacífico de Panamá. En el conjunto analizado, se detectaron en el 86,2 % de los huevos de Malena y el 77,5 % de los de La Marinera. En Malena, los huevos en los que no se desarrolló el embrión contenían unas 2,3 veces más partículas que los recién puestos. El estudio aporta evidencia directa de transferencia materna. La diferencia entre grupos no demuestra que el plástico impidiera el desarrollo. El artículo se publicó el 18 de diciembre y la Universidad de Manchester difundió el hallazgo el 23.\n\n5. Estados Unidos - *Dos personas controlan mejor una rodilla biónica tras una intervención y entrenamiento* Un piloto del MIT y sus colaboradores evaluó a dos personas con amputación por encima de la rodilla antes y después de una cirugía que restableció la coordinación entre músculos residuales que tiran en direcciones opuestas. Tras entrenar con una rodilla biónica, ambas mejoraron el control de la prótesis en tareas como levantarse de una silla y subir escalones. También hubo indicios de que percibían mejor la posición del miembro y sentían la prótesis más integrada al cuerpo. La publicación en Science Translational Medicine aporta una prueba de viabilidad. Con dos participantes, aún no se puede estimar el beneficio esperado en la población ni separar del todo el efecto del entrenamiento.\n\n6. Mar de China Meridional - *El sedimento de tres atolones registra carbono que queda enterrado* Un estudio encontró que los sedimentos de tres atolones del mar de China Meridional conservan carbono orgánico procedente en gran parte de organismos del arrecife. El equipo estimó un enterramiento medio de 5,52 gramos de carbono por metro cuadrado al año, ponderado por el área de cada zona. Las lagunas retuvieron más por unidad de superficie que las laderas y las plataformas estudiadas. El hallazgo incorpora un componente que suele faltar al evaluar el carbono de los arrecifes. Todavía falta integrar lo enterrado con el intercambio de dióxido de carbono entre mar y aire para determinar el balance climático completo.\n\n7. Estados Unidos - *La acidez agrícola puede reducir la captura de CO₂ asociada con la disolución de rocas* En una cuenca agrícola de Pensilvania, un equipo analizó la química del agua para estimar cuánto dióxido de carbono puede retirar la disolución natural de minerales en suelos. Frente a condiciones no agrícolas, los ácidos fuertes asociados con la fertilización y la lluvia ácida redujeron la captura estimada un 12 % para la caliza y un 22 % para los silicatos. En ese balance no convirtieron el proceso en fuente neta de CO₂. El resultado ayuda a diseñar pruebas de captura con roca triturada. El estudio, publicado el 1 de octubre y difundido el 23 de diciembre, estudió una cuenca existente: no fue un ensayo de aplicación de roca al campo.\n\n8. Estados Unidos y Reino Unido - *Los satélites revelan cambios en el deshielo y en los sedimentos de ríos árticos* Un estudio de seis desembocaduras árticas comparó imágenes satelitales de varias temporadas para seguir la ruptura del hielo marino y la expansión de las aguas turbias que llevan sedimentos al océano. En algunas costas, esas aguas llegaron antes en primavera, y el tiempo de deshielo se acortó cerca de varias desembocaduras rusas. Las tendencias cambiaron de un río a otro, por lo que un único calendario de deshielo puede ocultar diferencias importantes. Los datos pueden mejorar los modelos costeros, aunque la nubosidad y el hielo limitan lo observable. El trabajo apareció el 1 de octubre y se difundió el 23 de diciembre.\n\n9. España - *El suelo intacto de una cueva revela cómo se organizaba un refugio de la Edad del Hielo* En La Garma, Cantabria, la ubicación y las huellas de miles de restos permitieron reconstruir actividades de un refugio de unos cinco metros cuadrados utilizado hace más de 17.000 años. Los arqueólogos identificaron zonas alrededor del hogar y señales de despiece, extracción de médula y manejo de residuos. El ciervo fue el animal más representado. La conservación del lugar permite relacionar cada hallazgo con el espacio donde apareció, una ventaja poco habitual para estudiar la vida cotidiana de cazadores-recolectores. El artículo se publicó el 16 de diciembre y se difundió el 23. La distribución respalda una interpretación del uso del espacio, con incertidumbre sobre la duración de la ocupación.\n\n10. Estados Unidos - *Un chip experimental reduce la corriente al calcular dentro de su memoria* Un equipo probó matrices de memristores, componentes que guardan información como cambios de resistencia eléctrica y pueden participar en el cálculo. Al estabilizar resistencias altas mediante electrodos de aleación, los dispositivos trabajaron con corrientes menores, con lo que disminuyó la energía necesaria para operar la matriz. La idea podría ayudar a procesar datos sin mover continuamente la información entre memoria y procesador. El estudio experimental apareció el 14 de diciembre y Nature Materials publicó su explicación el 23. Queda por comprobar el ahorro del sistema completo, incluidos circuitos auxiliares, así como la durabilidad y la fabricación a mayor escala.\n\n*Un día como Hoy:*\nEl 23 de diciembre de 1954, en Boston, el equipo de Joseph Murray realizó el primer trasplante de riñón exitoso en humanos. El donante y el receptor eran hermanos gemelos idénticos.\n\n*Cita:*\n“En el campo de la observación, el azar solo favorece a las mentes preparadas.” — Louis Pasteur.\n\n#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias\n\nComenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.\n\n*FUENTES*\n\n01- Nature — MIT — experimento de aprendizaje vocal revisado por pares 02- Nature — MIT — experimento causal en ratones revisado por pares 03- USGS — Observatorio Volcanológico de Hawái — mapa de elevación y espesores 04- Marine Pollution Bulletin — Universidad de Manchester y colaboradores de Panamá — estudio de campo revisado por pares 05- Science Translational Medicine — MIT y colaboradores — piloto revisado por pares 06- Communications Earth & Environment — equipo de investigación de los atolones de Xisha — artículo aceptado y publicado en versión temprana 07- Journal of Geophysical Research: Biogeosciences — Penn State y colaboradores — estudio de cuenca revisado por pares 08- Journal of Geophysical Research: Oceans — Penn State y colaboradores — análisis satelital revisado por pares 09- PLOS One — Universidad de La Rioja e instituciones colaboradoras de Cantabria — estudio arqueológico revisado por pares 10- Nature Materials — Y. Xu, W. Song, Z. Wang y colaboradores — demostración de hardware revisada por pares\n\n🔎 *INFORME AMPLIATORIO DE HOY*\n[[RAS_ENLACE_INFORME_DIA]]\n\n🧭 *¿QUIERES AMPLIAR OTRA NOTICIA?*\nAbre el Informe Ampliatorio y, desde tu propia cuenta de ChatGPT, solicita:\n“Genera el Informe Ampliatorio de la noticia N.º [X] de este mismo boletín.”\nLa conversación creada por el lector será independiente y privada en su propia cuenta."
+  },
+  "report": {
+    "model": "RAS-IA-MODELO-2.0",
+    "sections": [
+      {
+        "n": 1,
+        "title": "Descubrimiento y despertar de la curiosidad",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "¿Puede un animal empezar su vida expuesto al plástico antes de salir al mundo? En dos playas del Pacífico panameño, el equipo encontró partículas en huevos recogidos directamente de tortugas golfinas mientras los ponían. Ese momento de muestreo permitió observar una vía de exposición que quedaba oculta cuando se analizaban huevos ya incubados en la arena."
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Contexto y conocimientos fundamentales",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los microplásticos son partículas de plástico de menos de cinco milímetros. En el mar pueden ingerirse junto con el alimento o el agua. La transferencia materna ocurre cuando un contaminante que ya está en el organismo de la madre pasa al huevo durante su formación. El estudio detectó la llegada de partículas al huevo, pero no siguió su recorrido por el organismo de cada hembra."
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Importancia y trascendencia",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La protección de los nidos reduce amenazas conocidas como la depredación o el saqueo. El hallazgo añade un momento anterior a la puesta que también importa para la conservación. Si parte de la exposición empieza en el mar, vigilar solo la arena deja fuera una parte del problema."
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Explicación del descubrimiento o innovación",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El equipo comparó huevos recién puestos con huevos incubados en los que el embrión no se desarrolló. Los huevos frescos recogidos antes del contacto con la arena aportaron la evidencia de transferencia materna. La diferencia de partículas entre grupos plantea una pregunta adicional sobre el desarrollo. Esa comparación observacional no permite saber qué ocurrió primero ni aislar el efecto de otros factores."
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Analogías, ejemplos e ilustraciones didácticas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Pensemos en una caja que se abre justo al salir del lugar donde se llenó. Si ya contiene partículas antes de llegar al almacén, el almacén no explica su presencia inicial. El huevo recién puesto cumple una función parecida en el estudio. La analogía explica el valor del momento de muestreo. El huevo, a diferencia de la caja, es una estructura viva que cambia durante la incubación."
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Análisis comparativo: antes y después",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              "Pregunta",
+              "Comparación",
+              "Resultado"
+            ],
+            "rows": [
+              [
+                "¿Aparecen partículas al estudiar ambos sitios?",
+                "Huevos examinados en cada playa",
+                "86,2 % en Malena y 77,5 % en La Marinera"
+              ],
+              [
+                "¿Cambia la carga entre grupos?",
+                "Malena, recién puestos frente a incubados sin desarrollo",
+                "1,70 frente a 3,89 partículas por huevo en promedio"
+              ],
+              [
+                "¿Se reproduce la relación al nivel del nido?",
+                "Carga de partículas y éxito de eclosión del conjunto",
+                "El estudio no encontró una asociación clara"
+              ]
+            ],
+            "caption": "Los porcentajes corresponden al conjunto analizado en cada playa. El contraste entre tipos de huevo se hizo en Malena."
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Metodología y evidencias verificadas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El muestreo se hizo en 2023 en Malena y La Marinera. El equipo caracterizó las partículas, examinó la estructura de las cáscaras con microscopía electrónica y cuantificó metales con espectrometría de masas, una técnica que distingue elementos por la masa de sus iones. Se detectaron metales potencialmente tóxicos en los 43 huevos analizados para ese fin. Las concentraciones de metales y la presencia de microplásticos no mostraron una asociación, lo que sugiere vías de transferencia independientes. También hubo diferencias marcadas entre huevos de un mismo nido."
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Aplicaciones prácticas y beneficiarios",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El hallazgo cambia qué conviene medir en programas de vigilancia, aunque aún no establece un umbral de daño."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Equipos de conservación: incluir el momento de la puesta en los protocolos de observación autorizados, junto al seguimiento posterior del nido.",
+              "Investigadores de contaminación: contrastar exposición materna, características de los huevos y condiciones de incubación en distintas playas y temporadas.",
+              "Autoridades costeras: complementar la protección de nidos con indicadores sobre la contaminación del hábitat marino."
+            ]
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Limitaciones, riesgos e interrogantes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Dos playas y una campaña limitan el alcance del estudio. La diferencia observada entre huevos frescos y huevos sin desarrollo podría relacionarse con varios factores. Entre ellos figuran las condiciones de incubación, las diferencias entre hembras y los cambios del contenido del huevo con el tiempo. Tampoco se determinó qué cantidad o tipo de partículas alteraría la supervivencia de las crías."
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Perspectivas futuras y nuevas oportunidades",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Un seguimiento que vincule de forma ética la exposición de las hembras con los resultados de sus nidos ayudaría a distinguir las posibles explicaciones. Repetir el estudio en otras temporadas y poblaciones mostraría si el patrón se mantiene. Si se confirma un efecto sobre el desarrollo, habría mejores bases para evaluar medidas de reducción de la contaminación y su eficacia."
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Reflexión magistral y motivación para seguir aprendiendo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Separar la vía de exposición del posible daño es la lección central. Los huevos recogidos al momento de la puesta permiten responder de dónde puede venir parte de la contaminación. Para explicar por qué un embrión dejó de desarrollarse, hacen falta comparaciones que tengan en cuenta otras causas."
+          },
+          {
+            "type": "challenge",
+            "question": "¿Qué demuestra encontrar partículas en un huevo antes de que toque la arena?",
+            "options": [
+              "Que el plástico causó la muerte embrionaria.",
+              "Que la exposición puede empezar antes del contacto con la arena.",
+              "Que todos los huevos de un nido reciben la misma carga."
+            ],
+            "answer": 1,
+            "explanation": "El momento de recogida demuestra que el contacto con la arena no era necesario para que ya hubiera partículas. La causa del fallo de desarrollo requiere otro diseño.",
+            "retry": "Distingue cómo llegó la partícula de qué efecto pudo tener."
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Respaldo científico y documental",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Autenticada mediante el artículo de acceso abierto “Maternal transfer of microplastics and heavy metals in olive ridley turtle eggs (Lepidochelys olivacea)”, de Leah M. Costello, Eric E. Flores, Wilfredo Poveda y seis coautores. La Universidad de Manchester trabajó con colaboradores en Panamá. El artículo apareció en línea el 18 de diciembre de 2026, aunque pertenece al volumen de 2027. La difusión institucional y el boletín son del 23 de diciembre de 2026. La Universidad de Manchester confirmó una beca doctoral del Biotechnology and Biological Sciences Research Council. El DOI del estudio es 10.1016/j.marpolbul.2026.120701."
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "label": "Artículo de Marine Pollution Bulletin",
+                "url": "https://doi.org/10.1016/j.marpolbul.2026.120701"
+              },
+              {
+                "label": "Fecha de publicación en PubMed",
+                "url": "https://pubmed.ncbi.nlm.nih.gov/43211370/"
+              },
+              {
+                "label": "Comunicado de la Universidad de Manchester",
+                "url": "https://www.manchester.ac.uk/about/news/microplastics-transferred-from-sea-turtles-to-their-eggs-find-scientists/"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "1. Descubrimiento y despertar de la curiosidad\n¿Puede un animal empezar su vida expuesto al plástico antes de salir al mundo? En dos playas del Pacífico panameño, el equipo encontró partículas en huevos recogidos directamente de tortugas golfinas mientras los ponían. Ese momento de muestreo permitió observar una vía de exposición que quedaba oculta cuando se analizaban huevos ya incubados en la arena.\n\n2. Contexto y conocimientos fundamentales\nLos microplásticos son partículas de plástico de menos de cinco milímetros. En el mar pueden ingerirse junto con el alimento o el agua. La transferencia materna ocurre cuando un contaminante que ya está en el organismo de la madre pasa al huevo durante su formación. El estudio detectó la llegada de partículas al huevo, pero no siguió su recorrido por el organismo de cada hembra.\n\n3. Importancia y trascendencia\nLa protección de los nidos reduce amenazas conocidas como la depredación o el saqueo. El hallazgo añade un momento anterior a la puesta que también importa para la conservación. Si parte de la exposición empieza en el mar, vigilar solo la arena deja fuera una parte del problema.\n\n4. Explicación del descubrimiento o innovación\nEl equipo comparó huevos recién puestos con huevos incubados en los que el embrión no se desarrolló. Los huevos frescos recogidos antes del contacto con la arena aportaron la evidencia de transferencia materna. La diferencia de partículas entre grupos plantea una pregunta adicional sobre el desarrollo. Esa comparación observacional no permite saber qué ocurrió primero ni aislar el efecto de otros factores.\n\n5. Analogías, ejemplos e ilustraciones didácticas\nPensemos en una caja que se abre justo al salir del lugar donde se llenó. Si ya contiene partículas antes de llegar al almacén, el almacén no explica su presencia inicial. El huevo recién puesto cumple una función parecida en el estudio. La analogía explica el valor del momento de muestreo. El huevo, a diferencia de la caja, es una estructura viva que cambia durante la incubación.\n\n6. Análisis comparativo: antes y después\nPregunta | Comparación | Resultado\n¿Aparecen partículas al estudiar ambos sitios? | Huevos examinados en cada playa | 86,2 % en Malena y 77,5 % en La Marinera\n¿Cambia la carga entre grupos? | Malena, recién puestos frente a incubados sin desarrollo | 1,70 frente a 3,89 partículas por huevo en promedio\n¿Se reproduce la relación al nivel del nido? | Carga de partículas y éxito de eclosión del conjunto | El estudio no encontró una asociación clara\nLos porcentajes corresponden al conjunto analizado en cada playa. El contraste entre tipos de huevo se hizo en Malena.\n\n7. Metodología y evidencias verificadas\nEl muestreo se hizo en 2023 en Malena y La Marinera. El equipo caracterizó las partículas, examinó la estructura de las cáscaras con microscopía electrónica y cuantificó metales con espectrometría de masas, una técnica que distingue elementos por la masa de sus iones. Se detectaron metales potencialmente tóxicos en los 43 huevos analizados para ese fin. Las concentraciones de metales y la presencia de microplásticos no mostraron una asociación, lo que sugiere vías de transferencia independientes. También hubo diferencias marcadas entre huevos de un mismo nido.\n\n8. Aplicaciones prácticas y beneficiarios\nEl hallazgo cambia qué conviene medir en programas de vigilancia, aunque aún no establece un umbral de daño.\n\n• Equipos de conservación: incluir el momento de la puesta en los protocolos de observación autorizados, junto al seguimiento posterior del nido.\n• Investigadores de contaminación: contrastar exposición materna, características de los huevos y condiciones de incubación en distintas playas y temporadas.\n• Autoridades costeras: complementar la protección de nidos con indicadores sobre la contaminación del hábitat marino.\n\n9. Limitaciones, riesgos e interrogantes\nDos playas y una campaña limitan el alcance del estudio. La diferencia observada entre huevos frescos y huevos sin desarrollo podría relacionarse con varios factores. Entre ellos figuran las condiciones de incubación, las diferencias entre hembras y los cambios del contenido del huevo con el tiempo. Tampoco se determinó qué cantidad o tipo de partículas alteraría la supervivencia de las crías.\n\n10. Perspectivas futuras y nuevas oportunidades\nUn seguimiento que vincule de forma ética la exposición de las hembras con los resultados de sus nidos ayudaría a distinguir las posibles explicaciones. Repetir el estudio en otras temporadas y poblaciones mostraría si el patrón se mantiene. Si se confirma un efecto sobre el desarrollo, habría mejores bases para evaluar medidas de reducción de la contaminación y su eficacia.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\nSeparar la vía de exposición del posible daño es la lección central. Los huevos recogidos al momento de la puesta permiten responder de dónde puede venir parte de la contaminación. Para explicar por qué un embrión dejó de desarrollarse, hacen falta comparaciones que tengan en cuenta otras causas.\n\n¿Qué demuestra encontrar partículas en un huevo antes de que toque la arena?\nQue el plástico causó la muerte embrionaria.\nQue la exposición puede empezar antes del contacto con la arena.\nQue todos los huevos de un nido reciben la misma carga.\nEl momento de recogida demuestra que el contacto con la arena no era necesario para que ya hubiera partículas. La causa del fallo de desarrollo requiere otro diseño.\n\n12. Respaldo científico y documental\nAutenticada mediante el artículo de acceso abierto “Maternal transfer of microplastics and heavy metals in olive ridley turtle eggs (Lepidochelys olivacea)”, de Leah M. Costello, Eric E. Flores, Wilfredo Poveda y seis coautores. La Universidad de Manchester trabajó con colaboradores en Panamá. El artículo apareció en línea el 18 de diciembre de 2026, aunque pertenece al volumen de 2027. La difusión institucional y el boletín son del 23 de diciembre de 2026. La Universidad de Manchester confirmó una beca doctoral del Biotechnology and Biological Sciences Research Council. El DOI del estudio es 10.1016/j.marpolbul.2026.120701.\n\nArtículo de Marine Pollution Bulletin: https://doi.org/10.1016/j.marpolbul.2026.120701\nFecha de publicación en PubMed: https://pubmed.ncbi.nlm.nih.gov/43211370/\nComunicado de la Universidad de Manchester: https://www.manchester.ac.uk/about/news/microplastics-transferred-from-sea-turtles-to-their-eggs-find-scientists/",
+    "audio_script": "¿En qué momento comienza la exposición de una tortuga al plástico? En Panamá, un grupo recogió huevos de tortuga golfina antes de que tocaran la arena y encontró partículas de plástico. Imagina abrir una caja antes de que llegue al almacén: si ya contiene partículas, tendrás que mirar qué pasó antes. En Malena, los huevos en los que no se desarrolló el embrión tenían, en promedio, unas dos veces y un tercio más partículas que los recién puestos. Es una pista para investigar, porque el estudio no probó que el plástico causara ese fallo. Lo que sí sabemos es que cuidar la playa cubre solo una parte de la vida de estas tortugas. Pregúntate qué medirías para descubrir si la exposición cambia el destino de un nido.",
+    "feed_audio_script": "En dos playas de Panamá, hallaron microplásticos en huevos de tortuga golfina antes de que tocaran la arena. Descubre cómo el momento de la puesta reveló una vía de exposición y qué falta para saber si afecta a las crías.",
+    "n": 4,
+    "dossier_title": "Detectan microplásticos en huevos de tortuga marina antes de tocar la arena",
+    "doi": "10.1016/j.marpolbul.2026.120701",
+    "source_doc": "Marine Pollution Bulletin — Universidad de Manchester y colaboradores de Panamá — estudio de campo revisado por pares",
+    "primary_source": "Marine Pollution Bulletin",
+    "publication_date": "2026-12-18",
+    "dissemination_date": "2026-12-23",
+    "images": [
+      {
+        "role": "cover",
+        "section": 0,
+        "alt": "Ilustración conceptual de una tortuga golfina y sus huevos en la playa",
+        "caption": "Ilustración editorial original RAS. Las partículas son símbolos y la escena no documenta el muestreo.",
+        "path": "assets/informes/2026-12-23/portada-golfina.jpg",
+        "src": "assets/informes/2026-12-23/portada-golfina.jpg",
+        "condition": "visual RAS original"
+      },
+      {
+        "role": "internal",
+        "section": 5,
+        "alt": "Esquema del huevo recogido antes del contacto con la arena",
+        "caption": "Esquema didáctico original RAS. Las flechas indican el orden de los acontecimientos.",
+        "path": "assets/informes/2026-12-23/momento-muestreo.svg",
+        "src": "assets/informes/2026-12-23/momento-muestreo.svg",
+        "condition": "visual RAS original"
+      },
+      {
+        "role": "internal",
+        "section": 6,
+        "alt": "Comparación de 1,70 y 3,89 partículas por huevo en dos grupos de Malena",
+        "caption": "Gráfico original RAS derivado de los promedios del artículo. Comparación observacional.",
+        "path": "assets/informes/2026-12-23/particulas-malena.svg",
+        "src": "assets/informes/2026-12-23/particulas-malena.svg",
+        "condition": "visual RAS original"
+      }
+    ],
+    "visual_status": "complete",
+    "status": "Publicado",
+    "qa": {
+      "sections": 12,
+      "body_has_reader_cta": false,
+      "authenticity": "autenticada",
+      "cover_size": "1200×630",
+      "internal_images": 2
+    }
+  },
+  "qa": {
+    "coverage": "10/10",
+    "body_average_chars": 656.9,
+    "duplicate_reference": "RAS - Boletín - 2026-12-22",
+    "round1_list1": false,
+    "round1_list2": false,
+    "round2_list1": false,
+    "round2_list2": false,
+    "final_sweep": true,
+    "scope": "Consultas por los nueve grupos en ambas listas y dos rondas, sin certificar la revisión exhaustiva de cada fuente. Recuperación dirigida por temas.",
+    "sources": [
+      {
+        "n": 1,
+        "doi": "10.1038/s41586-026-11469-5",
+        "publication_date": "2026-12-23",
+        "dissemination_date": "2026-12-23",
+        "route": "G1",
+        "scores": [
+          2.8,
+          2.8,
+          2.4
+        ]
+      },
+      {
+        "n": 2,
+        "doi": "10.1038/s41586-026-11327-4",
+        "publication_date": "2026-12-23",
+        "dissemination_date": "2026-12-23",
+        "route": "A1",
+        "scores": [
+          2.7,
+          2.9,
+          2.5
+        ]
+      },
+      {
+        "n": 3,
+        "doi": null,
+        "publication_date": "2026-12-23",
+        "dissemination_date": "2026-12-23",
+        "route": "H2",
+        "scores": [
+          2.1,
+          2.8,
+          2.6
+        ]
+      },
+      {
+        "n": 4,
+        "doi": "10.1016/j.marpolbul.2026.120701",
+        "publication_date": "2026-12-18",
+        "dissemination_date": "2026-12-23",
+        "route": "A2",
+        "scores": [
+          2.9,
+          2.8,
+          3
+        ]
+      },
+      {
+        "n": 5,
+        "doi": "10.1126/scitranslmed.aed4502",
+        "publication_date": "2026-12-23",
+        "dissemination_date": "2026-12-23",
+        "route": "A1 ronda 2",
+        "scores": [
+          2.7,
+          2.3,
+          3
+        ]
+      },
+      {
+        "n": 6,
+        "doi": "10.1038/s43247-026-04347-5",
+        "publication_date": "2026-12-23",
+        "dissemination_date": "2026-12-23",
+        "route": "barrido T4/T1",
+        "scores": [
+          2.5,
+          2.7,
+          2.7
+        ]
+      },
+      {
+        "n": 7,
+        "doi": "10.1029/2025JG009418",
+        "publication_date": "2026-10-01",
+        "dissemination_date": "2026-12-23",
+        "route": "barrido T1/T7",
+        "scores": [
+          2.4,
+          2.8,
+          2.8
+        ]
+      },
+      {
+        "n": 8,
+        "doi": "10.1029/2026JC024659",
+        "publication_date": "2026-10-01",
+        "dissemination_date": "2026-12-23",
+        "route": "barrido T16/T19",
+        "scores": [
+          2.4,
+          2.8,
+          2.5
+        ]
+      },
+      {
+        "n": 9,
+        "doi": "10.1371/journal.pone.0362403",
+        "publication_date": "2026-12-16",
+        "dissemination_date": "2026-12-23",
+        "route": "barrido T18",
+        "scores": [
+          2.6,
+          2.8,
+          2.3
+        ]
+      },
+      {
+        "n": 10,
+        "doi": "10.1038/s41563-026-02821-1",
+        "publication_date": "2026-12-14",
+        "dissemination_date": "2026-12-23",
+        "route": "barrido T14/T20",
+        "scores": [
+          2.5,
+          2.8,
+          2.9
+        ]
+      }
+    ]
+  },
+  "integrity": {
+    "marker_count": 1,
+    "news_count": 10,
+    "report_sections": 12
+  },
+  "social": {
+    "version": 1,
+    "path": "share/2026-12-23/",
+    "cover": "assets/informes/2026-12-23/portada-golfina.jpg",
+    "url": "https://wangermuller-maker.github.io/ras-blog-dinamico/share/2026-12-23/?v=1",
+    "target": "https://wangermuller-maker.github.io/ras-blog-dinamico/#article=2026-12-23"
+  }
+}
