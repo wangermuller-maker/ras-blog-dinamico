@@ -12,7 +12,8 @@
     "paragraphs": "Párrafos breves, completos y coherentes; sin cortes de líneas artificiales. Destacar conceptos clave en negrita, usar viñetas semánticas para casos y numeración para secuencias. Evitar tecnicismos y cifras innecesarias.",
     "visual_policy": "Portada que represente el informe integral y visuales internos junto a lo que explican. Comparaciones, tablas y gráficos cuando aporten; rotular ilustraciones como didácticas, diferenciar gráficos de datos reales. Legibilidad en móviles, tabletas, laptops y escritorios.",
     "structured_report": "Para el blog: report.model, report.sections con n/title/blocks de tipo paragraph, list, table, challenge o links; report.text equivalente en texto plano; report.images con section numerada; report.audio_script y report.feed_audio_script. No duplicar fuente, resumen ni CTA dentro del cuerpo.",
-    "table_schema": "Cada bloque table debe contener headers (array de encabezados), rows (array de filas de datos, sin repetir encabezados, con tantas celdas como headers) y caption opcional. Nunca usar rows como único campo si se dispone de encabezados. Comprobar el esquema antes de publicar."
+    "table_schema": "Cada bloque table debe contener headers (array de encabezados), rows (array de filas de datos, sin repetir encabezados, con tantas celdas como headers) y caption opcional. Nunca usar rows como único campo si se dispone de encabezados. Comprobar el esquema antes de publicar.",
+    "challenge_policy": "Los bloques interactivos challenge (Comprueba lo aprendido) se concentran exclusivamente en la sección 11. La sección 01 puede plantear preguntas motivadoras sin cuestionario evaluativo."
   },
   "header": {
     "rendered_by_blog": true,
@@ -29,7 +30,7 @@
     {
       "n": 1,
       "title": "Descubrimiento y despertar de la curiosidad",
-      "purpose": "Despertar curiosidad mediante una pregunta, situación o desafío relevante sin sensacionalismo."
+      "purpose": "Despertar curiosidad mediante una pregunta, situación o desafío relevante sin sensacionalismo. No incluir bloques challenge."
     },
     {
       "n": 2,
@@ -79,7 +80,7 @@
     {
       "n": 11,
       "title": "Reflexión magistral y motivación para seguir aprendiendo",
-      "purpose": "Consolidar lo aprendido con una reflexión, pregunta o desafío y retroalimentación."
+      "purpose": "Consolidar lo aprendido con una reflexión, pregunta o desafío y retroalimentación. Concentrar aquí los cuestionarios interactivos con retroalimentación y reintento."
     },
     {
       "n": 12,
@@ -91,7 +92,7 @@
     "report": "Exposición magistral breve, narrativa propia de un especialista, natural, convincente y amena. Pregunta inicial, conceptos progresivos, analogía, evidencias, límites, reflexión y llamada a seguir aprendiendo. No leer títulos, listas ni referencias mecánicamente. No inventar credenciales ni datos.",
     "feed": "Invitación breve y atractiva a descubrir el informe, no repetirlo íntegramente."
   },
-  "external_prompt": "Conservar el boletín completo como contexto para ampliar otras noticias. Verificar fuente primaria y complementarias, datos, fechas y unidades; informar explícitamente lo no verificado. Presentar primero identificación exacta y resumen de la noticia, después exactamente las doce secciones. Usar visuales apropiados, viñetas, negritas, comparativos e ilustraciones en la sección pertinente y calidad visual multidispositivo. Aplicar control QA-árbitro: contrastar cifras, fuentes, coherencia y límites por una comprobación metodológica independiente o alternativa cuando sea posible; declarar lo no verificado sin fingir herramientas. Al finalizar, ofrecer dos acciones: Ampliar otra noticia del mismo boletín y Escuchar exposición magistral del informe actual. Si la interfaz no admite botones o voz, ofrecer las dos opciones textuales y explicar cómo solicitar la exposición o usar la lectura en voz alta disponible. No afirmar que se ha generado audio si no es posible.",
+  "external_prompt": "Conservar el boletín completo como contexto para ampliar otras noticias. Verificar fuente primaria y complementarias, datos, fechas y unidades; informar explícitamente lo no verificado. Presentar primero identificación exacta y resumen de la noticia, después exactamente las doce secciones. Usar visuales apropiados, viñetas, negritas, comparativos e ilustraciones en la sección pertinente y calidad visual multidispositivo. Aplicar control QA-árbitro: contrastar cifras, fuentes, coherencia y límites por una comprobación metodológica independiente o alternativa cuando sea posible; declarar lo no verificado sin fingir herramientas. Al finalizar, ofrecer dos acciones: Ampliar otra noticia del mismo boletín y Escuchar exposición magistral del informe actual. Si la interfaz no admite botones o voz, ofrecer las dos opciones textuales y explicar cómo solicitar la exposición o usar la lectura en voz alta disponible. No afirmar que se ha generado audio si no es posible. Concentrar los cuestionarios interactivos exclusivamente en la sección 11; la sección 01 solo plantea preguntas motivadoras.",
   "exclusions": [
     "🧭 ¿QUIERES AMPLIAR OTRA NOTICIA DE ESTE BOLETÍN?",
     "Instrucciones para continuar la conversación en ChatGPT",
@@ -112,6 +113,7 @@
     "exposición magistral coherente con el texto",
     "dos acciones de continuidad para lectores",
     "validación en móvil, tableta y escritorio",
-    "cada tabla tiene headers, rows y número de columnas consistente; comprobar renderizado de los doce bloques de sección y apertura del informe en el Blog publicado"
+    "cada tabla tiene headers, rows y número de columnas consistente; comprobar renderizado de los doce bloques de sección y apertura del informe en el Blog publicado",
+    "bloques challenge exclusivamente en sección 11; sección 01 sin cuestionario evaluativo"
   ]
 }
