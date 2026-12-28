@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "items": [
     {
       "date": "2026-12-01",
@@ -681,6 +681,35 @@
           "Contaminación",
           "Microplásticos",
           "Biodiversidad"
+        ]
+      },
+      "social_version": 1
+    },
+    {
+      "date": "2026-12-24",
+      "state": "Publicado",
+      "featured_news": 1,
+      "title": "Una interfaz nerviosa permite controlar la vejiga en animales con lesión medular",
+      "summary": "Un equipo desarrolló un manguito flexible con electrodos alrededor y a lo largo del nervio pudendo. En ratas registró señales diferenciadas durante el llenado vesical y la distensión rectal, y en animales libres registró actividad hasta 15 días. La interfaz también se evaluó en cerdos anestesiados. En ratas con lesión medular crónica permitió demostrar un circuito cerrado de control vesical: interpretar señales y activar la estimulación cuando correspondía. Es una prueba preclínica, no una recuperación demostrada en pacientes.",
+      "categories": [
+        "Salud",
+        "Neurociencia",
+        "Bioelectrónica",
+        "Ingeniería biomédica"
+      ],
+      "slug": "interfaz-nerviosa-control-vesical-lesion-medular",
+      "cover": "assets/informes/2026-12-24/portada.png",
+      "doi": "10.1126/science.aee0655",
+      "country": "Reino Unido (Cambridge) y colaboradores",
+      "edition": "data/editions/2026-12-24.json",
+      "seo": {
+        "title": "Una interfaz nerviosa permite controlar la vejiga en animales con lesión medular",
+        "description": "Una interfaz flexible registra y modula señales nerviosas y demuestra control vesical en ratas con lesión medular. Falta validación en humanos.",
+        "keywords": [
+          "Salud",
+          "Neurociencia",
+          "Bioelectrónica",
+          "Ingeniería biomédica"
         ]
       },
       "social_version": 1

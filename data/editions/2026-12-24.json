@@ -1,0 +1,662 @@
+{
+  "schema": "RAS-EDITION-1.0",
+  "date": "2026-12-24",
+  "state": "Publicado",
+  "featured_news": 1,
+  "categories": [
+    "Salud",
+    "Neurociencia",
+    "Bioelectrónica",
+    "Ingeniería biomédica"
+  ],
+  "seo": {
+    "title": "Una interfaz nerviosa permite controlar la vejiga en animales con lesión medular",
+    "description": "Una interfaz flexible registra y modula señales nerviosas y demuestra control vesical en ratas con lesión medular. Falta validación en humanos.",
+    "keywords": [
+      "Salud",
+      "Neurociencia",
+      "Bioelectrónica",
+      "Ingeniería biomédica"
+    ]
+  },
+  "bulletin": {
+    "date": "2026-12-24",
+    "date_label": "Jueves, 24 de diciembre de 2026",
+    "news": [
+      {
+        "n": 1,
+        "country": "Reino Unido (Cambridge) y colaboradores",
+        "title": "Una interfaz nerviosa permite controlar la vejiga en animales con lesión medular",
+        "body": "Un equipo desarrolló un manguito flexible con electrodos alrededor y a lo largo del nervio pudendo. En ratas registró señales diferenciadas durante el llenado vesical y la distensión rectal, y en animales libres registró actividad hasta 15 días. La interfaz también se evaluó en cerdos anestesiados. En ratas con lesión medular crónica permitió demostrar un circuito cerrado de control vesical: interpretar señales y activar la estimulación cuando correspondía. Es una prueba preclínica, no una recuperación demostrada en pacientes."
+      },
+      {
+        "n": 2,
+        "country": "China y Suecia",
+        "title": "Las perovskitas alcanzan 25,4 % de eficiencia certificada en módulos solares",
+        "body": "Mediante un campo eléctrico durante el recubrimiento, investigadores mejoraron la uniformidad de moléculas en la interfaz de células de perovskita. Obtuvieron una eficiencia estabilizada del 27,4 % en células y del 25,4 % certificada en módulos de más de 20 cm². Las células conservaron el 93,7 % de su eficiencia inicial tras 2300 horas a 85 °C y 50 % de humedad relativa. La prueba de estabilidad se refiere a células, no módulos. Quedan por comprobar la durabilidad exterior y la producción industrial."
+      },
+      {
+        "n": 3,
+        "country": "Estados Unidos",
+        "title": "Proteínas diseñadas organizan el mineral presente en los huesos",
+        "body": "Investigadores diseñaron proteínas con superficies internas que favorecen la formación de hidroxiapatita, una forma de fosfato de calcio presente en el hueso. La disposición de las proteínas permitió formar estructuras tubulares y más complejas alrededor de un núcleo mineral. El trabajo muestra una forma de controlar el crecimiento de minerales con estructuras moleculares diseñadas. Podría orientar el desarrollo de biomateriales, pero no constituye una demostración de regeneración ósea en organismos."
+      },
+      {
+        "n": 4,
+        "country": "Investigación preclínica (país no confirmado)",
+        "title": "Microburbujas y luz activan respuestas inmunitarias contra tumores hepáticos en ratones",
+        "body": "Un equipo combinó microburbujas sensibles al ultrasonido, un compuesto que transforma luz en calor y componentes que activan la respuesta inmunitaria. En un modelo murino con tumores bilaterales, los tumores distantes no tratados pesaron un 1,7 % de los del grupo de control; en los tratados se informó eliminación tumoral. El resultado corresponde a ese experimento, no a una tasa de curación en personas. La seguridad, eficacia clínica y reproducibilidad deben estudiarse."
+      },
+      {
+        "n": 5,
+        "country": "China / ámbito global",
+        "title": "Las partículas de desgaste de neumáticos también pueden alterar el balance radiativo",
+        "body": "Investigadores combinaron caracterización de partículas y simulaciones para estimar su distribución atmosférica. El modelo estimó un forzamiento radiativo directo de onda corta medio de 0,032 W/m² en la parte superior de la atmósfera. Es una estimación modelada, no una medición directa del aumento de temperatura global. El trabajo amplía el estudio de las emisiones del transporte que no proceden del tubo de escape, también relevantes para vehículos eléctricos."
+      },
+      {
+        "n": 6,
+        "country": "Estados Unidos",
+        "title": "Toxoplasma utiliza señales de ARN para regular la producción de proteínas",
+        "body": "Investigadores del Whitehead Institute estudiaron secuencias de ARN que en células humanas suelen frenar la fabricación de proteínas. En el parásito Toxoplasma gondii observaron una regulación más gradual; las secuencias diseñadas para favorecer la producción resultaron entre 10 y 40 veces más activas que las otras tres secuencias ensayadas. Comprender esta regulación podría orientar investigaciones sobre otros parásitos; todavía no demuestra un tratamiento."
+      },
+      {
+        "n": 7,
+        "country": "China",
+        "title": "La composición de nanopartículas industriales importa para evaluar la toxicidad",
+        "body": "Un estudio comparó partículas de magnetita procedentes de centrales de carbón y plantas siderúrgicas. El análisis encontró que, después de medidas de reducción de emisiones, la siderurgia emitía 2,1 veces más masa de estas partículas y presentaba índices nacionales de emisiones ajustados por toxicidad 26 veces mayores. Estos índices combinan estimaciones y ensayos experimentales, no tasas de enfermedad humana. El resultado apoya estudiar composición y toxicidad además de la masa total."
+      },
+      {
+        "n": 8,
+        "country": "Singapur",
+        "title": "La optimización bayesiana acelera el crecimiento de nanohilos magnéticos",
+        "body": "Investigadores aplicaron un método de búsqueda bayesiana que selecciona experimentos según sus resultados e incertidumbre. En 14 iteraciones y 29 experimentos duplicaron la longitud de nanohilos ferromagnéticos de Cr₂Te₃ obtenidos por deposición química de vapor. El análisis propuso una transición entre regímenes de crecimiento que necesita validación cinética directa. La metodología puede orientar otros procesos, sin garantizar el mismo resultado ni el ahorro industrial."
+      },
+      {
+        "n": 9,
+        "country": "China",
+        "title": "Nanocomponentes semiconductores se autoensamblan en hélices centimétricas",
+        "body": "Un equipo de la Universidad de Zhengzhou produjo hélices de escala centimétrica a partir de agrupaciones semiconductoras nanométricas. Identificó una organización en cuatro escalas —agrupaciones, filamentos, ondulaciones y hélices— y ajustó el paso de la hélice variando la concentración inicial. El desequilibrio de evaporación y el confinamiento ayudan a explicar el mecanismo. El trabajo demuestra formación de estructuras en laboratorio, no dispositivos comerciales."
+      },
+      {
+        "n": 10,
+        "country": "Suiza y Alemania (equipos colaboradores)",
+        "title": "La geometría de nanopartículas de oro cambia su acumulación en órganos",
+        "body": "Un método de tomografía optoacústica permitió seguir tres formulaciones de nanoestrellas de oro tras su administración experimental. Las más compactas mostraron una acumulación hasta tres veces más rápida en hígado y bazo, con preferencia final por hígado; las mayores y más anisótropas tendieron a acumularse más lentamente y en bazo. El estudio puede ayudar a investigar la distribución de nanomateriales. No demuestra eficacia diagnóstica o terapéutica en seres humanos."
+      },
+      {
+        "n": 11,
+        "country": "China y Reino Unido",
+        "title": "Células artificiales procesan señales de ADN de forma programable",
+        "body": "Investigadores incorporaron a membranas lipídicas artificiales receptores de ADN que transmiten señales moleculares. Mediante reacciones de desplazamiento de cadenas controlaron cuándo se activan y cómo se desplazan ciertas señales desde la membrana al interior. El trabajo ofrece una plataforma para estudiar redes bioquímicas y diseñar biosensores. No equivale a crear un organismo vivo autónomo ni prueba una aplicación diagnóstica."
+      },
+      {
+        "n": 12,
+        "country": "China (Shenzhen)",
+        "title": "Membranas de nanofiltración mejoran la separación selectiva de iones",
+        "body": "Un equipo modificó la formación de una capa de poliamida mediante un polímero auxiliar. En laboratorio obtuvo una permeancia de agua de 41,6 litros por metro cuadrado, hora y bar, y una selectividad cloruro/sulfato de 145,9. La eliminación de compuestos que alteran el sistema endocrino depende de su mecanismo de transporte y no equivale a una purificación universal. El resultado orienta el diseño de membranas para tratamientos específicos."
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "text": "Science — Carnicer-Lombarte y colaboradores — investigación preclínica"
+      },
+      {
+        "n": 2,
+        "text": "Science — Liu y colaboradores; universidades de Nanjing, Lanzhou y Linköping"
+      },
+      {
+        "n": 3,
+        "text": "Science — Le Tracy Yu y colaboradores — Universidad de Washington y colaboradores"
+      },
+      {
+        "n": 4,
+        "text": "ACS Nano — Mei Zhou y colaboradores — investigación preclínica"
+      },
+      {
+        "n": 5,
+        "text": "Environmental Science & Technology — Yu Liu y colaboradores — Universidad de Fudan"
+      },
+      {
+        "n": 6,
+        "text": "Phys.org — Whitehead Institute; Molecular Cell — Michelle Peters y colaboradores"
+      },
+      {
+        "n": 7,
+        "text": "Environmental Science & Technology — Zuoshun Niu y colaboradores — East China Normal University"
+      },
+      {
+        "n": 8,
+        "text": "ACS Nano — Jun Wen Ng y colaboradores — Nanyang Technological University"
+      },
+      {
+        "n": 9,
+        "text": "ACS Nano — Qiangsheng Chen y colaboradores — Universidad de Zhengzhou"
+      },
+      {
+        "n": 10,
+        "text": "ACS Nano — Rui Zhang y colaboradores — equipos de Zúrich y Aquisgrán"
+      },
+      {
+        "n": 11,
+        "text": "ACS Nano — Yonghui Qian y colaboradores — Shanghai Jiao Tong University y Bristol"
+      },
+      {
+        "n": 12,
+        "text": "Environmental Science & Technology — Hui Wen y colaboradores — Shenzhen University"
+      }
+    ],
+    "day_today": "El 24 de diciembre de 1968, durante la misión Apolo 8, William Anders fotografió la Tierra elevándose sobre el horizonte lunar. La imagen Earthrise se convirtió en un símbolo de nuestra perspectiva planetaria.",
+    "quote": "«Lo más importante es que descubrimos la Tierra». — William Anders (traducción del testimonio recogido por la NASA).",
+    "hashtags": "#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias",
+    "cta": "Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.",
+    "text": "*💡 RUMBO AL SABER 💡*\n\nJueves, 24 de diciembre de 2026.\n\n01. Reino Unido (Cambridge) y colaboradores - *Una interfaz nerviosa permite controlar la vejiga en animales con lesión medular*\nUn equipo desarrolló un manguito flexible con electrodos alrededor y a lo largo del nervio pudendo. En ratas registró señales diferenciadas durante el llenado vesical y la distensión rectal, y en animales libres registró actividad hasta 15 días. La interfaz también se evaluó en cerdos anestesiados. En ratas con lesión medular crónica permitió demostrar un circuito cerrado de control vesical: interpretar señales y activar la estimulación cuando correspondía. Es una prueba preclínica, no una recuperación demostrada en pacientes.\nFuente: Science — Carnicer-Lombarte y colaboradores — investigación preclínica\n\n.\n\n02. China y Suecia - *Las perovskitas alcanzan 25,4 % de eficiencia certificada en módulos solares*\nMediante un campo eléctrico durante el recubrimiento, investigadores mejoraron la uniformidad de moléculas en la interfaz de células de perovskita. Obtuvieron una eficiencia estabilizada del 27,4 % en células y del 25,4 % certificada en módulos de más de 20 cm². Las células conservaron el 93,7 % de su eficiencia inicial tras 2300 horas a 85 °C y 50 % de humedad relativa. La prueba de estabilidad se refiere a células, no módulos. Quedan por comprobar la durabilidad exterior y la producción industrial.\nFuente: Science — Liu y colaboradores; universidades de Nanjing, Lanzhou y Linköping\n\n.\n\n03. Estados Unidos - *Proteínas diseñadas organizan el mineral presente en los huesos*\nInvestigadores diseñaron proteínas con superficies internas que favorecen la formación de hidroxiapatita, una forma de fosfato de calcio presente en el hueso. La disposición de las proteínas permitió formar estructuras tubulares y más complejas alrededor de un núcleo mineral. El trabajo muestra una forma de controlar el crecimiento de minerales con estructuras moleculares diseñadas. Podría orientar el desarrollo de biomateriales, pero no constituye una demostración de regeneración ósea en organismos.\nFuente: Science — Le Tracy Yu y colaboradores — Universidad de Washington y colaboradores\n\n.\n\n04. Investigación preclínica (país no confirmado) - *Microburbujas y luz activan respuestas inmunitarias contra tumores hepáticos en ratones*\nUn equipo combinó microburbujas sensibles al ultrasonido, un compuesto que transforma luz en calor y componentes que activan la respuesta inmunitaria. En un modelo murino con tumores bilaterales, los tumores distantes no tratados pesaron un 1,7 % de los del grupo de control; en los tratados se informó eliminación tumoral. El resultado corresponde a ese experimento, no a una tasa de curación en personas. La seguridad, eficacia clínica y reproducibilidad deben estudiarse.\nFuente: ACS Nano — Mei Zhou y colaboradores — investigación preclínica\n\n.\n\n05. China / ámbito global - *Las partículas de desgaste de neumáticos también pueden alterar el balance radiativo*\nInvestigadores combinaron caracterización de partículas y simulaciones para estimar su distribución atmosférica. El modelo estimó un forzamiento radiativo directo de onda corta medio de 0,032 W/m² en la parte superior de la atmósfera. Es una estimación modelada, no una medición directa del aumento de temperatura global. El trabajo amplía el estudio de las emisiones del transporte que no proceden del tubo de escape, también relevantes para vehículos eléctricos.\nFuente: Environmental Science & Technology — Yu Liu y colaboradores — Universidad de Fudan\n\n.\n\n06. Estados Unidos - *Toxoplasma utiliza señales de ARN para regular la producción de proteínas*\nInvestigadores del Whitehead Institute estudiaron secuencias de ARN que en células humanas suelen frenar la fabricación de proteínas. En el parásito Toxoplasma gondii observaron una regulación más gradual; las secuencias diseñadas para favorecer la producción resultaron entre 10 y 40 veces más activas que las otras tres secuencias ensayadas. Comprender esta regulación podría orientar investigaciones sobre otros parásitos; todavía no demuestra un tratamiento.\nFuente: Phys.org — Whitehead Institute; Molecular Cell — Michelle Peters y colaboradores\n\n.\n\n07. China - *La composición de nanopartículas industriales importa para evaluar la toxicidad*\nUn estudio comparó partículas de magnetita procedentes de centrales de carbón y plantas siderúrgicas. El análisis encontró que, después de medidas de reducción de emisiones, la siderurgia emitía 2,1 veces más masa de estas partículas y presentaba índices nacionales de emisiones ajustados por toxicidad 26 veces mayores. Estos índices combinan estimaciones y ensayos experimentales, no tasas de enfermedad humana. El resultado apoya estudiar composición y toxicidad además de la masa total.\nFuente: Environmental Science & Technology — Zuoshun Niu y colaboradores — East China Normal University\n\n.\n\n08. Singapur - *La optimización bayesiana acelera el crecimiento de nanohilos magnéticos*\nInvestigadores aplicaron un método de búsqueda bayesiana que selecciona experimentos según sus resultados e incertidumbre. En 14 iteraciones y 29 experimentos duplicaron la longitud de nanohilos ferromagnéticos de Cr₂Te₃ obtenidos por deposición química de vapor. El análisis propuso una transición entre regímenes de crecimiento que necesita validación cinética directa. La metodología puede orientar otros procesos, sin garantizar el mismo resultado ni el ahorro industrial.\nFuente: ACS Nano — Jun Wen Ng y colaboradores — Nanyang Technological University\n\n.\n\n09. China - *Nanocomponentes semiconductores se autoensamblan en hélices centimétricas*\nUn equipo de la Universidad de Zhengzhou produjo hélices de escala centimétrica a partir de agrupaciones semiconductoras nanométricas. Identificó una organización en cuatro escalas —agrupaciones, filamentos, ondulaciones y hélices— y ajustó el paso de la hélice variando la concentración inicial. El desequilibrio de evaporación y el confinamiento ayudan a explicar el mecanismo. El trabajo demuestra formación de estructuras en laboratorio, no dispositivos comerciales.\nFuente: ACS Nano — Qiangsheng Chen y colaboradores — Universidad de Zhengzhou\n\n.\n\n10. Suiza y Alemania (equipos colaboradores) - *La geometría de nanopartículas de oro cambia su acumulación en órganos*\nUn método de tomografía optoacústica permitió seguir tres formulaciones de nanoestrellas de oro tras su administración experimental. Las más compactas mostraron una acumulación hasta tres veces más rápida en hígado y bazo, con preferencia final por hígado; las mayores y más anisótropas tendieron a acumularse más lentamente y en bazo. El estudio puede ayudar a investigar la distribución de nanomateriales. No demuestra eficacia diagnóstica o terapéutica en seres humanos.\nFuente: ACS Nano — Rui Zhang y colaboradores — equipos de Zúrich y Aquisgrán\n\n.\n\n11. China y Reino Unido - *Células artificiales procesan señales de ADN de forma programable*\nInvestigadores incorporaron a membranas lipídicas artificiales receptores de ADN que transmiten señales moleculares. Mediante reacciones de desplazamiento de cadenas controlaron cuándo se activan y cómo se desplazan ciertas señales desde la membrana al interior. El trabajo ofrece una plataforma para estudiar redes bioquímicas y diseñar biosensores. No equivale a crear un organismo vivo autónomo ni prueba una aplicación diagnóstica.\nFuente: ACS Nano — Yonghui Qian y colaboradores — Shanghai Jiao Tong University y Bristol\n\n.\n\n12. China (Shenzhen) - *Membranas de nanofiltración mejoran la separación selectiva de iones*\nUn equipo modificó la formación de una capa de poliamida mediante un polímero auxiliar. En laboratorio obtuvo una permeancia de agua de 41,6 litros por metro cuadrado, hora y bar, y una selectividad cloruro/sulfato de 145,9. La eliminación de compuestos que alteran el sistema endocrino depende de su mecanismo de transporte y no equivale a una purificación universal. El resultado orienta el diseño de membranas para tratamientos específicos.\nFuente: Environmental Science & Technology — Hui Wen y colaboradores — Shenzhen University\n\n*Un día como hoy:*\nEl 24 de diciembre de 1968, durante la misión Apolo 8, William Anders fotografió la Tierra elevándose sobre el horizonte lunar. La imagen Earthrise se convirtió en un símbolo de nuestra perspectiva planetaria.\n\n*Cita:*\n«Lo más importante es que descubrimos la Tierra». — William Anders (traducción del testimonio recogido por la NASA).\n\n#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias\n\nComenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.\n\n🔎 *INFORME AMPLIATORIO DE HOY*\nhttps://wangermuller-maker.github.io/ras-blog-dinamico/#article=2026-12-24\n\n🧭 *¿QUIERES AMPLIAR OTRA NOTICIA?*\nAbre el Informe Ampliatorio y solicita desde tu propia cuenta de ChatGPT: «Genera el Informe Ampliatorio de la noticia N.º [X] de este mismo boletín»."
+  },
+  "report": {
+    "model": "RAS-IA-MODELO-2.0",
+    "n": 1,
+    "dossier_title": "Una interfaz nerviosa permite controlar la vejiga en animales con lesión medular",
+    "sections": [
+      {
+        "n": 1,
+        "title": "Descubrimiento y despertar de la curiosidad",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "¿Cómo puede una persona con una lesión medular saber que su vejiga necesita vaciarse si las señales nerviosas no llegan de la forma habitual? El desafío no es solo recuperar movimiento: también importa la autonomía cotidiana. La investigación examina si una interfaz situada en un nervio periférico puede registrar información sobre varios órganos y responder de forma selectiva."
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Contexto y conocimientos fundamentales",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La médula espinal comunica el cerebro con redes nerviosas distribuidas por el organismo. El nervio pudendo participa en la sensibilidad y el control de músculos de la pelvis, incluidos esfínteres. No es la única vía que interviene en la micción o la defecación: también existen vías autonómicas y reflejos locales. Una lesión medular puede alterar la coordinación voluntaria sin destruir todos los circuitos periféricos."
+          },
+          {
+            "type": "paragraph",
+            "text": "La bioelectrónica integra sensores, electrodos y procesamiento computacional para estudiar o modular señales de un organismo. Un circuito cerrado usa información registrada para decidir si corresponde actuar y después seguir monitorizando. No implica reparar la médula."
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Importancia y trascendencia",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La pérdida de control pélvico puede limitar la autonomía y exigir asistencia prolongada. La innovación busca ampliar herramientas de monitorización y control, no sustituir los tratamientos establecidos. Reducir complicaciones, mejorar independencia o disminuir dependencia de cuidadores son objetivos por evaluar en futuras investigaciones clínicas."
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Explicación del descubrimiento o innovación",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El manguito flexible incorpora numerosos electrodos distribuidos alrededor y a lo largo del nervio. Así puede distinguir dónde aparecen señales y estimar su propagación. Los investigadores observaron registros espacialmente diferenciados durante el llenado de la vejiga, la distensión rectal y la estimulación de la piel pélvica en ratas anestesiadas."
+          },
+          {
+            "type": "paragraph",
+            "text": "Al estimular regiones distintas del nervio se observaron cambios preferentes en la presión vesical o rectal. El aprendizaje automático se utilizó para clasificar señales relacionadas con eventos fisiológicos. En modelos de lesión medular se combinó esta información con la estimulación para demostrar control vesical adaptativo. Es un resultado preclínico, no una prótesis clínica implantada en personas."
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Analogías, ejemplos e ilustraciones didácticas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Imagina un depósito con un sensor, un controlador y una válvula. El controlador observa la información y decide si debe actuar. En la investigación, los electrodos registran actividad nerviosa, un sistema interpreta patrones y la estimulación modifica la actividad fisiológica. La analogía ilustra la retroalimentación, no una equivalencia entre la dinámica de un depósito y el control de un órgano."
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Análisis comparativo: antes y después",
+        "blocks": [
+          {
+            "type": "table",
+            "headers": [
+              "Aspecto",
+              "Problema de partida",
+              "Aporte experimental"
+            ],
+            "rows": [
+              [
+                "Registro",
+                "Señales de varias funciones en un mismo nervio",
+                "Señales espacialmente diferenciadas"
+              ],
+              [
+                "Estimulación",
+                "Dificultad para separar respuestas",
+                "Cambios preferentes de presión vesical o rectal"
+              ],
+              [
+                "Control",
+                "Necesidad de conocer el estado del órgano",
+                "Prueba de retroalimentación en ratas con lesión medular"
+              ],
+              [
+                "Validación",
+                "Tratamientos establecidos y necesidades no cubiertas",
+                "No hay comparación clínica de eficacia"
+              ]
+            ],
+            "caption": "Comparación de capacidades, no ensayo de superioridad terapéutica."
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Metodología y evidencias verificadas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El estudio presenta escenarios complementarios. La duración de registro corresponde a ratas que se movían libremente; no equivale a la vida útil del implante en una persona."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Escenario",
+              "Resultado",
+              "Límite"
+            ],
+            "rows": [
+              [
+                "Ratas anestesiadas",
+                "Registro diferenciado y modulación preferente de presión",
+                "Condiciones controladas"
+              ],
+              [
+                "Ratas en movimiento libre",
+                "Registro hasta 15 días durante actividades como micción y defecación",
+                "No acredita funcionamiento permanente"
+              ],
+              [
+                "Cerdos anestesiados",
+                "Interfaz escalada a un nervio de mayor tamaño",
+                "No demuestra control cotidiano en animales libres"
+              ],
+              [
+                "Ratas con lesión medular crónica",
+                "Registro y estimulación conservados; prueba de circuito cerrado vesical",
+                "No prueba recuperación clínica"
+              ],
+              [
+                "Personas",
+                "Sin resultados de pacientes en este artículo",
+                "Seguridad y eficacia pendientes"
+              ]
+            ],
+            "caption": "Resultados del resumen estructurado de Science. No se inventan tamaños muestrales, porcentajes de recuperación ni curvas."
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Aplicaciones prácticas y beneficiarios",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La aplicación más próxima es la investigación de neuroprótesis y de sistemas adaptativos. Estos grupos pueden beneficiarse en etapas diferentes, sin confundir formación con disponibilidad de un tratamiento."
+          },
+          {
+            "type": "list",
+            "items": [
+              "Personas con lesión medular y equipos de rehabilitación: participar en el diseño de objetivos clínicos futuros, cuando existan protocolos autorizados.",
+              "Ingenieros biomédicos y especialistas en IA: estudiar interfaces, clasificación de señales y validación.",
+              "Universidades y profesores: utilizar el mecanismo como caso didáctico de sensores, control, retroalimentación y ética científica.",
+              "Desarrolladores de tecnología médica: evaluar biocompatibilidad, seguridad, fabricación y requisitos regulatorios antes de cualquier comercialización."
+            ]
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Limitaciones, riesgos e interrogantes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El resultado se limita a modelos animales, con condiciones distintas según el escenario. La flexibilidad del dispositivo no demuestra por sí sola estabilidad a largo plazo ni ausencia de complicaciones. Hacen falta pruebas de durabilidad, biocompatibilidad, precisión de clasificación ante variaciones fisiológicas y seguridad de la estimulación. No se conoce el balance de beneficios y riesgos en seres humanos ni el costo de una eventual terapia."
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Perspectivas futuras y nuevas oportunidades",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La neuroingeniería puede combinar electrónica flexible, procesamiento de señales, estadística y rehabilitación. Una línea futura sería comprobar si la selectividad se mantiene en estudios prolongados y si las señales permiten personalizar la respuesta sin efectos adversos. Para una ruta educativa en Perú, la formación en señales, control y análisis de datos puede explorarse sin necesidad de implantes o pruebas biológicas. La oportunidad profesional o comercial requiere contrastar demanda local y requisitos específicos."
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Reflexión magistral y motivación para seguir aprendiendo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Una prueba de concepto contesta si un principio puede funcionar en las condiciones ensayadas. No contesta por sí sola si un tratamiento será seguro y eficaz. El avance ofrece una lección sobre la unión de disciplinas y la importancia de no confundir el mecanismo con una curación."
+          },
+          {
+            "type": "challenge",
+            "question": "¿Cuál es el resultado que sí respalda este estudio?",
+            "options": [
+              "Regeneración completa de la médula en seres humanos.",
+              "Registro selectivo y prueba de control vesical adaptativo en modelos animales.",
+              "Eficacia clínica demostrada frente a todos los tratamientos actuales."
+            ],
+            "answer": 1,
+            "explanation": "La evidencia corresponde a modelos animales y a una prueba de concepto de circuito cerrado.",
+            "retry": "Distingue una demostración experimental de una validación clínica."
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Respaldo científico y documental",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Publicación primaria: Alejandro Carnicer-Lombarte, Salim El Hadwe, Alexander J. Boys, Amparo Güemes y colaboradores, High-resolution nerve bioelectronics for monitoring and control of pelvic organ function, Science 394(6831), 24 de diciembre de 2026, DOI 10.1126/science.aee0655. El trabajo incluyó investigadores vinculados a Cambridge y colaboradores. Los autores declaran datos y código en Zenodo y financiación de programas como Human Frontier Science Program. Se consultaron el resumen estructurado y los metadatos; no se certifica auditoría completa de los datos crudos."
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "label": "Artículo original de Science",
+                "url": "https://doi.org/10.1126/science.aee0655"
+              },
+              {
+                "label": "Resumen estructurado de Science",
+                "url": "https://spj.science.org/doi/abs/10.1126/science.aee0655"
+              },
+              {
+                "label": "Datos y código declarados por los autores",
+                "url": "https://doi.org/10.5281/zenodo.23462430"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "1. Descubrimiento y despertar de la curiosidad\n¿Cómo puede una persona con una lesión medular saber que su vejiga necesita vaciarse si las señales nerviosas no llegan de la forma habitual? El desafío no es solo recuperar movimiento: también importa la autonomía cotidiana. La investigación examina si una interfaz situada en un nervio periférico puede registrar información sobre varios órganos y responder de forma selectiva.\n\n2. Contexto y conocimientos fundamentales\nLa médula espinal comunica el cerebro con redes nerviosas distribuidas por el organismo. El nervio pudendo participa en la sensibilidad y el control de músculos de la pelvis, incluidos esfínteres. No es la única vía que interviene en la micción o la defecación: también existen vías autonómicas y reflejos locales. Una lesión medular puede alterar la coordinación voluntaria sin destruir todos los circuitos periféricos.\n\nLa bioelectrónica integra sensores, electrodos y procesamiento computacional para estudiar o modular señales de un organismo. Un circuito cerrado usa información registrada para decidir si corresponde actuar y después seguir monitorizando. No implica reparar la médula.\n\n3. Importancia y trascendencia\nLa pérdida de control pélvico puede limitar la autonomía y exigir asistencia prolongada. La innovación busca ampliar herramientas de monitorización y control, no sustituir los tratamientos establecidos. Reducir complicaciones, mejorar independencia o disminuir dependencia de cuidadores son objetivos por evaluar en futuras investigaciones clínicas.\n\n4. Explicación del descubrimiento o innovación\nEl manguito flexible incorpora numerosos electrodos distribuidos alrededor y a lo largo del nervio. Así puede distinguir dónde aparecen señales y estimar su propagación. Los investigadores observaron registros espacialmente diferenciados durante el llenado de la vejiga, la distensión rectal y la estimulación de la piel pélvica en ratas anestesiadas.\n\nAl estimular regiones distintas del nervio se observaron cambios preferentes en la presión vesical o rectal. El aprendizaje automático se utilizó para clasificar señales relacionadas con eventos fisiológicos. En modelos de lesión medular se combinó esta información con la estimulación para demostrar control vesical adaptativo. Es un resultado preclínico, no una prótesis clínica implantada en personas.\n\n5. Analogías, ejemplos e ilustraciones didácticas\nImagina un depósito con un sensor, un controlador y una válvula. El controlador observa la información y decide si debe actuar. En la investigación, los electrodos registran actividad nerviosa, un sistema interpreta patrones y la estimulación modifica la actividad fisiológica. La analogía ilustra la retroalimentación, no una equivalencia entre la dinámica de un depósito y el control de un órgano.\n\n6. Análisis comparativo: antes y después\nAspecto | Problema de partida | Aporte experimental\nRegistro | Señales de varias funciones en un mismo nervio | Señales espacialmente diferenciadas\nEstimulación | Dificultad para separar respuestas | Cambios preferentes de presión vesical o rectal\nControl | Necesidad de conocer el estado del órgano | Prueba de retroalimentación en ratas con lesión medular\nValidación | Tratamientos establecidos y necesidades no cubiertas | No hay comparación clínica de eficacia\nComparación de capacidades, no ensayo de superioridad terapéutica.\n\n7. Metodología y evidencias verificadas\nEl estudio presenta escenarios complementarios. La duración de registro corresponde a ratas que se movían libremente; no equivale a la vida útil del implante en una persona.\n\nEscenario | Resultado | Límite\nRatas anestesiadas | Registro diferenciado y modulación preferente de presión | Condiciones controladas\nRatas en movimiento libre | Registro hasta 15 días durante actividades como micción y defecación | No acredita funcionamiento permanente\nCerdos anestesiados | Interfaz escalada a un nervio de mayor tamaño | No demuestra control cotidiano en animales libres\nRatas con lesión medular crónica | Registro y estimulación conservados; prueba de circuito cerrado vesical | No prueba recuperación clínica\nPersonas | Sin resultados de pacientes en este artículo | Seguridad y eficacia pendientes\nResultados del resumen estructurado de Science. No se inventan tamaños muestrales, porcentajes de recuperación ni curvas.\n\n8. Aplicaciones prácticas y beneficiarios\nLa aplicación más próxima es la investigación de neuroprótesis y de sistemas adaptativos. Estos grupos pueden beneficiarse en etapas diferentes, sin confundir formación con disponibilidad de un tratamiento.\n\n• Personas con lesión medular y equipos de rehabilitación: participar en el diseño de objetivos clínicos futuros, cuando existan protocolos autorizados.\n• Ingenieros biomédicos y especialistas en IA: estudiar interfaces, clasificación de señales y validación.\n• Universidades y profesores: utilizar el mecanismo como caso didáctico de sensores, control, retroalimentación y ética científica.\n• Desarrolladores de tecnología médica: evaluar biocompatibilidad, seguridad, fabricación y requisitos regulatorios antes de cualquier comercialización.\n\n9. Limitaciones, riesgos e interrogantes\nEl resultado se limita a modelos animales, con condiciones distintas según el escenario. La flexibilidad del dispositivo no demuestra por sí sola estabilidad a largo plazo ni ausencia de complicaciones. Hacen falta pruebas de durabilidad, biocompatibilidad, precisión de clasificación ante variaciones fisiológicas y seguridad de la estimulación. No se conoce el balance de beneficios y riesgos en seres humanos ni el costo de una eventual terapia.\n\n10. Perspectivas futuras y nuevas oportunidades\nLa neuroingeniería puede combinar electrónica flexible, procesamiento de señales, estadística y rehabilitación. Una línea futura sería comprobar si la selectividad se mantiene en estudios prolongados y si las señales permiten personalizar la respuesta sin efectos adversos. Para una ruta educativa en Perú, la formación en señales, control y análisis de datos puede explorarse sin necesidad de implantes o pruebas biológicas. La oportunidad profesional o comercial requiere contrastar demanda local y requisitos específicos.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\nUna prueba de concepto contesta si un principio puede funcionar en las condiciones ensayadas. No contesta por sí sola si un tratamiento será seguro y eficaz. El avance ofrece una lección sobre la unión de disciplinas y la importancia de no confundir el mecanismo con una curación.\n\n¿Cuál es el resultado que sí respalda este estudio?\nRegeneración completa de la médula en seres humanos.\nRegistro selectivo y prueba de control vesical adaptativo en modelos animales.\nEficacia clínica demostrada frente a todos los tratamientos actuales.\nRespuesta: Registro selectivo y prueba de control vesical adaptativo en modelos animales.\nLa evidencia corresponde a modelos animales y a una prueba de concepto de circuito cerrado.\n\n12. Respaldo científico y documental\nPublicación primaria: Alejandro Carnicer-Lombarte, Salim El Hadwe, Alexander J. Boys, Amparo Güemes y colaboradores, High-resolution nerve bioelectronics for monitoring and control of pelvic organ function, Science 394(6831), 24 de diciembre de 2026, DOI 10.1126/science.aee0655. El trabajo incluyó investigadores vinculados a Cambridge y colaboradores. Los autores declaran datos y código en Zenodo y financiación de programas como Human Frontier Science Program. Se consultaron el resumen estructurado y los metadatos; no se certifica auditoría completa de los datos crudos.\n\nArtículo original de Science: https://doi.org/10.1126/science.aee0655\nResumen estructurado de Science: https://spj.science.org/doi/abs/10.1126/science.aee0655\nDatos y código declarados por los autores: https://doi.org/10.5281/zenodo.23462430",
+    "audio_script": "¿Cómo sabría una persona con lesión medular que su vejiga necesita vaciarse? Imagina un depósito con un sensor y un controlador. Los investigadores quisieron aplicar ese principio de retroalimentación a la actividad nerviosa. Desarrollaron un manguito flexible que registra señales en distintas zonas del nervio pudendo. En ratas en movimiento libre, registraron actividad hasta quince días. También escalaron el dispositivo al nervio de cerdos anestesiados. En ratas con lesión medular demostraron control vesical adaptativo. Eso no significa que hayan reparado la médula ni tratado pacientes. La lección consiste en distinguir un principio que funciona en modelos animales de un tratamiento que todavía necesita ensayos clínicos. Continúa aprendiendo en Rumbo al Saber.",
+    "feed_audio_script": "Descubre cómo un dispositivo experimental registra señales nerviosas y controla la vejiga mediante retroalimentación en animales. Aprende qué se ha demostrado y qué falta para aplicarlo a pacientes.",
+    "doi": "10.1126/science.aee0655",
+    "source_doc": "Science — Carnicer-Lombarte y colaboradores — investigación preclínica",
+    "primary_source": "Science",
+    "publication_date": "2026-12-24",
+    "dissemination_date": "2026-12-24",
+    "images": [
+      {
+        "role": "cover",
+        "section": 0,
+        "alt": "Representación conceptual de lesión medular, interfaz nerviosa y control adaptativo",
+        "caption": "Ilustración editorial original RAS, generada con IA. La silueta humana representa el problema, no un implante probado en personas. Localización, dispositivo y señales son esquemáticos.",
+        "path": "assets/informes/2026-12-24/portada.png",
+        "src": "assets/informes/2026-12-24/portada.png",
+        "condition": "visual conceptual RAS con IA"
+      },
+      {
+        "role": "internal",
+        "section": 2,
+        "alt": "Esquema conceptual de médula y regiones pélvicas",
+        "caption": "Ilustración didáctica RAS, generada con IA. Las líneas de colores solo representan conexiones generales; no trazan el recorrido anatómico exacto del nervio pudendo ni indican una localización clínica de lesión.",
+        "path": "assets/informes/2026-12-24/contexto.png",
+        "src": "assets/informes/2026-12-24/contexto.png",
+        "condition": "visual conceptual RAS con IA"
+      },
+      {
+        "role": "internal",
+        "section": 4,
+        "alt": "Representación de electrodos distribuidos en torno a un nervio",
+        "caption": "Ilustración didáctica RAS, generada con IA. El manguito, fascículos y señales ilustran el principio de selectividad; no reproducen el dispositivo real, su número de electrodos ni registros del estudio.",
+        "path": "assets/informes/2026-12-24/interfaz.png",
+        "src": "assets/informes/2026-12-24/interfaz.png",
+        "condition": "visual conceptual RAS con IA"
+      },
+      {
+        "role": "internal",
+        "section": 5,
+        "alt": "Esquema conceptual del registro, interpretación y estimulación",
+        "caption": "Ilustración didáctica RAS, generada con IA. Flechas, curvas y órganos son símbolos; no son mediciones, parámetros clínicos ni prueba en personas.",
+        "path": "assets/informes/2026-12-24/circuito.png",
+        "src": "assets/informes/2026-12-24/circuito.png",
+        "condition": "visual conceptual RAS con IA"
+      }
+    ],
+    "visual_status": "complete",
+    "status": "Publicado",
+    "qa": {
+      "sections": 12,
+      "body_has_reader_cta": false,
+      "authenticity": "resumen estructurado y metadatos comprobados",
+      "cover_size": "1672×941",
+      "internal_images": 3
+    }
+  },
+  "qa": {
+    "coverage": "12/12",
+    "body_average_chars": 477.4166666666667,
+    "duplicate_reference": "RAS-23 JSON recuperado",
+    "scope": "Revalidación de 12 DOI, fechas y resúmenes; no agotamiento de listas ni auditoría íntegra de todos los artículos. País de noticia 4 no confirmado. Lista-2 no requerida.",
+    "sources": [
+      {
+        "n": 1,
+        "doi": "10.1126/science.aee0655",
+        "publication_date": "2026-12-24",
+        "dissemination_date": "2026-12-24",
+        "route": "Lista-1 A",
+        "scores": [
+          2.9,
+          2.8,
+          3.5
+        ],
+        "total": 9.2,
+        "evidence": "Science, resumen estructurado; fecha de edición 24 y metadatos Epub recuperados de PubMed por fuente secundaria.",
+        "doi_url": "https://doi.org/10.1126/science.aee0655",
+        "evidence_url": "https://spj.science.org/doi/10.1126/science.aee0655"
+      },
+      {
+        "n": 2,
+        "doi": "10.1126/science.aei7982",
+        "publication_date": "2026-12-24",
+        "dissemination_date": "2026-12-24",
+        "route": "Lista-1 A",
+        "scores": [
+          2.5,
+          2.9,
+          3.6
+        ],
+        "total": 9,
+        "evidence": "Science, resumen editorial; resumen indexado y Universidad de Nanjing, 25 dic.",
+        "doi_url": "https://doi.org/10.1126/science.aei7982",
+        "evidence_url": "https://chem.nju.edu.cn/03/f2/c12639a852978/page.htm",
+        "additional_evidence_url": "https://spj.science.org/doi/10.1126/science.aep1973"
+      },
+      {
+        "n": 3,
+        "doi": "10.1126/science.aef2946",
+        "publication_date": "2026-12-24",
+        "dissemination_date": "2026-12-24",
+        "route": "Lista-1 A",
+        "scores": [
+          2.9,
+          2.8,
+          3.1
+        ],
+        "total": 8.8,
+        "evidence": "Science, resumen editorial y datos bibliográficos del 24.",
+        "doi_url": "https://doi.org/10.1126/science.aef2946",
+        "evidence_url": "https://spj.science.org/doi/epdf/10.1126/science.aef2946"
+      },
+      {
+        "n": 4,
+        "doi": "10.1021/acsnano.6c18715",
+        "publication_date": "2026-12-24",
+        "dissemination_date": "2026-12-24",
+        "route": "Lista-1 B",
+        "scores": [
+          2.8,
+          2.7,
+          3.2
+        ],
+        "total": 8.7,
+        "evidence": "ACS, resumen y fecha electrónica; afiliaciones incompletas en la consulta.",
+        "doi_url": "https://doi.org/10.1021/acsnano.6c18715",
+        "evidence_url": "https://pubs.acs.org/ancac3/article/doi/10.1021/acsnano.6c18715/5499739/Ultrasound-Activated-Bioengineered-Microbubbles?searchresult=1"
+      },
+      {
+        "n": 5,
+        "doi": "10.1021/acs.est.6c07435",
+        "publication_date": "2026-12-24",
+        "dissemination_date": "2026-12-24",
+        "route": "Lista-1 A",
+        "scores": [
+          2.6,
+          2.7,
+          3.2
+        ],
+        "total": 8.5,
+        "evidence": "ACS, fecha electrónica y resumen indexado.",
+        "doi_url": "https://doi.org/10.1021/acs.est.6c07435",
+        "evidence_url": "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c07435/5500109/Global-Distribution-and-Direct-Radiative-Forcing"
+      },
+      {
+        "n": 6,
+        "doi": "10.1016/j.molcel.2026.12.005",
+        "publication_date": "2026-12-24",
+        "dissemination_date": "2026-12-24",
+        "route": "Lista-1 G",
+        "scores": [
+          2.8,
+          2.7,
+          2.8
+        ],
+        "total": 8.3,
+        "evidence": "Phys.org 24 dic. y Molecular Cell, versión revisada disponible el 24.",
+        "doi_url": "https://doi.org/10.1016/j.molcel.2026.12.005",
+        "evidence_url": "https://www.sciencedirect.com/journal/molecular-cell/articles-in-press",
+        "additional_evidence_url": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html"
+      },
+      {
+        "n": 7,
+        "doi": "10.1021/acs.est.6c10184",
+        "publication_date": "2026-12-24",
+        "dissemination_date": "2026-12-24",
+        "route": "Lista-1 A",
+        "scores": [
+          2.5,
+          2.7,
+          3
+        ],
+        "total": 8.2,
+        "evidence": "ACS, fecha electrónica y resumen indexado.",
+        "doi_url": "https://doi.org/10.1021/acs.est.6c10184",
+        "evidence_url": "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c10184/5499650/Elucidating-the-Importance-of-Magnetite-Nanosized"
+      },
+      {
+        "n": 8,
+        "doi": "10.1021/acsnano.6c15677",
+        "publication_date": "2026-12-24",
+        "dissemination_date": "2026-12-24",
+        "route": "Lista-1 B",
+        "scores": [
+          2.7,
+          2.7,
+          2.8
+        ],
+        "total": 8.2,
+        "evidence": "Catálogo oficial ACS 24 dic.; resumen y metadatos indexados.",
+        "doi_url": "https://doi.org/10.1021/acsnano.6c15677",
+        "evidence_url": "https://www.citedrive.com/en/viewer/?doi=10.1021%2Facsnano.6c15677&route=cite",
+        "additional_evidence_url": "https://pubs.acs.org/ancac3/latest-articles?page=1"
+      },
+      {
+        "n": 9,
+        "doi": "10.1021/acsnano.6c19396",
+        "publication_date": "2026-12-24",
+        "dissemination_date": "2026-12-24",
+        "route": "Lista-1 B",
+        "scores": [
+          2.7,
+          2.7,
+          2.5
+        ],
+        "total": 7.9,
+        "evidence": "ACS, publicación electrónica y resumen.",
+        "doi_url": "https://doi.org/10.1021/acsnano.6c19396",
+        "evidence_url": "https://pubs.acs.org/ancac3/article/doi/10.1021/acsnano.6c19396/5500144/Centimeter-Scale-Hierarchical-Helices-from-3D-Self"
+      },
+      {
+        "n": 10,
+        "doi": "10.1021/acsnano.6c19744",
+        "publication_date": "2026-12-24",
+        "dissemination_date": "2026-12-24",
+        "route": "Lista-1 B",
+        "scores": [
+          2.6,
+          2.6,
+          2.5
+        ],
+        "total": 7.7,
+        "evidence": "ACS, publicación electrónica y resumen.",
+        "doi_url": "https://doi.org/10.1021/acsnano.6c19744",
+        "evidence_url": "https://pubs.acs.org/ancac3/article/doi/10.1021/acsnano.6c19744/5499665/Whole-Body-Optoacoustic-Tomography-Unveils-Shape"
+      },
+      {
+        "n": 11,
+        "doi": "10.1021/acsnano.6c18381",
+        "publication_date": "2026-12-24",
+        "dissemination_date": "2026-12-24",
+        "route": "Lista-1 B",
+        "scores": [
+          2.8,
+          2.6,
+          2.3
+        ],
+        "total": 7.7,
+        "evidence": "ACS, publicación electrónica y resumen indexado.",
+        "doi_url": "https://doi.org/10.1021/acsnano.6c18381",
+        "evidence_url": "https://pubs.acs.org/ancac3/article/doi/10.1021/acsnano.6c18381/5499760/Spatiotemporal-Integration-of-Transmembrane"
+      },
+      {
+        "n": 12,
+        "doi": "10.1021/acs.est.6c15315",
+        "publication_date": "2026-12-24",
+        "dissemination_date": "2026-12-24",
+        "route": "Lista-1 A",
+        "scores": [
+          2.4,
+          2.6,
+          2.7
+        ],
+        "total": 7.7,
+        "evidence": "ACS, publicación electrónica y resumen.",
+        "doi_url": "https://doi.org/10.1021/acs.est.6c15315",
+        "evidence_url": "https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c15315/5499726/Tailoring-Polyamide-Nanofiltration-Membranes-for?searchresult=1"
+      }
+    ],
+    "efemeride_cita": "https://science.nasa.gov/svs/earthrise/"
+  },
+  "integrity": {
+    "marker_count": 0,
+    "news_count": 12,
+    "report_sections": 12
+  },
+  "social": {
+    "version": 1,
+    "path": "share/2026-12-24/",
+    "cover": "assets/informes/2026-12-24/portada.png",
+    "url": "https://wangermuller-maker.github.io/ras-blog-dinamico/share/2026-12-24/?v=1",
+    "target": "https://wangermuller-maker.github.io/ras-blog-dinamico/#article=2026-12-24"
+  }
+}
