@@ -1,0 +1,637 @@
+{
+  "schema": "RAS-EDITION-1.0",
+  "date": "2026-12-26",
+  "state": "Publicado",
+  "featured_news": 1,
+  "categories": [
+    "Biología",
+    "Medio Ambiente",
+    "Ecología",
+    "Cambio Climático"
+  ],
+  "seo": {
+    "title": "Las abejas mantienen la ventilación colectiva incluso cuando algunas obreras están afectadas",
+    "description": "Un estudio de abejas melíferas revela cómo el contexto social puede sostener la ventilación colectiva cuando algunas obreras presentan una limitación. Evidencia, mecanismos y límites.",
+    "keywords": [
+      "Biología",
+      "Medio Ambiente",
+      "Ecología",
+      "Cambio Climático"
+    ]
+  },
+  "bulletin": {
+    "date": "2026-12-26",
+    "date_label": "Sábado, 26 de diciembre de 2026.",
+    "news": [
+      {
+        "n": 1,
+        "country": "Estados Unidos",
+        "title": "Las abejas mantienen la ventilación colectiva incluso cuando algunas obreras están afectadas",
+        "body": "Experimentos con grupos de diez abejas melíferas mostraron que la composición del grupo modifica su respuesta al calor. Cuando todas habían recibido un tratamiento antibiótico de cinco días, ventilaban menos; al reunir cinco obreras tratadas con cinco controles, el comportamiento colectivo se recuperó. La probabilidad individual de ventilar pasó de 37,4 % a 50,2 % en contextos mixtos. Es evidencia de resiliencia social en laboratorio, no de supervivencia de colmenas enteras."
+      },
+      {
+        "n": 2,
+        "country": "Colaboración internacional",
+        "title": "Nanotransportadores biodegradables resisten mejor la lluvia en las hojas",
+        "body": "Un equipo desarrolló partículas alargadas de polímeros degradables para transportar fungicidas. Tras dos lluvias simuladas, las barras conservaron un 47 % de cobertura superficial de hojas de tomate, frente al 33 % de las partículas esféricas. Los ensayos también mostraron control experimental del oídio y consumo de oxígeno durante la biodegradación en suelo. La tecnología requiere pruebas de campo y evaluación ambiental antes de su adopción."
+      },
+      {
+        "n": 3,
+        "country": "Nueva Zelanda",
+        "title": "Simulan cuánta luz visible puede atravesar los tejidos maternos",
+        "body": "Un modelo tridimensional de tejidos abdominales simuló absorción y dispersión de siete longitudes de onda. La luz roja penetró más que la azul o violeta; en la simulación de sol intenso sobre abdomen descubierto, un detector virtual registró hasta 0,138 lux. El modelo calcula iluminación en una superficie idealizada, no lo que ve un feto. Aporta una referencia óptica para investigar el desarrollo visual, sin constituir una recomendación de exposición."
+      },
+      {
+        "n": 4,
+        "country": "China",
+        "title": "Rediseñan un excipiente para mejorar el transporte experimental de paclitaxel",
+        "body": "Los científicos sustituyeron una mezcla heterogénea usada para formular paclitaxel por una molécula de estructura definida. Las micelas resultantes presentaron mayor estabilidad y retención del fármaco; los ensayos celulares y animales indicaron cambios en su distribución y mejor respuesta antitumoral. El estudio destaca cómo la composición del vehículo influye en el comportamiento biológico. No demuestra eficacia ni seguridad clínica ni sustituye tratamientos autorizados."
+      },
+      {
+        "n": 5,
+        "country": "Israel",
+        "title": "Las personas pueden buscar comentarios que contradicen su propia imagen",
+        "body": "Seis estudios prerregistrados analizaron si los participantes preferían recibir información que desafiaba sus creencias sobre sí mismos. En parte de los experimentos, renunciaron a una fracción de una recompensa para tener más oportunidad de repetir cuestionarios con resultados discrepantes. Otros ensayos exploraron valoraciones algorítmicas. La investigación distingue buscar retroalimentación de aceptarla: no prueba que cambie la autoestima ni que produzca mejores resultados educativos."
+      },
+      {
+        "n": 6,
+        "country": "Colaboración internacional",
+        "title": "Localizan excitaciones magnéticas dentro de una molécula individual",
+        "body": "Mediante microscopía de túnel a baja temperatura y cálculos de estructura electrónica, se investigó un complejo de hierro sobre superficies metálicas. Se identificó una excitación de espín de 1,5 milielectronvoltios cuya probabilidad variaba entre posiciones de la molécula. El hallazgo sugiere que la geometría molecular podría permitir separar futuras operaciones de lectura y escritura de estados magnéticos. No se ha construido una memoria operativa ni un dispositivo cuántico comercial."
+      },
+      {
+        "n": 7,
+        "country": "China",
+        "title": "Un cráneo fósil lleva a revisar la clasificación de antiguos antílopes",
+        "body": "El análisis de un cráneo parcialmente conservado con cuernos retorcidos, hallado en la cuenca de Yushe, cuestiona la división de dos especies fósiles del género Spirocerus. Mediciones y tomografías respaldan que S. peii y S. kiakhtensis pertenecían a la misma especie. El estudio también revisa su parentesco con los antílopes y plantea que pudo coexistir con S. wongi en el Pleistoceno temprano. Una revisión taxonómica, no una reconstrucción completa de su ecología."
+      },
+      {
+        "n": 8,
+        "country": "Colaboración internacional",
+        "title": "Un atlas tridimensional compara el cerebro de una reina y una obrera de abejorro",
+        "body": "Una prepublicación integra transcriptómica espacial y de núcleos celulares para estudiar el cerebro de Bombus impatiens. El equipo registró 101 genes en unos 1,3 millones de células de cortes cerebrales de una reina y una obrera, relacionando señales moleculares con ubicación anatómica. El mapa permite formular hipótesis sobre diferencias entre castas; al tratarse de dos individuos y de un trabajo sin revisión por pares confirmada, no representa todavía la variabilidad de toda la especie."
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "text": "Proceedings of the Royal Society B — Justine B. Nguyen y colaboradores; Phys.org"
+      },
+      {
+        "n": 2,
+        "text": "ACS Nano — Suna Azhdari y colaboradores"
+      },
+      {
+        "n": 3,
+        "text": "Journal of the Royal Society Interface — Zac Isaac y colaboradores; Phys.org"
+      },
+      {
+        "n": 4,
+        "text": "ACS Nano — Chengying You y colaboradores"
+      },
+      {
+        "n": 5,
+        "text": "Communications Psychology — Aviv Mokady y colaboradores; Phys.org"
+      },
+      {
+        "n": 6,
+        "text": "ACS Nano — Behzad Mortezapour y colaboradores"
+      },
+      {
+        "n": 7,
+        "text": "Quaternary International — Xing-Dong Xu y colaboradores; Phys.org"
+      },
+      {
+        "n": 8,
+        "text": "bioRxiv — S. W. Wolf y colaboradores (prepublicación)"
+      }
+    ],
+    "day_today": "El 26 de diciembre de 1898 se comunicó a la Academia de Ciencias de Francia el descubrimiento del radio por Marie y Pierre Curie y Gustave Bémont. El trabajo abrió nuevas vías para estudiar la radiactividad; su historia también muestra la importancia de comprender los riesgos de las radiaciones.",
+    "quote": "«Proponemos llamar radio» — Marie Curie, Pierre Curie y Gustave Bémont, comunicación del 26/12/1898 (fragmento traducido; referido al nuevo elemento).",
+    "hashtags": "#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias",
+    "cta": "Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.",
+    "text": "*💡 RUMBO AL SABER 💡*\n\nSábado, 26 de diciembre de 2026.\n\n01. Estados Unidos - *Las abejas mantienen la ventilación colectiva incluso cuando algunas obreras están afectadas*\nExperimentos con grupos de diez abejas melíferas mostraron que la composición del grupo modifica su respuesta al calor. Cuando todas habían recibido un tratamiento antibiótico de cinco días, ventilaban menos; al reunir cinco obreras tratadas con cinco controles, el comportamiento colectivo se recuperó. La probabilidad individual de ventilar pasó de 37,4 % a 50,2 % en contextos mixtos. Es evidencia de resiliencia social en laboratorio, no de supervivencia de colmenas enteras.\nFuente: Proceedings of the Royal Society B — Justine B. Nguyen y colaboradores; Phys.org\n\n02. Colaboración internacional - *Nanotransportadores biodegradables resisten mejor la lluvia en las hojas*\nUn equipo desarrolló partículas alargadas de polímeros degradables para transportar fungicidas. Tras dos lluvias simuladas, las barras conservaron un 47 % de cobertura superficial de hojas de tomate, frente al 33 % de las partículas esféricas. Los ensayos también mostraron control experimental del oídio y consumo de oxígeno durante la biodegradación en suelo. La tecnología requiere pruebas de campo y evaluación ambiental antes de su adopción.\nFuente: ACS Nano — Suna Azhdari y colaboradores\n\n03. Nueva Zelanda - *Simulan cuánta luz visible puede atravesar los tejidos maternos*\nUn modelo tridimensional de tejidos abdominales simuló absorción y dispersión de siete longitudes de onda. La luz roja penetró más que la azul o violeta; en la simulación de sol intenso sobre abdomen descubierto, un detector virtual registró hasta 0,138 lux. El modelo calcula iluminación en una superficie idealizada, no lo que ve un feto. Aporta una referencia óptica para investigar el desarrollo visual, sin constituir una recomendación de exposición.\nFuente: Journal of the Royal Society Interface — Zac Isaac y colaboradores; Phys.org\n\n04. China - *Rediseñan un excipiente para mejorar el transporte experimental de paclitaxel*\nLos científicos sustituyeron una mezcla heterogénea usada para formular paclitaxel por una molécula de estructura definida. Las micelas resultantes presentaron mayor estabilidad y retención del fármaco; los ensayos celulares y animales indicaron cambios en su distribución y mejor respuesta antitumoral. El estudio destaca cómo la composición del vehículo influye en el comportamiento biológico. No demuestra eficacia ni seguridad clínica ni sustituye tratamientos autorizados.\nFuente: ACS Nano — Chengying You y colaboradores\n\n05. Israel - *Las personas pueden buscar comentarios que contradicen su propia imagen*\nSeis estudios prerregistrados analizaron si los participantes preferían recibir información que desafiaba sus creencias sobre sí mismos. En parte de los experimentos, renunciaron a una fracción de una recompensa para tener más oportunidad de repetir cuestionarios con resultados discrepantes. Otros ensayos exploraron valoraciones algorítmicas. La investigación distingue buscar retroalimentación de aceptarla: no prueba que cambie la autoestima ni que produzca mejores resultados educativos.\nFuente: Communications Psychology — Aviv Mokady y colaboradores; Phys.org\n\n06. Colaboración internacional - *Localizan excitaciones magnéticas dentro de una molécula individual*\nMediante microscopía de túnel a baja temperatura y cálculos de estructura electrónica, se investigó un complejo de hierro sobre superficies metálicas. Se identificó una excitación de espín de 1,5 milielectronvoltios cuya probabilidad variaba entre posiciones de la molécula. El hallazgo sugiere que la geometría molecular podría permitir separar futuras operaciones de lectura y escritura de estados magnéticos. No se ha construido una memoria operativa ni un dispositivo cuántico comercial.\nFuente: ACS Nano — Behzad Mortezapour y colaboradores\n\n07. China - *Un cráneo fósil lleva a revisar la clasificación de antiguos antílopes*\nEl análisis de un cráneo parcialmente conservado con cuernos retorcidos, hallado en la cuenca de Yushe, cuestiona la división de dos especies fósiles del género Spirocerus. Mediciones y tomografías respaldan que S. peii y S. kiakhtensis pertenecían a la misma especie. El estudio también revisa su parentesco con los antílopes y plantea que pudo coexistir con S. wongi en el Pleistoceno temprano. Una revisión taxonómica, no una reconstrucción completa de su ecología.\nFuente: Quaternary International — Xing-Dong Xu y colaboradores; Phys.org\n\n08. Colaboración internacional - *Un atlas tridimensional compara el cerebro de una reina y una obrera de abejorro*\nUna prepublicación integra transcriptómica espacial y de núcleos celulares para estudiar el cerebro de Bombus impatiens. El equipo registró 101 genes en unos 1,3 millones de células de cortes cerebrales de una reina y una obrera, relacionando señales moleculares con ubicación anatómica. El mapa permite formular hipótesis sobre diferencias entre castas; al tratarse de dos individuos y de un trabajo sin revisión por pares confirmada, no representa todavía la variabilidad de toda la especie.\nFuente: bioRxiv — S. W. Wolf y colaboradores (prepublicación)\n\nNota editorial: se presentan ocho noticias que superan el filtro de 7,5/10. Se consultaron las Listas 1 y 2 y se contrastó con la edición anterior; no se localizaron dos adicionales con fecha, trazabilidad y mérito suficientes. No se certifica el agotamiento exhaustivo de todas las fuentes, pues algunas consultas o páginas no fueron accesibles.\n\n*Un día como hoy:*\nEl 26 de diciembre de 1898 se comunicó a la Academia de Ciencias de Francia el descubrimiento del radio por Marie y Pierre Curie y Gustave Bémont. El trabajo abrió nuevas vías para estudiar la radiactividad; su historia también muestra la importancia de comprender los riesgos de las radiaciones.\n\n*Cita:*\n«Proponemos llamar radio» — Marie Curie, Pierre Curie y Gustave Bémont, comunicación del 26/12/1898 (fragmento traducido; referido al nuevo elemento).\n\n#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias\n\nComenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.\n\n🔎 *INFORME AMPLIATORIO DE HOY*\nhttps://wangermuller-maker.github.io/ras-blog-dinamico/#article=2026-12-26\n\n🧭 *¿QUIERES AMPLIAR OTRA NOTICIA?*\nAbre el Informe Ampliatorio y solicita desde tu propia cuenta de ChatGPT: «Genera el Informe Ampliatorio de la noticia N.º [X] de este mismo boletín»."
+  },
+  "report": {
+    "model": "RAS-IA-MODELO-2.0",
+    "n": 1,
+    "dossier_title": "Las abejas mantienen la ventilación colectiva incluso cuando algunas obreras están afectadas",
+    "sections": [
+      {
+        "n": 1,
+        "title": "Descubrimiento y despertar de la curiosidad",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "¿Cómo logra una colonia de abejas mantener una tarea vital cuando una parte de sus obreras tiene dificultades? El calor representa una exigencia colectiva: si las obreras no mueven aire de manera suficiente, el ambiente del nido puede cambiar. Sin embargo, identificar una reducción de capacidad en una abeja no permite predecir directamente la respuesta de todas las demás."
+          },
+          {
+            "type": "paragraph",
+            "text": "El equipo de Justine B. Nguyen estudió esta relación en condiciones controladas y encontró que la conducta de ventilación dependía de quiénes integraban el grupo. No se trata de un ensayo de resistencia de colmenas completas; revela que las interacciones sociales pueden modificar la expresión de una limitación individual. La noticia permite distinguir resiliencia colectiva de recuperación fisiológica."
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Contexto y conocimientos fundamentales",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La abeja melífera vive en sociedades con división de tareas. Las obreras pueden aportar calor o facilitar su disipación mediante diferentes comportamientos. El aleteo sin desplazamiento es una de las acciones que contribuyen a mover el aire. En una colonia real intervienen además la estructura del nido, la distribución de obreras, la disponibilidad de agua y las condiciones ambientales."
+          },
+          {
+            "type": "paragraph",
+            "text": "La microbiota intestinal forma parte del ecosistema biológico de cada abeja. Un tratamiento antibiótico puede alterar distintos aspectos de su fisiología y conducta; por ello, el equipo utilizó una exposición experimental para generar diferencias entre individuos. No aisló de forma definitiva un mecanismo microbiano particular. Conviene separar el estímulo térmico, la condición individual y la configuración social, tres dimensiones que afectan los resultados."
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Importancia y trascendencia",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La relevancia del hallazgo no está únicamente en la apicultura. En muchos sistemas sociales, las funciones emergen de la acción de varios individuos: el resultado no es una simple suma de capacidades fijas. Si el entorno social altera el comportamiento de quienes tienen una limitación, esa relación puede explicar por qué ciertos grupos soportan perturbaciones mejor que otros."
+          },
+          {
+            "type": "paragraph",
+            "text": "El estudio aporta evidencia de un fenómeno de compensación en una tarea vinculada con la regulación térmica, de interés ante cambios ambientales. Los polinizadores forman parte de redes ecológicas y agrícolas; comprender su funcionamiento colectivo puede orientar preguntas sobre vulnerabilidad. Pero no se ha medido producción de miel, visitas a flores, rendimiento de cultivos ni recuperación poblacional. Es importante no presentar esos beneficios potenciales como resultados ya obtenidos."
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Explicación del descubrimiento o innovación",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los investigadores compararon obreras de control y otras sometidas a exposiciones antibióticas de diferente duración. Formaron seis configuraciones de diez individuos: tres uniformes y tres mezclas de cinco y cinco. Las obreras de cada jaula procedían de la misma colonia. Tras aplicar un estímulo térmico registraron cuáles ventilaban y cómo se comportaban los grupos."
+          },
+          {
+            "type": "paragraph",
+            "text": "La comparación más reveladora fue entre grupos compuestos por obreras con cinco días de exposición y grupos que combinaban esas obreras con controles. El número de ventiladoras en el momento de mayor actividad pasó, en promedio, de 3,91 a 6,26. Las mezclas de obreras expuestas durante uno y cinco días no reprodujeron de manera inequívoca el mismo rescate. Por tanto, mezclar individuos no garantiza por sí solo una compensación: importa su condición y el contexto."
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Analogías, ejemplos e ilustraciones didácticas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Imagina un aula donde diez estudiantes deben organizar una tarea común. Si algunos tienen dificultad temporal, la presencia de compañeros que dominan la actividad puede favorecer que el equipo se coordine y que los demás vuelvan a participar. La comparación ayuda a entender el concepto de contexto social, pero no atribuye intenciones humanas a las abejas ni convierte un experimento animal en evidencia pedagógica."
+          },
+          {
+            "type": "paragraph",
+            "text": "La ilustración de grupos permite visualizar dos situaciones: menor participación en un conjunto afectado y mayor participación cuando el conjunto incluye individuos no tratados. Las flechas expresan el concepto de ventilación, no caudales medidos. Para comprender los datos es mejor comparar las medias del estudio y su dispersión, en vez de contar abejas en una imagen generada o inferir temperaturas exactas de su color."
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Análisis comparativo: antes y después",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Antes de este trabajo, estaba establecido que las abejas participan en la termorregulación y que las perturbaciones individuales pueden modificar su comportamiento. La pregunta pendiente era hasta qué punto una alteración se traslada a una función realizada por un grupo y qué papel tienen las interacciones entre individuos."
+          },
+          {
+            "type": "paragraph",
+            "text": "El experimento facilita una comparación directa con grupos de tamaño constante, pero diferente composición. En los contextos mixtos, la probabilidad estimada de aleteo de las obreras expuestas cinco días fue 50,2 %, frente a 37,4 % en contextos uniformes: una diferencia de 12,8 puntos porcentuales. Esta observación indica una modificación conductual dependiente del grupo, no que la condición biológica subyacente se haya curado. Tampoco implica que cualquier proporción de obreras sanas baste para sostener la tarea."
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Metodología y evidencias verificadas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El diseño factorial comprende seis combinaciones, con 35 a 40 jaulas de diez obreras por combinación (226 ensayos de jaula en total al sumar las cantidades informadas para la figura 2). Se registraron respuestas después de controlar el contexto experimental y se compararon estadísticamente las proporciones de individuos ventilando. La temperatura inicial media del ensayo fue cercana a 23,4 °C, según el método descrito."
+          },
+          {
+            "type": "paragraph",
+            "text": "Además del número de ventiladoras, se investigaron movimiento e interacciones sociales en una selección de grabaciones. El contraste de probabilidad de ventilación para las obreras con exposición de cinco días obtuvo p = 0,0022. El artículo informa diferencias de actividad locomotora y de posiciones en la red de interacción; son indicios para investigar el mecanismo, no evidencia directa de un mensaje específico entre abejas. El texto científico completo permite revisar los análisis y los controles."
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Aplicaciones prácticas y beneficiarios",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Para ecólogos y especialistas en comportamiento animal, la investigación ofrece preguntas sobre la composición del grupo y la distribución de funciones. Para quienes trabajan con polinizadores, aporta una perspectiva para estudiar cómo diversos factores de estrés afectan la actividad colectiva. Las decisiones apícolas requieren observaciones de campo y asesoramiento especializado; el artículo no propone suministrar antibióticos para mejorar el comportamiento."
+          },
+          {
+            "type": "paragraph",
+            "text": "En el aula, las comparaciones numéricas son útiles para practicar lectura de resultados. Por ejemplo, una media de 6,26 no significa que cada jaula haya tenido una fracción de abeja: resume múltiples grupos. También se puede calcular la diferencia relativa o absoluta y debatir por qué una asociación experimental merece distinguirse de la extrapolación a una colonia real. No hace falta manipular animales vivos para enseñar esos conceptos."
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Limitaciones, riesgos e interrogantes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El estudio utiliza pequeños grupos en condiciones de laboratorio. Una colonia natural es mucho más grande y contiene cría, recursos, una reina y gradientes térmicos que cambian con el tiempo. El aleteo es una variable conductual, no una medición completa del balance térmico del nido. Por ello, los ensayos no prueban que las colmenas mantengan su temperatura frente a olas de calor gracias al mismo efecto."
+          },
+          {
+            "type": "paragraph",
+            "text": "El tratamiento puede producir efectos múltiples y el estudio no establece qué componente de la condición individual causó todas las variaciones. La respuesta podría depender de la edad, salud, origen de las obreras y magnitud de la perturbación. No es válido trasladar directamente los resultados a otros insectos, organizaciones humanas o dispositivos de ingeniería. Cada extrapolación necesita su propia hipótesis, método y comprobación."
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Perspectivas futuras y nuevas oportunidades",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Una línea futura sería reproducir los resultados con proporciones variables de obreras afectadas y analizar la influencia de adquisición de recursos, temperatura del nido y cantidad de cría. Mediciones simultáneas de flujos de aire, humedad y temperatura permitirían relacionar la acción observada con la regulación real del ambiente. También sería valioso distinguir efectos de la microbiota respecto de otros cambios fisiológicos."
+          },
+          {
+            "type": "paragraph",
+            "text": "Como inspiración, podrían estudiarse modelos computacionales de agentes que ajusten su actividad en función del entorno y de sus vecinos. Esa analogía con sistemas distribuidos resulta interesante para enseñanza y simulación, pero no constituye un producto ni una oportunidad económica validada. El recurso didáctico podría usar tablas o una simulación con parámetros explícitamente hipotéticos y comprobar cómo cambia una respuesta grupal; cualquier aplicación a apicultura necesita evidencia local adicional."
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Reflexión magistral y motivación para seguir aprendiendo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La enseñanza magistral es que los sistemas vivos poseen relaciones que no pueden entenderse observando solamente individuos. El comportamiento medido en condiciones uniformes puede cambiar en un entorno social diferente. Esta interacción no elimina la necesidad de estudiar la condición individual; muestra que ambos niveles de análisis son complementarios."
+          },
+          {
+            "type": "paragraph",
+            "text": "Una buena práctica científica consiste en preguntar qué se midió y qué se infiere. En este caso se midió la ventilación de grupos sometidos a condiciones experimentales; la resistencia de una colonia completa es una pregunta posterior. Reconocer estos límites no resta valor al descubrimiento: permite orientar investigaciones futuras con mayor precisión, y es una forma de aprender a distinguir una explicación fundada de una promesa llamativa."
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Respaldo científico y documental",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Fuente primaria: Nguyen, J. B., y colaboradores, Social context buffers individual impairment to sustain collective behaviour, Proceedings of the Royal Society B, volumen 293, artículo 20260961, publicación electrónica del 2 de diciembre de 2026; DOI 10.1098/rspb.2026.0961. La difusión del 26 de diciembre en Phys.org constituye la ruta autorizada de ingreso al boletín."
+          },
+          {
+            "type": "paragraph",
+            "text": "Se consultó el texto científico completo, en particular sus métodos, figuras y resultados. El respaldo documental distingue el día de publicación científica del día de divulgación. Las cuatro imágenes de RAS son originales generadas con IA y tienen intención explicativa; no son fotografías experimentales, no reproducen el montaje exacto ni representan observaciones cuantitativas. Los datos citados se encuentran en el artículo original."
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "label": "Artículo original — DOI",
+                "url": "https://doi.org/10.1098/rspb.2026.0961"
+              },
+              {
+                "label": "Texto completo — PubMed Central",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13823395/"
+              },
+              {
+                "label": "Difusión del 26 de diciembre — Phys.org",
+                "url": "https://phys.org/news/2026-12-honeybees-cooling-behavior-workers-impaired.html"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "1. Descubrimiento y despertar de la curiosidad\n¿Cómo logra una colonia de abejas mantener una tarea vital cuando una parte de sus obreras tiene dificultades? El calor representa una exigencia colectiva: si las obreras no mueven aire de manera suficiente, el ambiente del nido puede cambiar. Sin embargo, identificar una reducción de capacidad en una abeja no permite predecir directamente la respuesta de todas las demás.\n\nEl equipo de Justine B. Nguyen estudió esta relación en condiciones controladas y encontró que la conducta de ventilación dependía de quiénes integraban el grupo. No se trata de un ensayo de resistencia de colmenas completas; revela que las interacciones sociales pueden modificar la expresión de una limitación individual. La noticia permite distinguir resiliencia colectiva de recuperación fisiológica.\n\n2. Contexto y conocimientos fundamentales\nLa abeja melífera vive en sociedades con división de tareas. Las obreras pueden aportar calor o facilitar su disipación mediante diferentes comportamientos. El aleteo sin desplazamiento es una de las acciones que contribuyen a mover el aire. En una colonia real intervienen además la estructura del nido, la distribución de obreras, la disponibilidad de agua y las condiciones ambientales.\n\nLa microbiota intestinal forma parte del ecosistema biológico de cada abeja. Un tratamiento antibiótico puede alterar distintos aspectos de su fisiología y conducta; por ello, el equipo utilizó una exposición experimental para generar diferencias entre individuos. No aisló de forma definitiva un mecanismo microbiano particular. Conviene separar el estímulo térmico, la condición individual y la configuración social, tres dimensiones que afectan los resultados.\n\n3. Importancia y trascendencia\nLa relevancia del hallazgo no está únicamente en la apicultura. En muchos sistemas sociales, las funciones emergen de la acción de varios individuos: el resultado no es una simple suma de capacidades fijas. Si el entorno social altera el comportamiento de quienes tienen una limitación, esa relación puede explicar por qué ciertos grupos soportan perturbaciones mejor que otros.\n\nEl estudio aporta evidencia de un fenómeno de compensación en una tarea vinculada con la regulación térmica, de interés ante cambios ambientales. Los polinizadores forman parte de redes ecológicas y agrícolas; comprender su funcionamiento colectivo puede orientar preguntas sobre vulnerabilidad. Pero no se ha medido producción de miel, visitas a flores, rendimiento de cultivos ni recuperación poblacional. Es importante no presentar esos beneficios potenciales como resultados ya obtenidos.\n\n4. Explicación del descubrimiento o innovación\nLos investigadores compararon obreras de control y otras sometidas a exposiciones antibióticas de diferente duración. Formaron seis configuraciones de diez individuos: tres uniformes y tres mezclas de cinco y cinco. Las obreras de cada jaula procedían de la misma colonia. Tras aplicar un estímulo térmico registraron cuáles ventilaban y cómo se comportaban los grupos.\n\nLa comparación más reveladora fue entre grupos compuestos por obreras con cinco días de exposición y grupos que combinaban esas obreras con controles. El número de ventiladoras en el momento de mayor actividad pasó, en promedio, de 3,91 a 6,26. Las mezclas de obreras expuestas durante uno y cinco días no reprodujeron de manera inequívoca el mismo rescate. Por tanto, mezclar individuos no garantiza por sí solo una compensación: importa su condición y el contexto.\n\n5. Analogías, ejemplos e ilustraciones didácticas\nImagina un aula donde diez estudiantes deben organizar una tarea común. Si algunos tienen dificultad temporal, la presencia de compañeros que dominan la actividad puede favorecer que el equipo se coordine y que los demás vuelvan a participar. La comparación ayuda a entender el concepto de contexto social, pero no atribuye intenciones humanas a las abejas ni convierte un experimento animal en evidencia pedagógica.\n\nLa ilustración de grupos permite visualizar dos situaciones: menor participación en un conjunto afectado y mayor participación cuando el conjunto incluye individuos no tratados. Las flechas expresan el concepto de ventilación, no caudales medidos. Para comprender los datos es mejor comparar las medias del estudio y su dispersión, en vez de contar abejas en una imagen generada o inferir temperaturas exactas de su color.\n\n6. Análisis comparativo: antes y después\nAntes de este trabajo, estaba establecido que las abejas participan en la termorregulación y que las perturbaciones individuales pueden modificar su comportamiento. La pregunta pendiente era hasta qué punto una alteración se traslada a una función realizada por un grupo y qué papel tienen las interacciones entre individuos.\n\nEl experimento facilita una comparación directa con grupos de tamaño constante, pero diferente composición. En los contextos mixtos, la probabilidad estimada de aleteo de las obreras expuestas cinco días fue 50,2 %, frente a 37,4 % en contextos uniformes: una diferencia de 12,8 puntos porcentuales. Esta observación indica una modificación conductual dependiente del grupo, no que la condición biológica subyacente se haya curado. Tampoco implica que cualquier proporción de obreras sanas baste para sostener la tarea.\n\n7. Metodología y evidencias verificadas\nEl diseño factorial comprende seis combinaciones, con 35 a 40 jaulas de diez obreras por combinación (226 ensayos de jaula en total al sumar las cantidades informadas para la figura 2). Se registraron respuestas después de controlar el contexto experimental y se compararon estadísticamente las proporciones de individuos ventilando. La temperatura inicial media del ensayo fue cercana a 23,4 °C, según el método descrito.\n\nAdemás del número de ventiladoras, se investigaron movimiento e interacciones sociales en una selección de grabaciones. El contraste de probabilidad de ventilación para las obreras con exposición de cinco días obtuvo p = 0,0022. El artículo informa diferencias de actividad locomotora y de posiciones en la red de interacción; son indicios para investigar el mecanismo, no evidencia directa de un mensaje específico entre abejas. El texto científico completo permite revisar los análisis y los controles.\n\n8. Aplicaciones prácticas y beneficiarios\nPara ecólogos y especialistas en comportamiento animal, la investigación ofrece preguntas sobre la composición del grupo y la distribución de funciones. Para quienes trabajan con polinizadores, aporta una perspectiva para estudiar cómo diversos factores de estrés afectan la actividad colectiva. Las decisiones apícolas requieren observaciones de campo y asesoramiento especializado; el artículo no propone suministrar antibióticos para mejorar el comportamiento.\n\nEn el aula, las comparaciones numéricas son útiles para practicar lectura de resultados. Por ejemplo, una media de 6,26 no significa que cada jaula haya tenido una fracción de abeja: resume múltiples grupos. También se puede calcular la diferencia relativa o absoluta y debatir por qué una asociación experimental merece distinguirse de la extrapolación a una colonia real. No hace falta manipular animales vivos para enseñar esos conceptos.\n\n9. Limitaciones, riesgos e interrogantes\nEl estudio utiliza pequeños grupos en condiciones de laboratorio. Una colonia natural es mucho más grande y contiene cría, recursos, una reina y gradientes térmicos que cambian con el tiempo. El aleteo es una variable conductual, no una medición completa del balance térmico del nido. Por ello, los ensayos no prueban que las colmenas mantengan su temperatura frente a olas de calor gracias al mismo efecto.\n\nEl tratamiento puede producir efectos múltiples y el estudio no establece qué componente de la condición individual causó todas las variaciones. La respuesta podría depender de la edad, salud, origen de las obreras y magnitud de la perturbación. No es válido trasladar directamente los resultados a otros insectos, organizaciones humanas o dispositivos de ingeniería. Cada extrapolación necesita su propia hipótesis, método y comprobación.\n\n10. Perspectivas futuras y nuevas oportunidades\nUna línea futura sería reproducir los resultados con proporciones variables de obreras afectadas y analizar la influencia de adquisición de recursos, temperatura del nido y cantidad de cría. Mediciones simultáneas de flujos de aire, humedad y temperatura permitirían relacionar la acción observada con la regulación real del ambiente. También sería valioso distinguir efectos de la microbiota respecto de otros cambios fisiológicos.\n\nComo inspiración, podrían estudiarse modelos computacionales de agentes que ajusten su actividad en función del entorno y de sus vecinos. Esa analogía con sistemas distribuidos resulta interesante para enseñanza y simulación, pero no constituye un producto ni una oportunidad económica validada. El recurso didáctico podría usar tablas o una simulación con parámetros explícitamente hipotéticos y comprobar cómo cambia una respuesta grupal; cualquier aplicación a apicultura necesita evidencia local adicional.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\nLa enseñanza magistral es que los sistemas vivos poseen relaciones que no pueden entenderse observando solamente individuos. El comportamiento medido en condiciones uniformes puede cambiar en un entorno social diferente. Esta interacción no elimina la necesidad de estudiar la condición individual; muestra que ambos niveles de análisis son complementarios.\n\nUna buena práctica científica consiste en preguntar qué se midió y qué se infiere. En este caso se midió la ventilación de grupos sometidos a condiciones experimentales; la resistencia de una colonia completa es una pregunta posterior. Reconocer estos límites no resta valor al descubrimiento: permite orientar investigaciones futuras con mayor precisión, y es una forma de aprender a distinguir una explicación fundada de una promesa llamativa.\n\n12. Respaldo científico y documental\nFuente primaria: Nguyen, J. B., y colaboradores, Social context buffers individual impairment to sustain collective behaviour, Proceedings of the Royal Society B, volumen 293, artículo 20260961, publicación electrónica del 2 de diciembre de 2026; DOI 10.1098/rspb.2026.0961. La difusión del 26 de diciembre en Phys.org constituye la ruta autorizada de ingreso al boletín.\n\nSe consultó el texto científico completo, en particular sus métodos, figuras y resultados. El respaldo documental distingue el día de publicación científica del día de divulgación. Las cuatro imágenes de RAS son originales generadas con IA y tienen intención explicativa; no son fotografías experimentales, no reproducen el montaje exacto ni representan observaciones cuantitativas. Los datos citados se encuentran en el artículo original.",
+    "audio_script": "¿Qué sucede cuando parte de un grupo de abejas pierde capacidad para realizar una tarea colectiva? Investigadores compararon seis configuraciones de diez obreras bajo un estímulo térmico. Las abejas con cinco días de exposición experimental a un antibiótico ventilaban menos en grupos uniformes. Al incorporar obreras de control, la respuesta grupal se recuperó. Además, la probabilidad individual estimada de ventilación de las obreras afectadas pasó del treinta y siete coma cuatro al cincuenta coma dos por ciento en grupos mixtos. El hallazgo indica que el contexto social puede modificar el comportamiento de un individuo. Sin embargo, no demuestra que una colonia completa esté protegida de olas de calor ni que la condición biológica de las abejas se haya restaurado. La lección es que debemos estudiar tanto las partes de un sistema como las interacciones entre ellas.",
+    "feed_audio_script": "Descubre cómo la composición de un grupo de abejas puede favorecer la ventilación colectiva y qué nos permite concluir el experimento, sin confundirlo con supervivencia de colmenas.",
+    "doi": "10.1098/rspb.2026.0961",
+    "source_doc": "Proceedings of the Royal Society B — Justine B. Nguyen y colaboradores; Phys.org",
+    "primary_source": "Proceedings of the Royal Society B",
+    "publication_date": "2026-12-02",
+    "dissemination_date": "2026-12-26",
+    "images": [
+      {
+        "role": "cover",
+        "section": 0,
+        "alt": "Colmena, obreras ventilando, corrientes de aire y temperatura",
+        "caption": "Ilustración integradora conceptual RAS generada con IA: colmena, aleteo y circulación de aire. No representa una medición térmica ni el experimento de laboratorio.",
+        "path": "assets/informes/2026-12-26/portada.png",
+        "src": "assets/informes/2026-12-26/portada.png",
+        "condition": "visual conceptual RAS con IA"
+      },
+      {
+        "role": "internal",
+        "section": 2,
+        "alt": "Obreras en la entrada de una colmena y movimiento de aire",
+        "caption": "Ilustración didáctica de aleteo y circulación de aire; las flechas no indican caudal ni dirección medidos por el estudio.",
+        "path": "assets/informes/2026-12-26/ventilacion.png",
+        "src": "assets/informes/2026-12-26/ventilacion.png",
+        "condition": "visual conceptual RAS con IA"
+      },
+      {
+        "role": "internal",
+        "section": 7,
+        "alt": "Cámaras de observación conceptual y grupos de abejas",
+        "caption": "Ilustración conceptual del registro de comportamiento; el montaje real usó jaulas de malla de diez obreras. Las cajas dibujadas y el número de abejas no reproducen el experimento.",
+        "path": "assets/informes/2026-12-26/ensayo.png",
+        "src": "assets/informes/2026-12-26/ensayo.png",
+        "condition": "visual conceptual RAS con IA"
+      },
+      {
+        "role": "internal",
+        "section": 5,
+        "alt": "Comparación conceptual de participación menor y mayor en la ventilación",
+        "caption": "Ilustración de diferencias en participación; no es una representación cuantitativa de las medias ni de los tamaños de grupo reales.",
+        "path": "assets/informes/2026-12-26/comparacion.png",
+        "src": "assets/informes/2026-12-26/comparacion.png",
+        "condition": "visual conceptual RAS con IA"
+      }
+    ],
+    "visual_status": "complete",
+    "status": "Publicado",
+    "qa": {
+      "sections": 12,
+      "body_has_reader_cta": false,
+      "authenticity": "Texto primario abierto y divulgación fechada",
+      "internal_images": 3,
+      "cover_size": "1672×941",
+      "visual_review": "Las cuatro ilustraciones fueron inspeccionadas; ninguna es evidencia experimental; montaje y proporciones conceptuales."
+    }
+  },
+  "qa": {
+    "coverage": "8/10",
+    "body_average_chars": 475,
+    "duplicate_reference": "2026-12-25",
+    "scope": "Consultas Lista-1 y Lista-2, 8 noticias verificadas; Lista-2 sin nuevo candidato aprobado; no se certifica exhaustividad.",
+    "sources": [
+      {
+        "n": 1,
+        "list": 1,
+        "group": "G",
+        "round": 1,
+        "publication_date": "2026-12-02",
+        "dissemination_date": "2026-12-26",
+        "identifier": "10.1098/rspb.2026.0961",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13823395/",
+        "score": {
+          "novelty": 3,
+          "validation": 3,
+          "impact": 3,
+          "total": 9
+        },
+        "verification": "Texto primario abierto; divulgación Phys.org fechada el 26/12.",
+        "doi": "10.1098/rspb.2026.0961",
+        "route": "Lista-1 G",
+        "scores": [
+          3,
+          3,
+          3
+        ],
+        "total": 9,
+        "evidence": "Texto primario abierto; divulgación Phys.org fechada el 26/12.",
+        "doi_url": "https://doi.org/10.1098/rspb.2026.0961",
+        "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13823395/"
+      },
+      {
+        "n": 2,
+        "list": 1,
+        "group": "B",
+        "round": 1,
+        "publication_date": "2026-12-26",
+        "dissemination_date": "2026-12-26",
+        "identifier": "PMID 43242669",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43242669/",
+        "score": {
+          "novelty": 2.5,
+          "validation": 2.5,
+          "impact": 3.5,
+          "total": 8.5
+        },
+        "verification": "Fecha en índice de ACS Nano y resumen primario recuperado por copia bibliográfica de PubMed.",
+        "doi": null,
+        "route": "Lista-1 B",
+        "scores": [
+          2.5,
+          2.5,
+          3.5
+        ],
+        "total": 8.5,
+        "evidence": "Fecha en índice de ACS Nano y resumen primario recuperado por copia bibliográfica de PubMed.",
+        "doi_url": null,
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43242669/"
+      },
+      {
+        "n": 3,
+        "list": 1,
+        "group": "G",
+        "round": 2,
+        "publication_date": "2026-12-23",
+        "dissemination_date": "2026-12-26",
+        "identifier": "10.1098/rsif.2026.0519",
+        "url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html",
+        "score": {
+          "novelty": 2.5,
+          "validation": 2.5,
+          "impact": 2.5,
+          "total": 7.5
+        },
+        "verification": "Resumen de autores y difusión autorizada 26/12; no mediciones humanas.",
+        "doi": "10.1098/rsif.2026.0519",
+        "route": "Lista-1 G",
+        "scores": [
+          2.5,
+          2.5,
+          2.5
+        ],
+        "total": 7.5,
+        "evidence": "Resumen de autores y difusión autorizada 26/12; no mediciones humanas.",
+        "doi_url": "https://doi.org/10.1098/rsif.2026.0519",
+        "evidence_url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html"
+      },
+      {
+        "n": 4,
+        "list": 1,
+        "group": "B",
+        "round": 2,
+        "publication_date": "2026-12-26",
+        "dissemination_date": "2026-12-26",
+        "identifier": "PMID 43242757",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43242757/",
+        "score": {
+          "novelty": 2.5,
+          "validation": 2.5,
+          "impact": 3,
+          "total": 8
+        },
+        "verification": "Fecha en índice de ACS Nano y resumen primario recuperado por copia bibliográfica.",
+        "doi": null,
+        "route": "Lista-1 B",
+        "scores": [
+          2.5,
+          2.5,
+          3
+        ],
+        "total": 8,
+        "evidence": "Fecha en índice de ACS Nano y resumen primario recuperado por copia bibliográfica.",
+        "doi_url": null,
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43242757/"
+      },
+      {
+        "n": 5,
+        "list": 1,
+        "group": "G",
+        "round": 3,
+        "publication_date": "2026-12-05",
+        "dissemination_date": "2026-12-26",
+        "identifier": "10.1038/s44271-026-00558-w",
+        "url": "https://phys.org/news/2026-12-people-money-chance-feedback-image.html",
+        "score": {
+          "novelty": 2.5,
+          "validation": 2.5,
+          "impact": 2.5,
+          "total": 7.5
+        },
+        "verification": "DOI y artículo de divulgación 26/12 con resultados de autores; editor directo no accesible.",
+        "doi": "10.1038/s44271-026-00558-w",
+        "route": "Lista-1 G",
+        "scores": [
+          2.5,
+          2.5,
+          2.5
+        ],
+        "total": 7.5,
+        "evidence": "DOI y artículo de divulgación 26/12 con resultados de autores; editor directo no accesible.",
+        "doi_url": "https://doi.org/10.1038/s44271-026-00558-w",
+        "evidence_url": "https://phys.org/news/2026-12-people-money-chance-feedback-image.html"
+      },
+      {
+        "n": 6,
+        "list": 1,
+        "group": "B",
+        "round": 3,
+        "publication_date": "2026-12-26",
+        "dissemination_date": "2026-12-26",
+        "identifier": "PMID 43242675",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43242675/",
+        "score": {
+          "novelty": 2.5,
+          "validation": 2.5,
+          "impact": 2.5,
+          "total": 7.5
+        },
+        "verification": "Fecha en índice de ACS Nano y resumen de autores indexado.",
+        "doi": null,
+        "route": "Lista-1 B",
+        "scores": [
+          2.5,
+          2.5,
+          2.5
+        ],
+        "total": 7.5,
+        "evidence": "Fecha en índice de ACS Nano y resumen de autores indexado.",
+        "doi_url": null,
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43242675/"
+      },
+      {
+        "n": 7,
+        "list": 1,
+        "group": "G",
+        "round": 4,
+        "publication_date": "2026-11-25",
+        "dissemination_date": "2026-12-26",
+        "identifier": "10.1016/j.quaint.2026.110564",
+        "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html",
+        "score": {
+          "novelty": 2.5,
+          "validation": 2.5,
+          "impact": 2.5,
+          "total": 7.5
+        },
+        "verification": "Resumen primario con DOI y fecha electrónica, divulgación 26/12.",
+        "doi": "10.1016/j.quaint.2026.110564",
+        "route": "Lista-1 G",
+        "scores": [
+          2.5,
+          2.5,
+          2.5
+        ],
+        "total": 7.5,
+        "evidence": "Resumen primario con DOI y fecha electrónica, divulgación 26/12.",
+        "doi_url": "https://doi.org/10.1016/j.quaint.2026.110564",
+        "evidence_url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html"
+      },
+      {
+        "n": 8,
+        "list": 1,
+        "group": "D",
+        "round": 1,
+        "publication_date": "2026-12-26",
+        "dissemination_date": "2026-12-26",
+        "identifier": "10.64898/2026.12.22.775911",
+        "url": "https://connect.biorxiv.org/relate/content/227/channel/1",
+        "score": {
+          "novelty": 3,
+          "validation": 2,
+          "impact": 2.5,
+          "total": 7.5
+        },
+        "verification": "Registro de publicación bioRxiv 26/12 y resumen de autores; preprint sin revisión por pares confirmada.",
+        "doi": "10.64898/2026.12.22.775911",
+        "route": "Lista-1 D",
+        "scores": [
+          3,
+          2,
+          2.5
+        ],
+        "total": 7.5,
+        "evidence": "Registro de publicación bioRxiv 26/12 y resumen de autores; preprint sin revisión por pares confirmada.",
+        "doi_url": "https://doi.org/10.64898/2026.12.22.775911",
+        "evidence_url": "https://connect.biorxiv.org/relate/content/227/channel/1"
+      }
+    ],
+    "efemeride_cita": "https://history.aip.org/exhibits/curie/discover_text.htm",
+    "mesnr": {
+      "mode": "Instant (indicado por usuario; no verificable independientemente)",
+      "note": "Se consultaron grupos de Listas 1 y 2 y se realizaron búsquedas específicas, incluyendo vías alternativas para resultados inaccesibles. No se completaron diez noticias; se aplicó excepción editorial sin rebajar el umbral. Preprint de abejorro identificado; no se incorporó un preprint TDP-43 sin recuperar su evidencia primaria ni actualizaciones rutinarias.",
+      "comparison": {
+        "previous": "2026-12-25",
+        "news": [
+          10,
+          8
+        ],
+        "mean_news_chars": [
+          458,
+          475
+        ],
+        "report_chars": [
+          9577,
+          10820
+        ],
+        "sections": [
+          12,
+          12
+        ],
+        "images": [
+          4,
+          4
+        ],
+        "source_access": "Artículo destacado primario completo; algunos resúmenes primarios recuperados por índices y copias bibliográficas."
+      },
+      "status": "P01-P11 completados con observación por cobertura y acceso documental. P12-P14 sujetos a confirmación efectiva de publicación y pruebas."
+    }
+  },
+  "integrity": {
+    "marker_count": 0,
+    "news_count": 8,
+    "report_sections": 12
+  },
+  "social": {
+    "version": 1,
+    "path": "share/2026-12-26/",
+    "cover": "assets/informes/2026-12-26/portada.png",
+    "url": "https://wangermuller-maker.github.io/ras-blog-dinamico/share/2026-12-26/?v=1",
+    "target": "https://wangermuller-maker.github.io/ras-blog-dinamico/#article=2026-12-26"
+  }
+}

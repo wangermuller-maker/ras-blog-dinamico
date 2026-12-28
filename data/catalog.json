@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "items": [
     {
       "date": "2026-12-01",
@@ -739,6 +739,35 @@
           "Biología",
           "Salud",
           "Inteligencia artificial"
+        ]
+      },
+      "social_version": 1
+    },
+    {
+      "date": "2026-12-26",
+      "state": "Publicado",
+      "featured_news": 1,
+      "title": "Las abejas mantienen la ventilación colectiva incluso cuando algunas obreras están afectadas",
+      "summary": "Experimentos con grupos de diez abejas melíferas mostraron que la composición del grupo modifica su respuesta al calor. Cuando todas habían recibido un tratamiento antibiótico de cinco días, ventilaban menos; al reunir cinco obreras tratadas con cinco controles, el comportamiento colectivo se recuperó. La probabilidad individual de ventilar pasó de 37,4 % a 50,2 % en contextos mixtos. Es evidencia de resiliencia social en laboratorio, no de supervivencia de colmenas enteras.",
+      "categories": [
+        "Biología",
+        "Medio Ambiente",
+        "Ecología",
+        "Cambio Climático"
+      ],
+      "slug": "abejas-ventilacion-resiliencia-social",
+      "cover": "assets/informes/2026-12-26/portada.png",
+      "doi": "10.1098/rspb.2026.0961",
+      "country": "Estados Unidos",
+      "edition": "data/editions/2026-12-26.json",
+      "seo": {
+        "title": "Las abejas mantienen la ventilación colectiva incluso cuando algunas obreras están afectadas",
+        "description": "Un estudio de abejas melíferas revela cómo el contexto social puede sostener la ventilación colectiva cuando algunas obreras presentan una limitación. Evidencia, mecanismos y límites.",
+        "keywords": [
+          "Biología",
+          "Medio Ambiente",
+          "Ecología",
+          "Cambio Climático"
         ]
       },
       "social_version": 1
