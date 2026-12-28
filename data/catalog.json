@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "items": [
     {
       "date": "2026-12-01",
@@ -713,6 +713,35 @@
         ]
       },
       "social_version": 2
+    },
+    {
+      "date": "2026-12-25",
+      "state": "Publicado",
+      "featured_news": 1,
+      "title": "Un nuevo mapa revela cómo se organizan los circuitos del cerebro del ratón",
+      "summary": "Una colaboración internacional integró mapas de proyecciones entre regiones cerebrales con reconstrucciones de decenas de miles de neuronas individuales. El trabajo distingue tipos celulares y permite examinar cómo sus axones y dendritas se distribuyen en el cerebro completo. Los datos se ofrecen para nuevas investigaciones. No es un registro de todas las sinapsis ni un mapa de un cerebro humano, pero da una base para estudiar la arquitectura de los circuitos y sus alteraciones.",
+      "categories": [
+        "Neurociencia",
+        "Biología",
+        "Salud",
+        "Inteligencia artificial"
+      ],
+      "slug": "mapa-circuitos-cerebro-raton",
+      "cover": "assets/informes/2026-12-25/portada.png",
+      "doi": "10.1038/s41586-026-11381-y",
+      "country": "Estados Unidos y colaboración internacional",
+      "edition": "data/editions/2026-12-25.json",
+      "seo": {
+        "title": "Un nuevo mapa revela cómo se organizan los circuitos del cerebro del ratón",
+        "description": "Un atlas abierto integra proyecciones entre regiones y reconstrucciones neuronales del cerebro del ratón. Qué revela, cómo se obtuvo y cuáles son sus límites.",
+        "keywords": [
+          "Neurociencia",
+          "Biología",
+          "Salud",
+          "Inteligencia artificial"
+        ]
+      },
+      "social_version": 1
     }
   ]
 }

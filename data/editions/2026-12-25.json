@@ -1,0 +1,717 @@
+{
+  "schema": "RAS-EDITION-1.0",
+  "date": "2026-12-25",
+  "state": "Publicado",
+  "featured_news": 1,
+  "categories": [
+    "Neurociencia",
+    "Biología",
+    "Salud",
+    "Inteligencia artificial"
+  ],
+  "seo": {
+    "title": "Un nuevo mapa revela cómo se organizan los circuitos del cerebro del ratón",
+    "description": "Un atlas abierto integra proyecciones entre regiones y reconstrucciones neuronales del cerebro del ratón. Qué revela, cómo se obtuvo y cuáles son sus límites.",
+    "keywords": [
+      "Neurociencia",
+      "Biología",
+      "Salud",
+      "Inteligencia artificial"
+    ]
+  },
+  "bulletin": {
+    "date": "2026-12-25",
+    "date_label": "Viernes, 25 de diciembre de 2026.",
+    "news": [
+      {
+        "n": 1,
+        "country": "Estados Unidos y colaboración internacional",
+        "title": "Un nuevo mapa revela cómo se organizan los circuitos del cerebro del ratón",
+        "body": "Una colaboración internacional integró mapas de proyecciones entre regiones cerebrales con reconstrucciones de decenas de miles de neuronas individuales. El trabajo distingue tipos celulares y permite examinar cómo sus axones y dendritas se distribuyen en el cerebro completo. Los datos se ofrecen para nuevas investigaciones. No es un registro de todas las sinapsis ni un mapa de un cerebro humano, pero da una base para estudiar la arquitectura de los circuitos y sus alteraciones."
+      },
+      {
+        "n": 2,
+        "country": "China (Nanjing)",
+        "title": "La exposición a partículas finas antes del embarazo se asocia con alteraciones tiroideas",
+        "body": "Dos cohortes de Nanjing, con 11.504 y 577 participantes, permitieron examinar la exposición a PM2,5 antes de la concepción. El estudio observó una asociación con hipotiroidismo gestacional y, en la segunda cohorte, con menores niveles de una hormona tiroidea. También analizó perfiles metabólicos en 483 participantes. Los resultados ayudan a investigar periodos de vulnerabilidad ambiental, pero no establecen causalidad ni sirven como diagnóstico individual."
+      },
+      {
+        "n": 3,
+        "country": "China y colaboración internacional",
+        "title": "Reorganizan una membrana para mejorar el rendimiento de pilas de combustible",
+        "body": "Ciclos de deformación mecánica reordenaron la estructura interna de una membrana que conduce protones. Mediante rayos X y microscopía, los investigadores identificaron una organización de unos 50 nanómetros y relacionaron su modificación con la conducción y resistencia mecánica. En una pila experimental lograron 1,4 W/cm² a 80 °C y 100 % de humedad relativa. Es un avance de materiales para energía, todavía sin demostración de durabilidad industrial."
+      },
+      {
+        "n": 4,
+        "country": "Francia",
+        "title": "Las marcas en huesos neandertales cuestionan interpretaciones del canibalismo",
+        "body": "Un equipo comparó 1.889 fragmentos de reno con trece fragmentos de neandertales encontrados en Les Pradelles. Las marcas de corte presentaron patrones distintos, lo que obliga a reconsiderar si el procesamiento de ambos grupos obedeció siempre al mismo propósito. La investigación no demuestra un ritual concreto ni excluye el canibalismo en otros contextos. Aporta evidencia para interpretar con más cautela los restos arqueológicos."
+      },
+      {
+        "n": 5,
+        "country": "China",
+        "title": "Residuos de plásticos agrícolas liberan sustancias que dañan neuronas en un modelo animal",
+        "body": "El envejecimiento de películas de acolchado agrícola favoreció la liberación de aditivos al agua. Al estudiar esos líquidos en el nematodo C. elegans, un equipo observó deterioro de la locomoción, reducción de dopamina y daño en neuronas dopaminérgicas. Los experimentos sugieren participación del estrés oxidativo. La evidencia invita a investigar los residuos de películas en el suelo, sin demostrar que provoquen párkinson en personas."
+      },
+      {
+        "n": 6,
+        "country": "China",
+        "title": "Una vacuna experimental programa un refuerzo sin una segunda administración",
+        "body": "Un sistema de microcápsulas combina partículas con un antígeno modelo y controla su liberación posterior mediante el espesor de una capa protectora. Los investigadores obtuvieron una respuesta de anticuerpos comparable a una pauta de dos dosis en su ensayo experimental. La idea podría simplificar campañas de inmunización si se valida posteriormente con vacunas específicas. No se ha probado eficacia clínica ni autorizado esta formulación para uso humano."
+      },
+      {
+        "n": 7,
+        "country": "India y Bélgica",
+        "title": "Identifican un diminuto mamífero con pezuñas del Eoceno indio",
+        "body": "Restos dentales de la formación Subathu, al noroeste de India, permitieron identificar una especie nueva, Lilliputia gujjarorum. Las comparaciones anatómicas y evolutivas sugieren que era excepcionalmente pequeña para su grupo y que presentaba afinidades con formas de Europa y Norteamérica. El hallazgo amplía el conocimiento de la diversificación temprana de mamíferos con número par de dedos. Las antiguas rutas de dispersión siguen siendo una hipótesis."
+      },
+      {
+        "n": 8,
+        "country": "China",
+        "title": "Cambiar el contenido de agua de un tumor mejora su respuesta experimental a microondas",
+        "body": "Un grupo investigó cómo modificar la distribución del agua en células tumorales para aumentar su sensibilidad al calentamiento por microondas. En materiales que imitan tejidos, elevar el contenido de agua de 58,49 % a 72,65 % incrementó el aumento térmico observado de 17,3 a 35,4 °C. El trabajo evaluó una plataforma nanométrica y respuestas biológicas en modelos preclínicos. No equivale a una terapia validada en pacientes."
+      },
+      {
+        "n": 9,
+        "country": "Francia y colaboración internacional",
+        "title": "Observan dos galaxias muy activas en el primeros mil millones de años del universo",
+        "body": "Observaciones de radio y milimétricas permitieron estimar distancias y elevada formación estelar en las galaxias AzTECC63 y S2COS-84, situadas en una época en que el universo tenía alrededor de 900 y 940 millones de años. El polvo dificulta observarlas en luz visible. Los cálculos sugieren tasas de formación estelar extraordinarias, de unas 1.000 y 2.300 masas solares por año. Los resultados proceden de una prepublicación, aún sin revisión por pares confirmada."
+      },
+      {
+        "n": 10,
+        "country": "China",
+        "title": "La rigidez media no basta para diseñar soportes de regeneración medular",
+        "body": "Mediante microscopía de fuerza atómica y modelos mecánicos, investigadores compararon un soporte neural basado en células madre con materia blanca y gris de médula de rata. Aunque la rigidez elástica global podía parecer semejante, el tejido nativo resultó aproximadamente dos veces más viscoso y rígido a escalas concretas en el modelo. La investigación destaca que los materiales para regeneración deben considerar cómo responden al esfuerzo a lo largo del tiempo. No es una reparación clínica demostrada."
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "text": "Nature — Partha P. Mitra y colaboradores; BICCN; divulgación de George Mason University en Phys.org"
+      },
+      {
+        "n": 2,
+        "text": "Environmental Science & Technology — Gaoju Pan y colaboradores"
+      },
+      {
+        "n": 3,
+        "text": "ACS Nano — Jingnan Song y colaboradores"
+      },
+      {
+        "n": 4,
+        "text": "Science Advances — Marie-Cécile Soulier y colaboradores; Phys.org"
+      },
+      {
+        "n": 5,
+        "text": "Environmental Science & Technology — Xiaoxia Chen y colaboradores"
+      },
+      {
+        "n": 6,
+        "text": "ACS Nano — Lin Zhu y colaboradores"
+      },
+      {
+        "n": 7,
+        "text": "Proceedings of the Royal Society B — Romain Weppe y colaboradores; Phys.org"
+      },
+      {
+        "n": 8,
+        "text": "ACS Nano — Zengzhen Chen y colaboradores"
+      },
+      {
+        "n": 9,
+        "text": "arXiv — Shuowen Jin y colaboradores; Phys.org"
+      },
+      {
+        "n": 10,
+        "text": "Nano Letters — Zhuo Chang y colaboradores"
+      }
+    ],
+    "day_today": "El 25 de diciembre de 2021 se lanzó el telescopio espacial James Webb desde la Guayana Francesa. Esta colaboración entre NASA, ESA y la agencia espacial canadiense amplió nuestra capacidad de estudiar galaxias tempranas y mundos distantes.",
+    "quote": "«La promesa de Webb no está en lo que sabemos que descubriremos, sino en lo que todavía no comprendemos». — Bill Nelson, NASA (traducción parcial de su declaración del 25/12/2021).",
+    "hashtags": "#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias",
+    "cta": "Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.",
+    "text": "*💡 RUMBO AL SABER 💡*\n\nViernes, 25 de diciembre de 2026.\n\n01. Estados Unidos y colaboración internacional - *Un nuevo mapa revela cómo se organizan los circuitos del cerebro del ratón*\nUna colaboración internacional integró mapas de proyecciones entre regiones cerebrales con reconstrucciones de decenas de miles de neuronas individuales. El trabajo distingue tipos celulares y permite examinar cómo sus axones y dendritas se distribuyen en el cerebro completo. Los datos se ofrecen para nuevas investigaciones. No es un registro de todas las sinapsis ni un mapa de un cerebro humano, pero da una base para estudiar la arquitectura de los circuitos y sus alteraciones.\nFuente: Nature — Partha P. Mitra y colaboradores; BICCN; divulgación de George Mason University en Phys.org\n\n02. China (Nanjing) - *La exposición a partículas finas antes del embarazo se asocia con alteraciones tiroideas*\nDos cohortes de Nanjing, con 11.504 y 577 participantes, permitieron examinar la exposición a PM2,5 antes de la concepción. El estudio observó una asociación con hipotiroidismo gestacional y, en la segunda cohorte, con menores niveles de una hormona tiroidea. También analizó perfiles metabólicos en 483 participantes. Los resultados ayudan a investigar periodos de vulnerabilidad ambiental, pero no establecen causalidad ni sirven como diagnóstico individual.\nFuente: Environmental Science & Technology — Gaoju Pan y colaboradores\n\n03. China y colaboración internacional - *Reorganizan una membrana para mejorar el rendimiento de pilas de combustible*\nCiclos de deformación mecánica reordenaron la estructura interna de una membrana que conduce protones. Mediante rayos X y microscopía, los investigadores identificaron una organización de unos 50 nanómetros y relacionaron su modificación con la conducción y resistencia mecánica. En una pila experimental lograron 1,4 W/cm² a 80 °C y 100 % de humedad relativa. Es un avance de materiales para energía, todavía sin demostración de durabilidad industrial.\nFuente: ACS Nano — Jingnan Song y colaboradores\n\n04. Francia - *Las marcas en huesos neandertales cuestionan interpretaciones del canibalismo*\nUn equipo comparó 1.889 fragmentos de reno con trece fragmentos de neandertales encontrados en Les Pradelles. Las marcas de corte presentaron patrones distintos, lo que obliga a reconsiderar si el procesamiento de ambos grupos obedeció siempre al mismo propósito. La investigación no demuestra un ritual concreto ni excluye el canibalismo en otros contextos. Aporta evidencia para interpretar con más cautela los restos arqueológicos.\nFuente: Science Advances — Marie-Cécile Soulier y colaboradores; Phys.org\n\n05. China - *Residuos de plásticos agrícolas liberan sustancias que dañan neuronas en un modelo animal*\nEl envejecimiento de películas de acolchado agrícola favoreció la liberación de aditivos al agua. Al estudiar esos líquidos en el nematodo C. elegans, un equipo observó deterioro de la locomoción, reducción de dopamina y daño en neuronas dopaminérgicas. Los experimentos sugieren participación del estrés oxidativo. La evidencia invita a investigar los residuos de películas en el suelo, sin demostrar que provoquen párkinson en personas.\nFuente: Environmental Science & Technology — Xiaoxia Chen y colaboradores\n\n06. China - *Una vacuna experimental programa un refuerzo sin una segunda administración*\nUn sistema de microcápsulas combina partículas con un antígeno modelo y controla su liberación posterior mediante el espesor de una capa protectora. Los investigadores obtuvieron una respuesta de anticuerpos comparable a una pauta de dos dosis en su ensayo experimental. La idea podría simplificar campañas de inmunización si se valida posteriormente con vacunas específicas. No se ha probado eficacia clínica ni autorizado esta formulación para uso humano.\nFuente: ACS Nano — Lin Zhu y colaboradores\n\n07. India y Bélgica - *Identifican un diminuto mamífero con pezuñas del Eoceno indio*\nRestos dentales de la formación Subathu, al noroeste de India, permitieron identificar una especie nueva, Lilliputia gujjarorum. Las comparaciones anatómicas y evolutivas sugieren que era excepcionalmente pequeña para su grupo y que presentaba afinidades con formas de Europa y Norteamérica. El hallazgo amplía el conocimiento de la diversificación temprana de mamíferos con número par de dedos. Las antiguas rutas de dispersión siguen siendo una hipótesis.\nFuente: Proceedings of the Royal Society B — Romain Weppe y colaboradores; Phys.org\n\n08. China - *Cambiar el contenido de agua de un tumor mejora su respuesta experimental a microondas*\nUn grupo investigó cómo modificar la distribución del agua en células tumorales para aumentar su sensibilidad al calentamiento por microondas. En materiales que imitan tejidos, elevar el contenido de agua de 58,49 % a 72,65 % incrementó el aumento térmico observado de 17,3 a 35,4 °C. El trabajo evaluó una plataforma nanométrica y respuestas biológicas en modelos preclínicos. No equivale a una terapia validada en pacientes.\nFuente: ACS Nano — Zengzhen Chen y colaboradores\n\n09. Francia y colaboración internacional - *Observan dos galaxias muy activas en el primeros mil millones de años del universo*\nObservaciones de radio y milimétricas permitieron estimar distancias y elevada formación estelar en las galaxias AzTECC63 y S2COS-84, situadas en una época en que el universo tenía alrededor de 900 y 940 millones de años. El polvo dificulta observarlas en luz visible. Los cálculos sugieren tasas de formación estelar extraordinarias, de unas 1.000 y 2.300 masas solares por año. Los resultados proceden de una prepublicación, aún sin revisión por pares confirmada.\nFuente: arXiv — Shuowen Jin y colaboradores; Phys.org\n\n10. China - *La rigidez media no basta para diseñar soportes de regeneración medular*\nMediante microscopía de fuerza atómica y modelos mecánicos, investigadores compararon un soporte neural basado en células madre con materia blanca y gris de médula de rata. Aunque la rigidez elástica global podía parecer semejante, el tejido nativo resultó aproximadamente dos veces más viscoso y rígido a escalas concretas en el modelo. La investigación destaca que los materiales para regeneración deben considerar cómo responden al esfuerzo a lo largo del tiempo. No es una reparación clínica demostrada.\nFuente: Nano Letters — Zhuo Chang y colaboradores\n\n*Un día como hoy:*\nEl 25 de diciembre de 2021 se lanzó el telescopio espacial James Webb desde la Guayana Francesa. Esta colaboración entre NASA, ESA y la agencia espacial canadiense amplió nuestra capacidad de estudiar galaxias tempranas y mundos distantes.\n\n*Cita:*\n«La promesa de Webb no está en lo que sabemos que descubriremos, sino en lo que todavía no comprendemos». — Bill Nelson, NASA (traducción parcial de su declaración del 25/12/2021).\n\n#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias\n\nComenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.\n\n🔎 *INFORME AMPLIATORIO DE HOY*\nhttps://wangermuller-maker.github.io/ras-blog-dinamico/#article=2026-12-25\n\n🧭 *¿QUIERES AMPLIAR OTRA NOTICIA?*\nAbre el Informe Ampliatorio y solicita desde tu propia cuenta de ChatGPT: «Genera el Informe Ampliatorio de la noticia N.º [X] de este mismo boletín»."
+  },
+  "report": {
+    "model": "RAS-IA-MODELO-2.0",
+    "n": 1,
+    "dossier_title": "Un nuevo mapa revela cómo se organizan los circuitos del cerebro del ratón",
+    "sections": [
+      {
+        "n": 1,
+        "title": "Descubrimiento y despertar de la curiosidad",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "¿Cómo pueden miles de millones de células coordinar un movimiento, recordar una experiencia o responder a una amenaza? Saber qué tipos de neuronas existen es un primer paso, pero también necesitamos conocer sus relaciones espaciales. La colaboración BICCN ha avanzado en esa segunda tarea al combinar mapas de regiones cerebrales con la forma y la extensión de neuronas individuales."
+          },
+          {
+            "type": "paragraph",
+            "text": "El descubrimiento no consiste en descifrar todos los pensamientos de un ratón. Consiste en reunir, en un marco anatómico común, datos que antes resultaban difíciles de combinar. Esta base permite plantear preguntas sobre circuitos específicos con un nivel de detalle que no se alcanzaba mediante los mapas regionales por sí solos."
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Contexto y conocimientos fundamentales",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Las neuronas son células especializadas que reciben, transmiten y transforman señales. Su cuerpo celular o soma contiene el núcleo; las dendritas reciben numerosas entradas y el axón puede conducir señales hacia otras zonas. La sinapsis es el punto funcional de comunicación entre células. Observar una rama axonal no equivale a verificar cada unión sináptica."
+          },
+          {
+            "type": "paragraph",
+            "text": "Los mapas cerebrales pueden representar regiones enteras, poblaciones de células o neuronas individuales. Cada escala aporta información diferente. Una región puede proyectarse hacia varias regiones, mientras neuronas concretas de esa misma región poseen geometrías y trayectorias diferentes. El proyecto integra referencias anatómicas y características moleculares para estudiar esa diversidad."
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Importancia y trascendencia",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Entre los avances de la neurociencia contemporánea se encuentran el estudio de tipos celulares, la reconstrucción tridimensional y el registro de imágenes en atlas. El nuevo conjunto de trabajos conecta esos caminos, al extender el esfuerzo previo en corteza motora al cerebro completo del ratón."
+          },
+          {
+            "type": "paragraph",
+            "text": "Su trascendencia es doble: proporciona un recurso abierto de investigación y permite formular hipótesis anatómicas comprobables acerca de conexiones regionales y morfologías particulares. En vez de tratar las regiones como cajas homogéneas, los científicos pueden estudiar subpoblaciones de neuronas y sus proyecciones. No demuestra por sí mismo qué circuito genera una conducta o una enfermedad específica."
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Explicación del descubrimiento o innovación",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los autores reunieron bases anatómicas con mapas de proyecciones neuronales, distribuciones de somas y reconstrucciones de axones y dendritas. Las técnicas de trazado permiten seguir estructuras marcadas a través de volúmenes de tejido; las imágenes de diferentes muestras se registran en un espacio de referencia para comparar su organización."
+          },
+          {
+            "type": "paragraph",
+            "text": "La publicación principal informa un aumento de orden de magnitud en las reconstrucciones de neuronas individuales, de miles a decenas de miles. Ello permite examinar patrones de ramificación y complementar las observaciones efectuadas con trazadores de poblaciones celulares. Es una integración de trabajos coordinados, no una sola fotografía ni un escaneo exhaustivo de todas las conexiones."
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Analogías, ejemplos e ilustraciones didácticas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Imagina un mapa de carreteras nacionales: permite advertir que una ciudad comunica con otra, pero no describe cada calle ni indica quién transita por ella. El atlas regional se parece a ese primer mapa; las reconstrucciones de neuronas aportan trayectos individuales comparables, con la salvedad de que un cerebro no es una red de tráfico literal."
+          },
+          {
+            "type": "paragraph",
+            "text": "Podemos usar tres niveles para comprender el aporte: primero, localizar una región; segundo, observar hacia dónde se extienden las proyecciones de sus poblaciones; tercero, estudiar cómo se ramifica una neurona concreta. En clase, un dibujo de puntos y líneas ayuda a comprender que compartir destinos generales no implica tener una geometría celular idéntica. Las ilustraciones de este informe son conceptuales; no son datos del consorcio."
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Análisis comparativo: antes y después",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Antes: existían inventarios celulares y mapas de proyecciones a nivel regional. La combinación sistemática de la arquitectura entre regiones y reconstrucciones detalladas de células para el cerebro entero seguía siendo un desafío. Los estudios focalizados, por ejemplo en corteza motora, aportaban una base para extender la estrategia."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ahora: pueden consultarse recursos que reúnen información de distintas escalas y compararla mediante atlas multimodales, con una colección mucho mayor de reconstrucciones individuales. Todavía no se dispone de un catálogo completo de cada sinapsis de un mismo cerebro, ni de un registro funcional instantáneo de todas las neuronas. El salto es anatómico e integrador, no una explicación final de la mente."
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Metodología y evidencias verificadas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El estudio principal reúne resultados de múltiples equipos de la red BRAIN Initiative Cell Census Network. Las evidencias incluyen imágenes cerebrales, inyecciones de trazadores, marcaje disperso, reconstrucción digital y análisis comparativos en referencias anatómicas compartidas. La combinación de métodos ayuda a distinguir proyecciones poblacionales y formas de células individuales."
+          },
+          {
+            "type": "paragraph",
+            "text": "La figura 1 del trabajo presenta órdenes de magnitud de aproximadamente 10.000 inyecciones de trazadores y 100.000 reconstrucciones en esfuerzos comunitarios; estas cifras redondeadas no representan todas las neuronas de un único ratón. El texto principal habla de decenas de miles de reconstrucciones disponibles para análisis. Los datos abiertos y los instrumentos de trazado permiten reutilización y nuevas comprobaciones, sin sustituir los experimentos funcionales."
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Aplicaciones prácticas y beneficiarios",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los beneficiarios inmediatos son equipos de neuroanatomía, neuroinformática y biología computacional. Pueden buscar patrones, contrastar reconstrucciones de células y estudiar regiones de interés con recursos compartidos. Para la investigación biomédica, el atlas ofrece referencias para formular comparaciones en modelos experimentales de enfermedades neurológicas."
+          },
+          {
+            "type": "paragraph",
+            "text": "En educación, el recurso permite enseñar por qué una red cerebral tiene niveles de organización, cómo se construye un atlas y cómo se distingue una imagen ilustrativa de una medición. Las posibilidades de informar diseños de sistemas de IA inspirados en la biología son una línea de investigación, no un rendimiento tecnológico probado por el artículo. No hay indicación clínica directa para pacientes."
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Limitaciones, riesgos e interrogantes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los datos anatómicos no muestran automáticamente qué señales circulan en cada momento, qué conexiones son funcionales ni cómo cambia todo el sistema durante el aprendizaje. Además, no existe una correspondencia exacta de todas las neuronas y sinapsis de dos ratones. Por eso la integración regional ofrece una referencia común y las morfologías concretas deben interpretarse considerando la variación individual."
+          },
+          {
+            "type": "paragraph",
+            "text": "La enorme cantidad de imágenes exige infraestructura, software, controles de calidad y conocimiento experto. Extrapolar resultados a humanos requiere investigación específica: incluso si compartimos principios biológicos, el acceso a datos y las escalas son muy diferentes. No se debe confundir un atlas parcial con un gemelo digital funcional del cerebro."
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Perspectivas futuras y nuevas oportunidades",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El siguiente paso razonable es combinar trazados anatómicos con información molecular, mediciones fisiológicas y pruebas de conducta. Ello podría ayudar a identificar reglas de organización que se repitan en distintos individuos y a evaluar supuestas alteraciones de circuitos en modelos experimentales. Son perspectivas abiertas, no resultados ya demostrados."
+          },
+          {
+            "type": "paragraph",
+            "text": "También aparece una oportunidad didáctica: trabajar con datos o esquemas abiertos, construir mapas y formular preguntas sobre redes. Una actividad introductoria puede comparar redes regionales con grafos de células reconstruidas y explicar cómo las suposiciones del modelo cambian la interpretación. Los recursos reales deben usarse conforme a sus licencias y con atribución."
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Reflexión magistral y motivación para seguir aprendiendo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La enseñanza central es que comprender algo complejo exige relacionar perspectivas: inventariar componentes no basta, y observar una red sin conocer sus componentes tampoco. Un atlas científico es una herramienta que se perfecciona con nuevas mediciones, comparaciones y correcciones. Su valor no reside en prometer respuestas finales sino en hacer posibles preguntas mejores."
+          },
+          {
+            "type": "paragraph",
+            "text": "Como ejercicio mental, imagina qué evidencia adicional exigirías para concluir que dos regiones participan en un comportamiento. Un mapa anatómico sugiere rutas plausibles; estudiar actividad y manipular experimentalmente un circuito con controles adecuados ayuda a comprobar una relación funcional. Esa distinción entre saber dónde puede viajar una señal y demostrar qué hace es una práctica esencial del pensamiento científico."
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Respaldo científico y documental",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Fuente primaria: P. P. Mitra y colaboradores, artículo integrador en Nature, publicado electrónicamente el 16 de diciembre de 2026, DOI 10.1038/s41586-026-11381-y. Perspectiva complementaria: Mitra y colaboradores, Nature, 16 de diciembre de 2026, DOI 10.1038/s41586-026-11366-x. Difusión de la Universidad George Mason en Phys.org el 25 de diciembre de 2026."
+          },
+          {
+            "type": "paragraph",
+            "text": "El informe diferencia artículo científico, perspectiva y comunicación universitaria. La evidencia principal es anatómica y se refiere a ratones. Las imágenes editoriales de RAS son ilustraciones originales, no reconstrucciones de los datos científicos ni figuras de los autores."
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "label": "Artículo original — Nature, DOI",
+                "url": "https://doi.org/10.1038/s41586-026-11381-y"
+              },
+              {
+                "label": "Texto completo — PubMed Central",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13877620/"
+              },
+              {
+                "label": "Perspectiva científica — Nature",
+                "url": "https://doi.org/10.1038/s41586-026-11366-x"
+              },
+              {
+                "label": "Difusión del 25 — Phys.org / George Mason University",
+                "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "1. Descubrimiento y despertar de la curiosidad\n¿Cómo pueden miles de millones de células coordinar un movimiento, recordar una experiencia o responder a una amenaza? Saber qué tipos de neuronas existen es un primer paso, pero también necesitamos conocer sus relaciones espaciales. La colaboración BICCN ha avanzado en esa segunda tarea al combinar mapas de regiones cerebrales con la forma y la extensión de neuronas individuales.\n\nEl descubrimiento no consiste en descifrar todos los pensamientos de un ratón. Consiste en reunir, en un marco anatómico común, datos que antes resultaban difíciles de combinar. Esta base permite plantear preguntas sobre circuitos específicos con un nivel de detalle que no se alcanzaba mediante los mapas regionales por sí solos.\n\n2. Contexto y conocimientos fundamentales\nLas neuronas son células especializadas que reciben, transmiten y transforman señales. Su cuerpo celular o soma contiene el núcleo; las dendritas reciben numerosas entradas y el axón puede conducir señales hacia otras zonas. La sinapsis es el punto funcional de comunicación entre células. Observar una rama axonal no equivale a verificar cada unión sináptica.\n\nLos mapas cerebrales pueden representar regiones enteras, poblaciones de células o neuronas individuales. Cada escala aporta información diferente. Una región puede proyectarse hacia varias regiones, mientras neuronas concretas de esa misma región poseen geometrías y trayectorias diferentes. El proyecto integra referencias anatómicas y características moleculares para estudiar esa diversidad.\n\n3. Importancia y trascendencia\nEntre los avances de la neurociencia contemporánea se encuentran el estudio de tipos celulares, la reconstrucción tridimensional y el registro de imágenes en atlas. El nuevo conjunto de trabajos conecta esos caminos, al extender el esfuerzo previo en corteza motora al cerebro completo del ratón.\n\nSu trascendencia es doble: proporciona un recurso abierto de investigación y permite formular hipótesis anatómicas comprobables acerca de conexiones regionales y morfologías particulares. En vez de tratar las regiones como cajas homogéneas, los científicos pueden estudiar subpoblaciones de neuronas y sus proyecciones. No demuestra por sí mismo qué circuito genera una conducta o una enfermedad específica.\n\n4. Explicación del descubrimiento o innovación\nLos autores reunieron bases anatómicas con mapas de proyecciones neuronales, distribuciones de somas y reconstrucciones de axones y dendritas. Las técnicas de trazado permiten seguir estructuras marcadas a través de volúmenes de tejido; las imágenes de diferentes muestras se registran en un espacio de referencia para comparar su organización.\n\nLa publicación principal informa un aumento de orden de magnitud en las reconstrucciones de neuronas individuales, de miles a decenas de miles. Ello permite examinar patrones de ramificación y complementar las observaciones efectuadas con trazadores de poblaciones celulares. Es una integración de trabajos coordinados, no una sola fotografía ni un escaneo exhaustivo de todas las conexiones.\n\n5. Analogías, ejemplos e ilustraciones didácticas\nImagina un mapa de carreteras nacionales: permite advertir que una ciudad comunica con otra, pero no describe cada calle ni indica quién transita por ella. El atlas regional se parece a ese primer mapa; las reconstrucciones de neuronas aportan trayectos individuales comparables, con la salvedad de que un cerebro no es una red de tráfico literal.\n\nPodemos usar tres niveles para comprender el aporte: primero, localizar una región; segundo, observar hacia dónde se extienden las proyecciones de sus poblaciones; tercero, estudiar cómo se ramifica una neurona concreta. En clase, un dibujo de puntos y líneas ayuda a comprender que compartir destinos generales no implica tener una geometría celular idéntica. Las ilustraciones de este informe son conceptuales; no son datos del consorcio.\n\n6. Análisis comparativo: antes y después\nAntes: existían inventarios celulares y mapas de proyecciones a nivel regional. La combinación sistemática de la arquitectura entre regiones y reconstrucciones detalladas de células para el cerebro entero seguía siendo un desafío. Los estudios focalizados, por ejemplo en corteza motora, aportaban una base para extender la estrategia.\n\nAhora: pueden consultarse recursos que reúnen información de distintas escalas y compararla mediante atlas multimodales, con una colección mucho mayor de reconstrucciones individuales. Todavía no se dispone de un catálogo completo de cada sinapsis de un mismo cerebro, ni de un registro funcional instantáneo de todas las neuronas. El salto es anatómico e integrador, no una explicación final de la mente.\n\n7. Metodología y evidencias verificadas\nEl estudio principal reúne resultados de múltiples equipos de la red BRAIN Initiative Cell Census Network. Las evidencias incluyen imágenes cerebrales, inyecciones de trazadores, marcaje disperso, reconstrucción digital y análisis comparativos en referencias anatómicas compartidas. La combinación de métodos ayuda a distinguir proyecciones poblacionales y formas de células individuales.\n\nLa figura 1 del trabajo presenta órdenes de magnitud de aproximadamente 10.000 inyecciones de trazadores y 100.000 reconstrucciones en esfuerzos comunitarios; estas cifras redondeadas no representan todas las neuronas de un único ratón. El texto principal habla de decenas de miles de reconstrucciones disponibles para análisis. Los datos abiertos y los instrumentos de trazado permiten reutilización y nuevas comprobaciones, sin sustituir los experimentos funcionales.\n\n8. Aplicaciones prácticas y beneficiarios\nLos beneficiarios inmediatos son equipos de neuroanatomía, neuroinformática y biología computacional. Pueden buscar patrones, contrastar reconstrucciones de células y estudiar regiones de interés con recursos compartidos. Para la investigación biomédica, el atlas ofrece referencias para formular comparaciones en modelos experimentales de enfermedades neurológicas.\n\nEn educación, el recurso permite enseñar por qué una red cerebral tiene niveles de organización, cómo se construye un atlas y cómo se distingue una imagen ilustrativa de una medición. Las posibilidades de informar diseños de sistemas de IA inspirados en la biología son una línea de investigación, no un rendimiento tecnológico probado por el artículo. No hay indicación clínica directa para pacientes.\n\n9. Limitaciones, riesgos e interrogantes\nLos datos anatómicos no muestran automáticamente qué señales circulan en cada momento, qué conexiones son funcionales ni cómo cambia todo el sistema durante el aprendizaje. Además, no existe una correspondencia exacta de todas las neuronas y sinapsis de dos ratones. Por eso la integración regional ofrece una referencia común y las morfologías concretas deben interpretarse considerando la variación individual.\n\nLa enorme cantidad de imágenes exige infraestructura, software, controles de calidad y conocimiento experto. Extrapolar resultados a humanos requiere investigación específica: incluso si compartimos principios biológicos, el acceso a datos y las escalas son muy diferentes. No se debe confundir un atlas parcial con un gemelo digital funcional del cerebro.\n\n10. Perspectivas futuras y nuevas oportunidades\nEl siguiente paso razonable es combinar trazados anatómicos con información molecular, mediciones fisiológicas y pruebas de conducta. Ello podría ayudar a identificar reglas de organización que se repitan en distintos individuos y a evaluar supuestas alteraciones de circuitos en modelos experimentales. Son perspectivas abiertas, no resultados ya demostrados.\n\nTambién aparece una oportunidad didáctica: trabajar con datos o esquemas abiertos, construir mapas y formular preguntas sobre redes. Una actividad introductoria puede comparar redes regionales con grafos de células reconstruidas y explicar cómo las suposiciones del modelo cambian la interpretación. Los recursos reales deben usarse conforme a sus licencias y con atribución.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\nLa enseñanza central es que comprender algo complejo exige relacionar perspectivas: inventariar componentes no basta, y observar una red sin conocer sus componentes tampoco. Un atlas científico es una herramienta que se perfecciona con nuevas mediciones, comparaciones y correcciones. Su valor no reside en prometer respuestas finales sino en hacer posibles preguntas mejores.\n\nComo ejercicio mental, imagina qué evidencia adicional exigirías para concluir que dos regiones participan en un comportamiento. Un mapa anatómico sugiere rutas plausibles; estudiar actividad y manipular experimentalmente un circuito con controles adecuados ayuda a comprobar una relación funcional. Esa distinción entre saber dónde puede viajar una señal y demostrar qué hace es una práctica esencial del pensamiento científico.\n\n12. Respaldo científico y documental\nFuente primaria: P. P. Mitra y colaboradores, artículo integrador en Nature, publicado electrónicamente el 16 de diciembre de 2026, DOI 10.1038/s41586-026-11381-y. Perspectiva complementaria: Mitra y colaboradores, Nature, 16 de diciembre de 2026, DOI 10.1038/s41586-026-11366-x. Difusión de la Universidad George Mason en Phys.org el 25 de diciembre de 2026.\n\nEl informe diferencia artículo científico, perspectiva y comunicación universitaria. La evidencia principal es anatómica y se refiere a ratones. Las imágenes editoriales de RAS son ilustraciones originales, no reconstrucciones de los datos científicos ni figuras de los autores.",
+    "audio_script": "¿Qué hace que miles de millones de neuronas puedan coordinar un movimiento o una respuesta? Imagine un mapa de carreteras: conocer las ciudades conectadas no basta para conocer cada ruta. Un equipo internacional ha integrado mapas de regiones del cerebro del ratón con reconstrucciones de decenas de miles de neuronas individuales. El estudio permite observar dónde se encuentran cuerpos celulares y por dónde se extienden axones y dendritas. El salto es importante: antes predominaban mapas de poblaciones y estudios focalizados; ahora pueden relacionarse múltiples escalas mediante un atlas compartido. Los datos abiertos permiten plantear nuevas preguntas. Sin embargo, no se han cartografiado todas las sinapsis ni se ha explicado cómo cada conexión genera recuerdos o conducta. Tampoco es un mapa humano. La lección es que comprender una red compleja requiere integrar sus partes, sus relaciones y pruebas de lo que realmente hacen.",
+    "feed_audio_script": "Descubre cómo un atlas abierto del cerebro del ratón integra regiones y neuronas individuales, qué aporta a la neurociencia y qué falta por conocer.",
+    "doi": "10.1038/s41586-026-11381-y",
+    "source_doc": "Nature — Partha P. Mitra y colaboradores; BICCN; divulgación de George Mason University en Phys.org",
+    "primary_source": "Nature",
+    "publication_date": "2026-12-16",
+    "dissemination_date": "2026-12-25",
+    "images": [
+      {
+        "role": "cover",
+        "section": 0,
+        "alt": "Cerebro del ratón, circuitos, morfologías neuronales y atlas digital",
+        "caption": "Ilustración editorial original RAS, generada con IA. Los colores y trayectos son conceptuales, no un atlas anatómico validado ni datos de las reconstrucciones.",
+        "path": "assets/informes/2026-12-25/portada.png",
+        "src": "assets/informes/2026-12-25/portada.png",
+        "condition": "visual conceptual RAS con IA"
+      },
+      {
+        "role": "internal",
+        "section": 2,
+        "alt": "Representación esquemática de una neurona con soma, dendritas y axón",
+        "caption": "Ilustración didáctica RAS generada con IA. A la izquierda aparecen el soma y ramas dendríticas; a la derecha, un axón y terminales esquemáticos. No representa una neurona individual del estudio.",
+        "path": "assets/informes/2026-12-25/neurona.png",
+        "src": "assets/informes/2026-12-25/neurona.png",
+        "condition": "visual conceptual RAS con IA"
+      },
+      {
+        "role": "internal",
+        "section": 5,
+        "alt": "Tres escalas conceptuales: regiones, proyecciones y neuronas individuales",
+        "caption": "Ilustración didáctica RAS generada con IA. Las zonas y proyecciones son esquemáticas y los colores no identifican regiones reales ni conectividad medida.",
+        "path": "assets/informes/2026-12-25/escalas.png",
+        "src": "assets/informes/2026-12-25/escalas.png",
+        "condition": "visual conceptual RAS con IA"
+      },
+      {
+        "role": "internal",
+        "section": 7,
+        "alt": "Secuencia conceptual de preparación, imagen, reconstrucción y atlas",
+        "caption": "Ilustración didáctica RAS generada con IA. Es una síntesis conceptual de métodos; no reproduce equipos ni imágenes microscópicas reales del consorcio.",
+        "path": "assets/informes/2026-12-25/metodologia.png",
+        "src": "assets/informes/2026-12-25/metodologia.png",
+        "condition": "visual conceptual RAS con IA"
+      }
+    ],
+    "visual_status": "complete",
+    "status": "Publicado",
+    "qa": {
+      "sections": 12,
+      "body_has_reader_cta": false,
+      "authenticity": "texto primario abierto, artículo de perspectiva y divulgación fechada",
+      "internal_images": 3,
+      "cover_size": "1672×941",
+      "visual_review": "Cuatro ilustraciones conceptuales inspeccionadas; no representan mapas o mediciones originales."
+    }
+  },
+  "qa": {
+    "coverage": "10/10",
+    "body_average_chars": 458,
+    "duplicate_reference": "2026-12-24",
+    "scope": "Lista-1 y Lista-2, diez noticias; fechas de publicación o divulgación autorizada; una prepublicación identificada.",
+    "sources": [
+      {
+        "n": 1,
+        "list": 1,
+        "group": "G",
+        "round": 1,
+        "publication_date": "2026-12-16",
+        "dissemination_date": "2026-12-25",
+        "identifier": "10.1038/s41586-026-11381-y",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13877620/",
+        "score": {
+          "novelty": 3,
+          "validation": 3,
+          "impact": 3.5,
+          "total": 9.5
+        },
+        "verification": "Artículo primario completo; difusión Phys.org 25/12.",
+        "doi": "10.1038/s41586-026-11381-y",
+        "route": "Lista-1 G",
+        "scores": [
+          3,
+          3,
+          3.5
+        ],
+        "total": 9.5,
+        "evidence": "Artículo primario completo; difusión Phys.org 25/12.",
+        "doi_url": "https://doi.org/10.1038/s41586-026-11381-y",
+        "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13877620/"
+      },
+      {
+        "n": 2,
+        "list": 1,
+        "group": "A",
+        "round": 1,
+        "publication_date": "2026-12-25",
+        "dissemination_date": "2026-12-25",
+        "identifier": "10.1021/acs.est.6c15897",
+        "url": "https://doi.org/10.1021/acs.est.6c15897",
+        "score": {
+          "novelty": 2.5,
+          "validation": 2.5,
+          "impact": 3.5,
+          "total": 8.5
+        },
+        "verification": "Fecha y DOI del editor; resumen de autores indexado en PubMed PMID 43241357, recuperado por copia bibliográfica.",
+        "doi": "10.1021/acs.est.6c15897",
+        "route": "Lista-1 A",
+        "scores": [
+          2.5,
+          2.5,
+          3.5
+        ],
+        "total": 8.5,
+        "evidence": "Fecha y DOI del editor; resumen de autores indexado en PubMed PMID 43241357, recuperado por copia bibliográfica.",
+        "doi_url": "https://doi.org/10.1021/acs.est.6c15897",
+        "evidence_url": "https://doi.org/10.1021/acs.est.6c15897"
+      },
+      {
+        "n": 3,
+        "list": 1,
+        "group": "B",
+        "round": 1,
+        "publication_date": "2026-12-25",
+        "dissemination_date": "2026-12-25",
+        "identifier": "10.1021/acsnano.6c18839",
+        "url": "https://doi.org/10.1021/acsnano.6c18839",
+        "score": {
+          "novelty": 2.5,
+          "validation": 2.5,
+          "impact": 3.5,
+          "total": 8.5
+        },
+        "verification": "Editor y resumen de autores indexado PMID 43241528.",
+        "doi": "10.1021/acsnano.6c18839",
+        "route": "Lista-1 B",
+        "scores": [
+          2.5,
+          2.5,
+          3.5
+        ],
+        "total": 8.5,
+        "evidence": "Editor y resumen de autores indexado PMID 43241528.",
+        "doi_url": "https://doi.org/10.1021/acsnano.6c18839",
+        "evidence_url": "https://doi.org/10.1021/acsnano.6c18839"
+      },
+      {
+        "n": 4,
+        "list": 1,
+        "group": "G",
+        "round": 2,
+        "publication_date": "2026-12-16",
+        "dissemination_date": "2026-12-25",
+        "identifier": "10.1126/sciadv.aeh5455",
+        "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html",
+        "score": {
+          "novelty": 2.5,
+          "validation": 2.5,
+          "impact": 2.5,
+          "total": 7.5
+        },
+        "verification": "Ficha de revista indexada y artículo Phys.org 25/12; texto completo no accesible.",
+        "doi": "10.1126/sciadv.aeh5455",
+        "route": "Lista-1 G",
+        "scores": [
+          2.5,
+          2.5,
+          2.5
+        ],
+        "total": 7.5,
+        "evidence": "Ficha de revista indexada y artículo Phys.org 25/12; texto completo no accesible.",
+        "doi_url": "https://doi.org/10.1126/sciadv.aeh5455",
+        "evidence_url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html"
+      },
+      {
+        "n": 5,
+        "list": 1,
+        "group": "A",
+        "round": 2,
+        "publication_date": "2026-12-25",
+        "dissemination_date": "2026-12-25",
+        "identifier": "PMID 43241538",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43241538/",
+        "score": {
+          "novelty": 2.5,
+          "validation": 2.5,
+          "impact": 3,
+          "total": 8
+        },
+        "verification": "Fecha de editor y resumen indexado PMID 43241538; DOI no recuperado.",
+        "doi": null,
+        "route": "Lista-1 A",
+        "scores": [
+          2.5,
+          2.5,
+          3
+        ],
+        "total": 8,
+        "evidence": "Fecha de editor y resumen indexado PMID 43241538; DOI no recuperado.",
+        "doi_url": null,
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43241538/"
+      },
+      {
+        "n": 6,
+        "list": 1,
+        "group": "B",
+        "round": 2,
+        "publication_date": "2026-12-25",
+        "dissemination_date": "2026-12-25",
+        "identifier": "PMID 43241492",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43241492/",
+        "score": {
+          "novelty": 2.5,
+          "validation": 2.5,
+          "impact": 3.5,
+          "total": 8.5
+        },
+        "verification": "Fecha de editor y resumen indexado PMID 43241492; DOI no recuperado.",
+        "doi": null,
+        "route": "Lista-1 B",
+        "scores": [
+          2.5,
+          2.5,
+          3.5
+        ],
+        "total": 8.5,
+        "evidence": "Fecha de editor y resumen indexado PMID 43241492; DOI no recuperado.",
+        "doi_url": null,
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43241492/"
+      },
+      {
+        "n": 7,
+        "list": 1,
+        "group": "G",
+        "round": 3,
+        "publication_date": "2026-12-09",
+        "dissemination_date": "2026-12-25",
+        "identifier": "10.1098/rspb.2026.2269",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13847681/",
+        "score": {
+          "novelty": 2.5,
+          "validation": 3,
+          "impact": 2,
+          "total": 7.5
+        },
+        "verification": "Primario completo; publicación electrónica 09/12, divulgación 25/12.",
+        "doi": "10.1098/rspb.2026.2269",
+        "route": "Lista-1 G",
+        "scores": [
+          2.5,
+          3,
+          2
+        ],
+        "total": 7.5,
+        "evidence": "Primario completo; publicación electrónica 09/12, divulgación 25/12.",
+        "doi_url": "https://doi.org/10.1098/rspb.2026.2269",
+        "evidence_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13847681/"
+      },
+      {
+        "n": 8,
+        "list": 1,
+        "group": "B",
+        "round": 3,
+        "publication_date": "2026-12-25",
+        "dissemination_date": "2026-12-25",
+        "identifier": "PMID 43241547",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43241547/",
+        "score": {
+          "novelty": 2.5,
+          "validation": 2.5,
+          "impact": 3,
+          "total": 8
+        },
+        "verification": "Fecha del editor y resumen indexado PMID 43241547; DOI no recuperado. Distinto estudio y mecanismo del 24.",
+        "doi": null,
+        "route": "Lista-1 B",
+        "scores": [
+          2.5,
+          2.5,
+          3
+        ],
+        "total": 8,
+        "evidence": "Fecha del editor y resumen indexado PMID 43241547; DOI no recuperado. Distinto estudio y mecanismo del 24.",
+        "doi_url": null,
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43241547/"
+      },
+      {
+        "n": 9,
+        "list": 1,
+        "group": "G",
+        "round": 4,
+        "publication_date": "2026-11-22",
+        "dissemination_date": "2026-12-25",
+        "identifier": "10.48550/arXiv.2611.29560",
+        "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html",
+        "score": {
+          "novelty": 3,
+          "validation": 2,
+          "impact": 2.5,
+          "total": 7.5
+        },
+        "verification": "Resumen de autores indexado NASA ADS, observaciones ALMA y NOEMA; divulgación 25/12. Prepublicación; sin validación independiente demostrada.",
+        "doi": "10.48550/arXiv.2611.29560",
+        "route": "Lista-1 G",
+        "scores": [
+          3,
+          2,
+          2.5
+        ],
+        "total": 7.5,
+        "evidence": "Resumen de autores indexado NASA ADS, observaciones ALMA y NOEMA; divulgación 25/12. Prepublicación; sin validación independiente demostrada.",
+        "doi_url": "https://doi.org/10.48550/arXiv.2611.29560",
+        "evidence_url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html"
+      },
+      {
+        "n": 10,
+        "list": 2,
+        "group": "B",
+        "round": 1,
+        "publication_date": "2026-12-25",
+        "dissemination_date": "2026-12-25",
+        "identifier": "10.1021/acs.nanolett.6c05361",
+        "url": "https://doi.org/10.1021/acs.nanolett.6c05361",
+        "score": {
+          "novelty": 2.5,
+          "validation": 2.5,
+          "impact": 3,
+          "total": 8
+        },
+        "verification": "Lista-2; resumen primario indexado y publicación electrónica 25/12. Diferente tecnología del estudio del 24.",
+        "doi": "10.1021/acs.nanolett.6c05361",
+        "route": "Lista-2 B",
+        "scores": [
+          2.5,
+          2.5,
+          3
+        ],
+        "total": 8,
+        "evidence": "Lista-2; resumen primario indexado y publicación electrónica 25/12. Diferente tecnología del estudio del 24.",
+        "doi_url": "https://doi.org/10.1021/acs.nanolett.6c05361",
+        "evidence_url": "https://doi.org/10.1021/acs.nanolett.6c05361"
+      }
+    ],
+    "efemeride_cita": "https://science.nasa.gov/missions/webb/nasas-webb-telescope-launches-to-see-first-galaxies-distant-worlds/",
+    "mesnr": {
+      "mode": "Instant (indicado por usuario; no verificable independientemente)",
+      "note": "Consultas por grupos y fuentes; algunas páginas editoriales no abrieron, se recuperaron registros indexados y resúmenes de autores. No se certifica agotamiento universal de fuentes. Una noticia Lista-2.",
+      "comparison": {
+        "previous": "2026-12-24",
+        "news": [
+          12,
+          10
+        ],
+        "mean_news_chars": [
+          477,
+          458
+        ],
+        "report_chars": [
+          7833,
+          9577
+        ],
+        "sections": [
+          12,
+          12
+        ],
+        "images": [
+          4,
+          4
+        ],
+        "source_access": "En algunos casos indexación y resumen de autores; al igual que el 24, no se confunde con lectura integral."
+      },
+      "status": "P01-P10 preparados; P11 revisión estructural y visual; P12-P14 sujetos a escritura y readback."
+    }
+  },
+  "integrity": {
+    "marker_count": 0,
+    "news_count": 10,
+    "report_sections": 12
+  },
+  "social": {
+    "version": 1,
+    "path": "share/2026-12-25/",
+    "cover": "assets/informes/2026-12-25/portada.png",
+    "url": "https://wangermuller-maker.github.io/ras-blog-dinamico/share/2026-12-25/?v=1",
+    "target": "https://wangermuller-maker.github.io/ras-blog-dinamico/#article=2026-12-25"
+  }
+}
