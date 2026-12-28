@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "items": [
     {
       "date": "2026-12-01",
@@ -768,6 +768,35 @@
           "Medio Ambiente",
           "Ecología",
           "Cambio Climático"
+        ]
+      },
+      "social_version": 1
+    },
+    {
+      "date": "2026-12-27",
+      "state": "Publicado",
+      "featured_news": 1,
+      "title": "El cambio de sexo podría ayudar a los peces payaso a persistir tras perturbaciones",
+      "summary": "Un estudio basado en el seguimiento de 176 peces payaso de la isla de Moorea estimó que su organización social les ayuda a mantener la reproducción tras perder a una hembra. El macho reproductor puede ocupar su lugar y otro integrante del grupo pasa a reproducirse como macho. En las simulaciones, esta flexibilidad redujo el riesgo de extinción frente a poblaciones hipotéticas con sexos fijos. Los escenarios que redujeron la supervivencia, especialmente si también cayeron las incorporaciones de peces jóvenes, resultaron más preocupantes. El artículo se publicó el 2 de diciembre y se difundió el 27. La ventaja estimada requiere confirmación en otras poblaciones.",
+      "categories": [
+        "Biología",
+        "Ecología",
+        "Medio Ambiente",
+        "Vida marina"
+      ],
+      "slug": "peces-payaso-moorea-cambio-sexo",
+      "cover": "assets/informes/2026-12-27/cabecera.jpg",
+      "doi": "10.1098/rspb.2026.1863",
+      "country": "Chile y Francia",
+      "edition": "data/editions/2026-12-27.json",
+      "seo": {
+        "title": "El cambio de sexo podría ayudar a los peces payaso a persistir tras perturbaciones",
+        "description": "Un modelo basado en peces payaso de Moorea estima cómo el cambio de sexo, la supervivencia y la llegada de juveniles influyen en la persistencia de la población.",
+        "keywords": [
+          "Biología",
+          "Ecología",
+          "Medio Ambiente",
+          "Vida marina"
         ]
       },
       "social_version": 1
