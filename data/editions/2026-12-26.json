@@ -619,7 +619,9 @@
         ],
         "source_access": "Artículo destacado primario completo; algunos resúmenes primarios recuperados por índices y copias bibliográficas."
       },
-      "status": "P01-P11 completados con observación por cobertura y acceso documental. P12-P14 sujetos a confirmación efectiva de publicación y pruebas."
+      "status": "P01-P11 completados con observación por cobertura (8/10) y acceso documental parcial; P12 Drive: creado y texto leído coincide con el preparado (normalizando espacios); P13 GitHub: commit 2e51ff7c194a4993c34cacf727e7edfa61de7d31 confirmado; P14 Blog público: título, 12 secciones, 8 opciones, cuatro imágenes con dimensiones naturales 1672×941, sin desbordamiento horizontal. Audio, copia y Facebook: controles presentes, pruebas de audibilidad, flujo externo y tarjeta efectiva quedan para comprobación de usuario. No se solicitó cambio de modo.",
+      "drive": "https://docs.google.com/document/d/1HuxwnRxds9TpYri3XbE10lQl87PXxnEj_rAJXwouMD8/edit",
+      "public_blog": "https://wangermuller-maker.github.io/ras-blog-dinamico/#article=2026-12-26"
     }
   },
   "integrity": {
