@@ -653,10 +653,10 @@
     "report_sections": 12
   },
   "social": {
-    "version": 1,
+    "version": 2,
     "path": "share/2026-12-24/",
     "cover": "assets/informes/2026-12-24/portada.png",
-    "url": "https://wangermuller-maker.github.io/ras-blog-dinamico/share/2026-12-24/?v=1",
+    "url": "https://wangermuller-maker.github.io/ras-blog-dinamico/share/2026-12-24/?v=2",
     "target": "https://wangermuller-maker.github.io/ras-blog-dinamico/#article=2026-12-24"
   }
 }
