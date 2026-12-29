@@ -492,12 +492,36 @@ async function showArticle(date){
 async function showEdition(date){
   const e=await loadEdition(date),b=e.bulletin;
   const srcMap=new Map((b.sources||[]).map(s=>[s.n,s.text]));
-  $('#app').innerHTML=`<div class="article"><main class="article-main"><button class="btn" onclick="location.hash='#home'">← Volver al Blog</button><h1>Boletín RAS · ${fmt(date)}</h1><p>${b.date_label||''}</p>${b.news.map(n=>`<section class="bulletin-news ${n.n===e.featured_news?'featured':''}"><b>${n.n}. ${n.country} — ${n.title}</b>${n.n===e.featured_news?' <span>⭐ Noticia destacada</span>':''}<p>${n.body}</p>${srcMap.get(n.n)?`<p class="news-source"><b>Fuente:</b> ${escapeHtml(srcMap.get(n.n))}</p>`:''}${n.n===e.featured_news?`<button class="btn" onclick="location.hash='#article=${date}'">Ver Informe Ampliatorio</button>`:''}</section>`).join('')}<h3>Un día como hoy</h3><p>${b.day_today||''}</p><h3>Cita</h3><p>${b.quote||''}</p><p>${b.hashtags||''}</p></main><aside class="sidebar">
+  $('#app').innerHTML=`<div class="article"><main class="article-main"><button class="btn" onclick="location.hash='#home'">← Volver al Blog</button><h1>Boletín RAS · ${fmt(date)}</h1><p>${b.date_label||''}</p><div id="editionNews">${b.news.slice(0,10).map(n=>`<section class="bulletin-news ${n.n===e.featured_news?'featured':''}"><b>${n.n}. ${n.country} — ${n.title}</b>${n.n===e.featured_news?' <span>⭐ Noticia destacada</span>':''}<p>${n.body}</p>${srcMap.get(n.n)?`<p class="news-source"><b>Fuente:</b> ${escapeHtml(srcMap.get(n.n))}</p>`:''}${n.n===e.featured_news?`<button class="btn" onclick="location.hash='#article=${date}'">Ver Informe Ampliatorio</button>`:''}</section>`).join('')}</div><nav id="editionPager" class="pagination" aria-label="Páginas del boletín"></nav><h3>Un día como hoy</h3><p>${b.day_today||''}</p><h3>Cita</h3><p>${b.quote||''}</p><p>${b.hashtags||''}</p></main><aside class="sidebar">
 <div class="cta"><strong>Informe Ampliatorio del día</strong><p>De las noticias de este Boletín, una sola fue seleccionada como Informe Ampliatorio destacado.</p><button class="btn" onclick="location.hash='#article=${date}'">Ver Informe destacado</button></div>
 <div class="cta action-card"><strong>🧭 ¿Quieres ampliar otra noticia?</strong><p>Elige la noticia que deseas desarrollar. La solicitud copiada incluirá automáticamente <b>todo este Boletín Diario</b>, con sus fuentes.</p><label class="request-label" for="requestNewsEdition">Elige la noticia:</label><select class="request-select" id="requestNewsEdition">${b.news.map(x=>`<option value="${x.n}">N.º ${x.n} · ${x.title}</option>`).join('')}</select><p class="request-help">Después de pegarla y generar el primer Informe, podrás seguir pidiendo otros números del mismo boletín sin volver a cargarlo.</p><button class="btn" onclick="copyFullRequest('${date}',document.getElementById('requestNewsEdition').value)">Copiar solicitud completa</button></div>
 <div class="cta"><strong>Categorías del Informe destacado</strong><div class="tags">${e.categories.map(c=>`<button class="tag" onclick="selectCategory('${esc(c)}')">${c}</button>`).join('')}</div></div>
 <div class="cta"><strong>Estado</strong><p>${e.state||'Publicado'} · Boletín completo · Informe Ampliatorio asociado.</p></div>
 </aside></div>`
+  const newsRoot=document.getElementById('editionNews'), pager=document.getElementById('editionPager');
+  const total=b.news.length, pages=Math.ceil(total/10);
+  if(pages>1){
+    const draw=(p,scroll=false)=>{
+      newsRoot.innerHTML=`${b.news.slice((p-1)*10,p*10).map(n=>`<section class="bulletin-news ${n.n===e.featured_news?'featured':''}"><b>${n.n}. ${n.country} — ${n.title}</b>${n.n===e.featured_news?' <span>⭐ Noticia destacada</span>':''}<p>${n.body}</p>${srcMap.get(n.n)?`<p class="news-source"><b>Fuente:</b> ${escapeHtml(srcMap.get(n.n))}</p>`:''}${n.n===e.featured_news?`<button class="btn" onclick="location.hash='#article=${date}'">Ver Informe Ampliatorio</button>`:''}</section>`).join('')}`;
+      pager.replaceChildren();
+      const status=document.createElement('p');
+      status.setAttribute('aria-live','polite');
+      status.style.flexBasis='100%';
+      status.textContent='Noticias '+((p-1)*10+1)+'–'+Math.min(p*10,total)+' de '+total+' · Página '+p+' de '+pages;
+      pager.append(status);
+      const add=(label,target,disabled=false,current=false)=>{
+        const btn=document.createElement('button');btn.type='button';btn.textContent=label;btn.disabled=disabled;
+        if(current){btn.className='active-page';btn.setAttribute('aria-current','page');}
+        btn.addEventListener('click',()=>draw(target,true));pager.append(btn);
+      };
+      add('Anterior',p-1,p===1);
+      for(let k=1;k<=pages;k++)add(String(k),k,false,k===p);
+      add('Siguiente',p+1,p===pages);
+      if(scroll){newsRoot.scrollIntoView({block:'start'});pager.querySelector('[aria-current="page"]')?.focus({preventScroll:true});}
+    };
+    draw(1);
+  } else {pager.hidden=true;}
+
 }
 async function loadEdition(date){
   const r=await fetch(`data/editions/${date}.json?v=20261216-editorial2`,{cache:'no-store'});
