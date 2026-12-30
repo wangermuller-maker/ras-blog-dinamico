@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "items": [
     {
       "date": "2026-12-01",
@@ -797,6 +797,33 @@
           "Ecología",
           "Medio Ambiente",
           "Vida marina"
+        ]
+      },
+      "social_version": 1
+    },
+    {
+      "date": "2026-12-28",
+      "state": "Publicado",
+      "featured_news": 1,
+      "title": "Burbujas de hielo revelan un desfase entre dos picos de las desglaciaciones",
+      "summary": "Un equipo reconstruyó la temperatura de la Antártida oriental y la comparó con el CO₂ atmosférico conservado en burbujas de un testigo de hielo de Dome C. En cuatro de las cinco desglaciaciones estudiadas, el máximo de CO₂ llegó unos 500 años después del máximo térmico antártico, al final de la transición. Al comienzo, el orden depende del episodio y del método estadístico. Los estudios se publicaron el 21 y se difundieron el 28 de diciembre. El desfase ofrece una pista sobre el tiempo de respuesta de los reservorios naturales de carbono. Corresponde a temperaturas de la Antártida y no describe la causa del calentamiento actual.",
+      "categories": [
+        "Clima",
+        "Ciencias de la Tierra",
+        "Medio Ambiente"
+      ],
+      "slug": "hielo-antartico-desfase-co2-desglaciaciones",
+      "cover": "assets/informes/2026-12-28/cabecera.jpg",
+      "doi": "10.1038/s41467-026-79616-0",
+      "country": "Francia y Bélgica",
+      "edition": "data/editions/2026-12-28.json",
+      "seo": {
+        "title": "Burbujas de hielo revelan un desfase entre dos picos de las desglaciaciones",
+        "description": "Aire antiguo de Dome C permite contrastar el momento de dos máximos. En cuatro desglaciaciones, el pico de CO₂ siguió al máximo térmico antártico unos 500 años después.",
+        "keywords": [
+          "Clima",
+          "Ciencias de la Tierra",
+          "Medio Ambiente"
         ]
       },
       "social_version": 1

@@ -1,0 +1,2053 @@
+{
+  "schema": "RAS-EDITION-1.0",
+  "date": "2026-12-28",
+  "state": "Publicado",
+  "featured_news": 1,
+  "categories": [
+    "Clima",
+    "Ciencias de la Tierra",
+    "Medio Ambiente"
+  ],
+  "seo": {
+    "title": "Burbujas de hielo revelan un desfase entre dos picos de las desglaciaciones",
+    "description": "Aire antiguo de Dome C permite contrastar el momento de dos máximos. En cuatro desglaciaciones, el pico de CO₂ siguió al máximo térmico antártico unos 500 años después.",
+    "keywords": [
+      "Clima",
+      "Ciencias de la Tierra",
+      "Medio Ambiente"
+    ]
+  },
+  "bulletin": {
+    "date": "2026-12-28",
+    "date_label": "Lunes, 28 de diciembre de 2026",
+    "news": [
+      {
+        "n": 1,
+        "country": "Francia y Bélgica",
+        "title": "Burbujas de hielo revelan un desfase entre dos picos de las desglaciaciones",
+        "body": "Un equipo reconstruyó la temperatura de la Antártida oriental y la comparó con el CO₂ atmosférico conservado en burbujas de un testigo de hielo de Dome C. En cuatro de las cinco desglaciaciones estudiadas, el máximo de CO₂ llegó unos 500 años después del máximo térmico antártico, al final de la transición. Al comienzo, el orden depende del episodio y del método estadístico. Los estudios se publicaron el 21 y se difundieron el 28 de diciembre. El desfase ofrece una pista sobre el tiempo de respuesta de los reservorios naturales de carbono. Corresponde a temperaturas de la Antártida y no describe la causa del calentamiento actual.",
+        "categories": [
+          "Clima",
+          "Ciencias de la Tierra"
+        ],
+        "doi": "10.1038/s41467-026-79616-0",
+        "date_trace": "21/12 → 28/12"
+      },
+      {
+        "n": 2,
+        "country": "Estados Unidos",
+        "title": "Recuperan más del 70% de las tierras raras de un residuo de refinería de aluminio",
+        "body": "Un equipo localizó dónde quedaban retenidas las tierras raras en el lodo rojo de una refinería de aluminio. La mayor parte estaba en tres grupos de minerales. Al dirigir la separación a esos minerales, las pruebas de laboratorio recuperaron más del 70% de las tierras raras en tres mezclas de óxidos de pureza superior al 96%. También se recuperó cerca del 68% del escandio como óxido de 99% de pureza. El estudio apareció en Science antes de difundirse el 28 de diciembre. Es una vía para aprovechar un residuo existente. La recuperación y el costo pueden variar con la composición de otros lodos y siguen por comprobar a escala industrial.",
+        "categories": [
+          "Materiales",
+          "Economía circular"
+        ],
+        "doi": "10.1126/science.aeh3926",
+        "date_trace": "24/12 impreso → 28/12"
+      },
+      {
+        "n": 3,
+        "country": "China",
+        "title": "Ordenan nanopartículas de oro para extender la amplificación óptica",
+        "body": "Un equipo de la Academia China de Ciencias dispuso nanopartículas de oro de unos cinco nanómetros en una capa ordenada. Las mediciones ópticas mostraron que la intensificación del campo luminoso se extendía por una superficie más continua que en una capa desordenada con partículas del mismo tamaño. La espectroscopia Raman también registró un refuerzo espacialmente más uniforme. El artículo apareció el 21 y se difundió el 28 de diciembre. Repartir mejor la señal podría ayudar a construir sensores con respuestas más consistentes. El resultado se obtuvo en una estructura de laboratorio y no acredita por sí solo el rendimiento de un sensor terminado.",
+        "categories": [
+          "Física",
+          "Materiales"
+        ],
+        "doi": "10.1021/acs.nanolett.6c04920",
+        "date_trace": "21/12 → 28/12"
+      },
+      {
+        "n": 4,
+        "country": "Ámbito internacional",
+        "title": "Relacionan el aire del hogar con asma y sibilancias en la infancia",
+        "body": "Una revisión de 287 estudios de 30 países reunió datos de más de 4,3 millones de menores. La humedad y el moho, el humo ajeno y ciertos compuestos orgánicos volátiles se asociaron con mayores probabilidades de asma o sibilancias. Para humedad y moho, la razón de momios combinada de asma fue 1,38. El trabajo, publicado el 28 de diciembre, también identificó señales de mayor vulnerabilidad en algunas etapas de la vida. El tamaño del conjunto ayuda a comparar patrones de exposición. Los estudios eran observacionales y sus condiciones variaban, de modo que la asociación no predice el riesgo individual ni demuestra por sí sola causalidad.",
+        "categories": [
+          "Salud",
+          "Medio Ambiente"
+        ],
+        "doi": "10.1001/jamapediatrics.2026.6264",
+        "date_trace": "28/12"
+      },
+      {
+        "n": 5,
+        "country": "China y Reino Unido",
+        "title": "La paja del muro fecha el cierre de la cueva-biblioteca de Dunhuang",
+        "body": "Un equipo de la Academia de Dunhuang y otras instituciones dató restos vegetales del enlucido que selló la cueva 17 de Mogao. Al combinar el radiocarbono con la secuencia de construcción y la fecha de los manuscritos, situó el cierre entre 1002 y 1022, con 95,4% de probabilidad posterior en su modelo. La Academia comunicó el resultado el 24 y el hallazgo tuvo cobertura editorial el 28 de diciembre. La nueva fecha debilita la hipótesis de un cierre ante una invasión posterior y muestra cómo el propio muro permite estudiar el destino de un archivo. El intervalo depende del modelo y la fecha, por sí sola, no explica por qué se selló.",
+        "categories": [
+          "Arqueología",
+          "Cultura"
+        ],
+        "doi": "10.1073/pnas.2613556123",
+        "date_trace": "documentado al 24/12 → 28/12"
+      },
+      {
+        "n": 6,
+        "country": "Japón",
+        "title": "Un cristal tridimensional de níquel facilita el paso de protones",
+        "body": "Un equipo liderado por la Universidad de Kyushu obtuvo una red tridimensional análoga al azul de Prusia en la que el níquel ocupa todos los sitios metálicos del armazón. La estructura contiene numerosas vacantes y moléculas de agua que ayudan a explicar cómo se mueven los protones. Una muestra con sodio alcanzó una conductividad de 0,019 siemens por centímetro a 85 °C y 95% de humedad relativa. El equipo difundió el avance el 28 de diciembre. El valor amplía las opciones de estudio para materiales conductores. Esa medición se hizo con alta humedad y aún hace falta demostrar estabilidad y desempeño en una celda completa.",
+        "categories": [
+          "Materiales",
+          "Energía"
+        ],
+        "doi": "10.1002/anie.9724953",
+        "date_trace": "27/12 en Wiley → 28/12 comunicado institucional"
+      },
+      {
+        "n": 7,
+        "country": "China",
+        "title": "Modelos que siguen el ciclo del saltamontes afinan la alerta de plagas",
+        "body": "Investigadores de Shenzhen incorporaron las necesidades de hábitat de cada etapa del saltamontes a dos modelos de alerta. En una validación de campo independiente en 2023, las zonas de riesgo moderado a alto de uno de los modelos cubrieron cerca del 31% del pastizal e incluyeron el 83% de los sitios donde se observó la plaga. El equipo presentó juntos los dos estudios el 28 de diciembre. Identificar áreas prioritarias puede ayudar a orientar recorridos de vigilancia cuando los recursos son limitados. La prueba muestra concordancia con observaciones de esa región y no garantiza el mismo desempeño en otros pastizales ni una reducción de pérdidas agrícolas.",
+        "categories": [
+          "Agricultura",
+          "Inteligencia artificial"
+        ],
+        "doi": "10.1016/j.compag.2026.112562",
+        "date_trace": "06/11 en línea (número 2027) → 28/12"
+      },
+      {
+        "n": 8,
+        "country": "Estados Unidos",
+        "title": "Detectan compuestos fluorados en el aire que desprenden algunas pinturas",
+        "body": "Un equipo examinó cinco pinturas para interiores en busca de compuestos orgánicos volátiles fluorados. Luego siguió durante 24 horas el aire de cámaras cerradas donde secaban dos de esas pinturas, una de ellas etiquetada como de cero compuestos orgánicos volátiles. Ambas desprendieron varios compuestos fluorados. El estudio apareció en línea en noviembre y se difundió el 28 de diciembre. El método permite identificar sustancias que merecen medirse en estudios de exposición doméstica. El equipo no cuantificó sus concentraciones en el aire y ensayó pocos productos, por lo que el resultado no permite estimar dosis inhaladas ni comparar marcas.",
+        "categories": [
+          "Salud",
+          "Medio Ambiente"
+        ],
+        "doi": "10.1021/acs.est.6c12261",
+        "date_trace": "30/11 en línea → 28/12"
+      },
+      {
+        "n": 9,
+        "country": "Japón",
+        "title": "El fondo marino puede empezar a abrirse con poco aporte de calor",
+        "body": "En el sur de la fosa de Okinawa, un equipo combinó imágenes sísmicas del subsuelo y mediciones del calor que sale de la corteza. Los datos revelaron fallas extensas en zonas relativamente frías, junto con actividad magmática localizada. El resultado indica que las fuerzas que estiran la corteza pueden dominar las primeras etapas de apertura de una cuenca marina aunque el aporte de calor sea limitado. El artículo se publicó en octubre y el equipo difundió el hallazgo el 28 de diciembre. La combinación de métodos ofrece una forma de contrastar distintos modos de apertura. El estudio cubre una región y no establece que todas las cuencas evolucionen igual.",
+        "categories": [
+          "Ciencias de la Tierra",
+          "Vida marina"
+        ],
+        "doi": "10.1186/s40645-026-00854-3",
+        "date_trace": "21/10 → 28/12"
+      },
+      {
+        "n": 10,
+        "country": "Etiopía, España e Italia",
+        "title": "Dos escalas de desgaste dental revelan dietas fósiles difíciles de distinguir",
+        "body": "Investigadores compararon dientes de dos poblaciones fósiles de monos vervet de la cuenca del Awash, en Etiopía. Compararon desgaste acumulado en 50 individuos y huellas microscópicas, que reflejan una ventana más breve, en 64. Los ejemplares de Faro Daba mostraron mayor desgaste acumulado que los de Chai Baro, pero las marcas microscópicas no difirieron de forma significativa. El trabajo se publicó el 28 de diciembre. Combinar las técnicas permite detectar diferencias que quedarían ocultas al observar una sola escala. El desgaste depende también de la edad y de la masticación, por lo que las marcas no identifican por sí solas alimentos concretos.",
+        "categories": [
+          "Arqueología",
+          "Biología"
+        ],
+        "doi": "10.3389/fevo.2026.2017446",
+        "date_trace": "28/12"
+      },
+      {
+        "n": 11,
+        "country": "China",
+        "title": "Observan cómo cambian los poros de cristales al atrapar dióxido de carbono",
+        "body": "Investigadores del Instituto de Física Química de Dalian adaptaron la difracción electrónica tridimensional para identificar posiciones de átomos y moléculas en zeolitas expuestas a distintas presiones de dióxido de carbono. En uno de los cristales observaron que iones de potasio cambiaban de lugar y los poros se abrían a medida que aumentaba la presión del gas. Otros cristales podían deformarse aunque sus curvas globales de captación parecieran indicar rigidez. El trabajo se publicó el 17 y se difundió el 28 de diciembre. La técnica aporta una forma de comparar materiales para separar gases y aún no mide el costo ni la eficacia de una planta de captura.",
+        "categories": [
+          "Materiales",
+          "Medio Ambiente"
+        ],
+        "doi": "10.1126/science.aec6639",
+        "date_trace": "17/12 → 28/12"
+      },
+      {
+        "n": 12,
+        "country": "Japón",
+        "title": "Una fórmula predice qué luz absorben tintes de una misma familia",
+        "body": "Un investigador de la Universidad de Tokio midió cómo cambia la absorción de luz en tintes de tipo metaloporfirina cuando se modifica el metal central, el tipo de grupo químico unido al anillo o el número de sustituciones. A partir de esos patrones construyó una fórmula y la probó en nueve tintes. En general, los picos de absorción calculados quedaron a menos de diez nanómetros de los valores medidos. El artículo apareció en septiembre y el hallazgo se difundió el 28 de diciembre. El método puede ayudar a elegir candidatos para ensayos ópticos. Su precisión se comprobó en esa familia y no se ha establecido para otros pigmentos.",
+        "categories": [
+          "Física",
+          "Química"
+        ],
+        "doi": "10.1038/s41598-026-68659-4",
+        "date_trace": "02/09 → 28/12"
+      },
+      {
+        "n": 13,
+        "country": "Japón",
+        "title": "Una señal de rayos X muestra cómo un polímero aloja moléculas en su interior",
+        "body": "Un equipo de las universidades de Keio y Kanazawa observó qué ocurría cuando un polímero permeable absorbía decano. Al entrar esas moléculas, se debilitó una señal de la difracción de rayos X asociada con la organización de las zonas desordenadas. El cambio respalda un modelo en el que el material y las moléculas absorbidas comparten los espacios entre cadenas. El artículo apareció el 30 de noviembre y su difusión tuvo lugar el 28 de diciembre. Identificar dónde se alojan las moléculas puede orientar el estudio de membranas que seleccionan qué sustancias dejan pasar. El resultado ofrece una interpretación estructural y aún debe comprobarse con otros materiales.",
+        "categories": [
+          "Materiales",
+          "Física"
+        ],
+        "doi": "10.1103/kmj9-2j34",
+        "date_trace": "30/11 → 28/12"
+      },
+      {
+        "n": 14,
+        "country": "India",
+        "title": "El módulo orbital de Gaganyaan supera una serie de ensayos ambientales en tierra",
+        "body": "La agencia espacial india informó el 28 de diciembre que el módulo orbital de Gaganyaan G1 completó el día anterior una serie de ensayos ambientales en Bengaluru. El equipo registró con más de 450 sensores la respuesta del módulo integrado durante las pruebas de vibración. También comprobó su comportamiento en vacío con cambios de temperatura y efectuó ensayos de despliegue. Las respuestas observadas se ajustaron a lo previsto por los responsables. La campaña aporta evidencia de que el módulo responde como se espera en las condiciones evaluadas en tierra. La agencia aún tenía pendientes otras comprobaciones antes de integrar y lanzar el vehículo.",
+        "categories": [
+          "Espacio",
+          "Ingeniería"
+        ],
+        "doi": null,
+        "date_trace": "Ensayos 27/12; parte técnico 28/12"
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "text": "Nature Communications — Etienne Legrain y Marie Bouchet, con sus equipos — Cronología antártica e isótopos de nitrógeno."
+      },
+      {
+        "n": 2,
+        "text": "Science — Xiaoxu Li y colaboradores — Cartografía mineral y recuperación selectiva en lodo rojo."
+      },
+      {
+        "n": 3,
+        "text": "Nano Letters — Haochuan Feng, Liangbao Yang y colaboradores — Mediciones ópticas de capas ordenadas de oro."
+      },
+      {
+        "n": 4,
+        "text": "JAMA Pediatrics — Revisión sistemática y metaanálisis sobre contaminación doméstica y asma infantil."
+      },
+      {
+        "n": 5,
+        "text": "Proceedings of the National Academy of Sciences — Qinglin Guo y colaboradores — Datación de la cueva 17 de Mogao."
+      },
+      {
+        "n": 6,
+        "text": "Angewandte Chemie International Edition — Yuudai Iwai, Ryo Ohtani, Masaaki Ohba y colaboradores — Síntesis y caracterización de la red de níquel."
+      },
+      {
+        "n": 7,
+        "text": "Computers and Electronics in Agriculture y Artificial Intelligence in Agriculture — Ye Su y colaboradores — Modelos de alerta y validación de campo."
+      },
+      {
+        "n": 8,
+        "text": "Environmental Science & Technology — Madison L. Williams, Emanuela Gionfriddo y colaboradores — Cribado de pinturas y pruebas de emisión."
+      },
+      {
+        "n": 9,
+        "text": "Progress in Earth and Planetary Science — Makoto Otsubo y colaboradores — Observaciones sísmicas y mediciones de flujo térmico."
+      },
+      {
+        "n": 10,
+        "text": "Frontiers in Ecology and Evolution — Raquel Hernando, Leslea J. Hlusko y colaboradores — Análisis de desgaste en dientes fósiles."
+      },
+      {
+        "n": 11,
+        "text": "Science — Yuanhao Li y colaboradores — Difracción electrónica y adsorción en zeolitas flexibles."
+      },
+      {
+        "n": 12,
+        "text": "Scientific Reports — Takamasa Tsukamoto — Predicción experimental de la absorción de metaloporfirinas."
+      },
+      {
+        "n": 13,
+        "text": "Physical Review E — Tomoki Ogihara, Ayano Chiba y colaboradores — Difracción de un polímero que absorbe decano."
+      },
+      {
+        "n": 14,
+        "text": "ISRO — Centro de Satélites U. R. Rao — Resultados oficiales de ensayos ambientales de Gaganyaan G1."
+      }
+    ],
+    "day_today": "El 28 de diciembre de 1895, Auguste y Louis Lumière ofrecieron en el Salon Indien del Grand Café de París su primera proyección pública de pago con el cinematógrafo. Entre las vistas del programa figuró la salida de trabajadores de su fábrica. La sesión fue un hito en la exhibición pública de películas.",
+    "quote": "«Nada en la vida debe ser temido, solo comprendido.» — Marie Curie.",
+    "hashtags": "#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias",
+    "cta": "Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.",
+    "text": "*💡 RUMBO AL SABER 💡*\n\nLunes, 28 de diciembre de 2026.\n\n1. Francia y Bélgica - *Burbujas de hielo revelan un desfase entre dos picos de las desglaciaciones* Un equipo reconstruyó la temperatura de la Antártida oriental y la comparó con el CO₂ atmosférico conservado en burbujas de un testigo de hielo de Dome C. En cuatro de las cinco desglaciaciones estudiadas, el máximo de CO₂ llegó unos 500 años después del máximo térmico antártico, al final de la transición. Al comienzo, el orden depende del episodio y del método estadístico. Los estudios se publicaron el 21 y se difundieron el 28 de diciembre. El desfase ofrece una pista sobre el tiempo de respuesta de los reservorios naturales de carbono. Corresponde a temperaturas de la Antártida y no describe la causa del calentamiento actual.\n\n2. Estados Unidos - *Recuperan más del 70% de las tierras raras de un residuo de refinería de aluminio* Un equipo localizó dónde quedaban retenidas las tierras raras en el lodo rojo de una refinería de aluminio. La mayor parte estaba en tres grupos de minerales. Al dirigir la separación a esos minerales, las pruebas de laboratorio recuperaron más del 70% de las tierras raras en tres mezclas de óxidos de pureza superior al 96%. También se recuperó cerca del 68% del escandio como óxido de 99% de pureza. El estudio apareció en Science antes de difundirse el 28 de diciembre. Es una vía para aprovechar un residuo existente. La recuperación y el costo pueden variar con la composición de otros lodos y siguen por comprobar a escala industrial.\n\n3. China - *Ordenan nanopartículas de oro para extender la amplificación óptica* Un equipo de la Academia China de Ciencias dispuso nanopartículas de oro de unos cinco nanómetros en una capa ordenada. Las mediciones ópticas mostraron que la intensificación del campo luminoso se extendía por una superficie más continua que en una capa desordenada con partículas del mismo tamaño. La espectroscopia Raman también registró un refuerzo espacialmente más uniforme. El artículo apareció el 21 y se difundió el 28 de diciembre. Repartir mejor la señal podría ayudar a construir sensores con respuestas más consistentes. El resultado se obtuvo en una estructura de laboratorio y no acredita por sí solo el rendimiento de un sensor terminado.\n\n4. Ámbito internacional - *Relacionan el aire del hogar con asma y sibilancias en la infancia* Una revisión de 287 estudios de 30 países reunió datos de más de 4,3 millones de menores. La humedad y el moho, el humo ajeno y ciertos compuestos orgánicos volátiles se asociaron con mayores probabilidades de asma o sibilancias. Para humedad y moho, la razón de momios combinada de asma fue 1,38. El trabajo, publicado el 28 de diciembre, también identificó señales de mayor vulnerabilidad en algunas etapas de la vida. El tamaño del conjunto ayuda a comparar patrones de exposición. Los estudios eran observacionales y sus condiciones variaban, de modo que la asociación no predice el riesgo individual ni demuestra por sí sola causalidad.\n\n5. China y Reino Unido - *La paja del muro fecha el cierre de la cueva-biblioteca de Dunhuang* Un equipo de la Academia de Dunhuang y otras instituciones dató restos vegetales del enlucido que selló la cueva 17 de Mogao. Al combinar el radiocarbono con la secuencia de construcción y la fecha de los manuscritos, situó el cierre entre 1002 y 1022, con 95,4% de probabilidad posterior en su modelo. La Academia comunicó el resultado el 24 y el hallazgo tuvo cobertura editorial el 28 de diciembre. La nueva fecha debilita la hipótesis de un cierre ante una invasión posterior y muestra cómo el propio muro permite estudiar el destino de un archivo. El intervalo depende del modelo y la fecha, por sí sola, no explica por qué se selló.\n\n6. Japón - *Un cristal tridimensional de níquel facilita el paso de protones* Un equipo liderado por la Universidad de Kyushu obtuvo una red tridimensional análoga al azul de Prusia en la que el níquel ocupa todos los sitios metálicos del armazón. La estructura contiene numerosas vacantes y moléculas de agua que ayudan a explicar cómo se mueven los protones. Una muestra con sodio alcanzó una conductividad de 0,019 siemens por centímetro a 85 °C y 95% de humedad relativa. El equipo difundió el avance el 28 de diciembre. El valor amplía las opciones de estudio para materiales conductores. Esa medición se hizo con alta humedad y aún hace falta demostrar estabilidad y desempeño en una celda completa.\n\n7. China - *Modelos que siguen el ciclo del saltamontes afinan la alerta de plagas* Investigadores de Shenzhen incorporaron las necesidades de hábitat de cada etapa del saltamontes a dos modelos de alerta. En una validación de campo independiente en 2023, las zonas de riesgo moderado a alto de uno de los modelos cubrieron cerca del 31% del pastizal e incluyeron el 83% de los sitios donde se observó la plaga. El equipo presentó juntos los dos estudios el 28 de diciembre. Identificar áreas prioritarias puede ayudar a orientar recorridos de vigilancia cuando los recursos son limitados. La prueba muestra concordancia con observaciones de esa región y no garantiza el mismo desempeño en otros pastizales ni una reducción de pérdidas agrícolas.\n\n8. Estados Unidos - *Detectan compuestos fluorados en el aire que desprenden algunas pinturas* Un equipo examinó cinco pinturas para interiores en busca de compuestos orgánicos volátiles fluorados. Luego siguió durante 24 horas el aire de cámaras cerradas donde secaban dos de esas pinturas, una de ellas etiquetada como de cero compuestos orgánicos volátiles. Ambas desprendieron varios compuestos fluorados. El estudio apareció en línea en noviembre y se difundió el 28 de diciembre. El método permite identificar sustancias que merecen medirse en estudios de exposición doméstica. El equipo no cuantificó sus concentraciones en el aire y ensayó pocos productos, por lo que el resultado no permite estimar dosis inhaladas ni comparar marcas.\n\n9. Japón - *El fondo marino puede empezar a abrirse con poco aporte de calor* En el sur de la fosa de Okinawa, un equipo combinó imágenes sísmicas del subsuelo y mediciones del calor que sale de la corteza. Los datos revelaron fallas extensas en zonas relativamente frías, junto con actividad magmática localizada. El resultado indica que las fuerzas que estiran la corteza pueden dominar las primeras etapas de apertura de una cuenca marina aunque el aporte de calor sea limitado. El artículo se publicó en octubre y el equipo difundió el hallazgo el 28 de diciembre. La combinación de métodos ofrece una forma de contrastar distintos modos de apertura. El estudio cubre una región y no establece que todas las cuencas evolucionen igual.\n\n10. Etiopía, España e Italia - *Dos escalas de desgaste dental revelan dietas fósiles difíciles de distinguir* Investigadores compararon dientes de dos poblaciones fósiles de monos vervet de la cuenca del Awash, en Etiopía. Compararon desgaste acumulado en 50 individuos y huellas microscópicas, que reflejan una ventana más breve, en 64. Los ejemplares de Faro Daba mostraron mayor desgaste acumulado que los de Chai Baro, pero las marcas microscópicas no difirieron de forma significativa. El trabajo se publicó el 28 de diciembre. Combinar las técnicas permite detectar diferencias que quedarían ocultas al observar una sola escala. El desgaste depende también de la edad y de la masticación, por lo que las marcas no identifican por sí solas alimentos concretos.\n\n11. China - *Observan cómo cambian los poros de cristales al atrapar dióxido de carbono* Investigadores del Instituto de Física Química de Dalian adaptaron la difracción electrónica tridimensional para identificar posiciones de átomos y moléculas en zeolitas expuestas a distintas presiones de dióxido de carbono. En uno de los cristales observaron que iones de potasio cambiaban de lugar y los poros se abrían a medida que aumentaba la presión del gas. Otros cristales podían deformarse aunque sus curvas globales de captación parecieran indicar rigidez. El trabajo se publicó el 17 y se difundió el 28 de diciembre. La técnica aporta una forma de comparar materiales para separar gases y aún no mide el costo ni la eficacia de una planta de captura.\n\n12. Japón - *Una fórmula predice qué luz absorben tintes de una misma familia* Un investigador de la Universidad de Tokio midió cómo cambia la absorción de luz en tintes de tipo metaloporfirina cuando se modifica el metal central, el tipo de grupo químico unido al anillo o el número de sustituciones. A partir de esos patrones construyó una fórmula y la probó en nueve tintes. En general, los picos de absorción calculados quedaron a menos de diez nanómetros de los valores medidos. El artículo apareció en septiembre y el hallazgo se difundió el 28 de diciembre. El método puede ayudar a elegir candidatos para ensayos ópticos. Su precisión se comprobó en esa familia y no se ha establecido para otros pigmentos.\n\n13. Japón - *Una señal de rayos X muestra cómo un polímero aloja moléculas en su interior* Un equipo de las universidades de Keio y Kanazawa observó qué ocurría cuando un polímero permeable absorbía decano. Al entrar esas moléculas, se debilitó una señal de la difracción de rayos X asociada con la organización de las zonas desordenadas. El cambio respalda un modelo en el que el material y las moléculas absorbidas comparten los espacios entre cadenas. El artículo apareció el 30 de noviembre y su difusión tuvo lugar el 28 de diciembre. Identificar dónde se alojan las moléculas puede orientar el estudio de membranas que seleccionan qué sustancias dejan pasar. El resultado ofrece una interpretación estructural y aún debe comprobarse con otros materiales.\n\n14. India - *El módulo orbital de Gaganyaan supera una serie de ensayos ambientales en tierra* La agencia espacial india informó el 28 de diciembre que el módulo orbital de Gaganyaan G1 completó el día anterior una serie de ensayos ambientales en Bengaluru. El equipo registró con más de 450 sensores la respuesta del módulo integrado durante las pruebas de vibración. También comprobó su comportamiento en vacío con cambios de temperatura y efectuó ensayos de despliegue. Las respuestas observadas se ajustaron a lo previsto por los responsables. La campaña aporta evidencia de que el módulo responde como se espera en las condiciones evaluadas en tierra. La agencia aún tenía pendientes otras comprobaciones antes de integrar y lanzar el vehículo.\n\n*Un día como Hoy:*\nEl 28 de diciembre de 1895, Auguste y Louis Lumière ofrecieron en el Salon Indien del Grand Café de París su primera proyección pública de pago con el cinematógrafo. Entre las vistas del programa figuró la salida de trabajadores de su fábrica. La sesión fue un hito en la exhibición pública de películas.\n\n*Cita:*\n«Nada en la vida debe ser temido, solo comprendido.» — Marie Curie.\n\n#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias\n\nComenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.\n\n*FUENTES*\n01- Nature Communications — Etienne Legrain y Marie Bouchet, con sus equipos — Cronología antártica e isótopos de nitrógeno.\n02- Science — Xiaoxu Li y colaboradores — Cartografía mineral y recuperación selectiva en lodo rojo.\n03- Nano Letters — Haochuan Feng, Liangbao Yang y colaboradores — Mediciones ópticas de capas ordenadas de oro.\n04- JAMA Pediatrics — Revisión sistemática y metaanálisis sobre contaminación doméstica y asma infantil.\n05- Proceedings of the National Academy of Sciences — Qinglin Guo y colaboradores — Datación de la cueva 17 de Mogao.\n06- Angewandte Chemie International Edition — Yuudai Iwai, Ryo Ohtani, Masaaki Ohba y colaboradores — Síntesis y caracterización de la red de níquel.\n07- Computers and Electronics in Agriculture y Artificial Intelligence in Agriculture — Ye Su y colaboradores — Modelos de alerta y validación de campo.\n08- Environmental Science & Technology — Madison L. Williams, Emanuela Gionfriddo y colaboradores — Cribado de pinturas y pruebas de emisión.\n09- Progress in Earth and Planetary Science — Makoto Otsubo y colaboradores — Observaciones sísmicas y mediciones de flujo térmico.\n10- Frontiers in Ecology and Evolution — Raquel Hernando, Leslea J. Hlusko y colaboradores — Análisis de desgaste en dientes fósiles.\n11- Science — Yuanhao Li y colaboradores — Difracción electrónica y adsorción en zeolitas flexibles.\n12- Scientific Reports — Takamasa Tsukamoto — Predicción experimental de la absorción de metaloporfirinas.\n13- Physical Review E — Tomoki Ogihara, Ayano Chiba y colaboradores — Difracción de un polímero que absorbe decano.\n14- ISRO — Centro de Satélites U. R. Rao — Resultados oficiales de ensayos ambientales de Gaganyaan G1.\n\n🔎 *INFORME AMPLIATORIO DE HOY*\n[[RAS_ENLACE_INFORME_DIA]]\n\n🧭 *¿QUIERES AMPLIAR OTRA NOTICIA?*\nAbre el Informe Ampliatorio y, desde tu propia cuenta de ChatGPT, solicita:\n“Genera el Informe Ampliatorio de la noticia N.º [X] de este mismo boletín.”\nLa conversación creada por el lector será independiente y privada en su propia cuenta."
+  },
+  "report": {
+    "model": "RAS-IA-MODELO-2.0",
+    "n": 1,
+    "dossier_title": "Lo que las burbujas de hielo cuentan sobre el ritmo del clima",
+    "sections": [
+      {
+        "n": 1,
+        "title": "Descubrimiento y despertar de la curiosidad",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "¿Puede el aire de hace miles de años seguir encerrado en el hielo? Los testigos antárticos conservan burbujas que permiten volver sobre esa pregunta con dos señales distintas: una sobre la atmósfera global y otra sobre la temperatura en la Antártida. Si ambas cambian durante una desglaciación, ¿alcanzan su máximo al mismo tiempo?"
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Contexto y conocimientos fundamentales",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Una **desglaciación** es la transición de un periodo glacial a otro más cálido. En la Antártida oriental, la nieve acumulada se comprime con el tiempo. Antes de convertirse por completo en hielo, forma una capa porosa llamada **neviza** por la que circula el aire. A mayor profundidad, los poros se cierran en burbujas."
+          },
+          {
+            "type": "paragraph",
+            "text": "El **CO₂ atmosférico** se mide en ese aire. La proporción de dos formas isotópicas del nitrógeno, expresada como **δ¹⁵N**, registra procesos de la neviza sensibles a la temperatura y la acumulación de nieve. Es un indicador indirecto que requiere interpretación física."
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Importancia y trascendencia",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El orden de los cambios permite someter a prueba explicaciones del ciclo del carbono. Un desfase de siglos entre máximos plantearía una pregunta concreta a los modelos: qué intercambios entre atmósfera, océano y otros reservorios siguieron cambiando cuando la temperatura regional ya había alcanzado su máximo."
+          },
+          {
+            "type": "paragraph",
+            "text": "La comparación también muestra por qué importa especificar el lugar y el momento que se estudian. Un máximo térmico de la Antártida oriental y un máximo del CO₂ atmosférico describen magnitudes de escalas distintas."
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Explicación del descubrimiento o innovación",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los autores compararon las cinco transiciones más recientes registradas en el testigo EPICA Dome C. Al comienzo, el orden relativo cambió según el episodio y el método de estimación. En la fase final, el resultado fue más estable: en cuatro de los cinco episodios, el CO₂ llegó a su máximo unos **500 años** después de la señal térmica antártica."
+          },
+          {
+            "type": "paragraph",
+            "text": "Una respuesta prolongada de los reservorios naturales de carbono es una interpretación compatible con ese patrón. Los datos comparan cronologías. Por sí solos, no identifican qué reservorio causó el desfase ni la contribución de cada mecanismo."
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Analogías, ejemplos e ilustraciones didácticas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Piensa en dos indicadores de una misma habitación: la lectura de un termómetro y el calor acumulado en sus paredes. Si la calefacción cambia, ambos pueden responder a ritmos distintos. Aquí la analogía sirve solo para imaginar curvas con máximos a destiempo. Las paredes no representan un reservorio específico, ni el ejemplo reproduce la física del clima."
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Análisis comparativo: antes y después",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los testigos antárticos ya ofrecían registros de CO₂ y estimaciones de temperatura. El avance metodológico es añadir una señal de temperatura preservada en la propia fase gaseosa y contrastar el orden estimado con varios métodos."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Pregunta",
+              "Punto de partida",
+              "Qué añade el estudio"
+            ],
+            "rows": [
+              [
+                "Edad de las señales",
+                "La edad del hielo y la del aire encerrado pueden diferir.",
+                "Se comparan propiedades del gas contenido en el testigo."
+              ],
+              [
+                "Orden al principio",
+                "Existían estimaciones para episodios y métodos distintos.",
+                "El resultado sigue dependiendo de qué transición y método se analicen."
+              ],
+              [
+                "Orden al final",
+                "El momento de los máximos requería un contraste común.",
+                "Se obtiene un desfase de unos 500 años en cuatro episodios."
+              ]
+            ],
+            "caption": "Qué mejora la evidencia y qué incertidumbre permanece."
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Metodología y evidencias verificadas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Se analizaron registros de alta resolución de **concentración de CO₂** e **isótopos del nitrógeno** del testigo EPICA Dome C. La investigación complementaria de Marie Bouchet y colegas desarrolló el registro de isótopos para estudiar temperatura y acumulación de nieve durante los últimos 800.000 años. Ese alcance del registro no equivale al número de transiciones analizadas en el artículo principal."
+          },
+          {
+            "type": "paragraph",
+            "text": "Para probar la estabilidad del resultado, el equipo comparó distintas técnicas estadísticas, incluidas comparaciones entre series y estimaciones del momento de sus cambios. La conclusión de aproximadamente 500 años se refiere a la fase final y está expresada como una escala de tiempo aproximada. No equivale a medir con exactitud un retraso idéntico en cada transición."
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Aplicaciones prácticas y beneficiarios",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Los equipos que estudian el paleoclima pueden contrastar la cronología con otros testigos y registros oceánicos.",
+              "Quienes modelan el ciclo del carbono pueden comprobar si sus simulaciones reproducen la persistencia observada en la fase final de las desglaciaciones.",
+              "En educación, el caso ayuda a distinguir una medición directa, un indicador indirecto y una explicación causal."
+            ]
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Limitaciones, riesgos e interrogantes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La temperatura inferida es regional. La cronología depende de la resolución de las muestras y del comportamiento de la neviza. Además, el orden en la fase inicial fue sensible al método. Por ello, el intervalo de ~500 años no debe extrapolarse a todo el planeta, a cada desglaciación ni a cualquier calentamiento."
+          },
+          {
+            "type": "paragraph",
+            "text": "El calentamiento actual responde al aumento de gases de efecto invernadero por actividades humanas. El desfase paleoclimático se refiere a otra pregunta: cómo se ordenaron dos máximos al terminar determinados calentamientos naturales del pasado."
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Perspectivas futuras y nuevas oportunidades",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Otros testigos antárticos y registros marinos podrían comprobar cuándo se repite el desfase y qué mecanismos coinciden con él. Sería útil contrastar cronologías independientes y plantear simulaciones que separen la respuesta oceánica de otros intercambios. Esas comparaciones permitirían evaluar en qué condiciones la interpretación se sostiene."
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Reflexión magistral y motivación para seguir aprendiendo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "En una gráfica, dos curvas pueden aumentar juntas y alcanzar su máximo en fechas distintas. Al comparar fenómenos, conviene preguntar qué se observó, qué se infirió y qué se contó como inicio o final."
+          },
+          {
+            "type": "challenge",
+            "question": "¿Qué afirmación queda respaldada por la comparación de los testigos?",
+            "options": [
+              "El CO₂ alcanzó su máximo al mismo tiempo que la temperatura en todos los episodios.",
+              "En cuatro episodios, el máximo de CO₂ se estima posterior al máximo térmico antártico durante la fase final.",
+              "La secuencia determina por sí sola la causa del calentamiento global actual."
+            ],
+            "answer": 1,
+            "explanation": "El resultado se refiere a cuatro transiciones naturales y a sus máximos finales. La secuencia sola no identifica un mecanismo.",
+            "retry": "Vuelve a distinguir entre el comienzo y la fase final de cada transición."
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Respaldo científico y documental",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Etienne Legrain, Emilie Capron, Marie Bouchet, Frédéric Parrenin, Nicolas Caillon, Antoine Grisart, Frédéric Prié, Jai Chowdhry Beeman y Amaëlle Landais publicaron *Evolution of the Antarctic climate-atmospheric CO₂ phasing over the past five glacial terminations* el 21 de diciembre de 2026 en **Nature Communications**, DOI **10.1038/s41467-026-79616-0**. Entre las instituciones figuran Université Grenoble Alpes/CNRS, Vrije Universiteit Brussel y LSCE. El artículo declara, entre otros apoyos, financiación del proyecto FROID y del proyecto CAPSULE."
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "label": "Artículo primario de Legrain y colaboradores",
+                "url": "https://doi.org/10.1038/s41467-026-79616-0"
+              },
+              {
+                "label": "Estudio complementario de Bouchet y colaboradores",
+                "url": "https://doi.org/10.1038/s41467-026-77003-3"
+              },
+              {
+                "label": "Difusión del equipo investigador del 28 de diciembre",
+                "url": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "1. Descubrimiento y despertar de la curiosidad\n\n¿Puede el aire de hace miles de años seguir encerrado en el hielo? Los testigos antárticos conservan burbujas que permiten volver sobre esa pregunta con dos señales distintas: una sobre la atmósfera global y otra sobre la temperatura en la Antártida. Si ambas cambian durante una desglaciación, ¿alcanzan su máximo al mismo tiempo?\n\n2. Contexto y conocimientos fundamentales\n\nUna **desglaciación** es la transición de un periodo glacial a otro más cálido. En la Antártida oriental, la nieve acumulada se comprime con el tiempo. Antes de convertirse por completo en hielo, forma una capa porosa llamada **neviza** por la que circula el aire. A mayor profundidad, los poros se cierran en burbujas.\n\nEl **CO₂ atmosférico** se mide en ese aire. La proporción de dos formas isotópicas del nitrógeno, expresada como **δ¹⁵N**, registra procesos de la neviza sensibles a la temperatura y la acumulación de nieve. Es un indicador indirecto que requiere interpretación física.\n\n3. Importancia y trascendencia\n\nEl orden de los cambios permite someter a prueba explicaciones del ciclo del carbono. Un desfase de siglos entre máximos plantearía una pregunta concreta a los modelos: qué intercambios entre atmósfera, océano y otros reservorios siguieron cambiando cuando la temperatura regional ya había alcanzado su máximo.\n\nLa comparación también muestra por qué importa especificar el lugar y el momento que se estudian. Un máximo térmico de la Antártida oriental y un máximo del CO₂ atmosférico describen magnitudes de escalas distintas.\n\n4. Explicación del descubrimiento o innovación\n\nLos autores compararon las cinco transiciones más recientes registradas en el testigo EPICA Dome C. Al comienzo, el orden relativo cambió según el episodio y el método de estimación. En la fase final, el resultado fue más estable: en cuatro de los cinco episodios, el CO₂ llegó a su máximo unos **500 años** después de la señal térmica antártica.\n\nUna respuesta prolongada de los reservorios naturales de carbono es una interpretación compatible con ese patrón. Los datos comparan cronologías. Por sí solos, no identifican qué reservorio causó el desfase ni la contribución de cada mecanismo.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nPiensa en dos indicadores de una misma habitación: la lectura de un termómetro y el calor acumulado en sus paredes. Si la calefacción cambia, ambos pueden responder a ritmos distintos. Aquí la analogía sirve solo para imaginar curvas con máximos a destiempo. Las paredes no representan un reservorio específico, ni el ejemplo reproduce la física del clima.\n\n6. Análisis comparativo: antes y después\n\nLos testigos antárticos ya ofrecían registros de CO₂ y estimaciones de temperatura. El avance metodológico es añadir una señal de temperatura preservada en la propia fase gaseosa y contrastar el orden estimado con varios métodos.\n\nQué mejora la evidencia y qué incertidumbre permanece.\nPregunta | Punto de partida | Qué añade el estudio\nEdad de las señales | La edad del hielo y la del aire encerrado pueden diferir. | Se comparan propiedades del gas contenido en el testigo.\nOrden al principio | Existían estimaciones para episodios y métodos distintos. | El resultado sigue dependiendo de qué transición y método se analicen.\nOrden al final | El momento de los máximos requería un contraste común. | Se obtiene un desfase de unos 500 años en cuatro episodios.\n\n7. Metodología y evidencias verificadas\n\nSe analizaron registros de alta resolución de **concentración de CO₂** e **isótopos del nitrógeno** del testigo EPICA Dome C. La investigación complementaria de Marie Bouchet y colegas desarrolló el registro de isótopos para estudiar temperatura y acumulación de nieve durante los últimos 800.000 años. Ese alcance del registro no equivale al número de transiciones analizadas en el artículo principal.\n\nPara probar la estabilidad del resultado, el equipo comparó distintas técnicas estadísticas, incluidas comparaciones entre series y estimaciones del momento de sus cambios. La conclusión de aproximadamente 500 años se refiere a la fase final y está expresada como una escala de tiempo aproximada. No equivale a medir con exactitud un retraso idéntico en cada transición.\n\n8. Aplicaciones prácticas y beneficiarios\n\n• Los equipos que estudian el paleoclima pueden contrastar la cronología con otros testigos y registros oceánicos.\n• Quienes modelan el ciclo del carbono pueden comprobar si sus simulaciones reproducen la persistencia observada en la fase final de las desglaciaciones.\n• En educación, el caso ayuda a distinguir una medición directa, un indicador indirecto y una explicación causal.\n\n9. Limitaciones, riesgos e interrogantes\n\nLa temperatura inferida es regional. La cronología depende de la resolución de las muestras y del comportamiento de la neviza. Además, el orden en la fase inicial fue sensible al método. Por ello, el intervalo de ~500 años no debe extrapolarse a todo el planeta, a cada desglaciación ni a cualquier calentamiento.\n\nEl calentamiento actual responde al aumento de gases de efecto invernadero por actividades humanas. El desfase paleoclimático se refiere a otra pregunta: cómo se ordenaron dos máximos al terminar determinados calentamientos naturales del pasado.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nOtros testigos antárticos y registros marinos podrían comprobar cuándo se repite el desfase y qué mecanismos coinciden con él. Sería útil contrastar cronologías independientes y plantear simulaciones que separen la respuesta oceánica de otros intercambios. Esas comparaciones permitirían evaluar en qué condiciones la interpretación se sostiene.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nEn una gráfica, dos curvas pueden aumentar juntas y alcanzar su máximo en fechas distintas. Al comparar fenómenos, conviene preguntar qué se observó, qué se infirió y qué se contó como inicio o final.\n\n¿Qué afirmación queda respaldada por la comparación de los testigos?\n1) El CO₂ alcanzó su máximo al mismo tiempo que la temperatura en todos los episodios.\n2) En cuatro episodios, el máximo de CO₂ se estima posterior al máximo térmico antártico durante la fase final.\n3) La secuencia determina por sí sola la causa del calentamiento global actual.\nEl resultado se refiere a cuatro transiciones naturales y a sus máximos finales. La secuencia sola no identifica un mecanismo.\nVuelve a distinguir entre el comienzo y la fase final de cada transición.\n\n12. Respaldo científico y documental\n\nEtienne Legrain, Emilie Capron, Marie Bouchet, Frédéric Parrenin, Nicolas Caillon, Antoine Grisart, Frédéric Prié, Jai Chowdhry Beeman y Amaëlle Landais publicaron *Evolution of the Antarctic climate-atmospheric CO₂ phasing over the past five glacial terminations* el 21 de diciembre de 2026 en **Nature Communications**, DOI **10.1038/s41467-026-79616-0**. Entre las instituciones figuran Université Grenoble Alpes/CNRS, Vrije Universiteit Brussel y LSCE. El artículo declara, entre otros apoyos, financiación del proyecto FROID y del proyecto CAPSULE.\n\nArtículo primario de Legrain y colaboradores — https://doi.org/10.1038/s41467-026-79616-0\nEstudio complementario de Bouchet y colaboradores — https://doi.org/10.1038/s41467-026-77003-3\nDifusión del equipo investigador del 28 de diciembre — https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html",
+    "audio_script": "¿Qué guarda una burbuja de hielo? En la Antártida, algunas guardan aire de climas que desaparecieron hace miles de años. Podemos medir cuánto dióxido de carbono tenía ese aire. Otra señal, la de los isótopos del nitrógeno, ayuda a reconstruir cómo era la temperatura local. Imagina dos indicadores que responden a ritmos distintos. Los científicos compararon esas señales en cinco grandes transiciones de un clima glacial a otro más cálido. Al comienzo, el orden dependía del episodio y del modo de calcularlo. Al final de cuatro transiciones, la temperatura antártica alcanzó su máximo y el dióxido de carbono llegó al suyo unos quinientos años después. Eso deja abierta una pregunta sobre los océanos y los demás reservorios naturales: ¿qué seguía cambiando durante esos siglos? El hielo ayuda a ordenar los sucesos, pero el orden por sí solo no revela su causa. La próxima vez que mires dos curvas, pregúntate qué mide cada una y qué puedes inferir cuando sus máximos no coinciden.",
+    "feed_audio_script": "El hielo guarda aire antiguo. Cuando ese aire se compara con un indicador de la temperatura antártica, aparecen dos picos separados por siglos. Descubre cómo los científicos leyeron esas señales y qué pueden decirnos sobre el ciclo del carbono.",
+    "doi": "10.1038/s41467-026-79616-0",
+    "source_doc": "Nature Communications — Etienne Legrain y Marie Bouchet, con sus equipos — Cronología antártica e isótopos de nitrógeno.",
+    "primary_source": "https://doi.org/10.1038/s41467-026-79616-0",
+    "publication_date": "2026-12-21",
+    "dissemination_date": "2026-12-28",
+    "status": "Verificado",
+    "images": [
+      {
+        "path": "assets/informes/2026-12-28/cabecera.jpg",
+        "src": "assets/informes/2026-12-28/cabecera.jpg",
+        "section": 0,
+        "role": "cover",
+        "alt": "Esquema de una columna de hielo con burbujas y un rótulo sobre el desfase entre los dos picos",
+        "caption": "Visual conceptual original de RAS. La columna ilustra un testigo de hielo y no representa una muestra real.",
+        "condition": "visual RAS original"
+      },
+      {
+        "path": "assets/informes/2026-12-28/burbujas.png",
+        "src": "assets/informes/2026-12-28/burbujas.png",
+        "section": 5,
+        "role": "internal",
+        "alt": "Comparación de dos registros: la temperatura antártica se infiere con isótopos de nitrógeno y el CO₂ atmosférico se mide en aire atrapado",
+        "caption": "Esquema didáctico de las dos señales gaseosas comparadas.",
+        "condition": "visual RAS original"
+      },
+      {
+        "path": "assets/informes/2026-12-28/desfase.png",
+        "src": "assets/informes/2026-12-28/desfase.png",
+        "section": 7,
+        "role": "internal",
+        "alt": "Primero el pico térmico antártico y aproximadamente 500 años después el pico de CO₂, un patrón comunicado en cuatro de cinco desglaciaciones",
+        "caption": "Esquema de la fase final. El grosor, la distancia y la altura de las marcas no representan valores medidos.",
+        "condition": "visual RAS original derivado de la fuente primaria"
+      }
+    ],
+    "visual_status": "complete",
+    "qa": {
+      "sections": 12,
+      "challenge_section": 11,
+      "table_columns_valid": true,
+      "original_visuals": true
+    }
+  },
+  "qa": {
+    "coverage": "14/10",
+    "rounds": [
+      {
+        "name": "Ronda 1 Lista-1",
+        "attempted": true,
+        "group_searches_complete": true,
+        "certified_exhaustion": false,
+        "groups": [
+          {
+            "group": "G",
+            "sources": [
+              {
+                "site": "phys.org",
+                "query": "site:phys.org research discovery \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "eurekalert.org",
+                "query": "site:eurekalert.org research discovery \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "agenciasinc.es",
+                "query": "site:agenciasinc.es research discovery \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "C",
+            "sources": [
+              {
+                "site": "spectrum.ieee.org",
+                "query": "site:spectrum.ieee.org robotics automation \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "csail.mit.edu",
+                "query": "site:csail.mit.edu robotics automation \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 2
+              },
+              {
+                "site": "wyss.harvard.edu",
+                "query": "site:wyss.harvard.edu robotics automation \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "therobotreport.com",
+                "query": "site:therobotreport.com robotics automation \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "H",
+            "sources": [
+              {
+                "site": "nasa.gov",
+                "query": "site:nasa.gov space ocean climate \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "esa.int",
+                "query": "site:esa.int space ocean climate \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 3
+              },
+              {
+                "site": "noaa.gov",
+                "query": "site:noaa.gov space ocean climate \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "oceanexplorer.noaa.gov",
+                "query": "site:oceanexplorer.noaa.gov space ocean climate \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 1
+              },
+              {
+                "site": "oceanservice.noaa.gov",
+                "query": "site:oceanservice.noaa.gov space ocean climate \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "climate.copernicus.eu",
+                "query": "site:climate.copernicus.eu space ocean climate \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "I",
+            "sources": [
+              {
+                "site": "nationalgeographic.org",
+                "query": "site:nationalgeographic.org conservation marine \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "si.edu",
+                "query": "site:si.edu conservation marine \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "whoi.edu",
+                "query": "site:whoi.edu conservation marine \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 2
+              },
+              {
+                "site": "scripps.ucsd.edu",
+                "query": "site:scripps.ucsd.edu conservation marine \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "schmidtocean.org",
+                "query": "site:schmidtocean.org conservation marine \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 1
+              }
+            ]
+          },
+          {
+            "group": "F",
+            "sources": [
+              {
+                "site": "spectrum.ieee.org",
+                "query": "site:spectrum.ieee.org infrastructure network \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "telegeography.com",
+                "query": "site:telegeography.com infrastructure network \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "weforum.org",
+                "query": "site:weforum.org infrastructure network \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "janes.com",
+                "query": "site:janes.com infrastructure network \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "E",
+            "sources": [
+              {
+                "site": "patents.google.com",
+                "query": "site:patents.google.com patent pilot \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "wipo.int",
+                "query": "site:wipo.int patent pilot \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "ycombinator.com",
+                "query": "site:ycombinator.com patent pilot \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "darpa.mil",
+                "query": "site:darpa.mil patent pilot \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "A",
+            "sources": [
+              {
+                "site": "nature.com",
+                "query": "site:nature.com original research \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "nature.com/nclimate",
+                "query": "site:nature.com/nclimate original research \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "science.org",
+                "query": "site:science.org original research \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "thelancet.com",
+                "query": "site:thelancet.com original research \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "nejm.org",
+                "query": "site:nejm.org original research \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "pnas.org",
+                "query": "site:pnas.org original research \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "pubs.acs.org/esthag",
+                "query": "site:pubs.acs.org/esthag original research \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              }
+            ]
+          },
+          {
+            "group": "B",
+            "sources": [
+              {
+                "site": "nature.com/nnano",
+                "query": "site:nature.com/nnano nanotechnology device \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "pubs.acs.org/ancac3",
+                "query": "site:pubs.acs.org/ancac3 nanotechnology device \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "nature.com/natbiomedeng",
+                "query": "site:nature.com/natbiomedeng nanotechnology device \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "ieeexplore.ieee.org",
+                "query": "site:ieeexplore.ieee.org nanotechnology device \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "D",
+            "sources": [
+              {
+                "site": "arxiv.org",
+                "query": "site:arxiv.org experimental science \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "biorxiv.org",
+                "query": "site:biorxiv.org experimental science \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "medrxiv.org",
+                "query": "site:medrxiv.org experimental science \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ronda 1 Lista-2",
+        "attempted": true,
+        "group_searches_complete": true,
+        "certified_exhaustion": false,
+        "groups": [
+          {
+            "group": "G",
+            "sources": [
+              {
+                "site": "news.mit.edu",
+                "query": "site:news.mit.edu research discovery \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "ethz.ch",
+                "query": "site:ethz.ch research discovery \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "imperial.ac.uk",
+                "query": "site:imperial.ac.uk research discovery \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "C",
+            "sources": [
+              {
+                "site": "bair.berkeley.edu",
+                "query": "site:bair.berkeley.edu robotics automation \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "ri.cmu.edu",
+                "query": "site:ri.cmu.edu robotics automation \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "is.mpg.de",
+                "query": "site:is.mpg.de robotics automation \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "hai.stanford.edu",
+                "query": "site:hai.stanford.edu robotics automation \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "H",
+            "sources": [
+              {
+                "site": "jaxa.jp",
+                "query": "site:jaxa.jp space ocean climate \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "isro.gov.in",
+                "query": "site:isro.gov.in space ocean climate \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "usgs.gov",
+                "query": "site:usgs.gov space ocean climate \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "ioc.unesco.org",
+                "query": "site:ioc.unesco.org space ocean climate \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "I",
+            "sources": [
+              {
+                "site": "iucn.org",
+                "query": "site:iucn.org conservation marine \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "unep.org",
+                "query": "site:unep.org conservation marine \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "ipbes.net",
+                "query": "site:ipbes.net conservation marine \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "wmo.int",
+                "query": "site:wmo.int conservation marine \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "ipcc.ch",
+                "query": "site:ipcc.ch conservation marine \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "F",
+            "sources": [
+              {
+                "site": "itu.int",
+                "query": "site:itu.int infrastructure network \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 2
+              },
+              {
+                "site": "iea.org",
+                "query": "site:iea.org infrastructure network \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "worldbank.org",
+                "query": "site:worldbank.org infrastructure network \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "icann.org",
+                "query": "site:icann.org infrastructure network \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "E",
+            "sources": [
+              {
+                "site": "epo.org",
+                "query": "site:epo.org patent pilot \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "arpa-e.energy.gov",
+                "query": "site:arpa-e.energy.gov patent pilot \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "cordis.europa.eu",
+                "query": "site:cordis.europa.eu patent pilot \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "A",
+            "sources": [
+              {
+                "site": "cell.com",
+                "query": "site:cell.com original research \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "jamanetwork.com",
+                "query": "site:jamanetwork.com original research \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "bmj.com",
+                "query": "site:bmj.com original research \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "royalsocietypublishing.org",
+                "query": "site:royalsocietypublishing.org original research \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "iopscience.iop.org",
+                "query": "site:iopscience.iop.org original research \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "onlinelibrary.wiley.com",
+                "query": "site:onlinelibrary.wiley.com original research \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "sciencedirect.com",
+                "query": "site:sciencedirect.com original research \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "B",
+            "sources": [
+              {
+                "site": "pubs.acs.org/nalefd",
+                "query": "site:pubs.acs.org/nalefd nanotechnology device \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "advanced.onlinelibrary.wiley.com/journal/15214095",
+                "query": "site:advanced.onlinelibrary.wiley.com/journal/15214095 nanotechnology device \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "pubs.rsc.org",
+                "query": "site:pubs.rsc.org nanotechnology device \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "advanced.onlinelibrary.wiley.com/journal/21983844",
+                "query": "site:advanced.onlinelibrary.wiley.com/journal/21983844 nanotechnology device \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "D",
+            "sources": [
+              {
+                "site": "chemrxiv.org",
+                "query": "site:chemrxiv.org experimental science \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "researchsquare.com",
+                "query": "site:researchsquare.com experimental science \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "osf.io",
+                "query": "site:osf.io experimental science \"December 28, 2026\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ronda 2 Lista-1",
+        "attempted": true,
+        "group_searches_complete": true,
+        "certified_exhaustion": false,
+        "groups": [
+          {
+            "group": "G",
+            "sources": [
+              {
+                "site": "agenciasinc.es",
+                "query": "site:agenciasinc.es feature results science \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "eurekalert.org",
+                "query": "site:eurekalert.org feature results science \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "phys.org",
+                "query": "site:phys.org feature results science \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "C",
+            "sources": [
+              {
+                "site": "therobotreport.com",
+                "query": "site:therobotreport.com prototype artificial intelligence measured \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "wyss.harvard.edu",
+                "query": "site:wyss.harvard.edu prototype artificial intelligence measured \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "csail.mit.edu",
+                "query": "site:csail.mit.edu prototype artificial intelligence measured \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 3
+              },
+              {
+                "site": "spectrum.ieee.org",
+                "query": "site:spectrum.ieee.org prototype artificial intelligence measured \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "H",
+            "sources": [
+              {
+                "site": "climate.copernicus.eu",
+                "query": "site:climate.copernicus.eu observation scientific results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 4
+              },
+              {
+                "site": "oceanservice.noaa.gov",
+                "query": "site:oceanservice.noaa.gov observation scientific results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "oceanexplorer.noaa.gov",
+                "query": "site:oceanexplorer.noaa.gov observation scientific results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "noaa.gov",
+                "query": "site:noaa.gov observation scientific results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "esa.int",
+                "query": "site:esa.int observation scientific results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "nasa.gov",
+                "query": "site:nasa.gov observation scientific results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              }
+            ]
+          },
+          {
+            "group": "I",
+            "sources": [
+              {
+                "site": "schmidtocean.org",
+                "query": "site:schmidtocean.org biodiversity new species \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "scripps.ucsd.edu",
+                "query": "site:scripps.ucsd.edu biodiversity new species \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "whoi.edu",
+                "query": "site:whoi.edu biodiversity new species \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "si.edu",
+                "query": "site:si.edu biodiversity new species \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "nationalgeographic.org",
+                "query": "site:nationalgeographic.org biodiversity new species \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "F",
+            "sources": [
+              {
+                "site": "janes.com",
+                "query": "site:janes.com grid measured trial \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "weforum.org",
+                "query": "site:weforum.org grid measured trial \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "telegeography.com",
+                "query": "site:telegeography.com grid measured trial \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "spectrum.ieee.org",
+                "query": "site:spectrum.ieee.org grid measured trial \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "E",
+            "sources": [
+              {
+                "site": "darpa.mil",
+                "query": "site:darpa.mil applied prototype \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 1
+              },
+              {
+                "site": "ycombinator.com",
+                "query": "site:ycombinator.com applied prototype \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "wipo.int",
+                "query": "site:wipo.int applied prototype \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "patents.google.com",
+                "query": "site:patents.google.com applied prototype \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              }
+            ]
+          },
+          {
+            "group": "A",
+            "sources": [
+              {
+                "site": "pubs.acs.org/esthag",
+                "query": "site:pubs.acs.org/esthag experimental study results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 1
+              },
+              {
+                "site": "pnas.org",
+                "query": "site:pnas.org experimental study results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "nejm.org",
+                "query": "site:nejm.org experimental study results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 1
+              },
+              {
+                "site": "thelancet.com",
+                "query": "site:thelancet.com experimental study results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "science.org",
+                "query": "site:science.org experimental study results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "nature.com/nclimate",
+                "query": "site:nature.com/nclimate experimental study results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "nature.com",
+                "query": "site:nature.com experimental study results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "B",
+            "sources": [
+              {
+                "site": "ieeexplore.ieee.org",
+                "query": "site:ieeexplore.ieee.org materials validation test \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "nature.com/natbiomedeng",
+                "query": "site:nature.com/natbiomedeng materials validation test \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "pubs.acs.org/ancac3",
+                "query": "site:pubs.acs.org/ancac3 materials validation test \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 1
+              },
+              {
+                "site": "nature.com/nnano",
+                "query": "site:nature.com/nnano materials validation test \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "D",
+            "sources": [
+              {
+                "site": "medrxiv.org",
+                "query": "site:medrxiv.org preprint test study \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "biorxiv.org",
+                "query": "site:biorxiv.org preprint test study \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "arxiv.org",
+                "query": "site:arxiv.org preprint test study \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ronda 2 Lista-2",
+        "attempted": true,
+        "group_searches_complete": true,
+        "certified_exhaustion": false,
+        "groups": [
+          {
+            "group": "G",
+            "sources": [
+              {
+                "site": "imperial.ac.uk",
+                "query": "site:imperial.ac.uk feature results science \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "ethz.ch",
+                "query": "site:ethz.ch feature results science \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "news.mit.edu",
+                "query": "site:news.mit.edu feature results science \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "C",
+            "sources": [
+              {
+                "site": "hai.stanford.edu",
+                "query": "site:hai.stanford.edu prototype artificial intelligence measured \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "is.mpg.de",
+                "query": "site:is.mpg.de prototype artificial intelligence measured \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "ri.cmu.edu",
+                "query": "site:ri.cmu.edu prototype artificial intelligence measured \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "bair.berkeley.edu",
+                "query": "site:bair.berkeley.edu prototype artificial intelligence measured \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "H",
+            "sources": [
+              {
+                "site": "ioc.unesco.org",
+                "query": "site:ioc.unesco.org observation scientific results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "usgs.gov",
+                "query": "site:usgs.gov observation scientific results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "isro.gov.in",
+                "query": "site:isro.gov.in observation scientific results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "jaxa.jp",
+                "query": "site:jaxa.jp observation scientific results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              }
+            ]
+          },
+          {
+            "group": "I",
+            "sources": [
+              {
+                "site": "ipcc.ch",
+                "query": "site:ipcc.ch biodiversity new species \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "wmo.int",
+                "query": "site:wmo.int biodiversity new species \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "ipbes.net",
+                "query": "site:ipbes.net biodiversity new species \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "unep.org",
+                "query": "site:unep.org biodiversity new species \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "iucn.org",
+                "query": "site:iucn.org biodiversity new species \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "F",
+            "sources": [
+              {
+                "site": "icann.org",
+                "query": "site:icann.org grid measured trial \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "worldbank.org",
+                "query": "site:worldbank.org grid measured trial \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              },
+              {
+                "site": "iea.org",
+                "query": "site:iea.org grid measured trial \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "itu.int",
+                "query": "site:itu.int grid measured trial \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 5
+              }
+            ]
+          },
+          {
+            "group": "E",
+            "sources": [
+              {
+                "site": "cordis.europa.eu",
+                "query": "site:cordis.europa.eu applied prototype \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "arpa-e.energy.gov",
+                "query": "site:arpa-e.energy.gov applied prototype \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "epo.org",
+                "query": "site:epo.org applied prototype \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "A",
+            "sources": [
+              {
+                "site": "sciencedirect.com",
+                "query": "site:sciencedirect.com experimental study results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "onlinelibrary.wiley.com",
+                "query": "site:onlinelibrary.wiley.com experimental study results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 3
+              },
+              {
+                "site": "iopscience.iop.org",
+                "query": "site:iopscience.iop.org experimental study results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 3
+              },
+              {
+                "site": "royalsocietypublishing.org",
+                "query": "site:royalsocietypublishing.org experimental study results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "bmj.com",
+                "query": "site:bmj.com experimental study results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 1
+              },
+              {
+                "site": "jamanetwork.com",
+                "query": "site:jamanetwork.com experimental study results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "cell.com",
+                "query": "site:cell.com experimental study results \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          },
+          {
+            "group": "B",
+            "sources": [
+              {
+                "site": "advanced.onlinelibrary.wiley.com/journal/21983844",
+                "query": "site:advanced.onlinelibrary.wiley.com/journal/21983844 materials validation test \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 1
+              },
+              {
+                "site": "pubs.rsc.org",
+                "query": "site:pubs.rsc.org materials validation test \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "advanced.onlinelibrary.wiley.com/journal/15214095",
+                "query": "site:advanced.onlinelibrary.wiley.com/journal/15214095 materials validation test \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 1
+              },
+              {
+                "site": "pubs.acs.org/nalefd",
+                "query": "site:pubs.acs.org/nalefd materials validation test \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 1
+              }
+            ]
+          },
+          {
+            "group": "D",
+            "sources": [
+              {
+                "site": "osf.io",
+                "query": "site:osf.io preprint test study \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "researchsquare.com",
+                "query": "site:researchsquare.com preprint test study \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              },
+              {
+                "site": "chemrxiv.org",
+                "query": "site:chemrxiv.org preprint test study \"2026-12-28\" after:2026-12-27 before:2026-12-29",
+                "queried": true,
+                "indexed_results": 0
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "final_sweep": true,
+    "thematic_sweep": [
+      {
+        "n": 1,
+        "topic": "climate adaptation",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 2,
+        "topic": "pollution environment",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 3,
+        "topic": "microplastics",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 4,
+        "topic": "deep ocean",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 5,
+        "topic": "water freshwater",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 6,
+        "topic": "biodiversity conservation",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 7,
+        "topic": "agriculture food",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 8,
+        "topic": "clean energy storage",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 9,
+        "topic": "medicine clinical",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 10,
+        "topic": "aging quality life",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 11,
+        "topic": "disaster warning",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 12,
+        "topic": "circular materials",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 13,
+        "topic": "mobility cities",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 14,
+        "topic": "robotics AI",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 15,
+        "topic": "accessibility disability",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 16,
+        "topic": "satellite Earth observation",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 17,
+        "topic": "animal behaviour",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 18,
+        "topic": "archaeology paleontology",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 19,
+        "topic": "geology paleoclimate",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 20,
+        "topic": "physics experimental breakthrough",
+        "queried": true,
+        "indexed_results": 6
+      }
+    ],
+    "search_coverage_verified": false,
+    "duplicate_check": "Boletín oficial RAS del 27/12/2026, tres entradas, y contraste de identidad dentro de D. Instalación térmica ISS del 27 sin novedad elegible en D.",
+    "news_count": 14,
+    "body_lengths": [
+      636,
+      641,
+      654,
+      641,
+      638,
+      627,
+      662,
+      648,
+      660,
+      655,
+      662,
+      635,
+      669,
+      654
+    ],
+    "mean_body_length": 648.71,
+    "ordinary": 13,
+    "th01": 1,
+    "scores": [
+      [
+        2.8,
+        2.9,
+        3.6
+      ],
+      [
+        2.7,
+        2.8,
+        3.5
+      ],
+      [
+        2.6,
+        2.8,
+        3
+      ],
+      [
+        2.2,
+        2.8,
+        3.5
+      ],
+      [
+        2.8,
+        2.7,
+        3.3
+      ],
+      [
+        2.7,
+        2.7,
+        3
+      ],
+      [
+        2.6,
+        2.7,
+        3.3
+      ],
+      [
+        2.4,
+        2.5,
+        3.2
+      ],
+      [
+        2.6,
+        2.8,
+        2.9
+      ],
+      [
+        2.5,
+        2.7,
+        2.7
+      ],
+      [
+        2.7,
+        2.8,
+        3.2
+      ],
+      [
+        2.4,
+        2.7,
+        2.7
+      ],
+      [
+        2.4,
+        2.7,
+        2.6
+      ],
+      [
+        2.2,
+        2.8,
+        3.1
+      ]
+    ],
+    "accreditation": [
+      {
+        "n": 1,
+        "route": "ordinaria",
+        "date_trace": "21/12 → 28/12",
+        "stage": "R1 L1 G",
+        "doi": "10.1038/s41467-026-79616-0",
+        "source": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html"
+      },
+      {
+        "n": 2,
+        "route": "ordinaria",
+        "date_trace": "24/12 impreso → 28/12",
+        "stage": "R1 L1 A",
+        "doi": "10.1126/science.aeh3926",
+        "source": "https://phys.org/news/2026-12-rare-earth-elements-aluminum-refinery.html"
+      },
+      {
+        "n": 3,
+        "route": "ordinaria",
+        "date_trace": "21/12 → 28/12",
+        "stage": "R1 L2 B",
+        "doi": "10.1021/acs.nanolett.6c04920",
+        "source": "https://phys.org/news/2026-12-gold-nanoparticles-optical-isolated-hot.html"
+      },
+      {
+        "n": 4,
+        "route": "ordinaria",
+        "date_trace": "28/12",
+        "stage": "R1 L2 A",
+        "doi": "10.1001/jamapediatrics.2026.6264",
+        "source": "https://media.jamanetwork.com/media-releases/10.1001/jamapediatrics.2026.6264"
+      },
+      {
+        "n": 5,
+        "route": "TH01",
+        "date_trace": "documentado al 24/12 → 28/12",
+        "stage": "R2 L1 G",
+        "doi": "10.1073/pnas.2613556123",
+        "source": "https://phys.org/news/2026-12-bits-straw-reveal-china-library.html"
+      },
+      {
+        "n": 6,
+        "route": "ordinaria",
+        "date_trace": "27/12 en Wiley → 28/12 comunicado institucional",
+        "stage": "T8",
+        "doi": "10.1002/anie.9724953",
+        "source": "https://phys.org/news/2026-12-scientists-nickel-based-prussian-blue.html"
+      },
+      {
+        "n": 7,
+        "route": "ordinaria",
+        "date_trace": "06/11 en línea (número 2027) → 28/12",
+        "stage": "T7 y T11",
+        "doi": "10.1016/j.compag.2026.112562",
+        "source": "https://phys.org/news/2026-12-ai-boost-early-grasshopper-plagues.html"
+      },
+      {
+        "n": 8,
+        "route": "ordinaria",
+        "date_trace": "30/11 en línea → 28/12",
+        "stage": "T2",
+        "doi": "10.1021/acs.est.6c12261",
+        "source": "https://phys.org/news/2026-12-house-airborne-chemicals-small.html"
+      },
+      {
+        "n": 9,
+        "route": "ordinaria",
+        "date_trace": "21/10 → 28/12",
+        "stage": "T4 y T19",
+        "doi": "10.1186/s40645-026-00854-3",
+        "source": "https://phys.org/news/2026-12-stages-seafloor-necessarily-hot.html"
+      },
+      {
+        "n": 10,
+        "route": "ordinaria",
+        "date_trace": "28/12",
+        "stage": "T17 y T18",
+        "doi": "10.3389/fevo.2026.2017446",
+        "source": "https://phys.org/news/2026-12-dental-reveals-insights-behavior-pleistocene.html"
+      },
+      {
+        "n": 11,
+        "route": "ordinaria",
+        "date_trace": "17/12 → 28/12",
+        "stage": "T12 y T20",
+        "doi": "10.1126/science.aec6639",
+        "source": "https://phys.org/news/2026-12-dimensional-electron-diffraction-reveals-gas.html"
+      },
+      {
+        "n": 12,
+        "route": "ordinaria",
+        "date_trace": "02/09 → 28/12",
+        "stage": "T20",
+        "doi": "10.1038/s41598-026-68659-4",
+        "source": "https://phys.org/news/2026-12-simple-formula-dyes-absorb.html"
+      },
+      {
+        "n": 13,
+        "route": "ordinaria",
+        "date_trace": "30/11 → 28/12",
+        "stage": "T12 y T20",
+        "doi": "10.1103/kmj9-2j34",
+        "source": "https://phys.org/news/2026-12-uncover-hostguest-amorphous-regions-polymer.html"
+      },
+      {
+        "n": 14,
+        "route": "ordinaria",
+        "date_trace": "Ensayos 27/12; parte técnico 28/12",
+        "stage": "T16 / Ronda 1 Lista-2 H, recuperación dirigida",
+        "doi": null,
+        "source": "https://www.isro.gov.in/ISRO_EN/OrbitalModuleforG1.html"
+      }
+    ],
+    "discarded": [
+      {
+        "title": "Reparación térmica de la estación espacial",
+        "reason": "Duplicado del repuesto instalado el 27; la restauración funcional se comunicó el 29.",
+        "source": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
+      },
+      {
+        "title": "Calendario de transición IMERG",
+        "reason": "Aviso operativo sin nueva validación de desempeño.",
+        "source": "https://gpm.nasa.gov/data/news/update-imerg-v08-transition-schedule-dec-2026"
+      },
+      {
+        "title": "Serie fotográfica de NASA",
+        "reason": "Recopilación sin nuevo hallazgo en el material consultado.",
+        "source": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/"
+      },
+      {
+        "title": "Guía de embolia pulmonar",
+        "reason": "Se localizó una revisión clínica, sin prueba original adicional elegible en ese resultado.",
+        "source": "https://cdn.jamanetwork.com/article-minimal/2858483"
+      },
+      {
+        "title": "Revisión de tejidos tridimensionales",
+        "reason": "Síntesis de caracterización. No acredita una mejora mecánica comprobada en la difusión consultada.",
+        "source": "https://phys.org/news/2026-12-linking-imaging-lab-grown-3d.html"
+      },
+      {
+        "title": "Señal de moléculas en NGC 7027",
+        "reason": "Atribución preliminar; no quedó verificada evidencia primaria accesible suficiente para el umbral.",
+        "source": "https://phys.org/news/2026-12-infrared-class-carbon-based-molecules.html"
+      },
+      {
+        "title": "Salinización de cultivos en Gambia",
+        "reason": "Difusión de un problema real; la ficha no aportó una intervención o resultado nuevo suficientemente acreditado para esta selección.",
+        "source": "https://phys.org/news/2026-12-saltwater-gambia-crops.html"
+      },
+      {
+        "title": "Perspectivas de eclipses y otros eventos de 2027",
+        "reason": "Calendario de observación sin hallazgo nuevo.",
+        "source": "https://phys.org/news/2026-12-moon-sun-team-banner-year.html"
+      },
+      {
+        "title": "Grabaciones de mosquitos",
+        "reason": "Sin cotejo suficiente de un resultado comparativo que supere el umbral editorial.",
+        "source": "https://phys.org/news/2026-12-global-library-captures-mosquito-species.html"
+      },
+      {
+        "title": "Resultados sobre mecanismos de patógenos e ingeniería microbiana",
+        "reason": "Apartados en cribado editorial de temática sensible; publicados otros resultados aptos.",
+        "source": ""
+      }
+    ],
+    "co01": [
+      "Artículo de Legrain: el HTML editorial no abrió; se recuperó y revisó el PDF de la revista.",
+      "Dunhuang: DOI identificado; el comunicado académico y el resumen permitieron acreditar el hallazgo para el boletín.",
+      "ISRO: el comunicado oficial del 28 permitió separar el cierre de pruebas del 27 de su difusión y completar la edición.",
+      "Se recuperaron fichas de autores, editor o instituciones para los artículos sin apertura directa."
+    ],
+    "th01_note": "Dunhuang. El expediente del equipo da el intervalo posterior del 95,4% y distingue secuencia del muro, datación del material y fechas documentales. El reporte del 28 es difusión, no día del estudio.",
+    "consumption": null
+  },
+  "integrity": {
+    "marker_count": 1,
+    "news_count": 14,
+    "report_sections": 12,
+    "pages": 2
+  },
+  "social": {
+    "version": 1,
+    "path": "share/2026-12-28/",
+    "cover": "assets/informes/2026-12-28/portada.jpg",
+    "url": "https://wangermuller-maker.github.io/ras-blog-dinamico/share/2026-12-28/?v=1",
+    "target": "https://wangermuller-maker.github.io/ras-blog-dinamico/#article=2026-12-28"
+  }
+}
