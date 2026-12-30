@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "items": [
     {
       "date": "2026-12-01",
@@ -825,6 +825,25 @@
           "Ciencias de la Tierra",
           "Medio Ambiente"
         ]
+      },
+      "social_version": 1
+    },
+    {
+      "date": "2026-12-29",
+      "state": "Publicado",
+      "featured_news": 1,
+      "title": "El plástico flotante ofrece un hábitat de menor calidad que la madera en un lago",
+      "summary": "Durante 56 días, un equipo comparó doce parcelas abiertas en un lago de Ontario. Las que tenían plástico flotante albergaban menos invertebrados sobre el material que las que tenían madera. El plástico también sostenía menos clorofila del biofilm. Algunos peces depositaron huevos en el plástico. En un nido sobre espuma de construcción, el 10,4% de los huevos fue inviable, frente al 0,7% promedio de los demás nidos. El artículo se publicó el 16 y se difundió el 29 de diciembre. El resultado distingue entre ocupar un sitio y encontrar allí buenas condiciones. La señal de los huevos se observó en un solo nido y requiere confirmación.",
+      "categories": "https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html",
+      "slug": "plastico-flotante-habitat-lago-ontario",
+      "cover": "assets/informes/2026-12-29/cabecera.jpg",
+      "doi": "10.1098/rspb.2026.1412",
+      "country": "Canadá y Estados Unidos",
+      "edition": "data/editions/2026-12-29.json",
+      "seo": {
+        "title": "El plástico flotante ofrece un hábitat de menor calidad que la madera en un lago",
+        "description": "Un ensayo de 56 días en Ontario comparó plástico flotante, madera y orillas sin estructuras añadidas. El uso por los peces no siempre coincidió con mejores condiciones de hábitat.",
+        "keywords": "https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html"
       },
       "social_version": 1
     }

@@ -1,0 +1,2004 @@
+{
+  "schema": "RAS-EDITION-1.0",
+  "date": "2026-12-29",
+  "state": "Publicado",
+  "featured_news": 1,
+  "categories": "https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html",
+  "seo": {
+    "title": "El plástico flotante ofrece un hábitat de menor calidad que la madera en un lago",
+    "description": "Un ensayo de 56 días en Ontario comparó plástico flotante, madera y orillas sin estructuras añadidas. El uso por los peces no siempre coincidió con mejores condiciones de hábitat.",
+    "keywords": "https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html"
+  },
+  "bulletin": {
+    "date": "2026-12-29",
+    "date_label": "Martes, 29 de diciembre de 2026",
+    "news": [
+      {
+        "n": 1,
+        "country": "Canadá y Estados Unidos",
+        "title": "El plástico flotante ofrece un hábitat de menor calidad que la madera en un lago",
+        "body": "Durante 56 días, un equipo comparó doce parcelas abiertas en un lago de Ontario. Las que tenían plástico flotante albergaban menos invertebrados sobre el material que las que tenían madera. El plástico también sostenía menos clorofila del biofilm. Algunos peces depositaron huevos en el plástico. En un nido sobre espuma de construcción, el 10,4% de los huevos fue inviable, frente al 0,7% promedio de los demás nidos. El artículo se publicó el 16 y se difundió el 29 de diciembre. El resultado distingue entre ocupar un sitio y encontrar allí buenas condiciones. La señal de los huevos se observó en un solo nido y requiere confirmación.",
+        "categories": [
+          "Ecología",
+          "Contaminación",
+          "Agua"
+        ],
+        "doi": "10.1098/rspb.2026.1412",
+        "date_trace": "16/12 → difusión 29/12"
+      },
+      {
+        "n": 2,
+        "country": "Estados Unidos y Canadá",
+        "title": "La Estación Espacial recupera el funcionamiento de uno de sus circuitos de refrigeración",
+        "body": "Anil Menon y Joshua Kutryk completaron el 29 de diciembre las conexiones pendientes del circuito externo de refrigeración B de la Estación Espacial Internacional. El repuesto había quedado colocado el día 27. Tras esta nueva salida, los equipos de tierra pusieron en marcha la bomba y la NASA informó que el circuito operaba con normalidad. La reparación recupera capacidad para evacuar el calor de sistemas de la estación. El retorno del circuito al servicio es el avance verificado del día. La reactivación de equipos y cargas que se habían apagado de forma preventiva quedaba para los días siguientes.",
+        "categories": [
+          "Espacio",
+          "Ingeniería"
+        ],
+        "doi": null,
+        "date_trace": "Instalación 27/12; recuperación funcional 29/12"
+      },
+      {
+        "n": 3,
+        "country": "China y ámbito internacional",
+        "title": "El calentamiento reorganiza el carbono del suelo aunque el total cambie poco",
+        "body": "Una síntesis de experimentos de calentamiento en campo encontró que el carbono orgánico total del suelo bajó un 2,5% en promedio. Sus componentes siguieron direcciones distintas: el carbono asociado a minerales aumentó un 3,2% y el carbono de partículas orgánicas disminuyó un 4,1%. El estudio de Bangjing Ding y colaboradores se publicó el 8 y se difundió el 29 de diciembre. Medir solo el total puede ocultar cambios relevantes en cómo se almacena el carbono. La intensidad y la duración del calentamiento influyeron en las respuestas. Los promedios combinan experimentos distintos y no predicen por sí solos cómo responderá cada suelo.",
+        "categories": [
+          "Clima",
+          "Suelos"
+        ],
+        "doi": "10.1073/pnas.2624262123",
+        "date_trace": "08/12 → difusión 29/12"
+      },
+      {
+        "n": 4,
+        "country": "Hong Kong, China",
+        "title": "La holografía sigue cambios en el nado de rotíferos expuestos a nanoplásticos",
+        "body": "Un equipo de la Universidad de Hong Kong usó holografía con luz polarizada para reconstruir el movimiento en tres dimensiones de pequeños animales marinos a lo largo del tiempo. Al comparar rotíferos expuestos a partículas de poliestireno con animales de control, la técnica detectó cambios en el nado que podían pasar inadvertidos en una vista plana. El artículo apareció en línea en octubre y el equipo lo difundió el 29 de diciembre. Medir el movimiento antes de que aparezcan daños evidentes puede complementar los ensayos de toxicidad. La exposición fue experimental y el resultado no establece el daño que ocurre en el mar abierto.",
+        "categories": [
+          "Contaminación",
+          "Vida marina",
+          "Fotónica"
+        ],
+        "doi": "10.1002/advs.77832",
+        "date_trace": "04/10 en línea → difusión 29/12"
+      },
+      {
+        "n": 5,
+        "country": "Canadá",
+        "title": "Un ensayo no confirma la equivalencia de dosis menores de un analgésico pediátrico",
+        "body": "Un ensayo aleatorizado de urgencias pediátricas en Canadá comparó dos dosis reducidas de ketorolaco intravenoso con la dosis habitual en 180 participantes de 6 a 17 años. A los 60 minutos, las puntuaciones de dolor fueron parecidas, pero ninguna comparación cumplió el margen fijado de antemano para concluir que la dosis menor no era inferior. El resultado, publicado el 29 de diciembre, ilustra por qué dos promedios cercanos pueden dejar abierta una diferencia relevante. El estudio se realizó en un solo centro y su resultado no permite extrapolar a otros analgésicos ni decidir pautas para pacientes individuales.",
+        "categories": [
+          "Salud",
+          "Pediatría"
+        ],
+        "doi": "10.1001/jamanetworkopen.2026.50730",
+        "date_trace": "Publicación 29/12"
+      },
+      {
+        "n": 6,
+        "country": "Estados Unidos",
+        "title": "Cartografían fuentes de carbono negro calle por calle en West Oakland",
+        "body": "Un equipo combinó sensores móviles y fijos, datos del viento y un modelo de dispersión para estimar las emisiones horarias de carbono negro en celdas de 150 metros de lado en West Oakland. Partió de mediciones de 2017 y ajustó el inventario cuando sus predicciones se apartaban de las observaciones. El método permite examinar qué fuentes contribuyen al aire de un barrio, aunque estén fuera de él. El trabajo, publicado en octubre, se difundió el 29 de diciembre. Es una forma de orientar nuevas mediciones y controles locales. Su resolución y precisión dependen de la cobertura de sensores y del modelo usado.",
+        "categories": [
+          "Salud ambiental",
+          "Contaminación",
+          "Ciudades"
+        ],
+        "doi": "10.1126/sciadv.aeb7647",
+        "date_trace": "30/10 → difusión 29/12"
+      },
+      {
+        "n": 7,
+        "country": "Estados Unidos",
+        "title": "Una década de mediciones detecta la huella de azufre de la aviación a gran altitud",
+        "body": "Investigadores de NOAA examinaron 205 perfiles atmosféricos de siete campañas aéreas entre 2015 y 2025. En corredores de vuelo del hemisferio norte detectaron concentraciones elevadas de dióxido de azufre a unos 9 a 13 kilómetros, junto con cambios en el tamaño y número de partículas. El trabajo se difundió el 29 de diciembre. Las observaciones permiten comprobar en qué capas dejan huella las emisiones e incorporar mejores datos a los modelos atmosféricos. La detección de azufre y partículas no equivale a medir directamente el efecto climático global ni un cambio en la capa de ozono.",
+        "categories": [
+          "Atmósfera",
+          "Clima",
+          "Contaminación"
+        ],
+        "doi": "10.1073/pnas.2616895123",
+        "date_trace": "Campañas 2015–2025; balance de NOAA previo y difusión 29/12"
+      },
+      {
+        "n": 8,
+        "country": "Alemania y ámbito internacional",
+        "title": "Un pulso de luz cambia la orientación de espines electrónicos en un material",
+        "body": "Un equipo liderado por la Universidad de Ratisbona empleó un pulso de luz para cambiar la orientación del espín de electrones en la superficie de un aislante topológico. En ese material, el sentido en que se mueve un electrón está ligado a la orientación de su espín. El campo eléctrico de la luz cambió el movimiento y con ello la orientación, en una fracción de una billonésima de segundo. El resultado se difundió el 29 de diciembre. Muestra una vía experimental para controlar señales a gran velocidad. El trabajo no presenta un procesador ni demuestra la velocidad de un equipo informático completo.",
+        "categories": [
+          "Física",
+          "Fotónica",
+          "Materiales"
+        ],
+        "doi": "10.1038/s41566-026-02054-3",
+        "date_trace": "Difusión universitaria 29/12; día de publicación no confirmado"
+      },
+      {
+        "n": 9,
+        "country": "China",
+        "title": "Un superconductor de capas resiste campos superiores a 40 teslas en una dirección",
+        "body": "Un equipo fabricó un cristal con capas superconductoras separadas por capas de otro compuesto. Al aplicar un campo magnético paralelo a las capas, observó un campo crítico superior a 40 teslas. En esas condiciones, el transporte eléctrico dentro y entre las capas se comportó de forma distinta. La diferencia respalda una interpretación sobre cómo se emparejan los electrones en campos intensos. El hallazgo se difundió el 29 de diciembre. El valor depende de la orientación y de las bajas temperaturas del ensayo. Aún falta comprobar su utilidad en dispositivos y en otras configuraciones de campo.",
+        "categories": [
+          "Física",
+          "Superconductividad"
+        ],
+        "doi": "10.1103/qtf9-lpgg",
+        "date_trace": "Difusión 29/12; día de publicación no confirmado"
+      },
+      {
+        "n": 10,
+        "country": "Rusia y ámbito internacional",
+        "title": "Reconstruyen modelos de roca en tres dimensiones con menos etiquetado manual",
+        "body": "Un equipo entrenó una red neuronal con imágenes de microtomografía de rocas para relacionar estructuras de poros observadas a distintas resoluciones. Luego ajustó el modelo con un conjunto pequeño de fragmentos etiquetados. Al comparar la permeabilidad estimada con un cálculo numérico más detallado, obtuvo correlaciones superiores a 0,96 en las tres direcciones evaluadas. El trabajo apareció en junio y se difundió el 29 de diciembre. El método puede orientar estudios de acuíferos o almacenamiento subterráneo. La comparación se hizo con modelos y datos específicos, sin demostrar el rendimiento en otras formaciones geológicas.",
+        "categories": [
+          "Geología",
+          "Inteligencia artificial"
+        ],
+        "doi": "10.46690/ager.2026.07.04",
+        "date_trace": "15/06 → difusión 29/12"
+      },
+      {
+        "n": 11,
+        "country": "Arabia Saudita y ámbito internacional",
+        "title": "Un modelo distingue enfermedades y plagas del maíz a partir de fotografías",
+        "body": "Un equipo evaluó un sistema que analiza fotografías de hojas de maíz tomadas en condiciones de campo. El modelo alcanzó 98,44% de acierto en una prueba que distinguía tres enfermedades foliares y 78,67% en otra, más difícil, que separaba trece tipos de plagas. El estudio se publicó en octubre y se difundió el 29 de diciembre. Los ensayos muestran dónde el reconocimiento de imágenes podría ayudar a priorizar inspecciones y dónde persisten errores importantes. Las cifras miden el desempeño en los conjuntos evaluados y no garantizan la misma precisión en nuevas regiones, variedades o condiciones de iluminación.",
+        "categories": [
+          "Agricultura",
+          "Inteligencia artificial"
+        ],
+        "doi": "10.3389/fpls.2026.1960161",
+        "date_trace": "12/10 → difusión 29/12"
+      },
+      {
+        "n": 12,
+        "country": "Noruega",
+        "title": "Fragmentos de vidrio romano apuntan a fabricación de cuentas en la Noruega rural",
+        "body": "Al revisar una tumba de Uthaug hallada en 1998, una arqueóloga del museo universitario de Trondheim reconoció que algunos objetos catalogados como cuentas eran fragmentos de vidrio sin trabajar. Entre ellos identificó teselas de mosaico romanas y un hilo azul, materiales compatibles con la fabricación de cuentas en la Escandinavia del siglo VIII. El museo informó del estudio en noviembre y el hallazgo volvió a divulgarse el 29 de diciembre. La evidencia cuestiona que la artesanía especializada se concentrara solo en centros comerciales del sur. Los objetos sugieren actividad artesanal, sin identificar un taller ni demostrar quién trabajó el vidrio.",
+        "categories": [
+          "Arqueología",
+          "Cultura"
+        ],
+        "doi": "10.82918/lja.2026.1.117156",
+        "date_trace": "Trabajo documentado en noviembre → difusión 29/12"
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "text": "Proceedings of the Royal Society B — Jacob Haney y colaboradores — Ensayo de campo en el lago 302 de Ontario."
+      },
+      {
+        "n": 2,
+        "text": "NASA — Expedición 75 y Agencia Espacial Canadiense — Restablecimiento operativo del circuito térmico B."
+      },
+      {
+        "n": 3,
+        "text": "PNAS — Bangjing Ding y colaboradores — Síntesis mundial de experimentos de calentamiento del suelo."
+      },
+      {
+        "n": 4,
+        "text": "Advanced Science — Yuxing Li, Edmund Lam y colaboradores — Holografía y evaluación de rotíferos."
+      },
+      {
+        "n": 5,
+        "text": "JAMA Network Open — Ensayo aleatorizado de no inferioridad sobre ketorolaco intravenoso pediátrico."
+      },
+      {
+        "n": 6,
+        "text": "Science Advances — Chirag Manchanda y colaboradores — Medición y modelado hiperlocal de carbono negro."
+      },
+      {
+        "n": 7,
+        "text": "PNAS y NOAA — Andrew W. Rollins y colaboradores — Mediciones aéreas de dióxido de azufre y aerosoles."
+      },
+      {
+        "n": 8,
+        "text": "Nature Photonics — Equipo de la Universidad de Ratisbona — Control óptico de corrientes con espín ligado al movimiento."
+      },
+      {
+        "n": 9,
+        "text": "Physical Review Letters — Junfa Lin, Jian Wang y colaboradores — Transporte en un cristal superconductor estratificado."
+      },
+      {
+        "n": 10,
+        "text": "Advances in Geo-Energy Research — Batyrkhan Gainitdinov y colaboradores — Modelado tridimensional y comparación de permeabilidad."
+      },
+      {
+        "n": 11,
+        "text": "Frontiers in Plant Science — Saleh Albahli y colaboradores — Evaluación del sistema PlantDefender."
+      },
+      {
+        "n": 12,
+        "text": "LEIZA Journal of Archaeology y NTNU University Museum — Birgit Maixner — Reanálisis de una tumba de Uthaug."
+      }
+    ],
+    "day_today": "El 29 de diciembre de 1996, el Gobierno de Guatemala y la Unidad Revolucionaria Nacional Guatemalteca firmaron el Acuerdo de Paz Firme y Duradera. El acuerdo puso fin a 36 años de conflicto armado interno y reunió compromisos para una etapa de paz y participación política.",
+    "quote": "«Lo importante es no dejar de hacerse preguntas.» — Albert Einstein.",
+    "hashtags": "#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias",
+    "cta": "Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.",
+    "text": "*💡 RUMBO AL SABER 💡*\n\nMartes, 29 de diciembre de 2026.\n\n1. Canadá y Estados Unidos - *El plástico flotante ofrece un hábitat de menor calidad que la madera en un lago* Durante 56 días, un equipo comparó doce parcelas abiertas en un lago de Ontario. Las que tenían plástico flotante albergaban menos invertebrados sobre el material que las que tenían madera. El plástico también sostenía menos clorofila del biofilm. Algunos peces depositaron huevos en el plástico. En un nido sobre espuma de construcción, el 10,4% de los huevos fue inviable, frente al 0,7% promedio de los demás nidos. El artículo se publicó el 16 y se difundió el 29 de diciembre. El resultado distingue entre ocupar un sitio y encontrar allí buenas condiciones. La señal de los huevos se observó en un solo nido y requiere confirmación.\n\n2. Estados Unidos y Canadá - *La Estación Espacial recupera el funcionamiento de uno de sus circuitos de refrigeración* Anil Menon y Joshua Kutryk completaron el 29 de diciembre las conexiones pendientes del circuito externo de refrigeración B de la Estación Espacial Internacional. El repuesto había quedado colocado el día 27. Tras esta nueva salida, los equipos de tierra pusieron en marcha la bomba y la NASA informó que el circuito operaba con normalidad. La reparación recupera capacidad para evacuar el calor de sistemas de la estación. El retorno del circuito al servicio es el avance verificado del día. La reactivación de equipos y cargas que se habían apagado de forma preventiva quedaba para los días siguientes.\n\n3. China y ámbito internacional - *El calentamiento reorganiza el carbono del suelo aunque el total cambie poco* Una síntesis de experimentos de calentamiento en campo encontró que el carbono orgánico total del suelo bajó un 2,5% en promedio. Sus componentes siguieron direcciones distintas: el carbono asociado a minerales aumentó un 3,2% y el carbono de partículas orgánicas disminuyó un 4,1%. El estudio de Bangjing Ding y colaboradores se publicó el 8 y se difundió el 29 de diciembre. Medir solo el total puede ocultar cambios relevantes en cómo se almacena el carbono. La intensidad y la duración del calentamiento influyeron en las respuestas. Los promedios combinan experimentos distintos y no predicen por sí solos cómo responderá cada suelo.\n\n4. Hong Kong, China - *La holografía sigue cambios en el nado de rotíferos expuestos a nanoplásticos* Un equipo de la Universidad de Hong Kong usó holografía con luz polarizada para reconstruir el movimiento en tres dimensiones de pequeños animales marinos a lo largo del tiempo. Al comparar rotíferos expuestos a partículas de poliestireno con animales de control, la técnica detectó cambios en el nado que podían pasar inadvertidos en una vista plana. El artículo apareció en línea en octubre y el equipo lo difundió el 29 de diciembre. Medir el movimiento antes de que aparezcan daños evidentes puede complementar los ensayos de toxicidad. La exposición fue experimental y el resultado no establece el daño que ocurre en el mar abierto.\n\n5. Canadá - *Un ensayo no confirma la equivalencia de dosis menores de un analgésico pediátrico* Un ensayo aleatorizado de urgencias pediátricas en Canadá comparó dos dosis reducidas de ketorolaco intravenoso con la dosis habitual en 180 participantes de 6 a 17 años. A los 60 minutos, las puntuaciones de dolor fueron parecidas, pero ninguna comparación cumplió el margen fijado de antemano para concluir que la dosis menor no era inferior. El resultado, publicado el 29 de diciembre, ilustra por qué dos promedios cercanos pueden dejar abierta una diferencia relevante. El estudio se realizó en un solo centro y su resultado no permite extrapolar a otros analgésicos ni decidir pautas para pacientes individuales.\n\n6. Estados Unidos - *Cartografían fuentes de carbono negro calle por calle en West Oakland* Un equipo combinó sensores móviles y fijos, datos del viento y un modelo de dispersión para estimar las emisiones horarias de carbono negro en celdas de 150 metros de lado en West Oakland. Partió de mediciones de 2017 y ajustó el inventario cuando sus predicciones se apartaban de las observaciones. El método permite examinar qué fuentes contribuyen al aire de un barrio, aunque estén fuera de él. El trabajo, publicado en octubre, se difundió el 29 de diciembre. Es una forma de orientar nuevas mediciones y controles locales. Su resolución y precisión dependen de la cobertura de sensores y del modelo usado.\n\n7. Estados Unidos - *Una década de mediciones detecta la huella de azufre de la aviación a gran altitud* Investigadores de NOAA examinaron 205 perfiles atmosféricos de siete campañas aéreas entre 2015 y 2025. En corredores de vuelo del hemisferio norte detectaron concentraciones elevadas de dióxido de azufre a unos 9 a 13 kilómetros, junto con cambios en el tamaño y número de partículas. El trabajo se difundió el 29 de diciembre. Las observaciones permiten comprobar en qué capas dejan huella las emisiones e incorporar mejores datos a los modelos atmosféricos. La detección de azufre y partículas no equivale a medir directamente el efecto climático global ni un cambio en la capa de ozono.\n\n8. Alemania y ámbito internacional - *Un pulso de luz cambia la orientación de espines electrónicos en un material* Un equipo liderado por la Universidad de Ratisbona empleó un pulso de luz para cambiar la orientación del espín de electrones en la superficie de un aislante topológico. En ese material, el sentido en que se mueve un electrón está ligado a la orientación de su espín. El campo eléctrico de la luz cambió el movimiento y con ello la orientación, en una fracción de una billonésima de segundo. El resultado se difundió el 29 de diciembre. Muestra una vía experimental para controlar señales a gran velocidad. El trabajo no presenta un procesador ni demuestra la velocidad de un equipo informático completo.\n\n9. China - *Un superconductor de capas resiste campos superiores a 40 teslas en una dirección* Un equipo fabricó un cristal con capas superconductoras separadas por capas de otro compuesto. Al aplicar un campo magnético paralelo a las capas, observó un campo crítico superior a 40 teslas. En esas condiciones, el transporte eléctrico dentro y entre las capas se comportó de forma distinta. La diferencia respalda una interpretación sobre cómo se emparejan los electrones en campos intensos. El hallazgo se difundió el 29 de diciembre. El valor depende de la orientación y de las bajas temperaturas del ensayo. Aún falta comprobar su utilidad en dispositivos y en otras configuraciones de campo.\n\n10. Rusia y ámbito internacional - *Reconstruyen modelos de roca en tres dimensiones con menos etiquetado manual* Un equipo entrenó una red neuronal con imágenes de microtomografía de rocas para relacionar estructuras de poros observadas a distintas resoluciones. Luego ajustó el modelo con un conjunto pequeño de fragmentos etiquetados. Al comparar la permeabilidad estimada con un cálculo numérico más detallado, obtuvo correlaciones superiores a 0,96 en las tres direcciones evaluadas. El trabajo apareció en junio y se difundió el 29 de diciembre. El método puede orientar estudios de acuíferos o almacenamiento subterráneo. La comparación se hizo con modelos y datos específicos, sin demostrar el rendimiento en otras formaciones geológicas.\n\n11. Arabia Saudita y ámbito internacional - *Un modelo distingue enfermedades y plagas del maíz a partir de fotografías* Un equipo evaluó un sistema que analiza fotografías de hojas de maíz tomadas en condiciones de campo. El modelo alcanzó 98,44% de acierto en una prueba que distinguía tres enfermedades foliares y 78,67% en otra, más difícil, que separaba trece tipos de plagas. El estudio se publicó en octubre y se difundió el 29 de diciembre. Los ensayos muestran dónde el reconocimiento de imágenes podría ayudar a priorizar inspecciones y dónde persisten errores importantes. Las cifras miden el desempeño en los conjuntos evaluados y no garantizan la misma precisión en nuevas regiones, variedades o condiciones de iluminación.\n\n12. Noruega - *Fragmentos de vidrio romano apuntan a fabricación de cuentas en la Noruega rural* Al revisar una tumba de Uthaug hallada en 1998, una arqueóloga del museo universitario de Trondheim reconoció que algunos objetos catalogados como cuentas eran fragmentos de vidrio sin trabajar. Entre ellos identificó teselas de mosaico romanas y un hilo azul, materiales compatibles con la fabricación de cuentas en la Escandinavia del siglo VIII. El museo informó del estudio en noviembre y el hallazgo volvió a divulgarse el 29 de diciembre. La evidencia cuestiona que la artesanía especializada se concentrara solo en centros comerciales del sur. Los objetos sugieren actividad artesanal, sin identificar un taller ni demostrar quién trabajó el vidrio.\n\n*Un día como Hoy:*\nEl 29 de diciembre de 1996, el Gobierno de Guatemala y la Unidad Revolucionaria Nacional Guatemalteca firmaron el Acuerdo de Paz Firme y Duradera. El acuerdo puso fin a 36 años de conflicto armado interno y reunió compromisos para una etapa de paz y participación política.\n\n*Cita:*\n«Lo importante es no dejar de hacerse preguntas.» — Albert Einstein.\n\n#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias\n\nComenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.\n\n*FUENTES*\n01- Proceedings of the Royal Society B — Jacob Haney y colaboradores — Ensayo de campo en el lago 302 de Ontario.\n02- NASA — Expedición 75 y Agencia Espacial Canadiense — Restablecimiento operativo del circuito térmico B.\n03- PNAS — Bangjing Ding y colaboradores — Síntesis mundial de experimentos de calentamiento del suelo.\n04- Advanced Science — Yuxing Li, Edmund Lam y colaboradores — Holografía y evaluación de rotíferos.\n05- JAMA Network Open — Ensayo aleatorizado de no inferioridad sobre ketorolaco intravenoso pediátrico.\n06- Science Advances — Chirag Manchanda y colaboradores — Medición y modelado hiperlocal de carbono negro.\n07- PNAS y NOAA — Andrew W. Rollins y colaboradores — Mediciones aéreas de dióxido de azufre y aerosoles.\n08- Nature Photonics — Equipo de la Universidad de Ratisbona — Control óptico de corrientes con espín ligado al movimiento.\n09- Physical Review Letters — Junfa Lin, Jian Wang y colaboradores — Transporte en un cristal superconductor estratificado.\n10- Advances in Geo-Energy Research — Batyrkhan Gainitdinov y colaboradores — Modelado tridimensional y comparación de permeabilidad.\n11- Frontiers in Plant Science — Saleh Albahli y colaboradores — Evaluación del sistema PlantDefender.\n12- LEIZA Journal of Archaeology y NTNU University Museum — Birgit Maixner — Reanálisis de una tumba de Uthaug.\n\n🔎 *INFORME AMPLIATORIO DE HOY*\n[[RAS_ENLACE_INFORME_DIA]]\n\n🧭 *¿QUIERES AMPLIAR OTRA NOTICIA?*\nAbre el Informe Ampliatorio y, desde tu propia cuenta de ChatGPT, solicita:\n“Genera el Informe Ampliatorio de la noticia N.º [X] de este mismo boletín.”\nLa conversación creada por el lector será independiente y privada en su propia cuenta."
+  },
+  "report": {
+    "model": "RAS-IA-MODELO-2.0",
+    "n": 1,
+    "dossier_title": "Cuando el plástico flotante se convierte en hábitat",
+    "sections": [
+      {
+        "n": 1,
+        "title": "Descubrimiento y despertar de la curiosidad",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Un pez pone huevos bajo un objeto que flota. ¿Basta observar el desove para saber que ese lugar es un buen criadero? En un lago de Ontario, un equipo puso esa pregunta a prueba comparando la madera que flota naturalmente con objetos plásticos. Siguió lo que ocurría tanto en la superficie de los materiales como debajo de ellos."
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Contexto y conocimientos fundamentales",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los **macroplásticos** son piezas de más de 5 mm en la definición del estudio. Al flotar, ofrecen superficies para que se adhieran microorganismos y estructuras bajo las que los peces pueden resguardarse o reproducirse. El **biofilm** es la película de organismos adherida a una superficie. Medir su clorofila da una señal de la cantidad de organismos fotosintéticos presentes; no mide por sí sola todo el alimento disponible."
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Importancia y trascendencia",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La calidad de un hábitat importa tanto como el espacio que añade. Una superficie puede ser utilizada por peces y, a la vez, sostener menos crecimiento algal o menos invertebrados que la madera. Para la gestión de orillas y residuos, esa distinción ayuda a formular mejores preguntas: qué organismos usan el material y qué resultado obtienen."
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Explicación del descubrimiento o innovación",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los materiales plásticos y la madera sostuvieron comunidades diferentes. La clorofila y la abundancia de invertebrados sobre los materiales plásticos fueron, en general, menores. Se observaron desoves en ambos tipos de sustrato. Un nido sobre espuma de poliestireno extruido tuvo una proporción inusual de huevos inviables. Esa observación plantea una hipótesis sobre el sustrato; el estudio no aisló una causa ni estimó una tasa general de daño."
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Analogías, ejemplos e ilustraciones didácticas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Piensa en dos lugares que parecen refugios bajo el agua. Ambos ofrecen techo, pero pueden diferir en los organismos que crecen allí y en las condiciones para los huevos. La analogía ayuda a separar dos mediciones: ocupación y calidad. El experimento añadió también parcelas sin material para distinguir el efecto de incorporar una estructura flotante."
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Análisis comparativo: antes y después",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los hallazgos previos mostraban que animales acuáticos utilizan objetos flotantes. El aporte experimental es comparar el plástico con un material natural y con orillas a las que no se añadió una estructura."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Aspecto",
+              "Con madera",
+              "Con plástico"
+            ],
+            "rows": [
+              [
+                "Biofilm",
+                "Más clorofila en la comparación de superficies.",
+                "Menor clorofila media en fragmentos y espuma."
+              ],
+              [
+                "Invertebrados sobre el material",
+                "Mayor abundancia media.",
+                "Menor abundancia media."
+              ],
+              [
+                "Reproducción",
+                "Hubo nidos sobre madera.",
+                "Hubo nidos sobre plástico. Uno sobre espuma registró una fracción inusual de huevos inviables."
+              ]
+            ],
+            "caption": "Resultados en el lago estudiado. Los promedios no describen todos los materiales ni todos los nidos."
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Metodología y evidencias verificadas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "En el **lago 302 del IISD Experimental Lakes Area**, en Ontario, el equipo comparó 12 parcelas de 4 por 2 metros durante 56 días, con cuatro por tratamiento. Las parcelas quedaron abiertas al resto del lago. Además de recolectar biofilm e invertebrados, los investigadores observaron el comportamiento de los peces con cámaras y evaluaron el desarrollo de los huevos recogidos."
+          },
+          {
+            "type": "paragraph",
+            "text": "La clorofila media del biofilm fue **0,01 ± 0,01 µg/cm²** en fragmentos plásticos y **0,02 ± 0,03 µg/cm²** en espuma, frente a **0,30 ± 0,10 µg/cm²** en madera. Los valores tras el signo ± son desviaciones estándar. Un nido sobre espuma registró **10,4%** de huevos inviables. Los demás nidos promediaron **0,7%**, con un rango de 0 a 4%."
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Aplicaciones prácticas y beneficiarios",
+        "blocks": [
+          {
+            "type": "list",
+            "items": [
+              "Los equipos de vigilancia de lagos pueden registrar el material de cada superficie junto con el número de organismos que la ocupan.",
+              "Los gestores de orillas pueden evaluar los efectos de retirar residuos o conservar madera natural mediante seguimiento local.",
+              "Los programas educativos pueden usar el ensayo para explicar por qué una comparación con controles ayuda a interpretar una observación."
+            ]
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Limitaciones, riesgos e interrogantes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El experimento corresponde a un lago y 56 días. En el campo no se pudo controlar por completo la edad de cada nido, que puede influir en el recuento de huevos inviables. El valor alto se observó en un único nido sobre espuma. No se midió el éxito de toda la población ni se verificó que una sustancia liberada por el plástico explicara el resultado."
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Perspectivas futuras y nuevas oportunidades",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Un siguiente paso sería comparar muchos nidos de edad conocida sobre materiales específicos y hacer el seguimiento hasta la eclosión. Repetir el experimento en otros lagos permitiría saber qué diferencias se repiten y cuáles dependen de factores locales, como la temperatura, la especie o el tiempo que lleva flotando el material."
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Reflexión magistral y motivación para seguir aprendiendo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Contar cuántos animales se acercan a una superficie responde una pregunta. Medir cómo se desarrollan sus crías responde otra. La posibilidad de una trampa ecológica exige comprobar que el sitio atrae animales y que las consecuencias reducen su éxito."
+          },
+          {
+            "type": "challenge",
+            "question": "¿Qué conclusión está respaldada sobre los huevos del nido sobre espuma?",
+            "options": [
+              "La espuma causó el mismo daño en todos los nidos.",
+              "Fue una señal en un solo nido que necesita repetirse antes de atribuirle una causa.",
+              "La ocupación demuestra que el plástico es un hábitat de buena calidad."
+            ],
+            "answer": 1,
+            "explanation": "El 10,4% se observó en un solo nido. La edad del nido y otras condiciones podrían influir.",
+            "retry": "Distingue una observación individual de un patrón repetido."
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Respaldo científico y documental",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Jacob Haney, B. L. Ludena, A. Younus, T. J. Hoellein, P. J. Blanchfield y C. M. Rochman publicaron *Floating plastic alters nearshore communities and functions as a low-quality habitat in a freshwater lake* el 16 de diciembre de 2026, en *Proceedings of the Royal Society B*, volumen 293, artículo 20261412. DOI **10.1098/rspb.2026.1412**. Participaron la Universidad de Toronto, Loyola University Chicago y Fisheries and Oceans Canada. Se declaró apoyo parcial de Sigma Xi y del Consejo de Investigación en Ciencias Naturales e Ingeniería de Canadá."
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "label": "Publicación primaria",
+                "url": "https://doi.org/10.1098/rspb.2026.1412"
+              },
+              {
+                "label": "Texto íntegro en PubMed Central",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13873451/"
+              },
+              {
+                "label": "Difusión del 29 de diciembre, con testimonio del autor",
+                "url": "https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "text": "1. Descubrimiento y despertar de la curiosidad\n\nUn pez pone huevos bajo un objeto que flota. ¿Basta observar el desove para saber que ese lugar es un buen criadero? En un lago de Ontario, un equipo puso esa pregunta a prueba comparando la madera que flota naturalmente con objetos plásticos. Siguió lo que ocurría tanto en la superficie de los materiales como debajo de ellos.\n\n2. Contexto y conocimientos fundamentales\n\nLos macroplásticos son piezas de más de 5 mm en la definición del estudio. Al flotar, ofrecen superficies para que se adhieran microorganismos y estructuras bajo las que los peces pueden resguardarse o reproducirse. El biofilm es la película de organismos adherida a una superficie. Medir su clorofila da una señal de la cantidad de organismos fotosintéticos presentes; no mide por sí sola todo el alimento disponible.\n\n3. Importancia y trascendencia\n\nLa calidad de un hábitat importa tanto como el espacio que añade. Una superficie puede ser utilizada por peces y, a la vez, sostener menos crecimiento algal o menos invertebrados que la madera. Para la gestión de orillas y residuos, esa distinción ayuda a formular mejores preguntas: qué organismos usan el material y qué resultado obtienen.\n\n4. Explicación del descubrimiento o innovación\n\nLos materiales plásticos y la madera sostuvieron comunidades diferentes. La clorofila y la abundancia de invertebrados sobre los materiales plásticos fueron, en general, menores. Se observaron desoves en ambos tipos de sustrato. Un nido sobre espuma de poliestireno extruido tuvo una proporción inusual de huevos inviables. Esa observación plantea una hipótesis sobre el sustrato; el estudio no aisló una causa ni estimó una tasa general de daño.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nPiensa en dos lugares que parecen refugios bajo el agua. Ambos ofrecen techo, pero pueden diferir en los organismos que crecen allí y en las condiciones para los huevos. La analogía ayuda a separar dos mediciones: ocupación y calidad. El experimento añadió también parcelas sin material para distinguir el efecto de incorporar una estructura flotante.\n\n6. Análisis comparativo: antes y después\n\nLos hallazgos previos mostraban que animales acuáticos utilizan objetos flotantes. El aporte experimental es comparar el plástico con un material natural y con orillas a las que no se añadió una estructura.\n\nResultados en el lago estudiado. Los promedios no describen todos los materiales ni todos los nidos.\nAspecto | Con madera | Con plástico\nBiofilm | Más clorofila en la comparación de superficies. | Menor clorofila media en fragmentos y espuma.\nInvertebrados sobre el material | Mayor abundancia media. | Menor abundancia media.\nReproducción | Hubo nidos sobre madera. | Hubo nidos sobre plástico. Uno sobre espuma registró una fracción inusual de huevos inviables.\n\n7. Metodología y evidencias verificadas\n\nEn el lago 302 del IISD Experimental Lakes Area, en Ontario, el equipo comparó 12 parcelas de 4 por 2 metros durante 56 días, con cuatro por tratamiento. Las parcelas quedaron abiertas al resto del lago. Además de recolectar biofilm e invertebrados, los investigadores observaron el comportamiento de los peces con cámaras y evaluaron el desarrollo de los huevos recogidos.\n\nLa clorofila media del biofilm fue 0,01 ± 0,01 µg/cm² en fragmentos plásticos y 0,02 ± 0,03 µg/cm² en espuma, frente a 0,30 ± 0,10 µg/cm² en madera. Los valores tras el signo ± son desviaciones estándar. Un nido sobre espuma registró 10,4% de huevos inviables. Los demás nidos promediaron 0,7%, con un rango de 0 a 4%.\n\n8. Aplicaciones prácticas y beneficiarios\n\n• Los equipos de vigilancia de lagos pueden registrar el material de cada superficie junto con el número de organismos que la ocupan.\n• Los gestores de orillas pueden evaluar los efectos de retirar residuos o conservar madera natural mediante seguimiento local.\n• Los programas educativos pueden usar el ensayo para explicar por qué una comparación con controles ayuda a interpretar una observación.\n\n9. Limitaciones, riesgos e interrogantes\n\nEl experimento corresponde a un lago y 56 días. En el campo no se pudo controlar por completo la edad de cada nido, que puede influir en el recuento de huevos inviables. El valor alto se observó en un único nido sobre espuma. No se midió el éxito de toda la población ni se verificó que una sustancia liberada por el plástico explicara el resultado.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nUn siguiente paso sería comparar muchos nidos de edad conocida sobre materiales específicos y hacer el seguimiento hasta la eclosión. Repetir el experimento en otros lagos permitiría saber qué diferencias se repiten y cuáles dependen de factores locales, como la temperatura, la especie o el tiempo que lleva flotando el material.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nContar cuántos animales se acercan a una superficie responde una pregunta. Medir cómo se desarrollan sus crías responde otra. La posibilidad de una trampa ecológica exige comprobar que el sitio atrae animales y que las consecuencias reducen su éxito.\n\n¿Qué conclusión está respaldada sobre los huevos del nido sobre espuma?\n1) La espuma causó el mismo daño en todos los nidos.\n2) Fue una señal en un solo nido que necesita repetirse antes de atribuirle una causa.\n3) La ocupación demuestra que el plástico es un hábitat de buena calidad.\nEl 10,4% se observó en un solo nido. La edad del nido y otras condiciones podrían influir.\nDistingue una observación individual de un patrón repetido.\n\n12. Respaldo científico y documental\n\nJacob Haney, B. L. Ludena, A. Younus, T. J. Hoellein, P. J. Blanchfield y C. M. Rochman publicaron Floating plastic alters nearshore communities and functions as a low-quality habitat in a freshwater lake el 16 de diciembre de 2026, en Proceedings of the Royal Society B, volumen 293, artículo 20261412. DOI 10.1098/rspb.2026.1412. Participaron la Universidad de Toronto, Loyola University Chicago y Fisheries and Oceans Canada. Se declaró apoyo parcial de Sigma Xi y del Consejo de Investigación en Ciencias Naturales e Ingeniería de Canadá.\n\nPublicación primaria — https://doi.org/10.1098/rspb.2026.1412\nTexto íntegro en PubMed Central — https://pmc.ncbi.nlm.nih.gov/articles/PMC13873451/\nDifusión del 29 de diciembre, con testimonio del autor — https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html",
+    "audio_script": "¿Qué hace que un refugio bajo el agua sea bueno? En un lago de Ontario, los científicos colocaron madera en unas parcelas y plástico en otras. Dejaron un tercer grupo sin material añadido. Durante cincuenta y seis días observaron cómo cambiaba la vida del lago. La madera sostuvo, en promedio, más clorofila y más invertebrados sobre su superficie. Los peces podían poner huevos en los dos materiales. En un nido encontrado sobre espuma hubo una proporción inusual de huevos que no prosperaban. Un solo nido no indica la causa. Hace falta repetir la comparación y controlar la edad de los nidos. La próxima vez que veas un objeto que flota, pregúntate quién lo utiliza y qué otras observaciones harían falta para saber si de verdad le favorece.",
+    "feed_audio_script": "Un pez puede poner huevos sobre plástico flotante. ¿Significa que encontró un buen criadero? Acompaña a un equipo que siguió un lago canadiense durante cincuenta y seis días y comparó lo que ocurría bajo el plástico y la madera.",
+    "doi": "10.1098/rspb.2026.1412",
+    "source_doc": "Proceedings of the Royal Society B — Jacob Haney y colaboradores — Ensayo de campo en el lago 302 de Ontario.",
+    "primary_source": "https://doi.org/10.1098/rspb.2026.1412",
+    "publication_date": "2026-12-16",
+    "dissemination_date": "2026-12-29",
+    "status": "Verificado",
+    "images": [
+      {
+        "path": "assets/informes/2026-12-29/cabecera.jpg",
+        "src": "assets/informes/2026-12-29/cabecera.jpg",
+        "section": 0,
+        "role": "cover",
+        "alt": "Esquema de un lago con peces bajo madera y plástico flotantes",
+        "caption": "Portada conceptual original RAS. No representa una fotografía del lago.",
+        "condition": "Visual RAS original"
+      },
+      {
+        "path": "assets/informes/2026-12-29/parcelas.png",
+        "src": "assets/informes/2026-12-29/parcelas.png",
+        "section": 5,
+        "role": "internal",
+        "alt": "Doce parcelas, cuatro con plástico, cuatro con madera y cuatro sin material añadido",
+        "caption": "Resumen didáctico del diseño de campo, sin representar la distribución espacial real.",
+        "condition": "Visual RAS original"
+      },
+      {
+        "path": "assets/informes/2026-12-29/biofilm.png",
+        "src": "assets/informes/2026-12-29/biofilm.png",
+        "section": 7,
+        "role": "internal",
+        "alt": "Clorofila media de 0,01 en fragmentos plásticos, 0,02 en espuma y 0,30 microgramos por centímetro cuadrado en madera",
+        "caption": "Gráfico RAS derivado de la fuente primaria. Se muestran las medias; la variabilidad se informa en el texto.",
+        "condition": "Visual RAS original"
+      }
+    ],
+    "visual_status": "complete",
+    "qa": {
+      "sections": 12,
+      "challenge_section": 11,
+      "table_columns_valid": true,
+      "original_visuals": true
+    }
+  },
+  "qa": {
+    "coverage": "12/10",
+    "rounds": [
+      {
+        "name": "Ronda 1 Lista-1",
+        "attempted": true,
+        "group_searches_complete": true,
+        "certified_exhaustion": false,
+        "groups": [
+          {
+            "group": "G",
+            "sources": [
+              {
+                "site": "phys.org",
+                "query": "site:phys.org research discovery \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "eurekalert.org",
+                "query": "site:eurekalert.org research discovery \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "agenciasinc.es",
+                "query": "site:agenciasinc.es research discovery \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "C",
+            "sources": [
+              {
+                "site": "spectrum.ieee.org",
+                "query": "site:spectrum.ieee.org robotics automation \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "csail.mit.edu",
+                "query": "site:csail.mit.edu robotics automation \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 1,
+                "queried": true
+              },
+              {
+                "site": "wyss.harvard.edu",
+                "query": "site:wyss.harvard.edu robotics automation \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "therobotreport.com",
+                "query": "site:therobotreport.com robotics automation \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "H",
+            "sources": [
+              {
+                "site": "nasa.gov",
+                "query": "site:nasa.gov space ocean climate \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "esa.int",
+                "query": "site:esa.int space ocean climate \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 4,
+                "queried": true
+              },
+              {
+                "site": "noaa.gov",
+                "query": "site:noaa.gov space ocean climate \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "oceanexplorer.noaa.gov",
+                "query": "site:oceanexplorer.noaa.gov space ocean climate \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "oceanservice.noaa.gov",
+                "query": "site:oceanservice.noaa.gov space ocean climate \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "climate.copernicus.eu",
+                "query": "site:climate.copernicus.eu space ocean climate \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "I",
+            "sources": [
+              {
+                "site": "nationalgeographic.org",
+                "query": "site:nationalgeographic.org conservation marine \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 1,
+                "queried": true
+              },
+              {
+                "site": "si.edu",
+                "query": "site:si.edu conservation marine \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "whoi.edu",
+                "query": "site:whoi.edu conservation marine \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "scripps.ucsd.edu",
+                "query": "site:scripps.ucsd.edu conservation marine \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "schmidtocean.org",
+                "query": "site:schmidtocean.org conservation marine \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 1,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "F",
+            "sources": [
+              {
+                "site": "spectrum.ieee.org",
+                "query": "site:spectrum.ieee.org infrastructure network \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "telegeography.com",
+                "query": "site:telegeography.com infrastructure network \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "weforum.org",
+                "query": "site:weforum.org infrastructure network \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "janes.com",
+                "query": "site:janes.com infrastructure network \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "E",
+            "sources": [
+              {
+                "site": "patents.google.com",
+                "query": "site:patents.google.com patent pilot \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "wipo.int",
+                "query": "site:wipo.int patent pilot \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "ycombinator.com",
+                "query": "site:ycombinator.com patent pilot \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "darpa.mil",
+                "query": "site:darpa.mil patent pilot \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "A",
+            "sources": [
+              {
+                "site": "nature.com",
+                "query": "site:nature.com original research \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "nature.com/nclimate",
+                "query": "site:nature.com/nclimate original research \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "science.org",
+                "query": "site:science.org original research \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 2,
+                "queried": true
+              },
+              {
+                "site": "thelancet.com",
+                "query": "site:thelancet.com original research \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "nejm.org",
+                "query": "site:nejm.org original research \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "pnas.org",
+                "query": "site:pnas.org original research \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "pubs.acs.org/esthag",
+                "query": "site:pubs.acs.org/esthag original research \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "B",
+            "sources": [
+              {
+                "site": "nature.com/nnano",
+                "query": "site:nature.com/nnano nanotechnology device \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "pubs.acs.org/ancac3",
+                "query": "site:pubs.acs.org/ancac3 nanotechnology device \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "nature.com/natbiomedeng",
+                "query": "site:nature.com/natbiomedeng nanotechnology device \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "ieeexplore.ieee.org",
+                "query": "site:ieeexplore.ieee.org nanotechnology device \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "D",
+            "sources": [
+              {
+                "site": "arxiv.org",
+                "query": "site:arxiv.org experimental science \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "biorxiv.org",
+                "query": "site:biorxiv.org experimental science \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "medrxiv.org",
+                "query": "site:medrxiv.org experimental science \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ronda 1 Lista-2",
+        "attempted": true,
+        "group_searches_complete": true,
+        "certified_exhaustion": false,
+        "groups": [
+          {
+            "group": "G",
+            "sources": [
+              {
+                "site": "news.mit.edu",
+                "query": "site:news.mit.edu research discovery \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "ethz.ch",
+                "query": "site:ethz.ch research discovery \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "imperial.ac.uk",
+                "query": "site:imperial.ac.uk research discovery \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "C",
+            "sources": [
+              {
+                "site": "bair.berkeley.edu",
+                "query": "site:bair.berkeley.edu robotics automation \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "ri.cmu.edu",
+                "query": "site:ri.cmu.edu robotics automation \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "is.mpg.de",
+                "query": "site:is.mpg.de robotics automation \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "hai.stanford.edu",
+                "query": "site:hai.stanford.edu robotics automation \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "H",
+            "sources": [
+              {
+                "site": "jaxa.jp",
+                "query": "site:jaxa.jp space ocean climate \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 1,
+                "queried": true
+              },
+              {
+                "site": "isro.gov.in",
+                "query": "site:isro.gov.in space ocean climate \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 3,
+                "queried": true
+              },
+              {
+                "site": "usgs.gov",
+                "query": "site:usgs.gov space ocean climate \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "ioc.unesco.org",
+                "query": "site:ioc.unesco.org space ocean climate \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "I",
+            "sources": [
+              {
+                "site": "iucn.org",
+                "query": "site:iucn.org conservation marine \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "unep.org",
+                "query": "site:unep.org conservation marine \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "ipbes.net",
+                "query": "site:ipbes.net conservation marine \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "wmo.int",
+                "query": "site:wmo.int conservation marine \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "ipcc.ch",
+                "query": "site:ipcc.ch conservation marine \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "F",
+            "sources": [
+              {
+                "site": "itu.int",
+                "query": "site:itu.int infrastructure network \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 4,
+                "queried": true
+              },
+              {
+                "site": "iea.org",
+                "query": "site:iea.org infrastructure network \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "worldbank.org",
+                "query": "site:worldbank.org infrastructure network \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "icann.org",
+                "query": "site:icann.org infrastructure network \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "E",
+            "sources": [
+              {
+                "site": "epo.org",
+                "query": "site:epo.org patent pilot \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "arpa-e.energy.gov",
+                "query": "site:arpa-e.energy.gov patent pilot \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "cordis.europa.eu",
+                "query": "site:cordis.europa.eu patent pilot \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "A",
+            "sources": [
+              {
+                "site": "cell.com",
+                "query": "site:cell.com original research \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "jamanetwork.com",
+                "query": "site:jamanetwork.com original research \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "bmj.com",
+                "query": "site:bmj.com original research \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "royalsocietypublishing.org",
+                "query": "site:royalsocietypublishing.org original research \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "iopscience.iop.org",
+                "query": "site:iopscience.iop.org original research \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "onlinelibrary.wiley.com",
+                "query": "site:onlinelibrary.wiley.com original research \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "sciencedirect.com",
+                "query": "site:sciencedirect.com original research \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "B",
+            "sources": [
+              {
+                "site": "pubs.acs.org/nalefd",
+                "query": "site:pubs.acs.org/nalefd nanotechnology device \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "advanced.onlinelibrary.wiley.com/journal/15214095",
+                "query": "site:advanced.onlinelibrary.wiley.com/journal/15214095 nanotechnology device \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "pubs.rsc.org",
+                "query": "site:pubs.rsc.org nanotechnology device \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "advanced.onlinelibrary.wiley.com/journal/21983844",
+                "query": "site:advanced.onlinelibrary.wiley.com/journal/21983844 nanotechnology device \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "D",
+            "sources": [
+              {
+                "site": "chemrxiv.org",
+                "query": "site:chemrxiv.org experimental science \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "researchsquare.com",
+                "query": "site:researchsquare.com experimental science \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "osf.io",
+                "query": "site:osf.io experimental science \"December 29, 2026\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ronda 2 Lista-1",
+        "attempted": true,
+        "group_searches_complete": true,
+        "certified_exhaustion": false,
+        "groups": [
+          {
+            "group": "G",
+            "sources": [
+              {
+                "site": "agenciasinc.es",
+                "query": "site:agenciasinc.es feature results science \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 1,
+                "queried": true
+              },
+              {
+                "site": "eurekalert.org",
+                "query": "site:eurekalert.org feature results science \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "phys.org",
+                "query": "site:phys.org feature results science \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 1,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "C",
+            "sources": [
+              {
+                "site": "therobotreport.com",
+                "query": "site:therobotreport.com prototype artificial intelligence measured \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "wyss.harvard.edu",
+                "query": "site:wyss.harvard.edu prototype artificial intelligence measured \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "csail.mit.edu",
+                "query": "site:csail.mit.edu prototype artificial intelligence measured \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 4,
+                "queried": true
+              },
+              {
+                "site": "spectrum.ieee.org",
+                "query": "site:spectrum.ieee.org prototype artificial intelligence measured \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "H",
+            "sources": [
+              {
+                "site": "climate.copernicus.eu",
+                "query": "site:climate.copernicus.eu observation scientific results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "oceanservice.noaa.gov",
+                "query": "site:oceanservice.noaa.gov observation scientific results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "oceanexplorer.noaa.gov",
+                "query": "site:oceanexplorer.noaa.gov observation scientific results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "noaa.gov",
+                "query": "site:noaa.gov observation scientific results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "esa.int",
+                "query": "site:esa.int observation scientific results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "nasa.gov",
+                "query": "site:nasa.gov observation scientific results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "I",
+            "sources": [
+              {
+                "site": "schmidtocean.org",
+                "query": "site:schmidtocean.org biodiversity new species \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "scripps.ucsd.edu",
+                "query": "site:scripps.ucsd.edu biodiversity new species \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "whoi.edu",
+                "query": "site:whoi.edu biodiversity new species \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "si.edu",
+                "query": "site:si.edu biodiversity new species \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "nationalgeographic.org",
+                "query": "site:nationalgeographic.org biodiversity new species \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "F",
+            "sources": [
+              {
+                "site": "janes.com",
+                "query": "site:janes.com grid measured trial \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "weforum.org",
+                "query": "site:weforum.org grid measured trial \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "telegeography.com",
+                "query": "site:telegeography.com grid measured trial \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "spectrum.ieee.org",
+                "query": "site:spectrum.ieee.org grid measured trial \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "E",
+            "sources": [
+              {
+                "site": "darpa.mil",
+                "query": "site:darpa.mil applied prototype \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "ycombinator.com",
+                "query": "site:ycombinator.com applied prototype \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "wipo.int",
+                "query": "site:wipo.int applied prototype \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "patents.google.com",
+                "query": "site:patents.google.com applied prototype \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "A",
+            "sources": [
+              {
+                "site": "pubs.acs.org/esthag",
+                "query": "site:pubs.acs.org/esthag experimental study results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "pnas.org",
+                "query": "site:pnas.org experimental study results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "nejm.org",
+                "query": "site:nejm.org experimental study results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "thelancet.com",
+                "query": "site:thelancet.com experimental study results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "science.org",
+                "query": "site:science.org experimental study results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "nature.com/nclimate",
+                "query": "site:nature.com/nclimate experimental study results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "nature.com",
+                "query": "site:nature.com experimental study results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "B",
+            "sources": [
+              {
+                "site": "ieeexplore.ieee.org",
+                "query": "site:ieeexplore.ieee.org materials validation test \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "nature.com/natbiomedeng",
+                "query": "site:nature.com/natbiomedeng materials validation test \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "pubs.acs.org/ancac3",
+                "query": "site:pubs.acs.org/ancac3 materials validation test \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "nature.com/nnano",
+                "query": "site:nature.com/nnano materials validation test \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "D",
+            "sources": [
+              {
+                "site": "medrxiv.org",
+                "query": "site:medrxiv.org preprint test study \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "biorxiv.org",
+                "query": "site:biorxiv.org preprint test study \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "arxiv.org",
+                "query": "site:arxiv.org preprint test study \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ronda 2 Lista-2",
+        "attempted": true,
+        "group_searches_complete": true,
+        "certified_exhaustion": false,
+        "groups": [
+          {
+            "group": "G",
+            "sources": [
+              {
+                "site": "imperial.ac.uk",
+                "query": "site:imperial.ac.uk feature results science \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "ethz.ch",
+                "query": "site:ethz.ch feature results science \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "news.mit.edu",
+                "query": "site:news.mit.edu feature results science \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "C",
+            "sources": [
+              {
+                "site": "hai.stanford.edu",
+                "query": "site:hai.stanford.edu prototype artificial intelligence measured \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "is.mpg.de",
+                "query": "site:is.mpg.de prototype artificial intelligence measured \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "ri.cmu.edu",
+                "query": "site:ri.cmu.edu prototype artificial intelligence measured \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "bair.berkeley.edu",
+                "query": "site:bair.berkeley.edu prototype artificial intelligence measured \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "H",
+            "sources": [
+              {
+                "site": "ioc.unesco.org",
+                "query": "site:ioc.unesco.org observation scientific results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "usgs.gov",
+                "query": "site:usgs.gov observation scientific results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "isro.gov.in",
+                "query": "site:isro.gov.in observation scientific results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "jaxa.jp",
+                "query": "site:jaxa.jp observation scientific results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "I",
+            "sources": [
+              {
+                "site": "ipcc.ch",
+                "query": "site:ipcc.ch biodiversity new species \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "wmo.int",
+                "query": "site:wmo.int biodiversity new species \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "ipbes.net",
+                "query": "site:ipbes.net biodiversity new species \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "unep.org",
+                "query": "site:unep.org biodiversity new species \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 1,
+                "queried": true
+              },
+              {
+                "site": "iucn.org",
+                "query": "site:iucn.org biodiversity new species \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "F",
+            "sources": [
+              {
+                "site": "icann.org",
+                "query": "site:icann.org grid measured trial \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "worldbank.org",
+                "query": "site:worldbank.org grid measured trial \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              },
+              {
+                "site": "iea.org",
+                "query": "site:iea.org grid measured trial \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "itu.int",
+                "query": "site:itu.int grid measured trial \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 5,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "E",
+            "sources": [
+              {
+                "site": "cordis.europa.eu",
+                "query": "site:cordis.europa.eu applied prototype \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "arpa-e.energy.gov",
+                "query": "site:arpa-e.energy.gov applied prototype \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "epo.org",
+                "query": "site:epo.org applied prototype \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "A",
+            "sources": [
+              {
+                "site": "sciencedirect.com",
+                "query": "site:sciencedirect.com experimental study results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "onlinelibrary.wiley.com",
+                "query": "site:onlinelibrary.wiley.com experimental study results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "iopscience.iop.org",
+                "query": "site:iopscience.iop.org experimental study results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 4,
+                "queried": true
+              },
+              {
+                "site": "royalsocietypublishing.org",
+                "query": "site:royalsocietypublishing.org experimental study results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "bmj.com",
+                "query": "site:bmj.com experimental study results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 1,
+                "queried": true
+              },
+              {
+                "site": "jamanetwork.com",
+                "query": "site:jamanetwork.com experimental study results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "cell.com",
+                "query": "site:cell.com experimental study results \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "B",
+            "sources": [
+              {
+                "site": "advanced.onlinelibrary.wiley.com/journal/21983844",
+                "query": "site:advanced.onlinelibrary.wiley.com/journal/21983844 materials validation test \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "pubs.rsc.org",
+                "query": "site:pubs.rsc.org materials validation test \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "advanced.onlinelibrary.wiley.com/journal/15214095",
+                "query": "site:advanced.onlinelibrary.wiley.com/journal/15214095 materials validation test \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "pubs.acs.org/nalefd",
+                "query": "site:pubs.acs.org/nalefd materials validation test \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          },
+          {
+            "group": "D",
+            "sources": [
+              {
+                "site": "osf.io",
+                "query": "site:osf.io preprint test study \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "researchsquare.com",
+                "query": "site:researchsquare.com preprint test study \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              },
+              {
+                "site": "chemrxiv.org",
+                "query": "site:chemrxiv.org preprint test study \"2026-12-29\" after:2026-12-28 before:2026-12-30",
+                "indexed_results": 0,
+                "queried": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "final_sweep": true,
+    "thematic_sweep": [
+      {
+        "n": 1,
+        "topic": "climate adaptation",
+        "query": "climate adaptation \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 2,
+        "topic": "pollution environment",
+        "query": "pollution environment \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 3,
+        "topic": "microplastics",
+        "query": "microplastics \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 4,
+        "topic": "deep ocean",
+        "query": "deep ocean \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 5,
+        "topic": "water freshwater",
+        "query": "water freshwater \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 6,
+        "topic": "biodiversity conservation",
+        "query": "biodiversity conservation \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 7,
+        "topic": "agriculture food",
+        "query": "agriculture food \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 8,
+        "topic": "clean energy storage",
+        "query": "clean energy storage \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 9,
+        "topic": "medicine clinical",
+        "query": "medicine clinical \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 10,
+        "topic": "aging quality life",
+        "query": "aging quality life \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 11,
+        "topic": "disaster warning",
+        "query": "disaster warning \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 12,
+        "topic": "circular materials",
+        "query": "circular materials \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 13,
+        "topic": "mobility cities",
+        "query": "mobility cities \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 14,
+        "topic": "robotics AI",
+        "query": "robotics AI \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 15,
+        "topic": "accessibility disability",
+        "query": "accessibility disability \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 16,
+        "topic": "satellite Earth observation",
+        "query": "satellite Earth observation \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 17,
+        "topic": "animal behaviour",
+        "query": "animal behaviour \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 18,
+        "topic": "archaeology paleontology",
+        "query": "archaeology paleontology \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 19,
+        "topic": "geology paleoclimate",
+        "query": "geology paleoclimate \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      },
+      {
+        "n": 20,
+        "topic": "physics experimental breakthrough",
+        "query": "physics experimental breakthrough \"December 29, 2026\" after:2026-12-28 before:2026-12-30 (site:phys.org OR site:eurekalert.org OR site:nature.com OR site:science.org OR site:nasa.gov OR site:pnas.org OR site:jamanetwork.com OR site:agenciasinc.es)",
+        "queried": true,
+        "indexed_results": 6
+      }
+    ],
+    "search_coverage_verified": false,
+    "duplicate_check": "Boletín oficial RAS del 28/12/2026 leído en Drive, 14 noticias, verificación por hallazgo y dentro de la nueva edición. ISS: instalación el 27, recuperación operativa nueva el 29. El estudio de la Antártida del 28 y el de suelos del 29 tienen escalas y datos distintos. Los macroplásticos de Ontario y los nanoplásticos de Hong Kong se estudiaron en matrices, organismos y diseños diferentes.",
+    "ordinary": 11,
+    "th01": 1,
+    "th01_note": "El contraste con el comunicado de noviembre de NTNU y la difusión del 29 separó el hallazgo de la tumba en 1998 de la identificación posterior de materias primas en la colección de Uthaug. El DOI de LEIZA está identificado; se cotejó el relato institucional. El texto editorial integral no quedó accesible.",
+    "co01": [
+      "El PDF del artículo destacado está disponible por PubMed Central.",
+      "Se recurrió a los resúmenes de autores o a los comunicados de los equipos para confirmar hallazgos sin HTML completo, en particular el superconductor y el vidrio de Uthaug."
+    ],
+    "news_count": 12,
+    "body_lengths": [
+      638,
+      604,
+      638,
+      637,
+      618,
+      611,
+      590,
+      604,
+      599,
+      632,
+      615,
+      656
+    ],
+    "mean_body_length": 620.17,
+    "scores": [
+      [
+        2.7,
+        2.9,
+        3.6
+      ],
+      [
+        2.2,
+        3,
+        3.2
+      ],
+      [
+        2.5,
+        2.8,
+        3.4
+      ],
+      [
+        2.7,
+        2.7,
+        3.1
+      ],
+      [
+        2.1,
+        2.8,
+        3.1
+      ],
+      [
+        2.6,
+        2.8,
+        3.4
+      ],
+      [
+        2.6,
+        2.8,
+        3.3
+      ],
+      [
+        2.7,
+        2.7,
+        3
+      ],
+      [
+        2.7,
+        2.7,
+        2.9
+      ],
+      [
+        2.4,
+        2.6,
+        2.8
+      ],
+      [
+        2.2,
+        2.6,
+        2.8
+      ],
+      [
+        2.5,
+        2.5,
+        2.8
+      ]
+    ],
+    "accreditation": [
+      {
+        "n": 1,
+        "route": "ordinaria",
+        "date_trace": "16/12 → difusión 29/12",
+        "stage": "G · lista 1",
+        "primary": "https://doi.org/10.1098/rspb.2026.1412",
+        "diffusion": "https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html",
+        "criteria": "Resultado verificado o validado y respaldo científico/institucional reconocido"
+      },
+      {
+        "n": 2,
+        "route": "ordinaria",
+        "date_trace": "Instalación 27/12; recuperación funcional 29/12",
+        "stage": "H · lista 1",
+        "primary": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+        "diffusion": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/",
+        "criteria": "Resultado verificado o validado y respaldo científico/institucional reconocido"
+      },
+      {
+        "n": 3,
+        "route": "ordinaria",
+        "date_trace": "08/12 → difusión 29/12",
+        "stage": "A · lista 1",
+        "primary": "https://doi.org/10.1073/pnas.2624262123",
+        "diffusion": "https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html",
+        "criteria": "Resultado verificado o validado y respaldo científico/institucional reconocido"
+      },
+      {
+        "n": 4,
+        "route": "ordinaria",
+        "date_trace": "04/10 en línea → difusión 29/12",
+        "stage": "B · lista 2",
+        "primary": "https://doi.org/10.1002/advs.77832",
+        "diffusion": "https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html",
+        "criteria": "Resultado verificado o validado y respaldo científico/institucional reconocido"
+      },
+      {
+        "n": 5,
+        "route": "ordinaria",
+        "date_trace": "Publicación 29/12",
+        "stage": "A · lista 2",
+        "primary": "https://doi.org/10.1001/jamanetworkopen.2026.50730",
+        "diffusion": "https://media.jamanetwork.com/media-releases/10.1001/jamanetworkopen.2026.50730",
+        "criteria": "Resultado verificado o validado y respaldo científico/institucional reconocido"
+      },
+      {
+        "n": 6,
+        "route": "ordinaria",
+        "date_trace": "30/10 → difusión 29/12",
+        "stage": "T2 y T13",
+        "primary": "https://doi.org/10.1126/sciadv.aeb7647",
+        "diffusion": "https://phys.org/news/2026-12-method-cities-sources-neighborhood-air.html",
+        "criteria": "Resultado verificado o validado y respaldo científico/institucional reconocido"
+      },
+      {
+        "n": 7,
+        "route": "ordinaria",
+        "date_trace": "Campañas 2015–2025; balance de NOAA previo y difusión 29/12",
+        "stage": "T1, T2 y T13",
+        "primary": "https://doi.org/10.1073/pnas.2616895123",
+        "diffusion": "https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html",
+        "criteria": "Resultado verificado o validado y respaldo científico/institucional reconocido"
+      },
+      {
+        "n": 8,
+        "route": "ordinaria",
+        "date_trace": "Difusión universitaria 29/12; día de publicación no confirmado",
+        "stage": "T20",
+        "primary": "https://doi.org/10.1038/s41566-026-02054-3",
+        "diffusion": "https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html",
+        "criteria": "Resultado verificado o validado y respaldo científico/institucional reconocido"
+      },
+      {
+        "n": 9,
+        "route": "ordinaria",
+        "date_trace": "Difusión 29/12; día de publicación no confirmado",
+        "stage": "T20",
+        "primary": "https://doi.org/10.1103/qtf9-lpgg",
+        "diffusion": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
+        "criteria": "Resultado verificado o validado y respaldo científico/institucional reconocido"
+      },
+      {
+        "n": 10,
+        "route": "ordinaria",
+        "date_trace": "15/06 → difusión 29/12",
+        "stage": "T14",
+        "primary": "https://doi.org/10.46690/ager.2026.07.04",
+        "diffusion": "https://phys.org/news/2026-12-ai-method-scans-3d-manual.html",
+        "criteria": "Resultado verificado o validado y respaldo científico/institucional reconocido"
+      },
+      {
+        "n": 11,
+        "route": "ordinaria",
+        "date_trace": "12/10 → difusión 29/12",
+        "stage": "T7",
+        "primary": "https://doi.org/10.3389/fpls.2026.1960161",
+        "diffusion": "https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html",
+        "criteria": "Resultado verificado o validado y respaldo científico/institucional reconocido"
+      },
+      {
+        "n": 12,
+        "route": "TH01",
+        "date_trace": "Trabajo documentado en noviembre → difusión 29/12",
+        "stage": "T18",
+        "primary": "https://doi.org/10.82918/lja.2026.1.117156",
+        "diffusion": "https://phys.org/news/2026-12-pregnant-sheep-roman-glass-belt.html",
+        "criteria": "Resultado verificado o validado y respaldo científico/institucional reconocido"
+      }
+    ],
+    "discarded": [
+      {
+        "title": "Energía undimotriz y protección de playas",
+        "reason": "Difusión explicativa. No se autenticó un ensayo nuevo de protección costera para la afirmación divulgada.",
+        "source": "https://phys.org/news/2026-12-offshore-generators-ocean-electricity-beaches.html"
+      },
+      {
+        "title": "Fotos de fin de año de NASA",
+        "reason": "Recopilación sin resultado científico nuevo.",
+        "source": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/"
+      },
+      {
+        "title": "Globo antártico de NASA",
+        "reason": "Estado de preparación, sin medición nueva de la misión.",
+        "source": "https://www.nasa.gov/blogs/scientific-balloons/2026/12/29/second-nasa-balloon-ready-for-antarctica-flight/"
+      },
+      {
+        "title": "Riesgo urbano hacia 2100",
+        "reason": "Proyección de síntesis. No se acreditó validación empírica nueva para el uso local sugerido.",
+        "source": "https://phys.org/news/2026-12-exposure-climate-extremes-soar-fast.html"
+      },
+      {
+        "title": "Exocometas en TESS",
+        "reason": "Prepublicación. No se verificó confirmación independiente en este corte.",
+        "source": "https://phys.org/news/2026-12-astronomers-transiting-exocomet.html"
+      },
+      {
+        "title": "Instalación de la bomba de la ISS",
+        "reason": "El montaje del 27 quedó identificado como antecedente. Solo se admite el arranque y operación normal confirmados el 29.",
+        "source": "https://www.nasa.gov/blogs/spacestation/2026/12/29/astronauts-complete-spacewalk-restore-station-cooling-functionality/"
+      },
+      {
+        "title": "Mortero con aditivo ovino",
+        "reason": "La difusión identificó un ensayo. El acceso al original no permitió cotejar suficientemente las condiciones y comparadores.",
+        "source": "https://phys.org/news/2026-12-sheep-blood-traditional-lime-mortars.html"
+      },
+      {
+        "title": "Longevidad de propósitos de Año Nuevo",
+        "reason": "Nota de síntesis sin una investigación nueva acreditada en el alcance consultado.",
+        "source": "https://phys.org/news/2026-12-dont-year-resolutions-successful.html"
+      },
+      {
+        "title": "Telescopios y tectónica",
+        "reason": "Efeméride retrospectiva de un resultado ya publicado, sin avance nuevo acreditado en la pieza.",
+        "source": "https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html"
+      },
+      {
+        "title": "Hallazgos biomédicos de mecanismos de agentes infecciosos y temas de seguridad",
+        "reason": "Fuera de selección por sensibilidad y ausencia de beneficio editorial adicional documentado.",
+        "source": ""
+      }
+    ],
+    "consumption": null
+  },
+  "integrity": {
+    "marker_count": 1,
+    "news_count": 12,
+    "report_sections": 12,
+    "pages": 2
+  },
+  "social": {
+    "version": 1,
+    "path": "share/2026-12-29/",
+    "cover": "assets/informes/2026-12-29/portada.jpg",
+    "url": "https://wangermuller-maker.github.io/ras-blog-dinamico/share/2026-12-29/?v=1",
+    "target": "https://wangermuller-maker.github.io/ras-blog-dinamico/#article=2026-12-29"
+  }
+}
