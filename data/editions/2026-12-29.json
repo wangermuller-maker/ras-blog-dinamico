@@ -3,11 +3,19 @@
   "date": "2026-12-29",
   "state": "Publicado",
   "featured_news": 1,
-  "categories": "https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html",
+  "categories": [
+    "Ecología",
+    "Contaminación",
+    "Agua"
+  ],
   "seo": {
     "title": "El plástico flotante ofrece un hábitat de menor calidad que la madera en un lago",
     "description": "Un ensayo de 56 días en Ontario comparó plástico flotante, madera y orillas sin estructuras añadidas. El uso por los peces no siempre coincidió con mejores condiciones de hábitat.",
-    "keywords": "https://phys.org/news/2026-12-plastic-wildlife-lake-reveals.html"
+    "keywords": [
+      "Ecología",
+      "Contaminación",
+      "Agua"
+    ]
   },
   "bulletin": {
     "date": "2026-12-29",
