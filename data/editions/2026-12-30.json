@@ -1,0 +1,1304 @@
+{
+  "schema": "RAS-EDITION-1.0",
+  "date": "2026-12-30",
+  "state": "Publicado",
+  "featured_news": 1,
+  "categories": [
+    "Salud",
+    "Cambio climático",
+    "Accesibilidad"
+  ],
+  "seo": {
+    "title": "La atención virtual redujo la necesidad de viajar en Ontario",
+    "description": "Cinco años de consultas en Ontario permiten estimar viajes y emisiones evitados y muestran desigualdades en el uso sostenido de la atención virtual.",
+    "keywords": [
+      "Salud",
+      "Cambio climático",
+      "Accesibilidad"
+    ]
+  },
+  "bulletin": {
+    "date": "2026-12-30",
+    "date_label": "Miércoles, 30 de diciembre de 2026",
+    "news": [
+      {
+        "n": 1,
+        "country": "Canadá",
+        "title": "La atención virtual redujo la necesidad de viajar en Ontario",
+        "body": "Un estudio de casi 1,94 millones de adultos con insuficiencia cardíaca, diabetes o demencia analizó cinco años de consultas especializadas en Ontario. Al estimar los trayectos que se habrían hecho para asistir en persona, el equipo calculó unos 87 millones de kilómetros y 17.900 toneladas de CO₂ potencialmente evitados. La contribución fue mayor en el primer año de la pandemia y disminuyó al retomarse la atención presencial. El uso continuado fue menos frecuente entre adultos mayores, residentes rurales y personas de zonas de menores ingresos. El cálculo, publicado el 30 de diciembre, se refiere al transporte y depende de cómo se habría realizado cada viaje.",
+        "categories": [
+          "Salud",
+          "Cambio climático",
+          "Accesibilidad"
+        ],
+        "doi": "10.1001/jamanetworkopen.2026.51094",
+        "date_trace": "Publicación o referencia editorial: 2026-12-30. Difusión acreditada: 2026-12-30."
+      },
+      {
+        "n": 2,
+        "country": "China y Ártico",
+        "title": "Las plantas árticas podrían quedar rezagadas frente al calentamiento",
+        "body": "Un equipo comparó dónde habría clima adecuado para 574 especies de plantas árticas con semilla y hasta dónde podrían llegar por dispersión natural. Bajo cuatro escenarios de emisiones, los modelos proyectan que ninguna seguiría por completo el desplazamiento de su hábitat. Entre el 10,3% y el 70% de las especies perderían parte de su área según el escenario. El estudio se publicó el 28 y se difundió en prensa científica el 30 de diciembre. El trabajo permite mirar más allá de la temperatura y preguntar qué zonas son alcanzables para las semillas. Las cifras son proyecciones regionales condicionadas por los supuestos de los modelos.",
+        "categories": [
+          "Cambio climático",
+          "Biodiversidad"
+        ],
+        "doi": "10.1016/j.cub.2026.11.064",
+        "date_trace": "Publicación o referencia editorial: 2026-12-28. Difusión acreditada: 2026-12-30."
+      },
+      {
+        "n": 3,
+        "country": "Estados Unidos",
+        "title": "Mapean el acceso a cirugía por tiempo realista de viaje",
+        "body": "Una evaluación cartografió 134.655 cirujanos y estimó el menor tiempo de conducción desde 83.848 sectores censales de Estados Unidos. Cerca del 99% de la población quedaba a una hora o menos de un cirujano general, mientras que el 21,2% vivía a más de una hora de un cirujano oncólogo. Entre residentes de condados sin cirujano general, el 91% podía llegar a uno de otro condado en ese tiempo. Publicado el 30 de diciembre, el análisis muestra por qué una frontera administrativa puede exagerar el aislamiento. El mapa usa la red vial y la ubicación de profesionales, sin medir disponibilidad de citas, cobertura de seguro ni tiempos de espera.",
+        "categories": [
+          "Salud",
+          "Accesibilidad",
+          "Movilidad"
+        ],
+        "doi": "10.1001/jamasurg.2026.6243",
+        "date_trace": "Publicación o referencia editorial: 2026-12-30. Difusión acreditada: 2026-12-30."
+      },
+      {
+        "n": 4,
+        "country": "CERN, colaboración internacional",
+        "title": "Tres señales revelan una familia de tetraquarks de encanto",
+        "body": "La colaboración CMS del CERN encontró tres señales diferenciadas en colisiones de protones, al examinar pares de partículas llamadas J/psi. El conjunto analizado incluía casi cuatro veces más pares que la medición previa. Las señales superaron el umbral de cinco desviaciones estándar en el análisis y mostraron interferencia cuántica, lo que respalda que estén relacionadas. La interpretación favorecida es que contienen dos quarks encanto y dos antiquarks encanto. El hallazgo, publicado en Science Advances y divulgado el 30 de diciembre, amplía las pruebas de cómo se agrupan los quarks. La estructura interna exacta sigue abierta.",
+        "categories": [
+          "Física",
+          "Investigación fundamental"
+        ],
+        "doi": "10.1126/sciadv.aeg0297",
+        "date_trace": "Publicación o referencia editorial: 2026-12-18. Difusión acreditada: 2026-12-30."
+      },
+      {
+        "n": 5,
+        "country": "Estados Unidos y Canadá",
+        "title": "Un ensayo precisa qué puede aportar la terapia familiar en jóvenes en riesgo",
+        "body": "En siete centros, 198 jóvenes de 12 a 25 años con alto riesgo clínico de psicosis fueron asignados al azar a terapia centrada en la familia o a atención habitual reforzada. A los seis meses, el ensayo no detectó una ventaja en el desenlace principal, la evolución de los síntomas positivos. Hubo más mejoría en dos desenlaces secundarios, los síntomas negativos y el funcionamiento psicosocial. El estudio del 30 de diciembre ayuda a distinguir los beneficios que conviene investigar de los que siguen sin demostrarse. El seguimiento fue breve y los resultados no establecen que la terapia prevenga la aparición de psicosis.",
+        "categories": [
+          "Salud mental",
+          "Salud"
+        ],
+        "doi": "10.1001/jamapsychiatry.2026.4453",
+        "date_trace": "Publicación o referencia editorial: 2026-12-30. Difusión acreditada: 2026-12-30."
+      },
+      {
+        "n": 6,
+        "country": "Sudáfrica y Estados Unidos",
+        "title": "Los dientes de un antílope extinto corrigen la idea de que solo pastaba",
+        "body": "Un equipo examinó hoyos y estrías microscópicas en dientes del caprino de Brink, un bóvido extinto del sur de África. Los fósiles proceden de la cueva Boomplaas, en las montañas de Swartberg. Al compararlos con dientes de bóvidos actuales, los investigadores hallaron un patrón compatible con una dieta mixta y variable, más parecida a la de impalas y springboks que a la de un especialista en pastos. El estudio, publicado el 11 y difundido el 30 de diciembre, obliga a reconsiderar qué comía el animal y hasta qué punto la pérdida de pastizales explica su extinción. El desgaste informa sobre la dieta reciente de los ejemplares estudiados.",
+        "categories": [
+          "Paleontología",
+          "Biodiversidad"
+        ],
+        "doi": "10.1017/qua.2026.10121",
+        "date_trace": "Publicación o referencia editorial: 2026-12-11. Difusión acreditada: 2026-12-30."
+      },
+      {
+        "n": 7,
+        "country": "China",
+        "title": "El polvo caliente ofrece una pista para ordenar la evolución de los cuásares",
+        "body": "Un equipo ordenó observaciones de más de 20.000 cuásares según la fracción de radiación que intercepta el polvo caliente alrededor del agujero negro. A lo largo de la secuencia propuesta, el ritmo estimado de formación estelar en las galaxias anfitrionas cayó a cerca de una sexta parte del inicial. El patrón es compatible con la idea de que el cuásar altera el material del que nacen las estrellas. El artículo apareció en línea el 24 y se difundió en prensa científica el 30 de diciembre. El método compara objetos distintos en posibles fases evolutivas. La secuencia depende de que el indicador de polvo refleje esas fases.",
+        "categories": [
+          "Astronomía",
+          "Física"
+        ],
+        "doi": "10.3847/2041-8213/aece87",
+        "date_trace": "Publicación o referencia editorial: 2026-12-24. Difusión acreditada: 2026-12-30."
+      },
+      {
+        "n": 8,
+        "country": "Dinamarca y Japón",
+        "title": "Un retraso en la respuesta a la gravedad puede explicar raíces ondulantes",
+        "body": "En una superficie de gel, las raíces de Arabidopsis pueden crecer en ondas, mientras que las del maíz suelen hacerlo más rectas. Un modelo desarrollado por investigadores de Dinamarca y Japón anticipa que una demora entre detectar la gravedad y corregir la dirección puede producir esas oscilaciones. El modelo predice que el período de la onda sería unas cuatro veces el retraso de la corrección en las condiciones analizadas. El artículo de diciembre se difundió el día 30. La relación ofrece una forma concreta de contrastar la hipótesis en otras especies. En suelos reales también influyen la humedad, los obstáculos y las propiedades mecánicas.",
+        "categories": [
+          "Botánica",
+          "Agricultura"
+        ],
+        "doi": "10.1098/rsif.2026.0937",
+        "date_trace": "Publicación o referencia editorial: 2026-12-01 (fecha del número). Difusión acreditada: 2026-12-30."
+      },
+      {
+        "n": 9,
+        "country": "Estados Unidos y Canadá",
+        "title": "Un inventario reúne 24.000 observaciones de vida silvestre en interiores",
+        "body": "Un equipo reunió cerca de 24.000 observaciones de organismos encontrados dentro de viviendas en Estados Unidos y Canadá. El conjunto registra alrededor de 2.000 especies e incluye escarabajos, arañas y moscas. La base permite comparar qué se ha observado en distintas regiones y plantear preguntas sobre cómo influyen el clima, el entorno y los edificios. El artículo de Ecology se publicó antes de diciembre y se difundió en prensa científica el día 30. El inventario depende de qué organismos se detectan e identifican con más facilidad y de la participación desigual entre lugares. Su cifra total no representa lo que vive en una casa típica.",
+        "categories": [
+          "Biodiversidad",
+          "Ciudades"
+        ],
+        "doi": "10.1002/ecy.70628",
+        "date_trace": "Publicación o referencia editorial: 2026-11 (número). Difusión acreditada: 2026-12-30."
+      },
+      {
+        "n": 10,
+        "country": "Chile y colaboración internacional",
+        "title": "Observan un planeta joven que parece seguir una órbita alargada",
+        "body": "Con el instrumento GRAVITY+ del Very Large Telescope Interferometer, un equipo observó al protoplaneta WISPIT 2 b y afinó la estimación de su órbita. El ajuste favoreció una excentricidad de alrededor de 0,5 y un semieje mayor cercano a 75 unidades astronómicas. Esta combinación indica que la distancia a sus estrellas varía durante la órbita. El análisis, disponible como prepublicación desde octubre y difundido el 30 de diciembre, amplía el repertorio de sistemas jóvenes en los que es posible observar la formación planetaria. Las estimaciones surgen de ajustar observaciones a un modelo. Más mediciones ayudarán a precisar la trayectoria y a evaluar qué originó su forma.",
+        "categories": [
+          "Astronomía",
+          "Instrumentación"
+        ],
+        "doi": "10.1051/0004-6361/202659569",
+        "date_trace": "Publicación o referencia editorial: 2026-10 (prepublicación, versión editorial en 2026). Difusión acreditada: 2026-12-30."
+      },
+      {
+        "n": 11,
+        "country": "Unión Europea",
+        "title": "Prueban imanes hechos con material recuperado de equipos desechados",
+        "body": "El consorcio europeo HARMONY presentó el balance de ocho pilotos para recuperar material de imanes desechados y volver a incorporarlo a nuevos componentes. Los equipos probaron vías de reciclaje directo y de recuperación de tierras raras. Entre sus demostradores figuran imanes moldeados para el motor de una bomba. Se ensayaron también equipos de desmontaje y procesamiento. El balance técnico, difundido el 30 de diciembre, muestra que parte del material recuperado puede volver a un componente funcional. Los pilotos validan etapas concretas y dejan por comprobar cómo se comportarán en una producción continua y a mayor escala.",
+        "categories": [
+          "Economía circular",
+          "Materiales",
+          "Energía"
+        ],
+        "doi": null,
+        "date_trace": "Publicación o referencia editorial: 2026 (balance final divulgado el 30-12). Difusión acreditada: 2026-12-30."
+      },
+      {
+        "n": 12,
+        "country": "Estados Unidos y ámbito internacional",
+        "title": "Los caninos de pinnípedos ayudan a explicar cómo aparecieron los colmillos",
+        "body": "Un equipo comparó la estructura de caninos en pinnípedos y usó simulaciones para estudiar cómo responden ante distintas cargas. En el modelo de un lobo fino, una corona más maciza registró cerca de un 30% menos de tensión que la versión hueca al recibir una fuerza lateral. La diferencia fue menor al simular una mordida vertical. El estudio, difundido el 30 de diciembre, apoya la hipótesis de que ciertos cambios dentales favorecieron la resistencia en las peleas entre machos y precedieron a los colmillos alargados de las morsas. Las simulaciones comparan formas y cargas, y por sí solas no reconstruyen la conducta de especies extintas.",
+        "categories": [
+          "Evolución",
+          "Biodiversidad"
+        ],
+        "doi": "10.1098/rsbl.2026.0585",
+        "date_trace": "Publicación o referencia editorial: 2026 (difusión 2026-12-30). Difusión acreditada: 2026-12-30."
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "text": "JAMA Network Open — Nguyen y colaboradores — Cohortes de Ontario y estimación de emisiones de transporte."
+      },
+      {
+        "n": 2,
+        "text": "Current Biology — Jun Zhang y colaboradores — Proyecciones de hábitat y dispersión de flora ártica."
+      },
+      {
+        "n": 3,
+        "text": "JAMA Surgery — Estudio nacional de accesibilidad quirúrgica basado en la red vial."
+      },
+      {
+        "n": 4,
+        "text": "Science Advances — Colaboración CMS — Observación de una familia de tetraquarks de encanto."
+      },
+      {
+        "n": 5,
+        "text": "JAMA Psychiatry — David J. Miklowitz y colaboradores — Ensayo multicéntrico aleatorizado."
+      },
+      {
+        "n": 6,
+        "text": "Quaternary Research — Kathryn Sokolowski y colaboradores — Microdesgaste dental de fósiles de Boomplaas."
+      },
+      {
+        "n": 7,
+        "text": "The Astrophysical Journal Letters — Liang Wu y colaboradores — Secuencia evolutiva inferida a partir de polvo caliente."
+      },
+      {
+        "n": 8,
+        "text": "Journal of the Royal Society Interface — Riz F. Noronha y colaboradores — Modelo de oscilación del crecimiento radicular."
+      },
+      {
+        "n": 9,
+        "text": "Ecology — Bradley C. Allf y colaboradores — Conjunto de datos de biodiversidad dentro de viviendas."
+      },
+      {
+        "n": 10,
+        "text": "Astronomy & Astrophysics — K. Abd El Dayem y colaboradores — Observación de WISPIT 2 b mediante interferometría."
+      },
+      {
+        "n": 11,
+        "text": "Comisión Europea, CORDIS — Consorcio HARMONY — Resultados de reciclaje y validación en demostradores."
+      },
+      {
+        "n": 12,
+        "text": "Biology Letters — William M. G. Parker y colaboradores — Modelos de resistencia de caninos y evolución de colmillos."
+      }
+    ],
+    "day_today": "El 30 de diciembre de 1924, Edwin Hubble anunció observaciones que situaban la nebulosa de Andrómeda fuera de la Vía Láctea. Las estrellas cefeidas le permitieron estimar su distancia gracias a la relación descubierta por Henrietta Swan Leavitt.",
+    "quote": "«No basta saber, también hay que aplicar lo que se sabe». — Johann Wolfgang von Goethe, Máximas y reflexiones.",
+    "hashtags": [
+      "#RumboAlSaber",
+      "#MenteCuriosa",
+      "#CienciayCultura",
+      "#BuenasNoticias"
+    ],
+    "cta": "Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.",
+    "text": "*💡 RUMBO AL SABER 💡*\nMiércoles, 30 de diciembre de 2026\n\n1. Canadá - *La atención virtual redujo la necesidad de viajar en Ontario* Un estudio de casi 1,94 millones de adultos con insuficiencia cardíaca, diabetes o demencia analizó cinco años de consultas especializadas en Ontario. Al estimar los trayectos que se habrían hecho para asistir en persona, el equipo calculó unos 87 millones de kilómetros y 17.900 toneladas de CO₂ potencialmente evitados. La contribución fue mayor en el primer año de la pandemia y disminuyó al retomarse la atención presencial. El uso continuado fue menos frecuente entre adultos mayores, residentes rurales y personas de zonas de menores ingresos. El cálculo, publicado el 30 de diciembre, se refiere al transporte y depende de cómo se habría realizado cada viaje.\n\n2. China y Ártico - *Las plantas árticas podrían quedar rezagadas frente al calentamiento* Un equipo comparó dónde habría clima adecuado para 574 especies de plantas árticas con semilla y hasta dónde podrían llegar por dispersión natural. Bajo cuatro escenarios de emisiones, los modelos proyectan que ninguna seguiría por completo el desplazamiento de su hábitat. Entre el 10,3% y el 70% de las especies perderían parte de su área según el escenario. El estudio se publicó el 28 y se difundió en prensa científica el 30 de diciembre. El trabajo permite mirar más allá de la temperatura y preguntar qué zonas son alcanzables para las semillas. Las cifras son proyecciones regionales condicionadas por los supuestos de los modelos.\n\n3. Estados Unidos - *Mapean el acceso a cirugía por tiempo realista de viaje* Una evaluación cartografió 134.655 cirujanos y estimó el menor tiempo de conducción desde 83.848 sectores censales de Estados Unidos. Cerca del 99% de la población quedaba a una hora o menos de un cirujano general, mientras que el 21,2% vivía a más de una hora de un cirujano oncólogo. Entre residentes de condados sin cirujano general, el 91% podía llegar a uno de otro condado en ese tiempo. Publicado el 30 de diciembre, el análisis muestra por qué una frontera administrativa puede exagerar el aislamiento. El mapa usa la red vial y la ubicación de profesionales, sin medir disponibilidad de citas, cobertura de seguro ni tiempos de espera.\n\n4. CERN, colaboración internacional - *Tres señales revelan una familia de tetraquarks de encanto* La colaboración CMS del CERN encontró tres señales diferenciadas en colisiones de protones, al examinar pares de partículas llamadas J/psi. El conjunto analizado incluía casi cuatro veces más pares que la medición previa. Las señales superaron el umbral de cinco desviaciones estándar en el análisis y mostraron interferencia cuántica, lo que respalda que estén relacionadas. La interpretación favorecida es que contienen dos quarks encanto y dos antiquarks encanto. El hallazgo, publicado en Science Advances y divulgado el 30 de diciembre, amplía las pruebas de cómo se agrupan los quarks. La estructura interna exacta sigue abierta.\n\n5. Estados Unidos y Canadá - *Un ensayo precisa qué puede aportar la terapia familiar en jóvenes en riesgo* En siete centros, 198 jóvenes de 12 a 25 años con alto riesgo clínico de psicosis fueron asignados al azar a terapia centrada en la familia o a atención habitual reforzada. A los seis meses, el ensayo no detectó una ventaja en el desenlace principal, la evolución de los síntomas positivos. Hubo más mejoría en dos desenlaces secundarios, los síntomas negativos y el funcionamiento psicosocial. El estudio del 30 de diciembre ayuda a distinguir los beneficios que conviene investigar de los que siguen sin demostrarse. El seguimiento fue breve y los resultados no establecen que la terapia prevenga la aparición de psicosis.\n\n6. Sudáfrica y Estados Unidos - *Los dientes de un antílope extinto corrigen la idea de que solo pastaba* Un equipo examinó hoyos y estrías microscópicas en dientes del caprino de Brink, un bóvido extinto del sur de África. Los fósiles proceden de la cueva Boomplaas, en las montañas de Swartberg. Al compararlos con dientes de bóvidos actuales, los investigadores hallaron un patrón compatible con una dieta mixta y variable, más parecida a la de impalas y springboks que a la de un especialista en pastos. El estudio, publicado el 11 y difundido el 30 de diciembre, obliga a reconsiderar qué comía el animal y hasta qué punto la pérdida de pastizales explica su extinción. El desgaste informa sobre la dieta reciente de los ejemplares estudiados.\n\n7. China - *El polvo caliente ofrece una pista para ordenar la evolución de los cuásares* Un equipo ordenó observaciones de más de 20.000 cuásares según la fracción de radiación que intercepta el polvo caliente alrededor del agujero negro. A lo largo de la secuencia propuesta, el ritmo estimado de formación estelar en las galaxias anfitrionas cayó a cerca de una sexta parte del inicial. El patrón es compatible con la idea de que el cuásar altera el material del que nacen las estrellas. El artículo apareció en línea el 24 y se difundió en prensa científica el 30 de diciembre. El método compara objetos distintos en posibles fases evolutivas. La secuencia depende de que el indicador de polvo refleje esas fases.\n\n8. Dinamarca y Japón - *Un retraso en la respuesta a la gravedad puede explicar raíces ondulantes* En una superficie de gel, las raíces de Arabidopsis pueden crecer en ondas, mientras que las del maíz suelen hacerlo más rectas. Un modelo desarrollado por investigadores de Dinamarca y Japón anticipa que una demora entre detectar la gravedad y corregir la dirección puede producir esas oscilaciones. El modelo predice que el período de la onda sería unas cuatro veces el retraso de la corrección en las condiciones analizadas. El artículo de diciembre se difundió el día 30. La relación ofrece una forma concreta de contrastar la hipótesis en otras especies. En suelos reales también influyen la humedad, los obstáculos y las propiedades mecánicas.\n\n9. Estados Unidos y Canadá - *Un inventario reúne 24.000 observaciones de vida silvestre en interiores* Un equipo reunió cerca de 24.000 observaciones de organismos encontrados dentro de viviendas en Estados Unidos y Canadá. El conjunto registra alrededor de 2.000 especies e incluye escarabajos, arañas y moscas. La base permite comparar qué se ha observado en distintas regiones y plantear preguntas sobre cómo influyen el clima, el entorno y los edificios. El artículo de Ecology se publicó antes de diciembre y se difundió en prensa científica el día 30. El inventario depende de qué organismos se detectan e identifican con más facilidad y de la participación desigual entre lugares. Su cifra total no representa lo que vive en una casa típica.\n\n10. Chile y colaboración internacional - *Observan un planeta joven que parece seguir una órbita alargada* Con el instrumento GRAVITY+ del Very Large Telescope Interferometer, un equipo observó al protoplaneta WISPIT 2 b y afinó la estimación de su órbita. El ajuste favoreció una excentricidad de alrededor de 0,5 y un semieje mayor cercano a 75 unidades astronómicas. Esta combinación indica que la distancia a sus estrellas varía durante la órbita. El análisis, disponible como prepublicación desde octubre y difundido el 30 de diciembre, amplía el repertorio de sistemas jóvenes en los que es posible observar la formación planetaria. Las estimaciones surgen de ajustar observaciones a un modelo. Más mediciones ayudarán a precisar la trayectoria y a evaluar qué originó su forma.\n\n11. Unión Europea - *Prueban imanes hechos con material recuperado de equipos desechados* El consorcio europeo HARMONY presentó el balance de ocho pilotos para recuperar material de imanes desechados y volver a incorporarlo a nuevos componentes. Los equipos probaron vías de reciclaje directo y de recuperación de tierras raras. Entre sus demostradores figuran imanes moldeados para el motor de una bomba. Se ensayaron también equipos de desmontaje y procesamiento. El balance técnico, difundido el 30 de diciembre, muestra que parte del material recuperado puede volver a un componente funcional. Los pilotos validan etapas concretas y dejan por comprobar cómo se comportarán en una producción continua y a mayor escala.\n\n12. Estados Unidos y ámbito internacional - *Los caninos de pinnípedos ayudan a explicar cómo aparecieron los colmillos* Un equipo comparó la estructura de caninos en pinnípedos y usó simulaciones para estudiar cómo responden ante distintas cargas. En el modelo de un lobo fino, una corona más maciza registró cerca de un 30% menos de tensión que la versión hueca al recibir una fuerza lateral. La diferencia fue menor al simular una mordida vertical. El estudio, difundido el 30 de diciembre, apoya la hipótesis de que ciertos cambios dentales favorecieron la resistencia en las peleas entre machos y precedieron a los colmillos alargados de las morsas. Las simulaciones comparan formas y cargas, y por sí solas no reconstruyen la conducta de especies extintas.\n\n*Un día como Hoy:* El 30 de diciembre de 1924, Edwin Hubble anunció observaciones que situaban la nebulosa de Andrómeda fuera de la Vía Láctea. Las estrellas cefeidas le permitieron estimar su distancia gracias a la relación descubierta por Henrietta Swan Leavitt.\n\n*Cita:* «No basta saber, también hay que aplicar lo que se sabe». — Johann Wolfgang von Goethe, Máximas y reflexiones.\n\n#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias\n\nComenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.\n\n*FUENTES*\n01- JAMA Network Open — Nguyen y colaboradores — Cohortes de Ontario y estimación de emisiones de transporte.\n02- Current Biology — Jun Zhang y colaboradores — Proyecciones de hábitat y dispersión de flora ártica.\n03- JAMA Surgery — Estudio nacional de accesibilidad quirúrgica basado en la red vial.\n04- Science Advances — Colaboración CMS — Observación de una familia de tetraquarks de encanto.\n05- JAMA Psychiatry — David J. Miklowitz y colaboradores — Ensayo multicéntrico aleatorizado.\n06- Quaternary Research — Kathryn Sokolowski y colaboradores — Microdesgaste dental de fósiles de Boomplaas.\n07- The Astrophysical Journal Letters — Liang Wu y colaboradores — Secuencia evolutiva inferida a partir de polvo caliente.\n08- Journal of the Royal Society Interface — Riz F. Noronha y colaboradores — Modelo de oscilación del crecimiento radicular.\n09- Ecology — Bradley C. Allf y colaboradores — Conjunto de datos de biodiversidad dentro de viviendas.\n10- Astronomy & Astrophysics — K. Abd El Dayem y colaboradores — Observación de WISPIT 2 b mediante interferometría.\n11- Comisión Europea, CORDIS — Consorcio HARMONY — Resultados de reciclaje y validación en demostradores.\n12- Biology Letters — William M. G. Parker y colaboradores — Modelos de resistencia de caninos y evolución de colmillos.\n\n🔎 *INFORME AMPLIATORIO DE HOY*\n[[RAS_ENLACE_INFORME_DIA]]\n🧭 *¿QUIERES AMPLIAR OTRA NOTICIA?*\nAbre el Informe Ampliatorio y, desde tu propia cuenta de ChatGPT, solicita:\n“Genera el Informe Ampliatorio de la noticia N.º [X] de este mismo boletín.”\nLa conversación creada por el lector será independiente y privada en su propia cuenta."
+  },
+  "report": {
+    "model": "RAS-IA-MODELO-2.0",
+    "n": 1,
+    "dossier_title": "Cómo la atención virtual puede cambiar la huella del transporte sanitario",
+    "sections": [
+      {
+        "n": 1,
+        "title": "Descubrimiento y despertar de la curiosidad",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Si una consulta ocurre por teléfono, ¿qué cambia fuera del consultorio? Puede que una persona deje de recorrer varios kilómetros hasta el hospital. Seguir ese trayecto que quizá nunca ocurrió permite conectar dos preguntas que suelen estudiarse por separado: cómo se presta la atención y qué huella deja el transporte que la hace posible."
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Contexto y conocimientos fundamentales",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Una **cohorte** es un grupo de personas cuyos registros permiten estudiar qué ocurre a lo largo del tiempo. En este trabajo hubo tres grupos, con insuficiencia cardíaca, diabetes o demencia. Una consulta especializada virtual podía realizarse por teléfono o video. Su beneficio ambiental potencial depende de que sustituya un traslado que sí habría ocurrido y de qué medio se habría usado."
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Importancia y trascendencia",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Quien vive lejos de un centro especializado puede dedicar más tiempo y dinero al viaje que a la consulta misma. Evitar algunos trayectos puede reducir esa carga y las emisiones asociadas. En Ontario, las personas mayores, residentes rurales y habitantes de zonas de menores ingresos tendieron a mantener menos la atención virtual. El estudio identifica una brecha de uso y deja abierta la causa."
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Explicación del descubrimiento o innovación",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El equipo combinó registros de consultas con estimaciones de distancia. Para cada visita virtual, calculó el recorrido que correspondería a un viaje de ida y vuelta. Después convirtió el kilometraje a emisiones usando un factor medio. Así estimó unos **87 millones de kilómetros** y **17.900 toneladas métricas de CO₂** en cinco años. Las consultas están registradas. El viaje equivalente y sus emisiones se infieren con un modelo."
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Analogías, ejemplos e ilustraciones didácticas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Imagina dos pacientes. Uno habría conducido hasta el hospital y regresado a casa. El otro habría aprovechado el mismo viaje para comprar medicamentos. Si ambos reciben la consulta por video, el cálculo puede asignar el trayecto completo a las dos citas, aunque el segundo paciente haga parte del recorrido igualmente. El ejemplo ilustra por qué importa saber qué viaje habría ocurrido."
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Análisis comparativo: antes y después",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El primer año de la pandemia concentró el mayor ahorro estimado. Cuando regresaron muchas consultas presenciales, la atención virtual perdió peso en los tres grupos. La magnitud del cambio varió por enfermedad."
+          },
+          {
+            "type": "table",
+            "caption": "Proporción de consultas especializadas virtuales por cohorte. Datos de Nguyen y colaboradores.",
+            "headers": [
+              "Cohorte",
+              "2020–2021",
+              "2024–2025"
+            ],
+            "rows": [
+              [
+                "Insuficiencia cardíaca",
+                "55%",
+                "5%"
+              ],
+              [
+                "Diabetes",
+                "92%",
+                "42%"
+              ],
+              [
+                "Demencia",
+                "84%",
+                "47%"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Metodología y evidencias verificadas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El análisis abarcó **1.937.096 adultos** en Ontario, de abril de 2020 a marzo de 2025. El equipo estimó distancias en línea recta entre códigos postales y las duplicó para representar la ida y la vuelta. Aplicó **206 gramos de CO₂ por kilómetro**, un factor medio para un vehículo liviano de pasajeros en Canadá."
+          },
+          {
+            "type": "paragraph",
+            "text": "El equipo comparó las tasas trimestrales de consulta y examinó si los resultados cambiaban al suponer que entre el 10% y el 20% de los viajes habría ocurrido en transporte público. El objeto de estudio fue el transporte asociado a las consultas especializadas. La comparación entre grupos permite identificar diferencias de uso, sujetas a cómo se registraron las consultas."
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Aplicaciones prácticas y beneficiarios",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los equipos sanitarios pueden usar este tipo de datos para evaluar **seguimientos híbridos**. Una llamada puede servir para revisar resultados cuando la atención clínica lo permite. Una visita presencial puede ser necesaria para un examen físico. Para pacientes y cuidadores, la decisión también depende de si pueden usar el canal remoto y de si realmente les ahorra un viaje."
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Limitaciones, riesgos e interrogantes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El estudio supone un traslado dedicado por cada visita virtual y usa distancias en línea recta. Las rutas reales pueden ser más largas y un viaje combinado con otros trámites puede reducir el ahorro atribuible a la consulta. La infraestructura digital se consideró de impacto pequeño respecto al transporte y no se hizo una evaluación completa del ciclo de vida."
+          },
+          {
+            "type": "paragraph",
+            "text": "También quedan abiertas las causas de la menor continuidad de uso en ciertos grupos y las consecuencias clínicas de sustituir unas visitas presenciales por otras virtuales. La asociación observada no permite atribuir por sí sola esas diferencias al acceso a internet o a las preferencias del paciente."
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Perspectivas futuras y nuevas oportunidades",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Un estudio posterior podría comparar distancias por carretera, medios de transporte y viajes combinados. También podría probar si asistencia telefónica o apoyo para conectarse mejoran el acceso de poblaciones rurales y mayores, con medidas de calidad clínica y satisfacción. Así se evaluaría si el ahorro de transporte se mantiene cuando la atención remota se ofrece en condiciones de acceso más equitativas."
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Reflexión magistral y motivación para seguir aprendiendo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La próxima vez que una consulta se ofrezca a distancia, piensa en dos preguntas: ¿qué atención necesita esta persona y qué traslado cambia de verdad? Si puedes responder ambas, tendrás una mejor base para juzgar el beneficio sanitario y ambiental."
+          },
+          {
+            "type": "challenge",
+            "question": "¿Qué representan las 17.900 toneladas de CO₂?",
+            "options": [
+              "Una medición de los gases de todos los vehículos.",
+              "Una estimación de emisiones del transporte que podrían haberse evitado.",
+              "El balance ambiental de toda la atención sanitaria de Ontario."
+            ],
+            "answer": 1,
+            "explanation": "El equipo multiplicó distancias estimadas por un factor de emisión. El valor depende de los trayectos y de cómo se habrían hecho.",
+            "retry": "Distingue el registro de consultas del cálculo de traslados."
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Respaldo científico y documental",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El artículo de Nguyen y colaboradores se publicó el 30 de diciembre de 2026 en **JAMA Network Open**. El equipo incluyó investigadores de University Health Network, University of Toronto e ICES. El estudio contó con apoyo de ICES, financiado por el Ministerio de Salud y el Ministerio de Atención a Largo Plazo de Ontario. DOI 10.1001/jamanetworkopen.2026.51094."
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "label": "Artículo y metodología en JAMA Network Open",
+                "url": "https://cdn.jamanetwork.com/article-minimal/2858470"
+              },
+              {
+                "label": "Identificador DOI",
+                "url": "https://doi.org/10.1001/jamanetworkopen.2026.51094"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "audio_script": "Piensa en la última vez que fuiste a un hospital. ¿Cuánto duró la consulta? ¿Y cuánto tardaste en llegar? Cuando una consulta puede hacerse desde casa, el viaje pasa a ser la parte más difícil de ver: es el viaje que quizá no ocurrió. Vamos a seguir esa pista.\n\nEn Ontario, un equipo estudió los registros de casi dos millones de personas con insuficiencia cardíaca, diabetes o demencia. Durante cinco años identificó las consultas especializadas que se hicieron a distancia. Para saber qué suponían para el transporte, estimó la distancia de ida y vuelta correspondiente a cada consulta y la convirtió en dióxido de carbono con un factor medio por kilómetro. El resultado fue de unos ochenta y siete millones de kilómetros y diecisiete mil novecientas toneladas de dióxido de carbono potencialmente evitados. El mayor aporte correspondió al primer año de la pandemia. Luego el uso virtual descendió y lo hizo de forma distinta según la enfermedad.\n\nImagina dos familias. Una habría hecho un viaje solo por la consulta. La otra habría aprovechado para recoger medicamentos. Una videollamada podría suprimir el trayecto completo de la primera familia y solo una parte del de la segunda. Además, si alguien suele ir en autobús, el impacto de su viaje no equivale al de un automóvil promedio. Por eso es importante distinguir lo que está en los registros, que son las consultas, de lo que el estudio estima, que son los kilómetros y las emisiones.\n\nEl lado humano también importa. Adultos mayores, residentes rurales y personas de barrios de menores ingresos tendieron a mantener menos las consultas virtuales. El estudio no prueba por qué. Si un seguimiento remoto es clínicamente adecuado y el paciente puede usarlo, puede ahorrar tiempo y traslados. Si se necesita un examen físico, la atención presencial conserva su valor.\n\nLa próxima vez que oigas que una tecnología reduce emisiones, pregúntate qué actividad sustituye y bajo qué condiciones. Sigue explorando Rumbo al Saber para practicar esa pregunta con otros descubrimientos.",
+    "feed_audio_script": "¿Cuánto carbono puede ahorrar una consulta que no exige viajar? En Ontario, investigadores contaron cinco años de consultas especializadas y estimaron sus traslados equivalentes. Calcularon que podrían haberse evitado unas diecisiete mil novecientas toneladas de dióxido de carbono. Piensa en dos visitas: una requería un viaje exclusivo y la otra se combinaba con varios trámites. La misma videollamada podría ahorrar distancias distintas. La cifra surge de ese cálculo de transporte, y el acceso a las consultas virtuales fue desigual. Abre el Informe Ampliatorio de Rumbo al Saber para explorar cuándo esta opción puede ayudar y qué preguntas siguen abiertas.",
+    "text": "1. Descubrimiento y despertar de la curiosidad\n\nSi una consulta ocurre por teléfono, ¿qué cambia fuera del consultorio? Puede que una persona deje de recorrer varios kilómetros hasta el hospital. Seguir ese trayecto que quizá nunca ocurrió permite conectar dos preguntas que suelen estudiarse por separado: cómo se presta la atención y qué huella deja el transporte que la hace posible.\n\n2. Contexto y conocimientos fundamentales\n\nUna cohorte es un grupo de personas cuyos registros permiten estudiar qué ocurre a lo largo del tiempo. En este trabajo hubo tres grupos, con insuficiencia cardíaca, diabetes o demencia. Una consulta especializada virtual podía realizarse por teléfono o video. Su beneficio ambiental potencial depende de que sustituya un traslado que sí habría ocurrido y de qué medio se habría usado.\n\n3. Importancia y trascendencia\n\nQuien vive lejos de un centro especializado puede dedicar más tiempo y dinero al viaje que a la consulta misma. Evitar algunos trayectos puede reducir esa carga y las emisiones asociadas. En Ontario, las personas mayores, residentes rurales y habitantes de zonas de menores ingresos tendieron a mantener menos la atención virtual. El estudio identifica una brecha de uso y deja abierta la causa.\n\n4. Explicación del descubrimiento o innovación\n\nEl equipo combinó registros de consultas con estimaciones de distancia. Para cada visita virtual, calculó el recorrido que correspondería a un viaje de ida y vuelta. Después convirtió el kilometraje a emisiones usando un factor medio. Así estimó unos 87 millones de kilómetros y 17.900 toneladas métricas de CO₂ en cinco años. Las consultas están registradas. El viaje equivalente y sus emisiones se infieren con un modelo.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nImagina dos pacientes. Uno habría conducido hasta el hospital y regresado a casa. El otro habría aprovechado el mismo viaje para comprar medicamentos. Si ambos reciben la consulta por video, el cálculo puede asignar el trayecto completo a las dos citas, aunque el segundo paciente haga parte del recorrido igualmente. El ejemplo ilustra por qué importa saber qué viaje habría ocurrido.\n\n6. Análisis comparativo: antes y después\n\nEl primer año de la pandemia concentró el mayor ahorro estimado. Cuando regresaron muchas consultas presenciales, la atención virtual perdió peso en los tres grupos. La magnitud del cambio varió por enfermedad.\n\nProporción de consultas especializadas virtuales por cohorte. Datos de Nguyen y colaboradores.\nCohorte | 2020–2021 | 2024–2025\nInsuficiencia cardíaca | 55% | 5%\nDiabetes | 92% | 42%\nDemencia | 84% | 47%\n\n7. Metodología y evidencias verificadas\n\nEl análisis abarcó 1.937.096 adultos en Ontario, de abril de 2020 a marzo de 2025. El equipo estimó distancias en línea recta entre códigos postales y las duplicó para representar la ida y la vuelta. Aplicó 206 gramos de CO₂ por kilómetro, un factor medio para un vehículo liviano de pasajeros en Canadá.\n\nEl equipo comparó las tasas trimestrales de consulta y examinó si los resultados cambiaban al suponer que entre el 10% y el 20% de los viajes habría ocurrido en transporte público. El objeto de estudio fue el transporte asociado a las consultas especializadas. La comparación entre grupos permite identificar diferencias de uso, sujetas a cómo se registraron las consultas.\n\n8. Aplicaciones prácticas y beneficiarios\n\nLos equipos sanitarios pueden usar este tipo de datos para evaluar seguimientos híbridos. Una llamada puede servir para revisar resultados cuando la atención clínica lo permite. Una visita presencial puede ser necesaria para un examen físico. Para pacientes y cuidadores, la decisión también depende de si pueden usar el canal remoto y de si realmente les ahorra un viaje.\n\n9. Limitaciones, riesgos e interrogantes\n\nEl estudio supone un traslado dedicado por cada visita virtual y usa distancias en línea recta. Las rutas reales pueden ser más largas y un viaje combinado con otros trámites puede reducir el ahorro atribuible a la consulta. La infraestructura digital se consideró de impacto pequeño respecto al transporte y no se hizo una evaluación completa del ciclo de vida.\n\nTambién quedan abiertas las causas de la menor continuidad de uso en ciertos grupos y las consecuencias clínicas de sustituir unas visitas presenciales por otras virtuales. La asociación observada no permite atribuir por sí sola esas diferencias al acceso a internet o a las preferencias del paciente.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nUn estudio posterior podría comparar distancias por carretera, medios de transporte y viajes combinados. También podría probar si asistencia telefónica o apoyo para conectarse mejoran el acceso de poblaciones rurales y mayores, con medidas de calidad clínica y satisfacción. Así se evaluaría si el ahorro de transporte se mantiene cuando la atención remota se ofrece en condiciones de acceso más equitativas.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nLa próxima vez que una consulta se ofrezca a distancia, piensa en dos preguntas: ¿qué atención necesita esta persona y qué traslado cambia de verdad? Si puedes responder ambas, tendrás una mejor base para juzgar el beneficio sanitario y ambiental.\n\n¿Qué representan las 17.900 toneladas de CO₂?\nUna medición de los gases de todos los vehículos.\nUna estimación de emisiones del transporte que podrían haberse evitado.\nEl balance ambiental de toda la atención sanitaria de Ontario.\nEl equipo multiplicó distancias estimadas por un factor de emisión. El valor depende de los trayectos y de cómo se habrían hecho.\nDistingue el registro de consultas del cálculo de traslados.\n\n12. Respaldo científico y documental\n\nEl artículo de Nguyen y colaboradores se publicó el 30 de diciembre de 2026 en JAMA Network Open. El equipo incluyó investigadores de University Health Network, University of Toronto e ICES. El estudio contó con apoyo de ICES, financiado por el Ministerio de Salud y el Ministerio de Atención a Largo Plazo de Ontario. DOI 10.1001/jamanetworkopen.2026.51094.\n\nArtículo y metodología en JAMA Network Open — https://cdn.jamanetwork.com/article-minimal/2858470\nIdentificador DOI — https://doi.org/10.1001/jamanetworkopen.2026.51094",
+    "doi": "10.1001/jamanetworkopen.2026.51094",
+    "source_doc": "JAMA Network Open — Nguyen y colaboradores — Cohortes de Ontario y estimación de emisiones de transporte.",
+    "primary_source": "https://cdn.jamanetwork.com/article-minimal/2858470",
+    "publication_date": "2026-12-30",
+    "dissemination_date": "2026-12-30",
+    "status": "Verificado",
+    "images": [
+      {
+        "path": "assets/informes/2026-12-30/cabecera.jpg",
+        "src": "assets/informes/2026-12-30/cabecera.jpg",
+        "section": 0,
+        "role": "cover",
+        "alt": "Consulta remota, traslado potencialmente evitado y emisiones estimadas de CO₂ en Ontario",
+        "caption": "Portada conceptual original RAS.",
+        "condition": "Visual RAS original"
+      },
+      {
+        "path": "assets/informes/2026-12-30/metodo.png",
+        "src": "assets/informes/2026-12-30/metodo.png",
+        "section": 5,
+        "role": "internal",
+        "alt": "Tres pasos de la estimación, registrar la cita, calcular la distancia y aplicar un factor de emisión",
+        "caption": "Esquema didáctico original RAS.",
+        "condition": "Visual RAS original"
+      },
+      {
+        "path": "assets/informes/2026-12-30/uso-virtual.png",
+        "src": "assets/informes/2026-12-30/uso-virtual.png",
+        "section": 6,
+        "role": "internal",
+        "alt": "Proporción virtual de consultas especializadas en 2020–2021 y 2024–2025, por cohorte",
+        "caption": "Gráfico RAS derivado de los datos del artículo.",
+        "condition": "Visual RAS original"
+      }
+    ],
+    "visual_status": "complete",
+    "qa": {
+      "sections": 12,
+      "challenge_section": 11,
+      "table_columns_valid": true,
+      "original_visuals": true,
+      "audio_model_revision": "2026-12-30",
+      "audio_text_checks": "Apertura, progresión, hallazgo, relevancia, metodología, evidencia, analogía, aplicación condicionada, incertidumbre y cierre verificados en ambos guiones.",
+      "audibility_verified": false
+    }
+  },
+  "qa": {
+    "coverage": "12/10",
+    "rounds": [
+      {
+        "phase": "Ronda 1 Lista-1",
+        "completed": true,
+        "groups": [
+          {
+            "group": "G",
+            "queries": [
+              "eurekalert.org",
+              "phys.org",
+              "agenciasinc.es"
+            ],
+            "results_returned": false,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "C",
+            "queries": [
+              "spectrum.ieee.org/robotics",
+              "csail.mit.edu",
+              "wyss.harvard.edu",
+              "therobotreport.com"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "H",
+            "queries": [
+              "nasa.gov",
+              "esa.int",
+              "noaa.gov",
+              "oceanexplorer.noaa.gov",
+              "oceanservice.noaa.gov",
+              "climate.copernicus.eu"
+            ],
+            "results_returned": false,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "I",
+            "queries": [
+              "nationalgeographic.org",
+              "si.edu",
+              "whoi.edu",
+              "scripps.ucsd.edu",
+              "schmidtocean.org"
+            ],
+            "results_returned": false,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "F",
+            "queries": [
+              "spectrum.ieee.org",
+              "telegeography.com",
+              "weforum.org",
+              "janes.com"
+            ],
+            "results_returned": false,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "E",
+            "queries": [
+              "patents.google.com",
+              "wipo.int",
+              "ycombinator.com",
+              "darpa.mil"
+            ],
+            "results_returned": false,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "A",
+            "queries": [
+              "nature.com",
+              "science.org",
+              "thelancet.com",
+              "nejm.org",
+              "pnas.org",
+              "nature.com/nclimate",
+              "pubs.acs.org/journal/esthag"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "B",
+            "queries": [
+              "nature.com/nnano",
+              "pubs.acs.org/journal/ancac3",
+              "nature.com/natbiomedeng",
+              "ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7729"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "D",
+            "queries": [
+              "arxiv.org",
+              "biorxiv.org",
+              "medrxiv.org"
+            ],
+            "results_returned": false,
+            "exhaustion_verified": false
+          }
+        ]
+      },
+      {
+        "phase": "Ronda 1 Lista-2",
+        "completed": true,
+        "groups": [
+          {
+            "group": "G",
+            "queries": [
+              "news.mit.edu",
+              "ethz.ch/en/news-and-events",
+              "imperial.ac.uk/news"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "C",
+            "queries": [
+              "bair.berkeley.edu",
+              "ri.cmu.edu",
+              "is.mpg.de",
+              "hai.stanford.edu"
+            ],
+            "results_returned": false,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "H",
+            "queries": [
+              "global.jaxa.jp",
+              "isro.gov.in",
+              "usgs.gov",
+              "ioc.unesco.org"
+            ],
+            "results_returned": false,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "I",
+            "queries": [
+              "iucn.org",
+              "unep.org",
+              "ipbes.net",
+              "wmo.int",
+              "ipcc.ch"
+            ],
+            "results_returned": false,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "F",
+            "queries": [
+              "itu.int",
+              "iea.org",
+              "worldbank.org",
+              "icann.org"
+            ],
+            "results_returned": false,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "E",
+            "queries": [
+              "epo.org",
+              "arpa-e.energy.gov",
+              "cordis.europa.eu"
+            ],
+            "results_returned": false,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "A",
+            "queries": [
+              "cell.com",
+              "jamanetwork.com",
+              "bmj.com",
+              "royalsocietypublishing.org/journal/rsos",
+              "iopscience.iop.org/journal/1748-9326",
+              "onlinelibrary.wiley.com/journal/13652486",
+              "sciencedirect.com/journal/marine-pollution-bulletin"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "B",
+            "queries": [
+              "pubs.acs.org/journal/nalefd",
+              "advanced.onlinelibrary.wiley.com/journal/15214095",
+              "pubs.rsc.org/en/journals/journalissues/lc",
+              "advanced.onlinelibrary.wiley.com/journal/21983844"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "D",
+            "queries": [
+              "chemrxiv.org",
+              "researchsquare.com",
+              "osf.io/preprints"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          }
+        ]
+      },
+      {
+        "phase": "Ronda 2 Lista-1",
+        "completed": true,
+        "groups": [
+          {
+            "group": "G",
+            "queries": [
+              "phys.org",
+              "agenciasinc.es",
+              "eurekalert.org"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "C",
+            "queries": [
+              "csail.mit.edu",
+              "wyss.harvard.edu",
+              "therobotreport.com",
+              "spectrum.ieee.org/robotics"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "H",
+            "queries": [
+              "esa.int",
+              "noaa.gov",
+              "oceanexplorer.noaa.gov",
+              "oceanservice.noaa.gov",
+              "climate.copernicus.eu",
+              "nasa.gov"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "I",
+            "queries": [
+              "si.edu",
+              "whoi.edu",
+              "scripps.ucsd.edu",
+              "schmidtocean.org",
+              "nationalgeographic.org"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "F",
+            "queries": [
+              "telegeography.com",
+              "weforum.org",
+              "janes.com",
+              "spectrum.ieee.org"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "E",
+            "queries": [
+              "wipo.int",
+              "ycombinator.com",
+              "darpa.mil",
+              "patents.google.com"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "A",
+            "queries": [
+              "science.org",
+              "thelancet.com",
+              "nejm.org",
+              "pnas.org",
+              "nature.com/nclimate",
+              "pubs.acs.org/journal/esthag",
+              "nature.com"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "B",
+            "queries": [
+              "pubs.acs.org/journal/ancac3",
+              "nature.com/natbiomedeng",
+              "ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7729",
+              "nature.com/nnano"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "D",
+            "queries": [
+              "biorxiv.org",
+              "medrxiv.org",
+              "arxiv.org"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          }
+        ]
+      },
+      {
+        "phase": "Ronda 2 Lista-2",
+        "completed": true,
+        "groups": [
+          {
+            "group": "G",
+            "queries": [
+              "ethz.ch/en/news-and-events",
+              "imperial.ac.uk/news",
+              "news.mit.edu"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "C",
+            "queries": [
+              "ri.cmu.edu",
+              "is.mpg.de",
+              "hai.stanford.edu",
+              "bair.berkeley.edu"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "H",
+            "queries": [
+              "isro.gov.in",
+              "usgs.gov",
+              "ioc.unesco.org",
+              "global.jaxa.jp"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "I",
+            "queries": [
+              "unep.org",
+              "ipbes.net",
+              "wmo.int",
+              "ipcc.ch",
+              "iucn.org"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "F",
+            "queries": [
+              "iea.org",
+              "worldbank.org",
+              "icann.org",
+              "itu.int"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "E",
+            "queries": [
+              "arpa-e.energy.gov",
+              "cordis.europa.eu",
+              "epo.org"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "A",
+            "queries": [
+              "jamanetwork.com",
+              "bmj.com",
+              "royalsocietypublishing.org/journal/rsos",
+              "iopscience.iop.org/journal/1748-9326",
+              "onlinelibrary.wiley.com/journal/13652486",
+              "sciencedirect.com/journal/marine-pollution-bulletin",
+              "cell.com"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "B",
+            "queries": [
+              "advanced.onlinelibrary.wiley.com/journal/15214095",
+              "pubs.rsc.org/en/journals/journalissues/lc",
+              "advanced.onlinelibrary.wiley.com/journal/21983844",
+              "pubs.acs.org/journal/nalefd"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          },
+          {
+            "group": "D",
+            "queries": [
+              "researchsquare.com",
+              "osf.io/preprints",
+              "chemrxiv.org"
+            ],
+            "results_returned": true,
+            "exhaustion_verified": false
+          }
+        ]
+      }
+    ],
+    "final_sweep": true,
+    "thematic_sweep": [
+      {
+        "id": "T1",
+        "topic": "Cambio climático",
+        "queried": true
+      },
+      {
+        "id": "T2",
+        "topic": "Contaminación",
+        "queried": true
+      },
+      {
+        "id": "T3",
+        "topic": "Microplásticos",
+        "queried": true
+      },
+      {
+        "id": "T4",
+        "topic": "Océano profundo",
+        "queried": true
+      },
+      {
+        "id": "T5",
+        "topic": "Agua dulce",
+        "queried": true
+      },
+      {
+        "id": "T6",
+        "topic": "Biodiversidad",
+        "queried": true
+      },
+      {
+        "id": "T7",
+        "topic": "Agricultura",
+        "queried": true
+      },
+      {
+        "id": "T8",
+        "topic": "Energía limpia",
+        "queried": true
+      },
+      {
+        "id": "T9",
+        "topic": "Salud",
+        "queried": true
+      },
+      {
+        "id": "T10",
+        "topic": "Envejecimiento",
+        "queried": true
+      },
+      {
+        "id": "T11",
+        "topic": "Alertas y desastres",
+        "queried": true
+      },
+      {
+        "id": "T12",
+        "topic": "Economía circular",
+        "queried": true
+      },
+      {
+        "id": "T13",
+        "topic": "Ciudades y movilidad",
+        "queried": true
+      },
+      {
+        "id": "T14",
+        "topic": "IA y robótica",
+        "queried": true
+      },
+      {
+        "id": "T15",
+        "topic": "Accesibilidad",
+        "queried": true
+      },
+      {
+        "id": "T16",
+        "topic": "Observación de la Tierra",
+        "queried": true
+      },
+      {
+        "id": "T17",
+        "topic": "Naturaleza extraordinaria",
+        "queried": true
+      },
+      {
+        "id": "T18",
+        "topic": "Paleontología y arqueología",
+        "queried": true
+      },
+      {
+        "id": "T19",
+        "topic": "Ciencias de la Tierra",
+        "queried": true
+      },
+      {
+        "id": "T20",
+        "topic": "Oportunidades tecnológicas",
+        "queried": true
+      }
+    ],
+    "search_coverage_verified": false,
+    "search_limit": "Se lanzaron consultas para los 36 grupos, con 154 búsquedas por fuente o sección y 20 temas. Los resultados se truncaron por grupo y algunas consultas no devolvieron resultados. Se verificó el recorrido, no el agotamiento individual.",
+    "duplicate_check": {
+      "reference": "RAS - Boletín - 2026-12-29",
+      "reference_count": 12,
+      "scope": "DOI y hallazgo contra el boletín oficial D-1 y dentro de D",
+      "duplicates_in_final": 0
+    },
+    "ordinary": 12,
+    "th01": 0,
+    "th01_note": "La difusión legítima en D y las referencias primarias o institucionales bastaron. No se requirió acreditación histórica complementaria.",
+    "co01": "Recuperación de candidatas con búsqueda por título, DOI y portales institucionales; algunas rutas directas al DOI y dos URL de HARMONY fueron inaccesibles.",
+    "news_count": 12,
+    "body_lengths": [
+      666,
+      639,
+      644,
+      635,
+      624,
+      642,
+      627,
+      649,
+      645,
+      677,
+      631,
+      641
+    ],
+    "mean_body_length": 643.3333333333334,
+    "ranking": [
+      {
+        "n": 1,
+        "score": 8.7
+      },
+      {
+        "n": 2,
+        "score": 8.6
+      },
+      {
+        "n": 3,
+        "score": 8.6
+      },
+      {
+        "n": 4,
+        "score": 8.2
+      },
+      {
+        "n": 5,
+        "score": 8.1
+      },
+      {
+        "n": 11,
+        "score": 8.1
+      },
+      {
+        "n": 6,
+        "score": 7.8
+      },
+      {
+        "n": 7,
+        "score": 7.8
+      },
+      {
+        "n": 8,
+        "score": 7.7
+      },
+      {
+        "n": 10,
+        "score": 7.7
+      },
+      {
+        "n": 9,
+        "score": 7.6
+      },
+      {
+        "n": 12,
+        "score": 7.6
+      }
+    ],
+    "scores": [
+      {
+        "n": 1,
+        "novelty": 2.3,
+        "validation": 2.9,
+        "impact": 3.5
+      },
+      {
+        "n": 2,
+        "novelty": 2.5,
+        "validation": 2.7,
+        "impact": 3.4
+      },
+      {
+        "n": 3,
+        "novelty": 2.2,
+        "validation": 2.8,
+        "impact": 3.6
+      },
+      {
+        "n": 4,
+        "novelty": 2.8,
+        "validation": 2.9,
+        "impact": 2.5
+      },
+      {
+        "n": 5,
+        "novelty": 2,
+        "validation": 2.9,
+        "impact": 3.2
+      },
+      {
+        "n": 6,
+        "novelty": 2.3,
+        "validation": 2.7,
+        "impact": 2.8
+      },
+      {
+        "n": 7,
+        "novelty": 2.5,
+        "validation": 2.6,
+        "impact": 2.7
+      },
+      {
+        "n": 8,
+        "novelty": 2.5,
+        "validation": 2.6,
+        "impact": 2.6
+      },
+      {
+        "n": 9,
+        "novelty": 2.1,
+        "validation": 2.8,
+        "impact": 2.7
+      },
+      {
+        "n": 10,
+        "novelty": 2.4,
+        "validation": 2.6,
+        "impact": 2.7
+      },
+      {
+        "n": 11,
+        "novelty": 2.5,
+        "validation": 2.4,
+        "impact": 3.2
+      },
+      {
+        "n": 12,
+        "novelty": 2.3,
+        "validation": 2.6,
+        "impact": 2.7
+      }
+    ],
+    "accreditation": [
+      {
+        "n": 1,
+        "path": "R1 Lista-2 A",
+        "evidence_url": "https://cdn.jamanetwork.com/article-minimal/2858470",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 2,
+        "path": "R2 Lista-1 G",
+        "evidence_url": "https://doi.org/10.1016/j.cub.2026.11.064",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 3,
+        "path": "R2 Lista-2 A",
+        "evidence_url": "https://cdn.jamanetwork.com/article-minimal/2858519",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 4,
+        "path": "R1 Lista-1 A",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43210873/",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 5,
+        "path": "Barrido T9",
+        "evidence_url": "https://cdn.jamanetwork.com/article-minimal/2858337",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 6,
+        "path": "R1 Lista-1 G, recuperación",
+        "evidence_url": "https://doi.org/10.1017/qua.2026.10121",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 7,
+        "path": "Barrido T20",
+        "evidence_url": "https://iopscience.iop.org/article/10.3847/2041-8213/aece87",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 8,
+        "path": "Barrido T7",
+        "evidence_url": "https://pubmed.ncbi.nlm.nih.gov/43192913/",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 9,
+        "path": "Barrido T17",
+        "evidence_url": "https://setac.onlinelibrary.wiley.com/doi/full/10.1002/ecy.70628",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 10,
+        "path": "Barrido T20",
+        "evidence_url": "https://arxiv.org/abs/2610.21629",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 11,
+        "path": "R2 Lista-2 E, recuperación",
+        "evidence_url": "https://cordis.europa.eu/project/id/101138767/results/es",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 12,
+        "path": "Barrido T17",
+        "evidence_url": "https://doi.org/10.1098/rsbl.2026.0585",
+        "method": "Ordinaria"
+      }
+    ],
+    "discarded": [
+      {
+        "candidate": "Panorama IEEE de robots y Panorama UIT",
+        "reason": "Recapitulación o actualización periódica sin avance individual demostrado en D."
+      },
+      {
+        "candidate": "Premios de Año Nuevo de Imperial y subvención de NOAA para calor extremo",
+        "reason": "Reconocimiento o financiación sin nuevos resultados técnicos."
+      },
+      {
+        "candidate": "Perspectivas sobre vida en Marte",
+        "reason": "Hipótesis y escenarios de supervivencia sin detección biológica."
+      },
+      {
+        "candidate": "Supuesta fuerza nueva en retrocesos nucleares",
+        "reason": "Explicación especulativa de una señal sin confirmación independiente."
+      },
+      {
+        "candidate": "Daraxonrasib y quimioterapia",
+        "reason": "Resultados presentados en noviembre. La difusión identificada del 30 fue en un medio ajeno a las listas."
+      },
+      {
+        "candidate": "Ejercicio, vesículas con irisina y memoria",
+        "reason": "Artículo previo. Difusión identificada del 30 en un medio ajeno a las listas."
+      },
+      {
+        "candidate": "Orquídeas y hongos",
+        "reason": "Marco de una minirrevisión sin validación de campo nueva."
+      },
+      {
+        "candidate": "Noticia de NOAA sobre decisiones frente a incendios",
+        "reason": "La página pertenece a un archivo de 2025, aunque el índice devolvió una fecha de 2026."
+      },
+      {
+        "candidate": "Contraste visual y cociente de infrarrojo cercano",
+        "reason": "Prepublicación inaccesible para comprobar método y evidencia."
+      },
+      {
+        "candidate": "Marozi de Kenia",
+        "reason": "Referencia de iScience identificada. Texto primario no recuperado por una ruta verificable en esta ejecución."
+      },
+      {
+        "candidate": "Agregados del suelo y carbono microbiano",
+        "reason": "Difusión institucional del 29. El artículo exacto no fue recuperado por la ruta de la editorial."
+      },
+      {
+        "candidate": "Burbujas de radio y círculos gigantes",
+        "reason": "Trabajo ya difundido el 10 de diciembre. Sin novedad verificable frente a esa difusión."
+      },
+      {
+        "candidate": "Impacto y chorro en aceite",
+        "reason": "Experimento autenticado, pero quedaron sin demostrar alcance o implicación suficientes para 7,5."
+      },
+      {
+        "candidate": "Xiaomi y ensayo de robots",
+        "reason": "No se acreditó una difusión correspondiente a D en la fuente autorizada consultada."
+      }
+    ],
+    "consumption": "No disponible"
+  },
+  "integrity": {
+    "marker_count": 1,
+    "news_count": 12,
+    "report_sections": 12,
+    "pages": 2
+  },
+  "social": {
+    "version": 1,
+    "path": "share/2026-12-30/",
+    "cover": "assets/informes/2026-12-30/portada-social.jpg",
+    "url": "https://wangermuller-maker.github.io/ras-blog-dinamico/share/2026-12-30/?v=1",
+    "target": "https://wangermuller-maker.github.io/ras-blog-dinamico/#article=2026-12-30",
+    "copy": "La atención virtual redujo la necesidad de viajar en Ontario\nCinco años de consultas en Ontario permiten estimar viajes y emisiones evitados y muestran desigualdades en el uso sostenido de la atención virtual.\nSalud · Cambio climático · Accesibilidad\nLee el Informe Ampliatorio y comparte RAS.\nhttps://wangermuller-maker.github.io/ras-blog-dinamico/share/2026-12-30/?v=1"
+  }
+}

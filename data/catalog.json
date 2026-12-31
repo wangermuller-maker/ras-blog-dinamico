@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "items": [
     {
       "date": "2026-12-01",
@@ -851,6 +851,33 @@
           "Ecología",
           "Contaminación",
           "Agua"
+        ]
+      },
+      "social_version": 1
+    },
+    {
+      "date": "2026-12-30",
+      "state": "Publicado",
+      "featured_news": 1,
+      "title": "La atención virtual redujo la necesidad de viajar en Ontario",
+      "summary": "Un estudio de casi 1,94 millones de adultos con insuficiencia cardíaca, diabetes o demencia analizó cinco años de consultas especializadas en Ontario. Al estimar los trayectos que se habrían hecho para asistir en persona, el equipo calculó unos 87 millones de kilómetros y 17.900 toneladas de CO₂ potencialmente evitados. La contribución fue mayor en el primer año de la pandemia y disminuyó al retomarse la atención presencial. El uso continuado fue menos frecuente entre adultos mayores, residentes rurales y personas de zonas de menores ingresos. El cálculo, publicado el 30 de diciembre, se refiere al transporte y depende de cómo se habría realizado cada viaje.",
+      "categories": [
+        "Salud",
+        "Cambio climático",
+        "Accesibilidad"
+      ],
+      "slug": "atencion-virtual-viajes-co2-ontario",
+      "cover": "assets/informes/2026-12-30/cabecera.jpg",
+      "doi": "10.1001/jamanetworkopen.2026.51094",
+      "country": "Canadá",
+      "edition": "data/editions/2026-12-30.json",
+      "seo": {
+        "title": "La atención virtual redujo la necesidad de viajar en Ontario",
+        "description": "Cinco años de consultas en Ontario permiten estimar viajes y emisiones evitados y muestran desigualdades en el uso sostenido de la atención virtual.",
+        "keywords": [
+          "Salud",
+          "Cambio climático",
+          "Accesibilidad"
         ]
       },
       "social_version": 1
