@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "items": [
     {
       "date": "2026-12-01",
@@ -878,6 +878,33 @@
           "Salud",
           "Cambio climático",
           "Accesibilidad"
+        ]
+      },
+      "social_version": 1
+    },
+    {
+      "date": "2026-12-31",
+      "state": "Publicado",
+      "featured_news": 1,
+      "title": "Una proteína vegetal activa el receptor del dulzor desde fuera",
+      "summary": "Un equipo reconstruyó con microscopía crioelectrónica el receptor humano del sabor dulce unido a la taumatina, una proteína de un fruto de África occidental. La proteína se fija en varios puntos de la superficie del receptor y favorece un cambio de forma asociado a su activación. Algunos azúcares activan ese mismo sensor al ocupar una cavidad. El trabajo, publicado y difundido el 31 de diciembre, ayuda a explicar cómo sustancias de tamaños muy distintos desencadenan una sensación similar. La evidencia describe un mecanismo molecular. Queda por estudiar cómo se traduciría en nuevos ingredientes, en distintas formulaciones y en pruebas sensoriales.",
+      "categories": [
+        "Alimentación",
+        "Bioquímica",
+        "Percepción"
+      ],
+      "slug": "taumatina-receptor-humano-dulzor",
+      "cover": "assets/informes/2026-12-31/cabecera.jpg",
+      "doi": "10.1016/j.cell.2026.12.019",
+      "country": "Estados Unidos y China",
+      "edition": "data/editions/2026-12-31.json",
+      "seo": {
+        "title": "Una proteína vegetal activa el receptor del dulzor desde fuera",
+        "description": "La taumatina se une por fuera al receptor humano del dulzor. Imágenes moleculares ayudan a comparar su acción con la del azúcar.",
+        "keywords": [
+          "Alimentación",
+          "Bioquímica",
+          "Percepción"
         ]
       },
       "social_version": 1

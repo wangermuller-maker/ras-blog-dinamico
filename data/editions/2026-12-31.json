@@ -1,0 +1,1108 @@
+{
+  "schema": "RAS-EDITION-1.0",
+  "date": "2026-12-31",
+  "state": "Publicado",
+  "featured_news": 1,
+  "categories": [
+    "Alimentación",
+    "Bioquímica",
+    "Percepción"
+  ],
+  "seo": {
+    "title": "Una proteína vegetal activa el receptor del dulzor desde fuera",
+    "description": "La taumatina se une por fuera al receptor humano del dulzor. Imágenes moleculares ayudan a comparar su acción con la del azúcar.",
+    "keywords": [
+      "Alimentación",
+      "Bioquímica",
+      "Percepción"
+    ]
+  },
+  "bulletin": {
+    "date": "2026-12-31",
+    "date_label": "Jueves, 31 de diciembre de 2026",
+    "news": [
+      {
+        "n": 1,
+        "country": "Estados Unidos y China",
+        "title": "Una proteína vegetal activa el receptor del dulzor desde fuera",
+        "body": "Un equipo reconstruyó con microscopía crioelectrónica el receptor humano del sabor dulce unido a la taumatina, una proteína de un fruto de África occidental. La proteína se fija en varios puntos de la superficie del receptor y favorece un cambio de forma asociado a su activación. Algunos azúcares activan ese mismo sensor al ocupar una cavidad. El trabajo, publicado y difundido el 31 de diciembre, ayuda a explicar cómo sustancias de tamaños muy distintos desencadenan una sensación similar. La evidencia describe un mecanismo molecular. Queda por estudiar cómo se traduciría en nuevos ingredientes, en distintas formulaciones y en pruebas sensoriales.",
+        "categories": [
+          "Alimentación",
+          "Bioquímica",
+          "Percepción"
+        ],
+        "doi": "10.1016/j.cell.2026.12.019",
+        "date_trace": "Publicación: 2026-12-31. Difusión acreditada: 2026-12-31."
+      },
+      {
+        "n": 2,
+        "country": "China",
+        "title": "Una esponja con hidrogel protege huevos en caídas de trece metros",
+        "body": "Un equipo de la Universidad Tsinghua introdujo un hidrogel en una esponja y la selló para usarla como amortiguador. Con un revestimiento de un centímetro, cinco de seis huevos conservaron la cáscara y la yema intactas tras caer desde unos trece metros. Los huevos protegidos con los otros revestimientos ensayados se rompieron en el primer impacto a esa altura. El artículo apareció el 24 y el ensayo se difundió el 31 de diciembre. El material era blando bajo una carga lenta y se endurecía ante un golpe rápido. Es una demostración para objetos frágiles. El sellado, la humedad y el rendimiento a largo plazo requieren más pruebas antes de su uso a escala.",
+        "categories": [
+          "Materiales",
+          "Ingeniería"
+        ],
+        "doi": "10.1002/adfm.80485",
+        "date_trace": "Publicación: 2026-12-24. Difusión acreditada: 2026-12-31."
+      },
+      {
+        "n": 3,
+        "country": "Canadá y colaboración internacional",
+        "title": "Un detector de argón encuentra señales compatibles con neutrinos solares",
+        "body": "La colaboración DEAP examinó si su detector de argón líquido, instalado en el laboratorio subterráneo SNOLAB, podía registrar la absorción de neutrinos solares. En la región de energía analizada identificó seis señales candidatas frente a menos de un evento de fondo esperado. Cuando el argón absorbe un neutrino de este tipo, se producen partículas y luz que permiten buscar una firma característica. La explicación difundida el 31 de diciembre amplía el respaldo a usar argón líquido para estudiar neutrinos del Sol. El número de eventos sigue siendo pequeño y la evidencia requiere confirmación con más datos.",
+        "categories": [
+          "Física",
+          "Astronomía",
+          "Instrumentación"
+        ],
+        "doi": "10.1103/ss4t-vqxr",
+        "date_trace": "Publicación: 2026 (artículo revisado anterior al 31-12). Difusión acreditada: 2026-12-31."
+      },
+      {
+        "n": 4,
+        "country": "Francia, Mongolia y Tanzania",
+        "title": "Un grito de miedo o de ira puede sonar distinto según la población",
+        "body": "Investigadores grabaron a 137 personas de tres poblaciones mientras simulaban gritos de miedo o ira. En las voces francesas, el tono tendía a distinguir ambos tipos de gritos. En las muestras hadza y darkhad esa diferencia de tono no se reprodujo de la misma manera. Cuando oyentes franceses clasificaron las grabaciones, se equivocaron con más frecuencia en algunas voces de otras poblaciones. El artículo se publicó el 16 y se difundió el 31 de diciembre. El resultado cuestiona que una misma pista acústica identifique siempre una emoción. Los gritos se produjeron por encargo y el estudio no permite generalizar a todas las lenguas ni a reacciones espontáneas.",
+        "categories": [
+          "Percepción",
+          "Cultura",
+          "Psicología"
+        ],
+        "doi": "10.1098/rspb.2026.2685",
+        "date_trace": "Publicación: 2026-12-16. Difusión acreditada: 2026-12-31."
+      },
+      {
+        "n": 5,
+        "country": "Estados Unidos y colaboración internacional",
+        "title": "Observan un anillo de formación estelar en una galaxia del universo temprano",
+        "body": "Un equipo combinó imágenes y espectros del telescopio James Webb con observaciones de otras longitudes de onda para estudiar la galaxia polvorienta RUBIES-166691. Su análisis sitúa cerca de la mitad de la formación de estrellas en el anillo exterior, aunque gran parte de la masa se concentra hacia el centro. La prepublicación del 18 de diciembre se difundió el día 31. La distribución muestra que un centro brillante puede dar una impresión incompleta de dónde están naciendo las estrellas. Una colisión entre galaxias es una de las explicaciones posibles. Harán falta observaciones adicionales del movimiento del gas para distinguirla de procesos internos.",
+        "categories": [
+          "Astronomía",
+          "Observación espacial"
+        ],
+        "doi": "10.48550/arXiv.2612.30053",
+        "date_trace": "Publicación: 2026-12-18. Difusión acreditada: 2026-12-31."
+      },
+      {
+        "n": 6,
+        "country": "Taiwán",
+        "title": "Un modelo sigue canales líquidos muy estrechos durante la solidificación",
+        "body": "Un investigador de la Universidad Nacional de Taiwán simuló cómo se deforma la frontera entre una aleación líquida y una parte ya solidificada. Al representarla como un borde definido, el modelo pudo seguir canales más estrechos de lo que distinguen algunas simulaciones que difuminan esa frontera. En las condiciones analizadas, el líquido podía seguir conectado a gran profundidad sin quedar separado en gotas. El estudio se difundió el 31 de diciembre y ofrece una explicación comprobable para canales que parecen no tener fondo en imágenes. El resultado es numérico y aún requiere contrastes en otros materiales y condiciones de enfriamiento.",
+        "categories": [
+          "Materiales",
+          "Simulación",
+          "Ingeniería"
+        ],
+        "doi": "10.1016/j.actamat.2026.123035",
+        "date_trace": "Publicación: 2026 en línea, volumen 324 de 2027. Difusión acreditada: 2026-12-31."
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "text": "Cell — Zhengyuan Lu, Juen Zhang y colaboradores — Activación del receptor humano del dulzor por taumatina."
+      },
+      {
+        "n": 2,
+        "text": "Advanced Functional Materials — Zhuoyuan Lin y colaboradores — Ensayos de protección contra impactos con un compuesto de hidrogel y esponja."
+      },
+      {
+        "n": 3,
+        "text": "Physical Review Letters — P. Adhikari y colaboración DEAP — Absorción de neutrinos solares en argón-40."
+      },
+      {
+        "n": 4,
+        "text": "Proceedings of the Royal Society B — Aitana García Arasco y colaboradores — Comparación de vocalizaciones de miedo e ira en tres poblaciones."
+      },
+      {
+        "n": 5,
+        "text": "arXiv, prepublicación — Olivia R. Cooper y colaboradores — Análisis del anillo estelar de RUBIES-166691."
+      },
+      {
+        "n": 6,
+        "text": "Acta Materialia — Chao-Wei Lan — Simulación de canales profundos en solidificación direccional."
+      }
+    ],
+    "day_today": "El 31 de diciembre de 1879, Thomas Edison hizo una demostración pública de iluminación incandescente en Menlo Park, Nueva Jersey. El Smithsonian conserva una de las lámparas de filamento de carbono utilizadas en esa demostración.",
+    "quote": "«Quien solo conoce su propia versión de un asunto sabe poco de él». — John Stuart Mill, Sobre la libertad.",
+    "hashtags": [
+      "#RumboAlSaber",
+      "#MenteCuriosa",
+      "#CienciayCultura",
+      "#BuenasNoticias"
+    ],
+    "cta": "Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.",
+    "editorial_note": "Nota editorial. Se incluyen seis noticias acreditadas. En las cuatro pasadas y el barrido temático quedaron otras candidatas sin evidencia suficiente de su difusión en la fecha o de su novedad. La búsqueda por fuente no pudo certificarse como exhaustiva.",
+    "text": "*💡 RUMBO AL SABER 💡*\nJueves, 31 de diciembre de 2026\n\n1. Estados Unidos y China - *Una proteína vegetal activa el receptor del dulzor desde fuera* Un equipo reconstruyó con microscopía crioelectrónica el receptor humano del sabor dulce unido a la taumatina, una proteína de un fruto de África occidental. La proteína se fija en varios puntos de la superficie del receptor y favorece un cambio de forma asociado a su activación. Algunos azúcares activan ese mismo sensor al ocupar una cavidad. El trabajo, publicado y difundido el 31 de diciembre, ayuda a explicar cómo sustancias de tamaños muy distintos desencadenan una sensación similar. La evidencia describe un mecanismo molecular. Queda por estudiar cómo se traduciría en nuevos ingredientes, en distintas formulaciones y en pruebas sensoriales.\n\n2. China - *Una esponja con hidrogel protege huevos en caídas de trece metros* Un equipo de la Universidad Tsinghua introdujo un hidrogel en una esponja y la selló para usarla como amortiguador. Con un revestimiento de un centímetro, cinco de seis huevos conservaron la cáscara y la yema intactas tras caer desde unos trece metros. Los huevos protegidos con los otros revestimientos ensayados se rompieron en el primer impacto a esa altura. El artículo apareció el 24 y el ensayo se difundió el 31 de diciembre. El material era blando bajo una carga lenta y se endurecía ante un golpe rápido. Es una demostración para objetos frágiles. El sellado, la humedad y el rendimiento a largo plazo requieren más pruebas antes de su uso a escala.\n\n3. Canadá y colaboración internacional - *Un detector de argón encuentra señales compatibles con neutrinos solares* La colaboración DEAP examinó si su detector de argón líquido, instalado en el laboratorio subterráneo SNOLAB, podía registrar la absorción de neutrinos solares. En la región de energía analizada identificó seis señales candidatas frente a menos de un evento de fondo esperado. Cuando el argón absorbe un neutrino de este tipo, se producen partículas y luz que permiten buscar una firma característica. La explicación difundida el 31 de diciembre amplía el respaldo a usar argón líquido para estudiar neutrinos del Sol. El número de eventos sigue siendo pequeño y la evidencia requiere confirmación con más datos.\n\n4. Francia, Mongolia y Tanzania - *Un grito de miedo o de ira puede sonar distinto según la población* Investigadores grabaron a 137 personas de tres poblaciones mientras simulaban gritos de miedo o ira. En las voces francesas, el tono tendía a distinguir ambos tipos de gritos. En las muestras hadza y darkhad esa diferencia de tono no se reprodujo de la misma manera. Cuando oyentes franceses clasificaron las grabaciones, se equivocaron con más frecuencia en algunas voces de otras poblaciones. El artículo se publicó el 16 y se difundió el 31 de diciembre. El resultado cuestiona que una misma pista acústica identifique siempre una emoción. Los gritos se produjeron por encargo y el estudio no permite generalizar a todas las lenguas ni a reacciones espontáneas.\n\n5. Estados Unidos y colaboración internacional - *Observan un anillo de formación estelar en una galaxia del universo temprano* Un equipo combinó imágenes y espectros del telescopio James Webb con observaciones de otras longitudes de onda para estudiar la galaxia polvorienta RUBIES-166691. Su análisis sitúa cerca de la mitad de la formación de estrellas en el anillo exterior, aunque gran parte de la masa se concentra hacia el centro. La prepublicación del 18 de diciembre se difundió el día 31. La distribución muestra que un centro brillante puede dar una impresión incompleta de dónde están naciendo las estrellas. Una colisión entre galaxias es una de las explicaciones posibles. Harán falta observaciones adicionales del movimiento del gas para distinguirla de procesos internos.\n\n6. Taiwán - *Un modelo sigue canales líquidos muy estrechos durante la solidificación* Un investigador de la Universidad Nacional de Taiwán simuló cómo se deforma la frontera entre una aleación líquida y una parte ya solidificada. Al representarla como un borde definido, el modelo pudo seguir canales más estrechos de lo que distinguen algunas simulaciones que difuminan esa frontera. En las condiciones analizadas, el líquido podía seguir conectado a gran profundidad sin quedar separado en gotas. El estudio se difundió el 31 de diciembre y ofrece una explicación comprobable para canales que parecen no tener fondo en imágenes. El resultado es numérico y aún requiere contrastes en otros materiales y condiciones de enfriamiento.\n\nNota editorial. Se incluyen seis noticias acreditadas. En las cuatro pasadas y el barrido temático quedaron otras candidatas sin evidencia suficiente de su difusión en la fecha o de su novedad. La búsqueda por fuente no pudo certificarse como exhaustiva.\n\n*Un día como Hoy:* El 31 de diciembre de 1879, Thomas Edison hizo una demostración pública de iluminación incandescente en Menlo Park, Nueva Jersey. El Smithsonian conserva una de las lámparas de filamento de carbono utilizadas en esa demostración.\n\n*Cita:* «Quien solo conoce su propia versión de un asunto sabe poco de él». — John Stuart Mill, Sobre la libertad.\n\n#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias\n\nComenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.\n\n*FUENTES*\n01- Cell — Zhengyuan Lu, Juen Zhang y colaboradores — Activación del receptor humano del dulzor por taumatina.\n02- Advanced Functional Materials — Zhuoyuan Lin y colaboradores — Ensayos de protección contra impactos con un compuesto de hidrogel y esponja.\n03- Physical Review Letters — P. Adhikari y colaboración DEAP — Absorción de neutrinos solares en argón-40.\n04- Proceedings of the Royal Society B — Aitana García Arasco y colaboradores — Comparación de vocalizaciones de miedo e ira en tres poblaciones.\n05- arXiv, prepublicación — Olivia R. Cooper y colaboradores — Análisis del anillo estelar de RUBIES-166691.\n06- Acta Materialia — Chao-Wei Lan — Simulación de canales profundos en solidificación direccional.\n\n🔎 *INFORME AMPLIATORIO DE HOY*\n[[RAS_ENLACE_INFORME_DIA]]\n🧭 *¿QUIERES AMPLIAR OTRA NOTICIA?*\nAbre el Informe Ampliatorio y, desde tu propia cuenta de ChatGPT, solicita:\n“Genera el Informe Ampliatorio de la noticia N.º [X] de este mismo boletín.”\nLa conversación creada por el lector será independiente y privada en su propia cuenta."
+  },
+  "report": {
+    "model": "RAS-IA-MODELO-2.0",
+    "n": 1,
+    "dossier_title": "Cómo una proteína activa el sabor dulce desde fuera",
+    "sections": [
+      {
+        "n": 1,
+        "title": "Descubrimiento y despertar de la curiosidad",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Dos sustancias pueden saber dulces y, aun así, despertar la señal de maneras distintas. El azúcar cabe en una cavidad del receptor. La taumatina, una proteína mucho mayor procedente de un fruto de África occidental, puede activar el mismo receptor desde la superficie. ¿Cómo se transmite un cambio desde ese punto hasta el resto del sensor?"
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Contexto y conocimientos fundamentales",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El receptor humano del sabor dulce es un sensor que forman dos proteínas en las células gustativas. Se conocen como T1R2 y T1R3. La unión de una sustancia puede cambiar la forma del conjunto y poner en marcha una señal celular. En este contexto, **activar** un receptor significa favorecer un estado capaz de iniciar esa señal."
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Importancia y trascendencia",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Conocer la forma general de un receptor deja abierta la pregunta de cómo reconoce sustancias con tamaños y estructuras tan diferentes. Este estudio aporta una explicación estructural para una proteína dulce. También ayuda a formular preguntas para la industria alimentaria sobre sabor, estabilidad y formulación que deberán responderse con ensayos separados."
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Explicación del descubrimiento o innovación",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El equipo observó mediante microscopía crioelectrónica que la taumatina se apoya en varias zonas exteriores del receptor. Esa unión favorece un cambio de forma asociado a la activación. El lugar donde se fija la proteína y la zona que cambia de posición pueden ser distintos. El resultado ayuda a explicar cómo una proteína grande activa un sensor que también responde a moléculas más pequeñas."
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Analogías, ejemplos e ilustraciones didácticas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Imagina un cierre de dos piezas. Una pieza pequeña puede accionar el cierre desde una ranura. Una pieza grande puede presionarlo desde afuera y mover las dos partes. Es una analogía para distinguir **dónde se une** una sustancia de **qué cambio provoca**. El receptor real tiene varias regiones móviles y su estructura es más compleja."
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Análisis comparativo: antes y después",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los modelos anteriores ya explicaban cómo ciertos azúcares ocupan una cavidad. La nueva observación describe la vía exterior de la taumatina. Ambas comparaciones se refieren al receptor humano estudiado. Los datos disponibles en esta revisión no permiten extender el mecanismo a todas las proteínas dulces."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Sustancia",
+              "Lugar de unión en la comparación",
+              "Resultado estudiado"
+            ],
+            "rows": [
+              [
+                "Azúcar",
+                "Cavidad de unión",
+                "Cambio de forma asociado a la activación"
+              ],
+              [
+                "Taumatina",
+                "Varios puntos de la superficie exterior",
+                "Cambio de forma asociado a la activación"
+              ]
+            ],
+            "caption": "Comparación conceptual basada en el comunicado del Instituto Zuckerman."
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Metodología y evidencias verificadas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La **microscopía crioelectrónica** permite observar complejos moleculares conservados en una capa muy fina de hielo. Se combinan muchas imágenes para reconstruir su forma en tres dimensiones. En este caso, el comunicado del equipo identifica dónde se une la taumatina y cómo cambia la configuración del receptor. La resolución y los controles cuantitativos de cada reconstrucción quedan pendientes de cotejo con el texto íntegro."
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Aplicaciones prácticas y beneficiarios",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Los especialistas en ciencia sensorial pueden usar el mecanismo como hipótesis para comparar proteínas dulces. Quienes formulan alimentos aún tendrían que probar estabilidad, intensidad, persistencia y sabor residual en productos reales. Los ensayos moleculares por sí solos tampoco permiten anticipar beneficios para la salud."
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Limitaciones, riesgos e interrogantes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El Informe es provisional. El comunicado del equipo respalda el hallazgo estructural, pero esta revisión no pudo cotejar íntegramente los métodos, controles y suplementos del artículo. La observación corresponde a una proteína y un receptor analizados en condiciones de laboratorio. Quedan abiertas las diferencias entre preparaciones y la respuesta de consumidores en distintos alimentos."
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Perspectivas futuras y nuevas oportunidades",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Una continuación sería comparar otras proteínas que producen dulzor y comprobar si comparten sitios de unión. Otra sería relacionar los cambios de forma del receptor con mediciones de señal celular y con pruebas sensoriales independientes. Esas pruebas ayudarían a saber cuánto del efecto se conserva en condiciones reales."
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Reflexión magistral y motivación para seguir aprendiendo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Cuando dos ingredientes producen una sensación parecida, conviene preguntar si el cuerpo recibe la misma señal por la misma vía. Una sensación familiar puede esconder mecanismos distintos. Esa pregunta abre el camino para entender mejor el gusto."
+          },
+          {
+            "type": "challenge",
+            "question": "¿Dónde se fija la taumatina según la evidencia comunicada por el equipo?",
+            "options": [
+              "En la cavidad que ocupa el azúcar.",
+              "En varias zonas de la superficie exterior.",
+              "En el cerebro, donde se percibe el dulzor."
+            ],
+            "answer": 1,
+            "explanation": "La proteína se une desde afuera y favorece un cambio de forma del receptor.",
+            "retry": "Distingue dónde se une la proteína de dónde se interpreta la señal."
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Respaldo científico y documental",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Zhengyuan Lu, Juen Zhang, Andrew N. Chang, Jakub N. Kubina, Anthony W. P. Fitzpatrick y Charles S. Zuker firmaron *Activation of the Human Sweet Taste Receptor by a Sweet Protein*, publicado en Cell el 31 de diciembre de 2026. El Instituto Zuckerman de la Universidad de Columbia difundió el trabajo ese día. El comunicado indica apoyo del Howard Hughes Medical Institute al trabajo de Zuker. DOI 10.1016/j.cell.2026.12.019."
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "label": "Artículo de Cell, DOI",
+                "url": "https://doi.org/10.1016/j.cell.2026.12.019"
+              },
+              {
+                "label": "Comunicado del Instituto Zuckerman",
+                "url": "https://zuckermaninstitute.columbia.edu/much-sweeter-sugar-fruit-protein-gives-secrets"
+              },
+              {
+                "label": "Difusión de Phys.org del 31 de diciembre",
+                "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "audio_script": "¿Cómo puede una proteína mucho más grande que un grano molecular de azúcar enviar la misma señal de dulzor? La pista está en un sensor de las células gustativas. Está hecho de dos piezas que cambian de posición cuando reconocen ciertas sustancias.\n\nImagina un cierre con una ranura. Una pieza pequeña cabe en esa ranura y lo mueve. Hay otra forma de moverlo: ejercer presión por fuera. Eso ayuda a visualizar lo que encontró el equipo de la Universidad de Columbia. El azúcar puede actuar en una cavidad del receptor. La taumatina, una proteína de un fruto de África occidental, se apoya en varios puntos exteriores y favorece un cambio de forma asociado a la activación.\n\nPara estudiar ese cambio usaron microscopía crioelectrónica. Es un modo de reunir muchas vistas de complejos moleculares en hielo muy fino y reconstruir su forma. Las reconstrucciones permitieron al equipo localizar la proteína y observar distintas configuraciones del receptor. La comparación con el cierre ayuda a orientarse. Las formas reales del receptor se estudian con las imágenes.\n\n¿Por qué importa? Si comprendemos qué regiones responden a distintas moléculas, podemos diseñar mejores comparaciones y formular nuevas hipótesis sobre ingredientes dulces. Eso todavía no nos dice cómo se comportará un ingrediente en una bebida, cuánto durará su sabor ni qué efecto tendrá en la dieta. Esas preguntas necesitan pruebas distintas.\n\nLa próxima vez que compares dos sabores parecidos, recuerda que una misma percepción puede empezar por caminos diferentes. En Rumbo al Saber puedes seguir esa pista y descubrir otras preguntas que los científicos hacen sobre nuestros sentidos.",
+    "feed_audio_script": "¿Cómo puede una proteína activar el dulzor desde fuera de la cavidad donde se une el azúcar? Imagina un cierre que puedes mover desde una ranura o empujando por fuera. Con microscopía crioelectrónica, un equipo reconstruyó el receptor humano y situó a la taumatina en su superficie exterior. El resultado ayuda a explicar cómo un solo sensor responde a sustancias tan distintas. Su aplicación a nuevos alimentos requiere ensayos separados. Abre el Informe de Rumbo al Saber y descubre qué podemos aprender al separar la sensación del mecanismo.",
+    "text": "1. Descubrimiento y despertar de la curiosidad\n\nDos sustancias pueden saber dulces y, aun así, despertar la señal de maneras distintas. El azúcar cabe en una cavidad del receptor. La taumatina, una proteína mucho mayor procedente de un fruto de África occidental, puede activar el mismo receptor desde la superficie. ¿Cómo se transmite un cambio desde ese punto hasta el resto del sensor?\n\n2. Contexto y conocimientos fundamentales\n\nEl receptor humano del sabor dulce es un sensor que forman dos proteínas en las células gustativas. Se conocen como T1R2 y T1R3. La unión de una sustancia puede cambiar la forma del conjunto y poner en marcha una señal celular. En este contexto, activar un receptor significa favorecer un estado capaz de iniciar esa señal.\n\n3. Importancia y trascendencia\n\nConocer la forma general de un receptor deja abierta la pregunta de cómo reconoce sustancias con tamaños y estructuras tan diferentes. Este estudio aporta una explicación estructural para una proteína dulce. También ayuda a formular preguntas para la industria alimentaria sobre sabor, estabilidad y formulación que deberán responderse con ensayos separados.\n\n4. Explicación del descubrimiento o innovación\n\nEl equipo observó mediante microscopía crioelectrónica que la taumatina se apoya en varias zonas exteriores del receptor. Esa unión favorece un cambio de forma asociado a la activación. El lugar donde se fija la proteína y la zona que cambia de posición pueden ser distintos. El resultado ayuda a explicar cómo una proteína grande activa un sensor que también responde a moléculas más pequeñas.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nImagina un cierre de dos piezas. Una pieza pequeña puede accionar el cierre desde una ranura. Una pieza grande puede presionarlo desde afuera y mover las dos partes. Es una analogía para distinguir dónde se une una sustancia de qué cambio provoca. El receptor real tiene varias regiones móviles y su estructura es más compleja.\n\n6. Análisis comparativo: antes y después\n\nLos modelos anteriores ya explicaban cómo ciertos azúcares ocupan una cavidad. La nueva observación describe la vía exterior de la taumatina. Ambas comparaciones se refieren al receptor humano estudiado. Los datos disponibles en esta revisión no permiten extender el mecanismo a todas las proteínas dulces.\n\nComparación conceptual basada en el comunicado del Instituto Zuckerman.\nSustancia | Lugar de unión en la comparación | Resultado estudiado\nAzúcar | Cavidad de unión | Cambio de forma asociado a la activación\nTaumatina | Varios puntos de la superficie exterior | Cambio de forma asociado a la activación\n\n7. Metodología y evidencias verificadas\n\nLa microscopía crioelectrónica permite observar complejos moleculares conservados en una capa muy fina de hielo. Se combinan muchas imágenes para reconstruir su forma en tres dimensiones. En este caso, el comunicado del equipo identifica dónde se une la taumatina y cómo cambia la configuración del receptor. La resolución y los controles cuantitativos de cada reconstrucción quedan pendientes de cotejo con el texto íntegro.\n\n8. Aplicaciones prácticas y beneficiarios\n\nLos especialistas en ciencia sensorial pueden usar el mecanismo como hipótesis para comparar proteínas dulces. Quienes formulan alimentos aún tendrían que probar estabilidad, intensidad, persistencia y sabor residual en productos reales. Los ensayos moleculares por sí solos tampoco permiten anticipar beneficios para la salud.\n\n9. Limitaciones, riesgos e interrogantes\n\nEl Informe es provisional. El comunicado del equipo respalda el hallazgo estructural, pero esta revisión no pudo cotejar íntegramente los métodos, controles y suplementos del artículo. La observación corresponde a una proteína y un receptor analizados en condiciones de laboratorio. Quedan abiertas las diferencias entre preparaciones y la respuesta de consumidores en distintos alimentos.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nUna continuación sería comparar otras proteínas que producen dulzor y comprobar si comparten sitios de unión. Otra sería relacionar los cambios de forma del receptor con mediciones de señal celular y con pruebas sensoriales independientes. Esas pruebas ayudarían a saber cuánto del efecto se conserva en condiciones reales.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nCuando dos ingredientes producen una sensación parecida, conviene preguntar si el cuerpo recibe la misma señal por la misma vía. Una sensación familiar puede esconder mecanismos distintos. Esa pregunta abre el camino para entender mejor el gusto.\n\n¿Dónde se fija la taumatina según la evidencia comunicada por el equipo?\nEn la cavidad que ocupa el azúcar.\nEn varias zonas de la superficie exterior.\nEn el cerebro, donde se percibe el dulzor.\nLa proteína se une desde afuera y favorece un cambio de forma del receptor.\nDistingue dónde se une la proteína de dónde se interpreta la señal.\n\n12. Respaldo científico y documental\n\nZhengyuan Lu, Juen Zhang, Andrew N. Chang, Jakub N. Kubina, Anthony W. P. Fitzpatrick y Charles S. Zuker firmaron *Activation of the Human Sweet Taste Receptor by a Sweet Protein*, publicado en Cell el 31 de diciembre de 2026. El Instituto Zuckerman de la Universidad de Columbia difundió el trabajo ese día. El comunicado indica apoyo del Howard Hughes Medical Institute al trabajo de Zuker. DOI 10.1016/j.cell.2026.12.019.\n\nArtículo de Cell, DOI — https://doi.org/10.1016/j.cell.2026.12.019\nComunicado del Instituto Zuckerman — https://zuckermaninstitute.columbia.edu/much-sweeter-sugar-fruit-protein-gives-secrets\nDifusión de Phys.org del 31 de diciembre — https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html",
+    "doi": "10.1016/j.cell.2026.12.019",
+    "source_doc": "Cell — Zhengyuan Lu, Juen Zhang y colaboradores — Activación del receptor humano del dulzor por taumatina.",
+    "primary_source": "https://doi.org/10.1016/j.cell.2026.12.019",
+    "publication_date": "2026-12-31",
+    "dissemination_date": "2026-12-31",
+    "status": "Provisional",
+    "images": [
+      {
+        "path": "assets/informes/2026-12-31/cabecera.jpg",
+        "src": "assets/informes/2026-12-31/cabecera.jpg",
+        "section": 0,
+        "role": "cover",
+        "alt": "Portada RAS sobre la unión externa de la taumatina al receptor humano del dulzor",
+        "caption": "Portada conceptual RAS.",
+        "condition": "Visual RAS original"
+      },
+      {
+        "path": "assets/informes/2026-12-31/union.png",
+        "src": "assets/informes/2026-12-31/union.png",
+        "section": 5,
+        "role": "internal",
+        "alt": "Comparación del azúcar en una cavidad y la taumatina en la superficie exterior",
+        "caption": "Esquema conceptual RAS. Las formas y tamaños son ilustrativos.",
+        "condition": "Visual RAS original"
+      },
+      {
+        "path": "assets/informes/2026-12-31/evidencia.png",
+        "src": "assets/informes/2026-12-31/evidencia.png",
+        "section": 7,
+        "role": "internal",
+        "alt": "Ubicación de la proteína, cambio de forma y alcance de la evidencia molecular",
+        "caption": "Resumen didáctico RAS basado en el comunicado institucional.",
+        "condition": "Visual RAS original"
+      }
+    ],
+    "visual_status": "complete",
+    "qa": {
+      "sections": 12,
+      "challenge_section": 11,
+      "table_columns_valid": true,
+      "original_visuals": true,
+      "audio_model_revision": "2026-12-30",
+      "audio_text_verified": true,
+      "audibility_verified": false,
+      "primary_access": "DOI, identificación y evidencia esencial corroborados por el comunicado de los autores. Texto íntegro y suplementos pendientes de cotejo."
+    }
+  },
+  "qa": {
+    "coverage": "6/10",
+    "rounds": [
+      {
+        "phase": "Ronda 1 Lista-1",
+        "completed": true,
+        "groups": [
+          {
+            "group": "G",
+            "queries": [
+              "eurekalert.org",
+              "phys.org",
+              "agenciasinc.es"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "C",
+            "queries": [
+              "spectrum.ieee.org/robotics",
+              "csail.mit.edu",
+              "wyss.harvard.edu",
+              "therobotreport.com"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "H",
+            "queries": [
+              "nasa.gov",
+              "esa.int",
+              "noaa.gov",
+              "oceanexplorer.noaa.gov",
+              "oceanservice.noaa.gov",
+              "climate.copernicus.eu"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "I",
+            "queries": [
+              "nationalgeographic.org",
+              "si.edu",
+              "whoi.edu",
+              "scripps.ucsd.edu",
+              "schmidtocean.org"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "F",
+            "queries": [
+              "spectrum.ieee.org",
+              "telegeography.com",
+              "weforum.org",
+              "janes.com"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "E",
+            "queries": [
+              "patents.google.com",
+              "wipo.int",
+              "ycombinator.com",
+              "darpa.mil"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "A",
+            "queries": [
+              "nature.com",
+              "science.org",
+              "thelancet.com",
+              "nejm.org",
+              "pnas.org",
+              "nature.com/nclimate",
+              "pubs.acs.org/journal/esthag"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "B",
+            "queries": [
+              "nature.com/nnano",
+              "pubs.acs.org/journal/ancac3",
+              "nature.com/natbiomedeng",
+              "ieeexplore.ieee.org"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "D",
+            "queries": [
+              "arxiv.org",
+              "biorxiv.org",
+              "medrxiv.org"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          }
+        ]
+      },
+      {
+        "phase": "Ronda 1 Lista-2",
+        "completed": true,
+        "groups": [
+          {
+            "group": "G",
+            "queries": [
+              "news.mit.edu",
+              "ethz.ch/en/news-and-events",
+              "imperial.ac.uk/news"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "C",
+            "queries": [
+              "bair.berkeley.edu",
+              "ri.cmu.edu",
+              "is.mpg.de",
+              "hai.stanford.edu"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "H",
+            "queries": [
+              "global.jaxa.jp",
+              "isro.gov.in",
+              "usgs.gov",
+              "ioc.unesco.org"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "I",
+            "queries": [
+              "iucn.org",
+              "unep.org",
+              "ipbes.net",
+              "wmo.int",
+              "ipcc.ch"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "F",
+            "queries": [
+              "itu.int",
+              "iea.org",
+              "worldbank.org",
+              "icann.org"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "E",
+            "queries": [
+              "epo.org",
+              "arpa-e.energy.gov",
+              "cordis.europa.eu"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "A",
+            "queries": [
+              "cell.com",
+              "jamanetwork.com",
+              "bmj.com",
+              "royalsocietypublishing.org/journal/rsos",
+              "iopscience.iop.org/journal/1748-9326",
+              "onlinelibrary.wiley.com/journal/13652486",
+              "sciencedirect.com/journal/marine-pollution-bulletin"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "B",
+            "queries": [
+              "pubs.acs.org/journal/nalefd",
+              "advanced.onlinelibrary.wiley.com/journal/15214095",
+              "pubs.rsc.org/en/journals/journalissues/lc",
+              "advanced.onlinelibrary.wiley.com/journal/21983844"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "D",
+            "queries": [
+              "chemrxiv.org",
+              "researchsquare.com",
+              "osf.io/preprints"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          }
+        ]
+      },
+      {
+        "phase": "Ronda 2 Lista-1",
+        "completed": true,
+        "groups": [
+          {
+            "group": "G",
+            "queries": [
+              "phys.org",
+              "agenciasinc.es",
+              "eurekalert.org"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "C",
+            "queries": [
+              "csail.mit.edu",
+              "wyss.harvard.edu",
+              "therobotreport.com",
+              "spectrum.ieee.org/robotics"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "H",
+            "queries": [
+              "esa.int",
+              "noaa.gov",
+              "oceanexplorer.noaa.gov",
+              "oceanservice.noaa.gov",
+              "climate.copernicus.eu",
+              "nasa.gov"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "I",
+            "queries": [
+              "si.edu",
+              "whoi.edu",
+              "scripps.ucsd.edu",
+              "schmidtocean.org",
+              "nationalgeographic.org"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "F",
+            "queries": [
+              "telegeography.com",
+              "weforum.org",
+              "janes.com",
+              "spectrum.ieee.org"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "E",
+            "queries": [
+              "wipo.int",
+              "ycombinator.com",
+              "darpa.mil",
+              "patents.google.com"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "A",
+            "queries": [
+              "science.org",
+              "thelancet.com",
+              "nejm.org",
+              "pnas.org",
+              "nature.com/nclimate",
+              "pubs.acs.org/journal/esthag",
+              "nature.com"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "B",
+            "queries": [
+              "pubs.acs.org/journal/ancac3",
+              "nature.com/natbiomedeng",
+              "ieeexplore.ieee.org",
+              "nature.com/nnano"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "D",
+            "queries": [
+              "biorxiv.org",
+              "medrxiv.org",
+              "arxiv.org"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          }
+        ]
+      },
+      {
+        "phase": "Ronda 2 Lista-2",
+        "completed": true,
+        "groups": [
+          {
+            "group": "G",
+            "queries": [
+              "ethz.ch/en/news-and-events",
+              "imperial.ac.uk/news",
+              "news.mit.edu"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "C",
+            "queries": [
+              "ri.cmu.edu",
+              "is.mpg.de",
+              "hai.stanford.edu",
+              "bair.berkeley.edu"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "H",
+            "queries": [
+              "isro.gov.in",
+              "usgs.gov",
+              "ioc.unesco.org",
+              "global.jaxa.jp"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "I",
+            "queries": [
+              "unep.org",
+              "ipbes.net",
+              "wmo.int",
+              "ipcc.ch",
+              "iucn.org"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "F",
+            "queries": [
+              "iea.org",
+              "worldbank.org",
+              "icann.org",
+              "itu.int"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "E",
+            "queries": [
+              "arpa-e.energy.gov",
+              "cordis.europa.eu",
+              "epo.org"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "A",
+            "queries": [
+              "jamanetwork.com",
+              "bmj.com",
+              "royalsocietypublishing.org/journal/rsos",
+              "iopscience.iop.org/journal/1748-9326",
+              "onlinelibrary.wiley.com/journal/13652486",
+              "sciencedirect.com/journal/marine-pollution-bulletin",
+              "cell.com"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "B",
+            "queries": [
+              "advanced.onlinelibrary.wiley.com/journal/15214095",
+              "pubs.rsc.org/en/journals/journalissues/lc",
+              "advanced.onlinelibrary.wiley.com/journal/21983844",
+              "pubs.acs.org/journal/nalefd"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "D",
+            "queries": [
+              "researchsquare.com",
+              "osf.io/preprints",
+              "chemrxiv.org"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          }
+        ]
+      }
+    ],
+    "final_sweep": true,
+    "thematic_sweep": [
+      {
+        "id": "T1",
+        "topic": "climate resilience",
+        "queried": true
+      },
+      {
+        "id": "T2",
+        "topic": "environmental pollution",
+        "queried": true
+      },
+      {
+        "id": "T3",
+        "topic": "microplastics nanoplastics",
+        "queried": true
+      },
+      {
+        "id": "T4",
+        "topic": "deep sea oceans",
+        "queried": true
+      },
+      {
+        "id": "T5",
+        "topic": "fresh water desalinization",
+        "queried": true
+      },
+      {
+        "id": "T6",
+        "topic": "conservation biodiversity",
+        "queried": true
+      },
+      {
+        "id": "T7",
+        "topic": "food agriculture",
+        "queried": true
+      },
+      {
+        "id": "T8",
+        "topic": "renewable energy batteries",
+        "queried": true
+      },
+      {
+        "id": "T9",
+        "topic": "clinical trial medicine",
+        "queried": true
+      },
+      {
+        "id": "T10",
+        "topic": "aging independence",
+        "queried": true
+      },
+      {
+        "id": "T11",
+        "topic": "disaster early warning",
+        "queried": true
+      },
+      {
+        "id": "T12",
+        "topic": "circular economy materials",
+        "queried": true
+      },
+      {
+        "id": "T13",
+        "topic": "cities mobility",
+        "queried": true
+      },
+      {
+        "id": "T14",
+        "topic": "robotics applied AI",
+        "queried": true
+      },
+      {
+        "id": "T15",
+        "topic": "accessibility prosthetics",
+        "queried": true
+      },
+      {
+        "id": "T16",
+        "topic": "Earth observation satellites",
+        "queried": true
+      },
+      {
+        "id": "T17",
+        "topic": "wildlife animal behavior",
+        "queried": true
+      },
+      {
+        "id": "T18",
+        "topic": "archaeology paleontology",
+        "queried": true
+      },
+      {
+        "id": "T19",
+        "topic": "geoscience",
+        "queried": true
+      },
+      {
+        "id": "T20",
+        "topic": "new technology research",
+        "queried": true
+      }
+    ],
+    "search_coverage_verified": false,
+    "search_limit": "154 consultas por fuente o sección en cuatro recorridos completos y 20 consultas temáticas. Algunas búsquedas por grupo devolvieron cero resultados, otras devolvieron índices, resúmenes o resultados fuera de fecha. Agotamiento individual no verificado.",
+    "duplicate_check": {
+      "reference": "RAS - Boletín - 2026-12-30",
+      "reference_count": 12,
+      "duplicates_in_final": 0,
+      "scope": "DOI, autores y hallazgos de D-1 y dentro de D"
+    },
+    "ordinary": 6,
+    "th01": 0,
+    "co01": "Recuperación por DOI, portal institucional, registro bibliográfico y prepublicación ante fallos de enlace. Para Cell el comunicado sustituye provisionalmente el cotejo integral.",
+    "news_count": 6,
+    "body_lengths": [
+      654,
+      658,
+      612,
+      664,
+      659,
+      646
+    ],
+    "mean_body_length": 648.8333333333334,
+    "ranking": [
+      {
+        "n": 1,
+        "score": 8.8
+      },
+      {
+        "n": 2,
+        "score": 8.6
+      },
+      {
+        "n": 3,
+        "score": 8.5
+      },
+      {
+        "n": 4,
+        "score": 8.1
+      },
+      {
+        "n": 5,
+        "score": 8
+      },
+      {
+        "n": 6,
+        "score": 7.6
+      }
+    ],
+    "scores": [
+      {
+        "n": 1,
+        "novelty": 2.8,
+        "validation": 2.8,
+        "impact": 3.2
+      },
+      {
+        "n": 2,
+        "novelty": 2.7,
+        "validation": 2.7,
+        "impact": 3.2
+      },
+      {
+        "n": 3,
+        "novelty": 2.8,
+        "validation": 2.7,
+        "impact": 3
+      },
+      {
+        "n": 4,
+        "novelty": 2.4,
+        "validation": 2.7,
+        "impact": 3
+      },
+      {
+        "n": 5,
+        "novelty": 2.7,
+        "validation": 2.4,
+        "impact": 2.9
+      },
+      {
+        "n": 6,
+        "novelty": 2.5,
+        "validation": 2.5,
+        "impact": 2.6
+      }
+    ],
+    "accreditation": [
+      {
+        "n": 1,
+        "path": "Ronda 1 Lista-2 A",
+        "primary_url": "https://doi.org/10.1016/j.cell.2026.12.019",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 2,
+        "path": "Ronda 2 Lista-1 G",
+        "primary_url": "https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/adfm.80485",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 3,
+        "path": "Ronda 1 Lista-1 G",
+        "primary_url": "https://journals.aps.org/prl/accepted/10.1103/ss4t-vqxr",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 4,
+        "path": "Barrido T17",
+        "primary_url": "https://doi.org/10.1098/rspb.2026.2685",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 5,
+        "path": "Ronda 2 Lista-1 D",
+        "primary_url": "https://arxiv.org/abs/2612.30053",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 6,
+        "path": "Barrido T12",
+        "primary_url": "https://doi.org/10.1016/j.actamat.2026.123035",
+        "method": "Ordinaria"
+      }
+    ],
+    "discarded": [
+      {
+        "candidate": "Balance anual de robots de IEEE",
+        "reason": "Recopilación de noticias sin avance nuevo individual acreditado."
+      },
+      {
+        "candidate": "NASA APOD, A Year of Launches",
+        "reason": "Recapitulación de lanzamientos."
+      },
+      {
+        "candidate": "Retraso del Rose Parade",
+        "reason": "Parte meteorológico sobre un evento en curso."
+      },
+      {
+        "candidate": "SINC, balance de figuras de la ciencia",
+        "reason": "Balance editorial."
+      },
+      {
+        "candidate": "Primeras imágenes Smile",
+        "reason": "La ESA ya difundió las observaciones en septiembre. La nota del 31 explica material anterior sin presentar un nuevo resultado."
+      },
+      {
+        "candidate": "Retatrutida para apnea del sueño",
+        "reason": "Artículo de noviembre sin difusión autorizada acreditada el 31."
+      },
+      {
+        "candidate": "Glitter vegetal de celulosa",
+        "reason": "Cobertura estacional sin avance científico nuevo y fuente autorizada de D verificados."
+      },
+      {
+        "candidate": "Censo de fuentes de contaminación de China",
+        "reason": "Anuncio de actividad futura."
+      },
+      {
+        "candidate": "Nueva York, contaminantes y mortalidad",
+        "reason": "Estudio primario anterior. La difusión del 31 recuperada fue de un medio ajeno a las listas."
+      },
+      {
+        "candidate": "Validación de escala de movilización en cuidados intensivos",
+        "reason": "Ficha del número localizada, pero resultados cuantitativos y publicación primaria exacta quedaron sin cotejar."
+      },
+      {
+        "candidate": "Estimulación medular de ultraalta frecuencia",
+        "reason": "Publicación anterior, piloto pequeño sin comparador y sin difusión autorizada acreditada en D."
+      },
+      {
+        "candidate": "Restricción calórica en primates y proteína AHSG",
+        "reason": "Artículo y comunicaciones anteriores. El índice del día no acredita una difusión autorizada nueva."
+      },
+      {
+        "candidate": "Señales nerviosas mediante interfaz para exoesqueletos",
+        "reason": "No se confirmó fecha exacta de difusión novedosa ni validación independiente de la versión preliminar."
+      },
+      {
+        "candidate": "Plantas como biofábricas",
+        "reason": "Se dejó fuera del boletín por el alcance del trabajo de ingeniería biológica."
+      },
+      {
+        "candidate": "Maquinaria molecular de un parásito",
+        "reason": "No se acreditó difusión elegible por una fuente de las listas en D."
+      },
+      {
+        "candidate": "Supernova, material expulsado antes de la explosión",
+        "reason": "Difusión institucional recuperada anterior al 31; el artículo del 31 localizado fue de un medio ajeno a las listas."
+      }
+    ],
+    "candidates_tracked": 22,
+    "consumption": "No disponible"
+  },
+  "integrity": {
+    "marker_count": 1,
+    "news_count": 6,
+    "report_sections": 12,
+    "pages": 1
+  },
+  "social": {
+    "version": 1,
+    "path": "share/2026-12-31/",
+    "cover": "assets/informes/2026-12-31/portada-social.jpg",
+    "url": "https://wangermuller-maker.github.io/ras-blog-dinamico/share/2026-12-31/?v=1",
+    "target": "https://wangermuller-maker.github.io/ras-blog-dinamico/#article=2026-12-31",
+    "copy": "Una proteína vegetal activa el receptor del dulzor desde fuera\nLa taumatina se une por fuera al receptor humano del dulzor. Imágenes moleculares ayudan a comparar su acción con la del azúcar.\nAlimentación · Bioquímica · Percepción\nLee el Informe Ampliatorio y sigue explorando Rumbo al Saber.\nhttps://wangermuller-maker.github.io/ras-blog-dinamico/share/2026-12-31/?v=1"
+  }
+}
