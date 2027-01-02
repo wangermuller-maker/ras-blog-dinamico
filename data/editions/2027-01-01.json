@@ -1,0 +1,1239 @@
+{
+  "schema": "RAS-EDITION-1.0",
+  "date": "2027-01-01",
+  "state": "Publicado",
+  "featured_news": 1,
+  "categories": [
+    "Agricultura",
+    "Botánica",
+    "Instrumentación"
+  ],
+  "seo": {
+    "title": "Imágenes en 3D revelan pistas genéticas sobre la forma de las raíces de soja",
+    "description": "Una plataforma reconstruye raíces de soja desde 72 ángulos y permite relacionar su forma con pistas genéticas en cientos de líneas.",
+    "keywords": [
+      "Agricultura",
+      "Botánica",
+      "Instrumentación"
+    ]
+  },
+  "bulletin": {
+    "date": "2027-01-01",
+    "date_label": "Viernes, 1 de enero de 2027",
+    "news": [
+      {
+        "n": 1,
+        "country": "Estados Unidos",
+        "title": "Imágenes en 3D revelan pistas genéticas sobre la forma de las raíces de soja",
+        "body": "Un equipo del Instituto Salk fotografió raíces jóvenes de soja desde 72 ángulos con una plataforma llamada RADICYL. Las reconstrucciones permitieron comparar 15 rasgos, como profundidad y anchura, en 371 líneas. Al combinar esas imágenes con información genética y mapas de actividad de genes, los investigadores identificaron dos candidatos asociados con diferencias de forma. Probaron los genes correspondientes en Arabidopsis, una planta modelo. El trabajo se difundió el 1 de enero. La plataforma ayuda a decidir qué líneas estudiar en el campo. El experimento aún no demuestra que esas diferencias mejoren la cosecha ni la resistencia a sequías.",
+        "categories": [
+          "Agricultura",
+          "Botánica",
+          "Instrumentación"
+        ],
+        "doi": "10.1126/sciadv.aeg6802",
+        "date_trace": "Publicación: 2027-01-01. Difusión acreditada: 2027-01-01."
+      },
+      {
+        "n": 2,
+        "country": "China",
+        "title": "Un material recuperado acelera la degradación de un contaminante en agua",
+        "body": "Un equipo obtuvo un material catalítico a partir de residuos de origen biológico y lo ensayó para intensificar reacciones de depuración en agua. En una prueba controlada, el contaminante objetivo se eliminó en 15 minutos sin aporte externo de energía para esa reacción. También se observó una reacción más rápida al ensayar agua de río. El artículo del 1 de enero muestra una vía para dar valor a un residuo y tratar determinados compuestos. La eliminación de una sustancia en el ensayo no equivale a potabilizar el agua. Queda por verificar el rendimiento con mezclas variables, los productos de degradación y la durabilidad del material.",
+        "categories": [
+          "Agua",
+          "Contaminación",
+          "Economía circular"
+        ],
+        "doi": "10.1126/sciadv.aei3591",
+        "date_trace": "Publicación: 2027-01-01. Difusión acreditada: 2027-01-01."
+      },
+      {
+        "n": 3,
+        "country": "Japón y colaboración internacional",
+        "title": "La falla de Tōhoku conservaba bajo esfuerzo trece años después del terremoto",
+        "body": "Un equipo comparó observaciones obtenidas por perforación en la zona de máximo deslizamiento del terremoto de Tōhoku de 2011, de magnitud 9,1. Al examinar mediciones de alrededor de un año después y de más de trece años después, halló pocos cambios en las deformaciones del pozo y un esfuerzo cortante aún bajo en la zona somera estudiada. El resultado, publicado el 1 de enero, aporta datos directos sobre cómo se recupera una gran falla entre terremotos. Describe un sector específico de la zona de contacto entre placas. No indica cuándo ocurrirá el próximo sismo ni permite asumir que toda la falla evoluciona de la misma forma.",
+        "categories": [
+          "Geología",
+          "Desastres"
+        ],
+        "doi": "10.1126/sciadv.aeh4793",
+        "date_trace": "Publicación: 2027-01-01. Difusión acreditada: 2027-01-01."
+      },
+      {
+        "n": 4,
+        "country": "Bolivia y colaboración internacional",
+        "title": "La soledad también aparece en comunidades rurales de la Amazonía boliviana",
+        "body": "Una investigación evaluó a 691 adultos de 55 años o más de las comunidades tsimane y mosetén. Cerca del 12% de las personas tsimane y del 9% de las mosetenes cumplieron el criterio de soledad de la escala aplicada. La soledad se asoció con vínculos sociales más débiles, menor sentido de propósito e inseguridad alimentaria. La diferencia entre los grupos se atenuó al considerar este último factor. El estudio, publicado el 1 de enero, cuestiona que la modernización aumente la soledad en todos los contextos. Las comparaciones corresponden a dos poblaciones y sus asociaciones no demuestran qué factor causa la soledad.",
+        "categories": [
+          "Envejecimiento",
+          "Salud mental",
+          "Cultura"
+        ],
+        "doi": "10.1126/sciadv.aeh6527",
+        "date_trace": "Publicación: 2027-01-01. Difusión acreditada: 2027-01-01."
+      },
+      {
+        "n": 5,
+        "country": "Corea del Sur y Estados Unidos",
+        "title": "La corriente continua iguala la selectividad en ciertas reacciones químicas",
+        "body": "Investigadores compararon corriente alterna y continua en una familia de reacciones que transforma compuestos orgánicos mediante electricidad. La continua pudo igualar la selectividad de la alterna y, en las condiciones probadas, alcanzar el producto dominante con menos carga eléctrica. En cinco compuestos, el promedio de los mejores rendimientos fue 66,8% con continua y 56,8% con alterna. El trabajo de 2026 se difundió el 1 de enero y revisa una interpretación anterior a la luz de nuevos experimentos y una corrección. Las cifras corresponden a ese conjunto de reacciones. No establecen que la corriente continua sea preferible en toda síntesis.",
+        "categories": [
+          "Química",
+          "Energía",
+          "Ingeniería"
+        ],
+        "doi": "10.1021/jacs.6c09157",
+        "date_trace": "Publicación: 2026-11-18 (fecha del número verificada). Difusión acreditada: 2027-01-01."
+      },
+      {
+        "n": 6,
+        "country": "España",
+        "title": "El sílex de Coves del Fem conserva huellas de calentamiento intencional",
+        "body": "Un estudio examinó piezas de sílex procedentes de Coves del Fem, en Tarragona, para saber si el calor alteró la piedra antes de que las comunidades neolíticas la trabajaran. El equipo comparó huellas de brillo, rugosidad y porosidad con una colección experimental. La repetición de patrones en capas de distintas épocas respalda un tratamiento deliberado y relativamente uniforme hace unos 7.400 años. Publicado el 7 de diciembre y difundido el 1 de enero, el trabajo aporta evidencia sobre la transmisión de conocimientos técnicos. El análisis permite contrastar la hipótesis de un incendio accidental, aunque no reconstruye toda la organización del trabajo.",
+        "categories": [
+          "Arqueología",
+          "Historia"
+        ],
+        "doi": "10.1371/journal.pone.0363741",
+        "date_trace": "Publicación: 2026-12-07. Difusión acreditada: 2027-01-01."
+      },
+      {
+        "n": 7,
+        "country": "Estados Unidos",
+        "title": "Componentes bacterianos desplazan el reloj biológico de células en laboratorio",
+        "body": "Un equipo de la Universidad de California en Santa Cruz observó que componentes solubles de bacterias desplazaban varias horas el ritmo circadiano de células de mamífero en laboratorio. Los ritmos circadianos organizan la actividad celular a lo largo del día. El cambio se observó incluso con componentes de bacterias inactivadas, lo que apunta a una respuesta de las propias células. El trabajo se difundió el 1 de enero. El resultado amplía las señales que pueden influir en la hora interna en condiciones controladas. Todavía queda por establecer cuánto contribuye ese mecanismo al sueño, a la salud o a los ritmos diarios de las personas.",
+        "categories": [
+          "Biología",
+          "Ritmos circadianos"
+        ],
+        "doi": "10.1126/sciadv.aek1492",
+        "date_trace": "Publicación: 2027-01-01. Difusión acreditada: 2027-01-01."
+      },
+      {
+        "n": 8,
+        "country": "Estados Unidos",
+        "title": "Pequeñas esferas ofrecen una pista común sobre el origen de depósitos de calcio",
+        "body": "Un equipo comparó depósitos minerales de tejidos de mama, corazón y riñón mediante microscopía y espectroscopía. En los tres sistemas encontró diminutas esferas que contenían principalmente fosfato de calcio amorfo, un material sin el orden regular de un cristal. La evolución posterior de los depósitos mostró diferencias entre tejidos. El estudio del 1 de enero propone que esas esferas pueden constituir una etapa inicial compartida. El hallazgo ofrece nuevas preguntas para investigar cómo avanza la calcificación. Se basa en reconstruir la secuencia a partir de muestras y no demuestra una prueba diagnóstica ni un tratamiento.",
+        "categories": [
+          "Salud",
+          "Bioquímica",
+          "Materiales"
+        ],
+        "doi": "10.1126/sciadv.aei6270",
+        "date_trace": "Publicación: 2027-01-01. Difusión acreditada: 2027-01-01."
+      },
+      {
+        "n": 9,
+        "country": "Estados Unidos y China",
+        "title": "Mediciones repetidas afinan modelos de dunas movidas por el viento",
+        "body": "Un equipo combinó mediciones repetidas de la forma del terreno y del viento en White Sands, Estados Unidos, y en el desierto de Taklamakán, China. Ajustó conjuntamente las ecuaciones que relacionan el movimiento de la arena y los cambios en la superficie. Las observaciones ayudaron a estimar parámetros que eran difíciles de comparar con mediciones aisladas. El estudio del 1 de enero muestra cómo reducir parte de la incertidumbre al modelar paisajes de dunas. Extender ese método a otros desiertos o a planetas con atmósferas distintas requerirá datos propios y nuevas comprobaciones. Las predicciones del estudio corresponden a los sitios analizados.",
+        "categories": [
+          "Geología",
+          "Modelización",
+          "Viento"
+        ],
+        "doi": "10.1126/sciadv.aeh4482",
+        "date_trace": "Publicación: 2027-01-01. Difusión acreditada: 2027-01-01."
+      },
+      {
+        "n": 10,
+        "country": "Bélgica y Alemania",
+        "title": "Una vértebra de pingüino en Amberes abre una pista sobre una expedición antártica",
+        "body": "Una vértebra recuperada en 2008 de sedimentos dragados en el puerto de Amberes fue identificada como parte del cuello de un pingüino emperador. Los investigadores compararon la pieza con esqueletos de aves y revisaron el itinerario de la expedición antártica belga de 1897 a 1899, que volvió a Amberes con ejemplares. El artículo del 10 de diciembre se difundió el 1 de enero. La identificación permite plantear un origen histórico inesperado para una pieza hallada entre sedimentos con fósiles. Como se recuperó fuera de su contexto original, el vínculo con la expedición es una hipótesis y sigue abierta la posibilidad de otra procedencia.",
+        "categories": [
+          "Historia",
+          "Zoología",
+          "Antártida"
+        ],
+        "doi": "10.1002/oa.70197",
+        "date_trace": "Publicación: 2026-12-10. Difusión acreditada: 2027-01-01."
+      }
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "text": "Science Advances — Charlotte N. Miller y colaboradores — Arquitectura radicular de la soja."
+      },
+      {
+        "n": 2,
+        "text": "Science Advances — Yuhang Liu y colaboradores — Ensayos de depuración con un catalizador derivado de residuos."
+      },
+      {
+        "n": 3,
+        "text": "Science Advances — Marianne Conin y colaboradores — Mediciones de esfuerzo en la zona de ruptura de Tōhoku."
+      },
+      {
+        "n": 4,
+        "text": "Science Advances — M. Katherine Sayre y colaboradores — Soledad en las poblaciones tsimane y mosetén."
+      },
+      {
+        "n": 5,
+        "text": "Journal of the American Chemical Society — Eric S. Larsen y colaboradores — Comparación experimental de corriente alterna y continua."
+      },
+      {
+        "n": 6,
+        "text": "PLOS One — Arnau Minguell y colaboradores — Evidencias de calentamiento del sílex en el Neolítico ibérico."
+      },
+      {
+        "n": 7,
+        "text": "Science Advances — Equipo de Jacqueline Kimmey — Efecto de componentes microbianos sobre el ritmo circadiano."
+      },
+      {
+        "n": 8,
+        "text": "Science Advances — Mayandi Sivaguru y colaboradores — Comparación de la mineralización en tres tejidos."
+      },
+      {
+        "n": 9,
+        "text": "Science Advances — Yuanwei Lin y colaboradores — Modelado de dunas con series de topografía y viento."
+      },
+      {
+        "n": 10,
+        "text": "International Journal of Osteoarchaeology — Gerald Mayr y colaboradores — Identificación de una vértebra de pingüino emperador."
+      }
+    ],
+    "day_today": "El 1 de enero de 1801, Giuseppe Piazzi descubrió Ceres desde Palermo. Fue el primer objeto identificado en el cinturón principal de asteroides y hoy está clasificado como planeta enano.",
+    "quote": "«La lectura hace al hombre completo». — Francis Bacon, De los estudios.",
+    "hashtags": [
+      "#RumboAlSaber",
+      "#MenteCuriosa",
+      "#CienciayCultura",
+      "#BuenasNoticias"
+    ],
+    "cta": "Comenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.",
+    "text": "*💡 RUMBO AL SABER 💡*\nViernes, 1 de enero de 2027\n\n1. Estados Unidos - *Imágenes en 3D revelan pistas genéticas sobre la forma de las raíces de soja* Un equipo del Instituto Salk fotografió raíces jóvenes de soja desde 72 ángulos con una plataforma llamada RADICYL. Las reconstrucciones permitieron comparar 15 rasgos, como profundidad y anchura, en 371 líneas. Al combinar esas imágenes con información genética y mapas de actividad de genes, los investigadores identificaron dos candidatos asociados con diferencias de forma. Probaron los genes correspondientes en Arabidopsis, una planta modelo. El trabajo se difundió el 1 de enero. La plataforma ayuda a decidir qué líneas estudiar en el campo. El experimento aún no demuestra que esas diferencias mejoren la cosecha ni la resistencia a sequías.\n\n2. China - *Un material recuperado acelera la degradación de un contaminante en agua* Un equipo obtuvo un material catalítico a partir de residuos de origen biológico y lo ensayó para intensificar reacciones de depuración en agua. En una prueba controlada, el contaminante objetivo se eliminó en 15 minutos sin aporte externo de energía para esa reacción. También se observó una reacción más rápida al ensayar agua de río. El artículo del 1 de enero muestra una vía para dar valor a un residuo y tratar determinados compuestos. La eliminación de una sustancia en el ensayo no equivale a potabilizar el agua. Queda por verificar el rendimiento con mezclas variables, los productos de degradación y la durabilidad del material.\n\n3. Japón y colaboración internacional - *La falla de Tōhoku conservaba bajo esfuerzo trece años después del terremoto* Un equipo comparó observaciones obtenidas por perforación en la zona de máximo deslizamiento del terremoto de Tōhoku de 2011, de magnitud 9,1. Al examinar mediciones de alrededor de un año después y de más de trece años después, halló pocos cambios en las deformaciones del pozo y un esfuerzo cortante aún bajo en la zona somera estudiada. El resultado, publicado el 1 de enero, aporta datos directos sobre cómo se recupera una gran falla entre terremotos. Describe un sector específico de la zona de contacto entre placas. No indica cuándo ocurrirá el próximo sismo ni permite asumir que toda la falla evoluciona de la misma forma.\n\n4. Bolivia y colaboración internacional - *La soledad también aparece en comunidades rurales de la Amazonía boliviana* Una investigación evaluó a 691 adultos de 55 años o más de las comunidades tsimane y mosetén. Cerca del 12% de las personas tsimane y del 9% de las mosetenes cumplieron el criterio de soledad de la escala aplicada. La soledad se asoció con vínculos sociales más débiles, menor sentido de propósito e inseguridad alimentaria. La diferencia entre los grupos se atenuó al considerar este último factor. El estudio, publicado el 1 de enero, cuestiona que la modernización aumente la soledad en todos los contextos. Las comparaciones corresponden a dos poblaciones y sus asociaciones no demuestran qué factor causa la soledad.\n\n5. Corea del Sur y Estados Unidos - *La corriente continua iguala la selectividad en ciertas reacciones químicas* Investigadores compararon corriente alterna y continua en una familia de reacciones que transforma compuestos orgánicos mediante electricidad. La continua pudo igualar la selectividad de la alterna y, en las condiciones probadas, alcanzar el producto dominante con menos carga eléctrica. En cinco compuestos, el promedio de los mejores rendimientos fue 66,8% con continua y 56,8% con alterna. El trabajo de 2026 se difundió el 1 de enero y revisa una interpretación anterior a la luz de nuevos experimentos y una corrección. Las cifras corresponden a ese conjunto de reacciones. No establecen que la corriente continua sea preferible en toda síntesis.\n\n6. España - *El sílex de Coves del Fem conserva huellas de calentamiento intencional* Un estudio examinó piezas de sílex procedentes de Coves del Fem, en Tarragona, para saber si el calor alteró la piedra antes de que las comunidades neolíticas la trabajaran. El equipo comparó huellas de brillo, rugosidad y porosidad con una colección experimental. La repetición de patrones en capas de distintas épocas respalda un tratamiento deliberado y relativamente uniforme hace unos 7.400 años. Publicado el 7 de diciembre y difundido el 1 de enero, el trabajo aporta evidencia sobre la transmisión de conocimientos técnicos. El análisis permite contrastar la hipótesis de un incendio accidental, aunque no reconstruye toda la organización del trabajo.\n\n7. Estados Unidos - *Componentes bacterianos desplazan el reloj biológico de células en laboratorio* Un equipo de la Universidad de California en Santa Cruz observó que componentes solubles de bacterias desplazaban varias horas el ritmo circadiano de células de mamífero en laboratorio. Los ritmos circadianos organizan la actividad celular a lo largo del día. El cambio se observó incluso con componentes de bacterias inactivadas, lo que apunta a una respuesta de las propias células. El trabajo se difundió el 1 de enero. El resultado amplía las señales que pueden influir en la hora interna en condiciones controladas. Todavía queda por establecer cuánto contribuye ese mecanismo al sueño, a la salud o a los ritmos diarios de las personas.\n\n8. Estados Unidos - *Pequeñas esferas ofrecen una pista común sobre el origen de depósitos de calcio* Un equipo comparó depósitos minerales de tejidos de mama, corazón y riñón mediante microscopía y espectroscopía. En los tres sistemas encontró diminutas esferas que contenían principalmente fosfato de calcio amorfo, un material sin el orden regular de un cristal. La evolución posterior de los depósitos mostró diferencias entre tejidos. El estudio del 1 de enero propone que esas esferas pueden constituir una etapa inicial compartida. El hallazgo ofrece nuevas preguntas para investigar cómo avanza la calcificación. Se basa en reconstruir la secuencia a partir de muestras y no demuestra una prueba diagnóstica ni un tratamiento.\n\n9. Estados Unidos y China - *Mediciones repetidas afinan modelos de dunas movidas por el viento* Un equipo combinó mediciones repetidas de la forma del terreno y del viento en White Sands, Estados Unidos, y en el desierto de Taklamakán, China. Ajustó conjuntamente las ecuaciones que relacionan el movimiento de la arena y los cambios en la superficie. Las observaciones ayudaron a estimar parámetros que eran difíciles de comparar con mediciones aisladas. El estudio del 1 de enero muestra cómo reducir parte de la incertidumbre al modelar paisajes de dunas. Extender ese método a otros desiertos o a planetas con atmósferas distintas requerirá datos propios y nuevas comprobaciones. Las predicciones del estudio corresponden a los sitios analizados.\n\n10. Bélgica y Alemania - *Una vértebra de pingüino en Amberes abre una pista sobre una expedición antártica* Una vértebra recuperada en 2008 de sedimentos dragados en el puerto de Amberes fue identificada como parte del cuello de un pingüino emperador. Los investigadores compararon la pieza con esqueletos de aves y revisaron el itinerario de la expedición antártica belga de 1897 a 1899, que volvió a Amberes con ejemplares. El artículo del 10 de diciembre se difundió el 1 de enero. La identificación permite plantear un origen histórico inesperado para una pieza hallada entre sedimentos con fósiles. Como se recuperó fuera de su contexto original, el vínculo con la expedición es una hipótesis y sigue abierta la posibilidad de otra procedencia.\n\n*Un día como Hoy:* El 1 de enero de 1801, Giuseppe Piazzi descubrió Ceres desde Palermo. Fue el primer objeto identificado en el cinturón principal de asteroides y hoy está clasificado como planeta enano.\n\n*Cita:* «La lectura hace al hombre completo». — Francis Bacon, De los estudios.\n\n#RumboAlSaber #MenteCuriosa #CienciayCultura #BuenasNoticias\n\nComenta y comparte. Así expandimos el conocimiento y demostramos que siempre hay algo extraordinario por descubrir.\n\n*FUENTES*\n01- Science Advances — Charlotte N. Miller y colaboradores — Arquitectura radicular de la soja.\n02- Science Advances — Yuhang Liu y colaboradores — Ensayos de depuración con un catalizador derivado de residuos.\n03- Science Advances — Marianne Conin y colaboradores — Mediciones de esfuerzo en la zona de ruptura de Tōhoku.\n04- Science Advances — M. Katherine Sayre y colaboradores — Soledad en las poblaciones tsimane y mosetén.\n05- Journal of the American Chemical Society — Eric S. Larsen y colaboradores — Comparación experimental de corriente alterna y continua.\n06- PLOS One — Arnau Minguell y colaboradores — Evidencias de calentamiento del sílex en el Neolítico ibérico.\n07- Science Advances — Equipo de Jacqueline Kimmey — Efecto de componentes microbianos sobre el ritmo circadiano.\n08- Science Advances — Mayandi Sivaguru y colaboradores — Comparación de la mineralización en tres tejidos.\n09- Science Advances — Yuanwei Lin y colaboradores — Modelado de dunas con series de topografía y viento.\n10- International Journal of Osteoarchaeology — Gerald Mayr y colaboradores — Identificación de una vértebra de pingüino emperador.\n\n🔎 *INFORME AMPLIATORIO DE HOY*\n[[RAS_ENLACE_INFORME_DIA]]\n🧭 *¿QUIERES AMPLIAR OTRA NOTICIA?*\nAbre el Informe Ampliatorio y, desde tu propia cuenta de ChatGPT, solicita:\n“Genera el Informe Ampliatorio de la noticia N.º [X] de este mismo boletín.”\nLa conversación creada por el lector será independiente y privada en su propia cuenta."
+  },
+  "report": {
+    "model": "RAS-IA-MODELO-2.0",
+    "n": 1,
+    "dossier_title": "Cómo las imágenes en 3D revelan lo que ocurre bajo una planta de soja",
+    "sections": [
+      {
+        "n": 1,
+        "title": "Descubrimiento y despertar de la curiosidad",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Dos plántulas de soja pueden parecer iguales desde arriba y explorar volúmenes muy distintos por debajo. ¿Cómo observar esa diferencia sin obligar a las raíces a crecer contra una lámina plana? El equipo del Instituto Salk propuso fotografiarlas desde muchos lados y reconstruir su forma completa."
+          }
+        ]
+      },
+      {
+        "n": 2,
+        "title": "Contexto y conocimientos fundamentales",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La **arquitectura radicular** describe cómo se organizan la raíz principal y sus ramas. La profundidad y la extensión lateral son rasgos distintos. Ambos pueden influir en qué zonas del suelo alcanza una planta. Una línea de soja es un grupo de plantas con características hereditarias identificables. Comparar muchas líneas permite estudiar variación natural."
+          }
+        ]
+      },
+      {
+        "n": 3,
+        "title": "Importancia y trascendencia",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Las raíces son difíciles de medir porque suelen estar ocultas y se enredan. Una plataforma que registra su forma tridimensional permite comparar muchas plántulas y conservar diferencias que una fotografía plana puede ocultar. Eso genera mejores preguntas sobre el uso de agua y nutrientes antes de pasar a pruebas agronómicas."
+          }
+        ]
+      },
+      {
+        "n": 4,
+        "title": "Explicación del descubrimiento o innovación",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "La plataforma RADICYL registra la raíz desde 72 ángulos. El equipo reconstruyó la forma del sistema radicular y midió 15 rasgos en 371 líneas de soja. Al combinar esas mediciones con datos genéticos y de actividad génica en distintos tipos de células, el estudio apuntó a dos genes vinculados con diferencias de forma."
+          }
+        ]
+      },
+      {
+        "n": 5,
+        "title": "Analogías, ejemplos e ilustraciones didácticas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Una sola fotografía de un árbol puede hacer que dos ramas parezcan cruzarse cuando están a distinta profundidad. Al rodear el árbol, las posiciones se vuelven más claras. Las imágenes de las raíces resuelven un problema parecido. Cada vista añade información sobre qué ramas están delante, detrás o a un lado."
+          }
+        ]
+      },
+      {
+        "n": 6,
+        "title": "Análisis comparativo: antes y después",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Una prueba en una placa plana permite medir muchas plantas de forma uniforme. La reconstrucción 3D conserva posiciones en varias direcciones y permite distinguir profundidad de anchura. La comparación clave sigue abierta: cuánto de la forma observada en gel se mantiene en suelos con distinta textura, humedad o compactación."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Etapa",
+              "Evidencia",
+              "Límite"
+            ],
+            "rows": [
+              [
+                "Soja en condiciones controladas",
+                "15 rasgos en 371 líneas",
+                "Asociaciones con variantes genéticas"
+              ],
+              [
+                "Arabidopsis",
+                "Pruebas de genes correspondientes",
+                "Resultado en una especie modelo"
+              ],
+              [
+                "Soja en el campo",
+                "Validación agronómica pendiente",
+                "Sin efecto demostrado sobre rendimiento"
+              ]
+            ],
+            "caption": "Niveles de evidencia del estudio."
+          }
+        ]
+      },
+      {
+        "n": 7,
+        "title": "Metodología y evidencias verificadas",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "El equipo combinó reconstrucción de imágenes, comparación de variantes genéticas y mapas de expresión por tipo celular. Después probó los genes correspondientes en Arabidopsis. Esos experimentos afectaron rasgos como la anchura de las raíces o la longitud de sus ramas. Dos métodos coincidentes fortalecen la explicación, aunque la prueba funcional se hizo en una especie distinta."
+          }
+        ]
+      },
+      {
+        "n": 8,
+        "title": "Aplicaciones prácticas y beneficiarios",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Laboratorios de agronomía y equipos de mejoramiento vegetal pueden usar la plataforma para cribar colecciones de semillas y escoger qué líneas comparar en ensayos de campo. Por ejemplo, podrían priorizar pares con una parte aérea parecida y raíces de distinta profundidad para estudiar su respuesta a diferentes regímenes de agua."
+          }
+        ]
+      },
+      {
+        "n": 9,
+        "title": "Limitaciones, riesgos e interrogantes",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Las imágenes representan raíces jóvenes cultivadas en un medio transparente. El campo introduce obstáculos, microorganismos, suelos heterogéneos y cambios de humedad. El estudio no demuestra que los rasgos identificados aumenten el rendimiento, la resistencia a sequías o el almacenamiento de carbono. La asociación en soja y la prueba funcional en Arabidopsis tienen alcances distintos."
+          },
+          {
+            "type": "paragraph",
+            "text": "El Informe es provisional. La publicación exacta y su DOI están identificados. Las cifras y el alcance se contrastaron con el comunicado del Instituto Salk y el resumen bibliográfico. El texto íntegro de la versión publicada y los análisis de sensibilidad no pudieron cotejarse."
+          }
+        ]
+      },
+      {
+        "n": 10,
+        "title": "Perspectivas futuras y nuevas oportunidades",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Una continuación sería seguir el mismo conjunto de líneas en suelos contrastantes y comprobar si el orden observado en gel se conserva. Después se podría medir agua alcanzada, crecimiento y cosecha. Esas pruebas permitirían distinguir un rasgo fácil de medir de uno útil para productores en condiciones concretas."
+          }
+        ]
+      },
+      {
+        "n": 11,
+        "title": "Reflexión magistral y motivación para seguir aprendiendo",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Una raíz profunda solo resulta ventajosa si alcanza un recurso que la planta necesita. La forma ayuda a formular una predicción. Comparar plantas en un entorno real permite ponerla a prueba."
+          },
+          {
+            "type": "challenge",
+            "question": "¿Qué demostró directamente el estudio en soja?",
+            "options": [
+              "Rendimientos más altos con sequía.",
+              "Diferencias medibles de arquitectura y asociaciones con variantes genéticas.",
+              "Más carbono almacenado durante años en el suelo."
+            ],
+            "answer": 1,
+            "explanation": "La plataforma midió raíces jóvenes y permitió vincular rasgos con candidatos genéticos. El rendimiento y el almacenamiento de carbono exigen otras pruebas.",
+            "retry": "Distingue las mediciones controladas de una posible aplicación."
+          }
+        ]
+      },
+      {
+        "n": 12,
+        "title": "Respaldo científico y documental",
+        "blocks": [
+          {
+            "type": "paragraph",
+            "text": "Charlotte N. Miller, Ying Sun y colaboradores publicaron *Genome-wide association study reveals influence of cell-specific gene networks on soybean root system architecture* en Science Advances el 1 de enero de 2027. Participaron el Instituto Salk y la Universidad de Misuri. DOI 10.1126/sciadv.aeg6802."
+          },
+          {
+            "type": "links",
+            "items": [
+              {
+                "label": "Artículo en Science Advances",
+                "url": "https://doi.org/10.1126/sciadv.aeg6802"
+              },
+              {
+                "label": "Comunicado del Instituto Salk publicado en Phys.org",
+                "url": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "audio_script": "Si pudieras ver a través de la tierra, ¿qué te sorprendería más: una raíz que llega lejos hacia abajo o una que se extiende a los lados? Desde arriba tal vez verías dos plántulas iguales. Bajo la superficie podrías descubrir dos maneras distintas de explorar el suelo.\n\nLa forma que organiza las raíces se llama arquitectura radicular. Para observarla, el equipo del Instituto Salk fotografió raíces jóvenes desde setenta y dos ángulos. Piensa en un árbol visto desde una sola ventana. Dos ramas que en esa vista se cruzan pueden estar lejos entre sí. Si rodeas el árbol, recuperas la profundidad. Las fotografías de las raíces cumplen una función parecida.\n\nCon las reconstrucciones, el equipo midió quince características en trescientas setenta y una líneas de soja. Después comparó los rasgos con datos genéticos y mapas de actividad de genes. Dos candidatos destacaron. Para ver si podían influir en la forma, los investigadores examinaron genes correspondientes en Arabidopsis, una planta modelo. Esa prueba aporta evidencia funcional en la planta modelo. En la soja, el estudio identificó asociaciones.\n\n¿Por qué conviene separar estas pruebas? Porque un sistema de raíces que luce prometedor en gel puede comportarse distinto en un suelo seco o compacto. Los agrónomos pueden usar esta herramienta para elegir líneas que merecen un ensayo de campo. Solo después sabremos si una forma determinada ayuda a acceder al agua o mejora la cosecha.\n\nLa próxima vez que veas una plántula, imagina lo que ocurre bajo ella y pregúntate qué tendrías que medir para comprobarlo. Sigue explorando Rumbo al Saber para descubrir cómo una mejor forma de observar cambia las preguntas que podemos hacer.",
+    "feed_audio_script": "¿Qué parte de una planta te pierdes al mirarla solo desde arriba? Como al rodear un árbol para distinguir sus ramas, investigadores tomaron setenta y dos vistas de raíces de soja. Reconstruyeron su forma, compararon cientos de líneas y encontraron pistas genéticas que probaron en una planta modelo. La herramienta ayuda a elegir qué estudiar en el campo. Todavía queda por averiguar si esas formas mejoran una cosecha. Abre el Informe de Rumbo al Saber para explorar ese salto de la imagen a la evidencia.",
+    "text": "1. Descubrimiento y despertar de la curiosidad\n\nDos plántulas de soja pueden parecer iguales desde arriba y explorar volúmenes muy distintos por debajo. ¿Cómo observar esa diferencia sin obligar a las raíces a crecer contra una lámina plana? El equipo del Instituto Salk propuso fotografiarlas desde muchos lados y reconstruir su forma completa.\n\n2. Contexto y conocimientos fundamentales\n\nLa arquitectura radicular describe cómo se organizan la raíz principal y sus ramas. La profundidad y la extensión lateral son rasgos distintos. Ambos pueden influir en qué zonas del suelo alcanza una planta. Una línea de soja es un grupo de plantas con características hereditarias identificables. Comparar muchas líneas permite estudiar variación natural.\n\n3. Importancia y trascendencia\n\nLas raíces son difíciles de medir porque suelen estar ocultas y se enredan. Una plataforma que registra su forma tridimensional permite comparar muchas plántulas y conservar diferencias que una fotografía plana puede ocultar. Eso genera mejores preguntas sobre el uso de agua y nutrientes antes de pasar a pruebas agronómicas.\n\n4. Explicación del descubrimiento o innovación\n\nLa plataforma RADICYL registra la raíz desde 72 ángulos. El equipo reconstruyó la forma del sistema radicular y midió 15 rasgos en 371 líneas de soja. Al combinar esas mediciones con datos genéticos y de actividad génica en distintos tipos de células, el estudio apuntó a dos genes vinculados con diferencias de forma.\n\n5. Analogías, ejemplos e ilustraciones didácticas\n\nUna sola fotografía de un árbol puede hacer que dos ramas parezcan cruzarse cuando están a distinta profundidad. Al rodear el árbol, las posiciones se vuelven más claras. Las imágenes de las raíces resuelven un problema parecido. Cada vista añade información sobre qué ramas están delante, detrás o a un lado.\n\n6. Análisis comparativo: antes y después\n\nUna prueba en una placa plana permite medir muchas plantas de forma uniforme. La reconstrucción 3D conserva posiciones en varias direcciones y permite distinguir profundidad de anchura. La comparación clave sigue abierta: cuánto de la forma observada en gel se mantiene en suelos con distinta textura, humedad o compactación.\n\nNiveles de evidencia del estudio.\nEtapa | Evidencia | Límite\nSoja en condiciones controladas | 15 rasgos en 371 líneas | Asociaciones con variantes genéticas\nArabidopsis | Pruebas de genes correspondientes | Resultado en una especie modelo\nSoja en el campo | Validación agronómica pendiente | Sin efecto demostrado sobre rendimiento\n\n7. Metodología y evidencias verificadas\n\nEl equipo combinó reconstrucción de imágenes, comparación de variantes genéticas y mapas de expresión por tipo celular. Después probó los genes correspondientes en Arabidopsis. Esos experimentos afectaron rasgos como la anchura de las raíces o la longitud de sus ramas. Dos métodos coincidentes fortalecen la explicación, aunque la prueba funcional se hizo en una especie distinta.\n\n8. Aplicaciones prácticas y beneficiarios\n\nLaboratorios de agronomía y equipos de mejoramiento vegetal pueden usar la plataforma para cribar colecciones de semillas y escoger qué líneas comparar en ensayos de campo. Por ejemplo, podrían priorizar pares con una parte aérea parecida y raíces de distinta profundidad para estudiar su respuesta a diferentes regímenes de agua.\n\n9. Limitaciones, riesgos e interrogantes\n\nLas imágenes representan raíces jóvenes cultivadas en un medio transparente. El campo introduce obstáculos, microorganismos, suelos heterogéneos y cambios de humedad. El estudio no demuestra que los rasgos identificados aumenten el rendimiento, la resistencia a sequías o el almacenamiento de carbono. La asociación en soja y la prueba funcional en Arabidopsis tienen alcances distintos.\n\nEl Informe es provisional. La publicación exacta y su DOI están identificados. Las cifras y el alcance se contrastaron con el comunicado del Instituto Salk y el resumen bibliográfico. El texto íntegro de la versión publicada y los análisis de sensibilidad no pudieron cotejarse.\n\n10. Perspectivas futuras y nuevas oportunidades\n\nUna continuación sería seguir el mismo conjunto de líneas en suelos contrastantes y comprobar si el orden observado en gel se conserva. Después se podría medir agua alcanzada, crecimiento y cosecha. Esas pruebas permitirían distinguir un rasgo fácil de medir de uno útil para productores en condiciones concretas.\n\n11. Reflexión magistral y motivación para seguir aprendiendo\n\nUna raíz profunda solo resulta ventajosa si alcanza un recurso que la planta necesita. La forma ayuda a formular una predicción. Comparar plantas en un entorno real permite ponerla a prueba.\n\n¿Qué demostró directamente el estudio en soja?\nRendimientos más altos con sequía.\nDiferencias medibles de arquitectura y asociaciones con variantes genéticas.\nMás carbono almacenado durante años en el suelo.\nLa plataforma midió raíces jóvenes y permitió vincular rasgos con candidatos genéticos. El rendimiento y el almacenamiento de carbono exigen otras pruebas.\nDistingue las mediciones controladas de una posible aplicación.\n\n12. Respaldo científico y documental\n\nCharlotte N. Miller, Ying Sun y colaboradores publicaron *Genome-wide association study reveals influence of cell-specific gene networks on soybean root system architecture* en Science Advances el 1 de enero de 2027. Participaron el Instituto Salk y la Universidad de Misuri. DOI 10.1126/sciadv.aeg6802.\n\nArtículo en Science Advances — https://doi.org/10.1126/sciadv.aeg6802\nComunicado del Instituto Salk publicado en Phys.org — https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html",
+    "doi": "10.1126/sciadv.aeg6802",
+    "source_doc": "Science Advances — Charlotte N. Miller y colaboradores — Arquitectura radicular de la soja.",
+    "primary_source": "https://doi.org/10.1126/sciadv.aeg6802",
+    "publication_date": "2027-01-01",
+    "dissemination_date": "2027-01-01",
+    "status": "Provisional",
+    "images": [
+      {
+        "path": "assets/informes/2027-01-01/cabecera.jpg",
+        "src": "assets/informes/2027-01-01/cabecera.jpg",
+        "section": 0,
+        "role": "cover",
+        "alt": "Raíces de soja en tres dimensiones y sus pistas genéticas",
+        "caption": "Portada conceptual RAS.",
+        "condition": "Visual RAS original"
+      },
+      {
+        "path": "assets/informes/2027-01-01/metodo.png",
+        "src": "assets/informes/2027-01-01/metodo.png",
+        "section": 5,
+        "role": "internal",
+        "alt": "72 ángulos, 15 rasgos y 371 líneas de soja",
+        "caption": "Esquema didáctico RAS con cifras del estudio.",
+        "condition": "Visual RAS original"
+      },
+      {
+        "path": "assets/informes/2027-01-01/alcance.png",
+        "src": "assets/informes/2027-01-01/alcance.png",
+        "section": 7,
+        "role": "internal",
+        "alt": "Asociación en soja, prueba en Arabidopsis y validación de campo pendiente",
+        "caption": "Esquema RAS de los distintos niveles de evidencia.",
+        "condition": "Visual RAS original"
+      }
+    ],
+    "visual_status": "complete",
+    "qa": {
+      "sections": 12,
+      "challenge_section": 11,
+      "table_columns_valid": true,
+      "original_visuals": true,
+      "audio_model_revision": "2026-12-30",
+      "audio_text_verified": true,
+      "audibility_verified": false,
+      "primary_access": "Identificación y fecha cotejadas. Hallazgo esencial corroborado por el comunicado del Instituto Salk. Texto íntegro final no recuperado."
+    }
+  },
+  "qa": {
+    "coverage": "10/10",
+    "rounds": [
+      {
+        "phase": "Ronda 1 Lista-1",
+        "completed": true,
+        "groups": [
+          {
+            "group": "G",
+            "queries": [
+              "eurekalert.org",
+              "phys.org",
+              "agenciasinc.es"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "C",
+            "queries": [
+              "spectrum.ieee.org/robotics",
+              "csail.mit.edu",
+              "wyss.harvard.edu",
+              "therobotreport.com"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "H",
+            "queries": [
+              "nasa.gov",
+              "esa.int",
+              "noaa.gov",
+              "oceanexplorer.noaa.gov",
+              "oceanservice.noaa.gov",
+              "climate.copernicus.eu"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "I",
+            "queries": [
+              "nationalgeographic.org",
+              "si.edu",
+              "whoi.edu",
+              "scripps.ucsd.edu",
+              "schmidtocean.org"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "F",
+            "queries": [
+              "spectrum.ieee.org",
+              "telegeography.com",
+              "weforum.org",
+              "janes.com"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "E",
+            "queries": [
+              "patents.google.com",
+              "wipo.int",
+              "ycombinator.com",
+              "darpa.mil"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "A",
+            "queries": [
+              "nature.com",
+              "science.org",
+              "thelancet.com",
+              "nejm.org",
+              "pnas.org",
+              "nature.com/nclimate",
+              "pubs.acs.org/journal/esthag"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "B",
+            "queries": [
+              "nature.com/nnano",
+              "pubs.acs.org/journal/ancac3",
+              "nature.com/natbiomedeng",
+              "ieeexplore.ieee.org"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "D",
+            "queries": [
+              "arxiv.org",
+              "biorxiv.org",
+              "medrxiv.org"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          }
+        ]
+      },
+      {
+        "phase": "Ronda 1 Lista-2",
+        "completed": true,
+        "groups": [
+          {
+            "group": "G",
+            "queries": [
+              "news.mit.edu",
+              "ethz.ch/en/news-and-events",
+              "imperial.ac.uk/news"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "C",
+            "queries": [
+              "bair.berkeley.edu",
+              "ri.cmu.edu",
+              "is.mpg.de",
+              "hai.stanford.edu"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "H",
+            "queries": [
+              "global.jaxa.jp",
+              "isro.gov.in",
+              "usgs.gov",
+              "ioc.unesco.org"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "I",
+            "queries": [
+              "iucn.org",
+              "unep.org",
+              "ipbes.net",
+              "wmo.int",
+              "ipcc.ch"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "F",
+            "queries": [
+              "itu.int",
+              "iea.org",
+              "worldbank.org",
+              "icann.org"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "E",
+            "queries": [
+              "epo.org",
+              "arpa-e.energy.gov",
+              "cordis.europa.eu"
+            ],
+            "result": "sin resultados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "A",
+            "queries": [
+              "cell.com",
+              "jamanetwork.com",
+              "bmj.com",
+              "royalsocietypublishing.org/journal/rsos",
+              "iopscience.iop.org/journal/1748-9326",
+              "onlinelibrary.wiley.com/journal/13652486",
+              "sciencedirect.com/journal/marine-pollution-bulletin"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "B",
+            "queries": [
+              "pubs.acs.org/journal/nalefd",
+              "advanced.onlinelibrary.wiley.com/journal/15214095",
+              "pubs.rsc.org/en/journals/journalissues/lc",
+              "advanced.onlinelibrary.wiley.com/journal/21983844"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "D",
+            "queries": [
+              "chemrxiv.org",
+              "researchsquare.com",
+              "osf.io/preprints"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          }
+        ]
+      },
+      {
+        "phase": "Ronda 2 Lista-1",
+        "completed": true,
+        "groups": [
+          {
+            "group": "G",
+            "queries": [
+              "phys.org",
+              "agenciasinc.es",
+              "eurekalert.org"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "C",
+            "queries": [
+              "csail.mit.edu",
+              "wyss.harvard.edu",
+              "therobotreport.com",
+              "spectrum.ieee.org/robotics"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "H",
+            "queries": [
+              "esa.int",
+              "noaa.gov",
+              "oceanexplorer.noaa.gov",
+              "oceanservice.noaa.gov",
+              "climate.copernicus.eu",
+              "nasa.gov"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "I",
+            "queries": [
+              "si.edu",
+              "whoi.edu",
+              "scripps.ucsd.edu",
+              "schmidtocean.org",
+              "nationalgeographic.org"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "F",
+            "queries": [
+              "telegeography.com",
+              "weforum.org",
+              "janes.com",
+              "spectrum.ieee.org"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "E",
+            "queries": [
+              "wipo.int",
+              "ycombinator.com",
+              "darpa.mil",
+              "patents.google.com"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "A",
+            "queries": [
+              "science.org",
+              "thelancet.com",
+              "nejm.org",
+              "pnas.org",
+              "nature.com/nclimate",
+              "pubs.acs.org/journal/esthag",
+              "nature.com"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "B",
+            "queries": [
+              "pubs.acs.org/journal/ancac3",
+              "nature.com/natbiomedeng",
+              "ieeexplore.ieee.org",
+              "nature.com/nnano"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "D",
+            "queries": [
+              "biorxiv.org",
+              "medrxiv.org",
+              "arxiv.org"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          }
+        ]
+      },
+      {
+        "phase": "Ronda 2 Lista-2",
+        "completed": true,
+        "groups": [
+          {
+            "group": "G",
+            "queries": [
+              "ethz.ch/en/news-and-events",
+              "imperial.ac.uk/news",
+              "news.mit.edu"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "C",
+            "queries": [
+              "ri.cmu.edu",
+              "is.mpg.de",
+              "hai.stanford.edu",
+              "bair.berkeley.edu"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "H",
+            "queries": [
+              "isro.gov.in",
+              "usgs.gov",
+              "ioc.unesco.org",
+              "global.jaxa.jp"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "I",
+            "queries": [
+              "unep.org",
+              "ipbes.net",
+              "wmo.int",
+              "ipcc.ch",
+              "iucn.org"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "F",
+            "queries": [
+              "iea.org",
+              "worldbank.org",
+              "icann.org",
+              "itu.int"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "E",
+            "queries": [
+              "arpa-e.energy.gov",
+              "cordis.europa.eu",
+              "epo.org"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "A",
+            "queries": [
+              "jamanetwork.com",
+              "bmj.com",
+              "royalsocietypublishing.org/journal/rsos",
+              "iopscience.iop.org/journal/1748-9326",
+              "onlinelibrary.wiley.com/journal/13652486",
+              "sciencedirect.com/journal/marine-pollution-bulletin",
+              "cell.com"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "B",
+            "queries": [
+              "advanced.onlinelibrary.wiley.com/journal/15214095",
+              "pubs.rsc.org/en/journals/journalissues/lc",
+              "advanced.onlinelibrary.wiley.com/journal/21983844",
+              "pubs.acs.org/journal/nalefd"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          },
+          {
+            "group": "D",
+            "queries": [
+              "researchsquare.com",
+              "osf.io/preprints",
+              "chemrxiv.org"
+            ],
+            "result": "resultados de búsqueda revisados",
+            "exhaustion_verified": false
+          }
+        ]
+      }
+    ],
+    "final_sweep": true,
+    "thematic_sweep": [
+      {
+        "id": "T1",
+        "topic": "climate resilience",
+        "queried": true
+      },
+      {
+        "id": "T2",
+        "topic": "environmental pollution",
+        "queried": true
+      },
+      {
+        "id": "T3",
+        "topic": "microplastics nanoplastics",
+        "queried": true
+      },
+      {
+        "id": "T4",
+        "topic": "deep sea oceans",
+        "queried": true
+      },
+      {
+        "id": "T5",
+        "topic": "fresh water desalinization",
+        "queried": true
+      },
+      {
+        "id": "T6",
+        "topic": "conservation biodiversity",
+        "queried": true
+      },
+      {
+        "id": "T7",
+        "topic": "food agriculture",
+        "queried": true
+      },
+      {
+        "id": "T8",
+        "topic": "renewable energy batteries",
+        "queried": true
+      },
+      {
+        "id": "T9",
+        "topic": "clinical trial medicine",
+        "queried": true
+      },
+      {
+        "id": "T10",
+        "topic": "aging independence",
+        "queried": true
+      },
+      {
+        "id": "T11",
+        "topic": "disaster early warning",
+        "queried": true
+      },
+      {
+        "id": "T12",
+        "topic": "circular economy materials",
+        "queried": true
+      },
+      {
+        "id": "T13",
+        "topic": "cities mobility",
+        "queried": true
+      },
+      {
+        "id": "T14",
+        "topic": "robotics applied AI",
+        "queried": true
+      },
+      {
+        "id": "T15",
+        "topic": "accessibility prosthetics",
+        "queried": true
+      },
+      {
+        "id": "T16",
+        "topic": "Earth observation satellites",
+        "queried": true
+      },
+      {
+        "id": "T17",
+        "topic": "wildlife animal behavior",
+        "queried": true
+      },
+      {
+        "id": "T18",
+        "topic": "archaeology paleontology",
+        "queried": true
+      },
+      {
+        "id": "T19",
+        "topic": "geoscience",
+        "queried": true
+      },
+      {
+        "id": "T20",
+        "topic": "new technology research",
+        "queried": true
+      }
+    ],
+    "search_coverage_verified": false,
+    "search_limit": "36 recorridos de grupo, 154 consultas por dominio o sección y 20 consultas temáticas. Se consultaron índices y se abrieron fuentes de candidatas seleccionadas. No se demostró el agotamiento individual.",
+    "duplicate_check": {
+      "reference": "RAS - Boletín - 2026-12-31",
+      "reference_count": 6,
+      "duplicates_in_final": 0,
+      "scope": "DOI, títulos, autores y naturaleza del hallazgo contra D-1 y en D"
+    },
+    "ordinary": 10,
+    "th01": 0,
+    "co01": "Rutas alternativas por DOI y registros, publicación primaria recuperada en PubMed Central y Science, comunicado y resumen bibliográfico para noticia destacada. Verificación de carpeta anual creada bajo Boletines diarios.",
+    "news_count": 10,
+    "body_lengths": [
+      650,
+      639,
+      632,
+      621,
+      651,
+      659,
+      642,
+      632,
+      654,
+      641
+    ],
+    "mean_body_length": 642.1,
+    "ranking": [
+      {
+        "n": 1,
+        "score": 8.9
+      },
+      {
+        "n": 2,
+        "score": 8.8
+      },
+      {
+        "n": 3,
+        "score": 8.7
+      },
+      {
+        "n": 4,
+        "score": 8.6
+      },
+      {
+        "n": 5,
+        "score": 8.5
+      },
+      {
+        "n": 6,
+        "score": 8.3
+      },
+      {
+        "n": 7,
+        "score": 8.2
+      },
+      {
+        "n": 8,
+        "score": 8.2
+      },
+      {
+        "n": 9,
+        "score": 7.9
+      },
+      {
+        "n": 10,
+        "score": 7.5
+      }
+    ],
+    "scores": [
+      {
+        "n": 1,
+        "novelty": 2.8,
+        "validation": 2.7,
+        "impact": 3.4
+      },
+      {
+        "n": 2,
+        "novelty": 2.7,
+        "validation": 2.6,
+        "impact": 3.5
+      },
+      {
+        "n": 3,
+        "novelty": 2.7,
+        "validation": 2.7,
+        "impact": 3.3
+      },
+      {
+        "n": 4,
+        "novelty": 2.5,
+        "validation": 2.8,
+        "impact": 3.3
+      },
+      {
+        "n": 5,
+        "novelty": 2.5,
+        "validation": 2.8,
+        "impact": 3.2
+      },
+      {
+        "n": 6,
+        "novelty": 2.5,
+        "validation": 2.8,
+        "impact": 3
+      },
+      {
+        "n": 7,
+        "novelty": 2.6,
+        "validation": 2.7,
+        "impact": 2.9
+      },
+      {
+        "n": 8,
+        "novelty": 2.5,
+        "validation": 2.6,
+        "impact": 3.1
+      },
+      {
+        "n": 9,
+        "novelty": 2.4,
+        "validation": 2.6,
+        "impact": 2.9
+      },
+      {
+        "n": 10,
+        "novelty": 2.4,
+        "validation": 2.7,
+        "impact": 2.4
+      }
+    ],
+    "accreditation": [
+      {
+        "n": 1,
+        "origin": "Ronda 1 Lista-1 A",
+        "primary_url": "https://doi.org/10.1126/sciadv.aeg6802",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 2,
+        "origin": "Barrido T5 y T12",
+        "primary_url": "https://doi.org/10.1126/sciadv.aei3591",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 3,
+        "origin": "Barrido T11 y T19",
+        "primary_url": "https://doi.org/10.1126/sciadv.aeh4793",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 4,
+        "origin": "Ronda 2 Lista-1 G, Agencia SINC",
+        "primary_url": "https://www.science.org/doi/10.1126/sciadv.aeh6527",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 5,
+        "origin": "Barrido T20",
+        "primary_url": "https://pubmed.ncbi.nlm.nih.gov/43053438/",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 6,
+        "origin": "Ronda 1 Lista-1 G",
+        "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13843907/",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 7,
+        "origin": "Ronda 2 Lista-1 A",
+        "primary_url": "https://doi.org/10.1126/sciadv.aek1492",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 8,
+        "origin": "Barrido T9",
+        "primary_url": "https://doi.org/10.1126/sciadv.aei6270",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 9,
+        "origin": "Barrido T19",
+        "primary_url": "https://doi.org/10.1126/sciadv.aeh4482",
+        "method": "Ordinaria"
+      },
+      {
+        "n": 10,
+        "origin": "Barrido T18",
+        "primary_url": "https://zslpublications.onlinelibrary.wiley.com/doi/full/10.1002/oa.70197",
+        "method": "Ordinaria"
+      }
+    ],
+    "discarded": [
+      {
+        "candidate": "Microplásticos en Hong Kong",
+        "reason": "La versión en línea apareció en 2026. La etiqueta de número de enero no acredita difusión nueva."
+      },
+      {
+        "candidate": "Pesticidas históricos del golfo de Beibu",
+        "reason": "Publicado en línea el 26 de noviembre de 2026 sin evento editorial acreditado para D."
+      },
+      {
+        "candidate": "Áreas protegidas del mar de Bohai",
+        "reason": "Artículo en línea desde el 4 de noviembre, sin difusión de D recuperada."
+      },
+      {
+        "candidate": "Dimetilsulfuro en la península Antártica",
+        "reason": "Divulgación del día localizada fuera de las listas. Quedó sin verificar la fecha exacta de publicación primaria."
+      },
+      {
+        "candidate": "Balance de NASA sobre lanzamientos",
+        "reason": "Balance sin avance nuevo acreditado el día editorial."
+      },
+      {
+        "candidate": "Atlas astronómico diario NASA",
+        "reason": "Imagen de divulgación sin resultado científico nuevo."
+      },
+      {
+        "candidate": "Editoriales de Hypertension Research",
+        "reason": "Mensajes editoriales."
+      },
+      {
+        "candidate": "Índice mensual de IEEE Spectrum",
+        "reason": "Número fechado en enero sin avance individual fechado y corroborado en D."
+      },
+      {
+        "candidate": "Propósitos de Año Nuevo en SINC",
+        "reason": "Difusión estacional de un estudio anterior sin actualización científica acreditada."
+      },
+      {
+        "candidate": "Ensayos de anestesia, láser y analgesia indexados en PubMed",
+        "reason": "Salidas de número o indexación sin primera publicación o difusión sustantiva del día por una fuente autorizada cotejada."
+      },
+      {
+        "candidate": "Abrupto ascenso de partículas en Ciudad de México",
+        "reason": "Contingencia ambiental sin nuevo resultado científico identificado."
+      },
+      {
+        "candidate": "Organoides y señales luminosas",
+        "reason": "La prepublicación no aportó validación independiente acreditada para el umbral editorial."
+      },
+      {
+        "candidate": "Solicitud de propuestas de XPoSat",
+        "reason": "Convocatoria sin resultado nuevo."
+      },
+      {
+        "candidate": "Curvas de paleomonsones y ciclos glaciares en índice bibliográfico",
+        "reason": "Cotejo insuficiente de metodología, resultados y límites para acreditación individual."
+      }
+    ],
+    "candidates_tracked": 24,
+    "consumption": "No disponible"
+  },
+  "integrity": {
+    "marker_count": 1,
+    "news_count": 10,
+    "report_sections": 12,
+    "pages": 1
+  },
+  "social": {
+    "version": 1,
+    "path": "share/2027-01-01/",
+    "cover": "assets/informes/2027-01-01/portada-social.jpg",
+    "url": "https://wangermuller-maker.github.io/ras-blog-dinamico/share/2027-01-01/?v=1",
+    "target": "https://wangermuller-maker.github.io/ras-blog-dinamico/#article=2027-01-01",
+    "copy": "Imágenes en 3D revelan pistas genéticas sobre la forma de las raíces de soja\nUna plataforma reconstruye raíces de soja desde 72 ángulos y permite relacionar su forma con pistas genéticas en cientos de líneas.\nAgricultura · Botánica · Instrumentación\nLee el Informe Ampliatorio y sigue explorando Rumbo al Saber.\nhttps://wangermuller-maker.github.io/ras-blog-dinamico/share/2027-01-01/?v=1"
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "items": [
     {
       "date": "2026-12-01",
@@ -905,6 +905,33 @@
           "Alimentación",
           "Bioquímica",
           "Percepción"
+        ]
+      },
+      "social_version": 1
+    },
+    {
+      "date": "2027-01-01",
+      "state": "Publicado",
+      "featured_news": 1,
+      "title": "Imágenes en 3D revelan pistas genéticas sobre la forma de las raíces de soja",
+      "summary": "Un equipo del Instituto Salk fotografió raíces jóvenes de soja desde 72 ángulos con una plataforma llamada RADICYL. Las reconstrucciones permitieron comparar 15 rasgos, como profundidad y anchura, en 371 líneas. Al combinar esas imágenes con información genética y mapas de actividad de genes, los investigadores identificaron dos candidatos asociados con diferencias de forma. Probaron los genes correspondientes en Arabidopsis, una planta modelo. El trabajo se difundió el 1 de enero. La plataforma ayuda a decidir qué líneas estudiar en el campo. El experimento aún no demuestra que esas diferencias mejoren la cosecha ni la resistencia a sequías.",
+      "categories": [
+        "Agricultura",
+        "Botánica",
+        "Instrumentación"
+      ],
+      "slug": "raices-soja-reconstruccion-3d",
+      "cover": "assets/informes/2027-01-01/cabecera.jpg",
+      "doi": "10.1126/sciadv.aeg6802",
+      "country": "Estados Unidos",
+      "edition": "data/editions/2027-01-01.json",
+      "seo": {
+        "title": "Imágenes en 3D revelan pistas genéticas sobre la forma de las raíces de soja",
+        "description": "Una plataforma reconstruye raíces de soja desde 72 ángulos y permite relacionar su forma con pistas genéticas en cientos de líneas.",
+        "keywords": [
+          "Agricultura",
+          "Botánica",
+          "Instrumentación"
         ]
       },
       "social_version": 1
